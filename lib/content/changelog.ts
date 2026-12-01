@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.13.0";
+export const CURRENT_VERSION = "3.13.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,15 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.13.1",
+    bump: "patch",
+    date: "2026-12-01",
+    title: "Header button no longer wraps on phones in French",
+    items: [
+      "On inner pages (the Blueprint Sprint page, case studies and articles) the header button \"Démarrer pour 300 €\" wrapped onto two lines on a 390px-wide phone and pushed against the logo. It now stays on one line, with slightly smaller text and padding on small screens.",
+    ],
+  },
   {
     version: "3.13.0",
     bump: "minor",

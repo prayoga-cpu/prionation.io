@@ -6,7 +6,7 @@ import { LocaleSwitcher } from "@/components/ui/LocaleSwitcher";
 
 // Header for standalone content pages (cluster/anchor). Unlike the homepage
 // Header, nav targets are real routes/anchors (not in-page scroll), so links
-// work from any page. Wordmark -> home, CTA -> homepage Diagnostic.
+// work from any page. Wordmark -> home, CTA -> homepage form.
 export function ContentHeader() {
   const t = useTranslations("Header");
 
@@ -31,7 +31,7 @@ export function ContentHeader() {
         </div>
         <Link
           href="/#engage"
-          className="inline-flex items-center gap-2 px-4 py-[9px] rounded-full bg-white text-[#08090d] font-semibold text-[13px] transition-all duration-fast hover:bg-[#e6e6f0]"
+          className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-[9px] rounded-full bg-white text-[#08090d] font-semibold text-[12px] sm:text-[13px] whitespace-nowrap transition-all duration-fast hover:bg-[#e6e6f0]"
         >
           {t("cta")} <span className="text-[12px] opacity-80">→</span>
         </Link>
