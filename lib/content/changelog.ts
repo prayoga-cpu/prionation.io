@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.13.1";
+export const CURRENT_VERSION = "3.13.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.13.2",
+    bump: "patch",
+    date: "2026-12-01",
+    title: "Real logos in the Shipped and Works with rows",
+    items: [
+      "ACTE now shows its own wordmark in the Shipped row, captured from acte-web.vercel.app, instead of plain text.",
+      "The Works with row shows logos instead of names, and grew from 7 tools to 15 that an operations team already uses: Excel, Google Sheets, Google Drive, Notion, Airtable, Slack, WhatsApp, Stripe, PayPal, QuickBooks, Xero, Shopify, HubSpot, Zapier and Claude. The marks are single-colour white versions of SVGs from worldvectorlogo.com; icons without a wordmark keep the tool name next to them.",
+    ],
+  },
   {
     version: "3.13.1",
     bump: "patch",
