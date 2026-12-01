@@ -102,25 +102,18 @@ export function FooterColumns() {
         <ul className="list-none p-0 m-0 flex flex-col gap-2">
           <li>
             <SectionLink isHome={isHome} id="pricing">
-              SKU 01 · Diagnostic
+              Blueprint Sprint
             </SectionLink>
           </li>
           <li>
             <SectionLink isHome={isHome} id="pricing">
-              SKU 02 · Build
+              MVP Launch
             </SectionLink>
           </li>
           <li>
             <SectionLink isHome={isHome} id="pricing">
-              SKU 03 · Retainer
+              Development Partner
             </SectionLink>
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="text-[13px] text-muted">AI Consultation</span>
-            <span className="font-pixel text-[8px] tracking-[0.12em] text-line-soft uppercase">
-              {" "}
-              soon
-            </span>
           </li>
         </ul>
       </div>
@@ -246,13 +239,6 @@ export function FooterColumns() {
             <Link href="/intelligence" className={LINK_CLS}>
               Intelligence
             </Link>
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="text-[13px] text-muted">Transparency</span>
-            <span className="font-pixel text-[8px] tracking-[0.12em] text-line-soft uppercase">
-              {" "}
-              soon
-            </span>
           </li>
         </ul>
       </div>

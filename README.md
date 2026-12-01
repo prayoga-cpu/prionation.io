@@ -1,8 +1,8 @@
-# PRIONATION.io — v.3.12.2
+# PRIONATION.io — v.3.12.3
 
-**AI Product Engineering · Fixed scope · 8 weeks to production.**
+**Operations systems that replace spreadsheets · Start with a 2-week Blueprint Sprint for €300.**
 
-PRIONATION is a lean AI product engineering pod that builds production AI infrastructure for European and US-based mid-market companies. We specialize in transforming operational bottlenecks into scalable, AI-native software systems.
+PRIONATION builds the operations system, dashboard and app that owner-led businesses (20 to 200 staff) in France, Australia and Southeast Asia use every day. The offer has three steps: Blueprint Sprint, MVP Launch and Development Partner.
 
 ---
 
@@ -66,7 +66,6 @@ The official marketing site and intake engine for PRIONATION.io — built to the
 │   ├── ui/                    # Button, Typography, SectionHead, Atoms (barrel export),
 │   │                          #   ScrollProgress, Typewriter
 │   ├── icons/                 # Custom SVG icon set
-│   └── NotifyModal.tsx        # Waitlist modal
 ├── lib/
 │   ├── forms/
 │   │   ├── schemas.ts         # Zod schemas for all 4 forms

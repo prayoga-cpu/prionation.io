@@ -106,6 +106,6 @@ export const en: WidgetText = {
       },
     },
     weakLabel: "Areas to firm up first",
-    cta: "Start a Diagnostic",
+    cta: "Start for €300",
   },
 };

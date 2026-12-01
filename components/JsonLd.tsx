@@ -47,7 +47,7 @@ export function OrganizationSchema() {
         url: SITE_URL,
         logo: `${SITE_URL}/icon-512.png`,
         description:
-          "Production AI infrastructure for European and US-based mid-market companies. Fixed scope. Fixed price. Lean pods.",
+          "Operations systems, dashboards and apps that replace spreadsheets for owner-led businesses in France, Australia and Southeast Asia.",
         email: CONTACT_EMAIL,
         foundingDate: FOUNDING_DATE,
         founder: PEOPLE.filter((_, i) => TEAM[i].isFounder),
@@ -68,30 +68,21 @@ export function ServiceSchema() {
         // telephone fields don't apply. Contact + brand identity live on the
         // Organization schema above.
         "@type": "Service",
-        serviceType: "AI product engineering",
-        name: "AI Product Engineering",
+        serviceType: "Custom operations software",
+        name: "Operations systems, dashboards and apps",
         url: SITE_URL,
         image: `${SITE_URL}/og.png`,
         provider: { "@id": ORGANIZATION_ID },
-        areaServed: ["European Union", "United States"],
+        areaServed: ["France", "Australia", "Southeast Asia"],
         description:
-          "We build production AI products that break operational bottlenecks in 8 weeks with lean pods.",
+          "We build the operations system, dashboard and app a team uses every day. It starts with a 2-week Blueprint Sprint: a blueprint, a roadmap and a working demo.",
         offers: OFFERS.map((o) => ({
           "@type": "Offer",
           name: o.name,
-          price: o.price,
-          priceCurrency: "EUR",
           description: o.description,
-          ...("minPrice" in o
-            ? {
-                priceSpecification: {
-                  "@type": "PriceSpecification",
-                  minPrice: o.minPrice,
-                  maxPrice: o.maxPrice,
-                  priceCurrency: "EUR",
-                },
-              }
-            : {}),
+          // Only the Blueprint Sprint has a public price; the other two are
+          // quoted after the demo, so they carry no price at all.
+          ...("price" in o ? { price: o.price, priceCurrency: "EUR" } : {}),
         })),
       }}
     />

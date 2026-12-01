@@ -1,5 +1,5 @@
 // Changelog content. English-only by design (a developer/transparency page,
-// not marketing content — same convention as NotifyModal's hardcoded copy).
+// not marketing content).
 // Rendered at app/[locale]/changelog/page.tsx (same content for en/fr/id).
 //
 // v3 entries are curated directly from this repo's real git history
@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.12.2";
+export const CURRENT_VERSION = "3.12.3";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.12.3",
+    bump: "patch",
+    date: "2026-12-01",
+    title: "One offer everywhere: the Blueprint Sprint replaces the Diagnostic",
+    items: [
+      "The site and the LinkedIn profile described two different companies. The homepage now names the same offer as the profile: Blueprint Sprint (2 weeks, €300, counted toward the build), MVP Launch (1 month, fixed price given after the demo) and Development Partner (3 to 6 months, monthly). The Diagnostic, Build and Retainer cards, their \"On quote\" labels and the hidden Express Site card are gone.",
+      "New hero in English, French and Indonesian: \"Your business is growing. Your spreadsheet is not.\", written for owners in France, Australia and Southeast Asia, with a \"Start for €300\" button and a \"See our work\" button above the preview. The rotating headline word was removed. The preview's company-stage picker now asks for team size.",
+      "The header button, the footer, the page title and description, the summary box and the FAQ all carry the new offer. The FAQ answers six owner questions: the price, who owns the code, offshore risk, speed, tools and languages.",
+      "Removed stale items: the \"AI Consultation launching August 2026\" line and its waitlist pop-up after the hero preview, and the \"AI Consultation soon\" and \"Transparency soon\" footer entries.",
+      "Structured data and llms.txt now describe the three new offers. Only the Blueprint Sprint carries a price (€300); the two quoted offers carry none.",
+      "The shared call to action under every knowledge-base article, the glossary and the pillar page now reads \"Start for €300\".",
+    ],
+  },
   {
     version: "3.12.2",
     bump: "patch",

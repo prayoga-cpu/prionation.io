@@ -1,7 +1,7 @@
 {
   "Meta": {
-    "homeTitle": "AI Product Engineering · PRIONATION.io",
-    "homeDescription": "Production AI infrastructure for EU and US mid-market companies. Fixed scope. Fixed price. 8 weeks to production.",
+    "homeTitle": "PRIONATION | Operations systems that replace your spreadsheets",
+    "homeDescription": "We build the operations system, dashboard and app your team uses every day. Fewer human errors, less manual work. Start with a 2-week Blueprint Sprint for €300.",
     "discordTitle": "Join our Discord Community · PRIONATION.io",
     "discordDescription": "Connect with AI product engineers, QA testers, and content creators. Take part in launch events, graphics challenges, and secure your place in our core talent pool."
   },
@@ -81,9 +81,9 @@
         "def": "An arrangement where the client holds the code, hosting, data, and model accounts — the opposite of vendor lock-in. It means the system keeps running, and can be changed, after the engagement ends."
       }
     ],
-    "ctaTitle": "Start with a Diagnostic",
-    "ctaBody": "Two weeks. €5,000. A mapped bottleneck and a production-ready plan — with no obligation to proceed to a Build.",
-    "ctaButton": "Start a Diagnostic"
+    "ctaTitle": "Start with a Blueprint Sprint",
+    "ctaBody": "Two weeks. €300. A blueprint, a roadmap and a working demo you can click. The €300 counts toward your build, and you can stop after the sprint.",
+    "ctaButton": "Start for €300"
   },
   "Manifesto": {
     "seoTitle": "The AI Product Engineering Manifesto · PRIONATION.io",
@@ -136,29 +136,20 @@
     "ctaButton": "Start Intake"
   },
   "Marquee": {
-    "heading": "We specialize in AI models, experience design, and end-to-end product engineering"
+    "heading": "Shipped for these teams, and the tools we work with"
   },
   "Testimonials": {
     "heading": "Our Clients Say"
   },
   "Hero": {
-    "badge": "AI Product Engineering · Consultation",
+    "badge": "For business owners in France, Australia and Southeast Asia",
     "title_lines": [
-      "Break operational",
-      "{typewriter} with"
+      "Your business",
+      "is growing."
     ],
-    "title_typewriter": [
-      "bottlenecks",
-      "manual work",
-      "data silos",
-      "busywork",
-      "slow workflows"
-    ],
-    "title_shimmer": "AI Infrastructure",
-    "title_ai": "AI",
-    "subhead": "Preview how we'd map your biggest operational bottleneck — then our pods build the production AI infrastructure that fixes it, with you, in 8 weeks. Built for mid-market companies across the EU and US.",
-    "cta_diagnostic": "Diagnostic form",
-    "cta_meet": "Meet us",
+    "subhead": "We build the operations system that replaces it: one dashboard for you, one app for your team. Fewer human errors, less manual work, all your tools in one place.",
+    "cta_diagnostic": "Start for €300",
+    "cta_meet": "Book a 30-minute call",
     "input_label": "[ INPUT ]",
     "expand": "Expand",
     "close": "Close",
@@ -168,10 +159,10 @@
     "website_placeholder": "yourcompany.com",
     "website_hint": "Only used for this preview — nothing is sent.",
     "industry_label": "INDUSTRY",
-    "stage_label": "COMPANY STAGE",
+    "stage_label": "TEAM SIZE",
     "bottleneck_label": "MOST COMMON BOTTLENECK",
     "bottleneck_custom_placeholder": "Or describe your own…",
-    "generate": "Generate diagnostic →",
+    "generate": "Show my preview →",
     "analyzing": "Analyzing…",
     "required": "Required",
     "industries": [
@@ -227,11 +218,10 @@
       ]
     ],
     "stages": [
-      "< €1M revenue",
-      "€1–5M",
-      "€5–50M",
-      "€50M+",
-      "Not disclosed"
+      "Under 20",
+      "20–50",
+      "50–200",
+      "200+"
     ],
     "chat_initial": "Tell me what's slowing your team down — in your own words.",
     "chat_input_label": "Your message",
@@ -244,36 +234,48 @@
     "thinking_analyzing": "One moment…",
     "send": "Send",
     "footer_note": "Illustrative preview · no signup",
-    "file_intake": "diagnostic-preview.md",
+    "file_intake": "blueprint-preview.md",
     "file_chat": "consultation.log",
     "status_ready": "ready",
     "status_analyzing": "analyzing",
     "status_preview": "illustrative preview",
     "preview_idle": [
-      "Fill in the intake or the quick chat — the preview shows an illustrative example of a diagnostic.",
-      "The real bottleneck mapping and scoping happen in the paid 2-week Diagnostic. No call needed to try this."
+      "Fill in the intake or the quick chat. The preview shows an example of what a Blueprint Sprint maps.",
+      "The real blueprint and the working demo come from the 2-week Blueprint Sprint. No call needed to try this."
     ],
     "load_parsing": "> parsing: {target}",
     "load_lines": [
       "> structuring your answers…",
       "> drafting an illustrative preview…"
     ],
-    "result_bottleneck_label": "Bottleneck mapped",
+    "result_bottleneck_label": "Problem mapped",
     "result_path_label": "Recommended path",
-    "result_bottleneck_intake": "{bn} — to be mapped and sized during the Diagnostic.",
-    "result_path_intake": "Diagnostic (2 wks) → we build the production software + AI with your {industry} team (8 wks), eval-gated. You own all code, hosting and data.",
-    "result_bottleneck_chat": "“{q}” → to be mapped and sized during the Diagnostic.",
-    "result_path_chat": "Diagnostic (2 wks) → we build the production software + AI with you (8 wks). You own all code, hosting and data.",
+    "result_bottleneck_intake": "{bn}: mapped in week 1 of the Blueprint Sprint.",
+    "result_path_intake": "Blueprint Sprint (2 weeks, €300) → MVP Launch with your {industry} team (1 month). Your code, your accounts, all logins handed over.",
+    "result_bottleneck_chat": "“{q}” → mapped in week 1 of the Blueprint Sprint.",
+    "result_path_chat": "Blueprint Sprint (2 weeks, €300) → MVP Launch (1 month). Your code, your accounts, all logins handed over.",
     "bottleneck_fallback": "a manual, repetitive workflow",
     "chat_fallback": "your described workflow",
     "stat_deliverable_value": "2 wks",
-    "stat_deliverable_label": "First deliverable",
-    "stat_production_value": "8 wks",
-    "stat_production_label": "To production",
+    "stat_deliverable_label": "Working demo",
+    "stat_production_value": "~6 wks",
+    "stat_production_label": "First version live",
     "feed_scraping": "reading your answers ({src})…",
     "feed_thinking": "thinking…",
     "feed_thought": "thought for {sec}s",
-    "result_disclaimer": "Illustrative example — not an analysis of your business."
+    "result_disclaimer": "Illustrative example — not an analysis of your business.",
+    "title_shimmer_lines": [
+      "Your spreadsheet",
+      "is not."
+    ],
+    "cta_primary": "Start for €300",
+    "cta_work": "See our work",
+    "cta_note": [
+      "2-week Blueprint Sprint",
+      "Working demo",
+      "€300 counts toward your build",
+      "We take 3 new projects a month"
+    ]
   },
   "Header": {
     "nav": {
@@ -283,7 +285,7 @@
       "pricing": "Offers",
       "foundation": "Foundation"
     },
-    "cta": "Start a Diagnostic"
+    "cta": "Start for €300"
   },
   "HowWeWork": {
     "eyebrow": "01 · HOW WE WORK",
@@ -401,65 +403,56 @@
     ]
   },
   "Pricing": {
-    "eyebrow": "04 · OFFERS",
-    "title": "Fixed scope, zero surprises.",
-    "most_popular": "Most Popular",
-    "express_title": "Express Site",
-    "express_badge": "NEW",
-    "express_desc": "3-page Next.js site, contact form, SEO, Vercel deploy, {days} business days.",
-    "express_days": "5",
-    "express_cta": "See Express",
+    "eyebrow": "04 · HOW IT WORKS AND PRICES",
+    "title": "Start small. Pay as it works.",
+    "most_popular": "Start here",
     "plans": [
       {
-        "name": "Diagnostic",
-        "label": "SKU 1",
-        "price": "On quote",
-        "period": "fixed price · 2 weeks",
-        "desc": "Map the bottleneck. Get the build spec. Sign without procurement.",
-        "cta": "Start the Diagnostic",
+        "name": "Blueprint Sprint",
+        "label": "STEP 1",
+        "price": "€300",
+        "period": "2 weeks",
+        "desc": "A blueprint, a roadmap and a working demo you can click.",
+        "cta": "Start my Blueprint Sprint",
         "features": [
-          "Embed with ops & engineering",
-          "Target users + data inventory",
-          "System architecture design",
-          "Eval criteria + ROI projection",
-          "8-week build plan",
-          "15–25 page doc + 90-min readout"
+          "Week 1: a blueprint and roadmap from your problems and data",
+          "Week 2: a working demo you can click",
+          "Pay half to start, half when the demo is ready",
+          "The €300 counts toward your MVP",
+          "You keep the blueprint, the roadmap and the demo"
         ]
       },
       {
-        "name": "Build",
-        "label": "SKU 2",
-        "price": "On quote",
-        "period": "fixed price · 8 weeks",
-        "desc": "Ship production AI. Fixed scope, protected by the Diagnostic contract.",
-        "cta": "Get started",
+        "name": "MVP Launch",
+        "label": "STEP 2",
+        "price": "Fixed price",
+        "period": "1 month",
+        "desc": "We set up the system, connect your tools and launch your first version.",
+        "cta": "Start with the sprint",
         "features": [
-          "2–3 AI Product Engineers",
-          "Production-deployed software",
-          "Eval harness + regression suite",
-          "Telemetry & monitoring",
-          "Runbook + handoff documentation",
-          "4-week post-launch warranty"
+          "The system set up for your team",
+          "Your tools connected",
+          "Your first version launched",
+          "You get the price after your demo, so there are no surprises",
+          "Your code, your accounts, all logins handed over"
         ]
       },
       {
-        "name": "Retainer",
-        "label": "SKU 3",
-        "price": "On quote",
-        "period": "monthly · min. 6 months",
-        "desc": "Ongoing pod access. The only SKU that compounds.",
-        "cta": "Talk about a retainer",
+        "name": "Development Partner",
+        "label": "STEP 3",
+        "price": "Monthly",
+        "period": "3–6 months",
+        "desc": "We become your tech team as you grow.",
+        "cta": "Talk to us",
         "features": [
-          "Eval suite maintenance",
-          "Drift detection",
-          "Prompt & model upgrades",
-          "1 new feature shipped/month",
-          "Quarterly business reviews",
-          "Continuous ROI tracking"
+          "Support",
+          "Fixes from your feedback",
+          "New features as you grow",
+          "Like a part-time CTO and a full team, for a fraction of the cost"
         ]
       }
     ],
-    "express_price": "On quote"
+    "note": "Most agencies charge €5,000+ just to plan. We start at €300 and end with a demo."
   },
   "Foundation": {
     "label": "THE FOUNDATION",
@@ -485,24 +478,24 @@
   },
   "Engage": {
     "label": "CONNECT US",
-    "title": "SOLVE YOUR BOTTLENECK TODAY.",
+    "title": "WE TAKE 3 NEW PROJECTS A MONTH.",
     "tab_meet": "Meet Us",
-    "tab_diagnostic": "Diagnostic",
+    "tab_diagnostic": "Blueprint Sprint",
     "tab_careers": "Careers",
     "mobile_titles": {
       "careers": "Join the Pod",
       "meet": "Schedule a Call",
-      "diagnostic": "Start a Diagnostic"
+      "diagnostic": "Start for €300"
     },
     "mobile_descs": {
       "careers": "We're always looking for AI-native operators to join our global network.",
-      "meet": "Book a 30-minute conversation to discuss your operational bottlenecks.",
-      "diagnostic": "Scope your first AI transformation project with a 2-week Diagnostic."
+      "meet": "Book a 30-minute call to talk about what slows your team down.",
+      "diagnostic": "Tell us what slows you down. We reply within 24 hours."
     },
     "mobile_ctas": {
       "careers": "Apply Now",
       "meet": "Open Calendar",
-      "diagnostic": "Start Intake"
+      "diagnostic": "Open the form"
     },
     "modal_form": "FORM",
     "diagnostic": {
@@ -545,30 +538,30 @@
       "error_bottleneck_empty": "Please describe the bottleneck.",
       "error_whynow_short": "Keep going, {count}/20 characters minimum.",
       "error_whynow_empty": "Please explain why this matters now.",
-      "ai_label": "PREFER TO TALK TO AI FIRST?",
-      "ai_desc": "AI Consultation launching August 2026.",
+      "ai_label": "PREFER TO TALK FIRST?",
+      "ai_desc": "Book a 30-minute call in the Meet Us tab.",
       "email_us": "OR EMAIL US"
     },
     "success": {
       "title": "Thanks. We respond within 24 hours.",
-      "desc": "We've logged your intake. Expect a short note with two or three sharper questions, then a 30-minute conversation to confirm whether a Diagnostic is the right next step.",
+      "desc": "We have your message. Expect a short note with two or three questions, then a 30-minute call to see if a Blueprint Sprint is the right next step.",
       "stat1_label": "RESPONSE",
       "stat1_value": "WITHIN 24H",
       "stat2_label": "NEXT",
       "stat2_value": "30-MIN CALL",
       "stat3_label": "OUTCOME",
-      "stat3_value": "DIAGNOSTIC FIT?",
-      "reset": "Submit another intake"
+      "stat3_value": "BLUEPRINT SPRINT?",
+      "reset": "Send another message"
     }
   },
   "Footer": {
-    "title": "We build the infrastructure product.",
-    "description": "PRIONATION.io ships production AI products for European and US-Based mid-market companies. Fixed-scope, fixed-price, lean pods. 8 weeks from signed to shipped.",
+    "title": "One system instead of ten spreadsheets.",
+    "description": "PRIONATION builds operations systems, dashboards and apps for owner-led businesses in France, Australia and Southeast Asia. Start with a 2-week Blueprint Sprint for €300.",
     "labels": {
       "product": "PRODUCT",
       "resources": "RESOURCES",
       "connect": "CONNECT US",
-      "use_cases": "AI PRODUCT ENGINEERING",
+      "use_cases": "KNOWLEDGE BASE",
       "delivered": "DELIVERED"
     },
     "nav": {
@@ -578,7 +571,7 @@
       "pricing": "Offers",
       "foundation": "The foundation",
       "meet_us": "Meet Us",
-      "diagnostic_form": "Diagnostic Form",
+      "diagnostic_form": "Start for €300",
       "careers": "Careers",
       "location": "Located · Bali, ID",
       "response": "RESPONSE WITHIN 24H"
@@ -594,39 +587,35 @@
   },
   "Tldr": {
     "label": "Summary",
-    "summary": "PRIONATION.io builds production AI infrastructure for European and US-based mid-market companies (€5–50M revenue). Fixed scope. Fixed price. Lean pods. 8 weeks from signed to shipped."
+    "summary": "PRIONATION builds the operations system, dashboard and app that replace spreadsheets for owner-led businesses with 20 to 200 staff in France, Australia and Southeast Asia. It starts with a 2-week Blueprint Sprint for €300: a blueprint, a roadmap and a working demo. The €300 counts toward the build, and you own the code."
   },
   "Faq": {
     "label": "FAQ",
     "title": "Common questions",
     "items": [
       {
-        "q": "What is AI product engineering for mid-market companies?",
-        "a": "AI product engineering is the practice of building production AI infrastructure — not proofs-of-concept — that operates within real business workflows. For mid-market companies (€5–50M revenue), it means shipping AI products that replace manual operations within a fixed 8-week timeline, with evals defining done and clients owning all code and infrastructure."
+        "q": "Why is it only €300?",
+        "a": "Because the sprint is how we earn your trust. You get a blueprint and a working demo in 2 weeks, and the €300 counts toward your build."
       },
       {
-        "q": "How much does a project cost?",
-        "a": "Every project is quoted at a fixed price, based on the bottleneck to solve and the scope we define together, and the amount is written into the contract before we start. Everything starts with a 2-week Diagnostic that maps the bottleneck and confirms the scope. The first conversation is free."
+        "q": "Who owns the code?",
+        "a": "You do. Your code, your accounts, all logins handed over."
       },
       {
-        "q": "What does 'client owns the infrastructure' mean in practice?",
-        "a": "At the end of every engagement, the client holds the GitHub repository, the cloud infrastructure credentials, the model provider accounts, and all telemetry data. PRIONATION delivers into the client's environment from day one. When the retainer ends, the client keeps running independently."
+        "q": "Is an offshore team risky?",
+        "a": "Darwin leads every project, you see progress every week, and you can stop after the sprint."
       },
       {
-        "q": "How is a lean pod different from hiring an AI engineer?",
-        "a": "A 3-person PRIONATION pod works at a fixed price per project, ships in 8 weeks, and comes with evals, telemetry, and a 4-week warranty. Hiring a single AI engineer takes months to recruit and ramp, and carries real hire-quality risk. The pod is the de-risked path until internal AI engineering capability scales."
+        "q": "How fast is it?",
+        "a": "A demo in 2 weeks. Your first version is live in about 6 weeks."
       },
       {
-        "q": "What is the PRIONATION Diagnostic?",
-        "a": "The Diagnostic is a 2-week fixed-scope, fixed-price engagement. It maps the single highest-ROI operational bottleneck, defines the AI build scope, produces the eval suite specification, and delivers a production-ready architecture proposal. It is the required entry point before any Build engagement."
+        "q": "Do you work with my tools?",
+        "a": "Yes: Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp and more."
       },
       {
-        "q": "How does PRIONATION handle AI consulting for European companies?",
-        "a": "PRIONATION serves EU-based mid-market companies from a remote-first structure (HQ Bali, CRO in Paris). All engagements are quoted in EUR. Client infrastructure remains within EU-compliant hosting where required. The foundation operates in English and French."
-      },
-      {
-        "q": "What is the post-launch warranty?",
-        "a": "Every Build engagement includes a 4-week post-launch warranty. If production performance falls below the eval thresholds defined at the start of the build, PRIONATION fixes it at no additional cost."
+        "q": "Which languages?",
+        "a": "English, French and Indonesian."
       }
     ]
   },
@@ -726,9 +715,9 @@
         "a": "Every Build includes a four-week post-launch warranty against the eval thresholds set at the start. After that, an optional Retainer keeps a pod available, or you operate the system entirely on your own."
       }
     ],
-    "ctaTitle": "Start with a Diagnostic",
-    "ctaBody": "Two weeks. €5,000. A mapped bottleneck and a production-ready plan — with no obligation to proceed to a Build.",
-    "ctaButton": "Start a Diagnostic",
+    "ctaTitle": "Start with a Blueprint Sprint",
+    "ctaBody": "Two weeks. €300. A blueprint, a roadmap and a working demo you can click. The €300 counts toward your build, and you can stop after the sprint.",
+    "ctaButton": "Start for €300",
     "manifestoLabel": "The Manifesto",
     "manifestoTitle": "The firms that sold you \"digital transformation\" in 2015 are now selling you \"AI transformation.\"",
     "manifestoBody": "Most AI projects fail in production because the people who designed the system had never shipped a production AI in their careers. They'd shipped recommendations. They'd shipped decks. They'd shipped pilots. That's not AI Product Engineering.",

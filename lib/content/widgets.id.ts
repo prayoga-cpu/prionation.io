@@ -114,6 +114,6 @@ export const id: WidgetText = {
       },
     },
     weakLabel: "Area yang harus dimantapkan dulu",
-    cta: "Mulai sebuah Diagnostic",
+    cta: "Mulai dengan €300",
   },
 };

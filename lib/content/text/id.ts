@@ -4,10 +4,10 @@ export const pagesId: LocalePages = {
   common: {
     backToHome: "← Kembali ke beranda",
     faqTitle: "Pertanyaan yang sering diajukan",
-    ctaTitle: "Mulai dengan Diagnostic",
+    ctaTitle: "Mulai dengan Blueprint Sprint",
     ctaBody:
-      "Dua minggu. €5.000. Hambatan yang terpetakan dan rencana siap produksi — tanpa kewajiban melanjutkan ke Build.",
-    ctaButton: "Mulai Diagnostic",
+      "Dua minggu. €300. Blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba. €300 itu dipotong dari biaya proyek Anda, dan Anda bisa berhenti setelah sprint.",
+    ctaButton: "Mulai dengan €300",
     anchorLabel: "Rekayasa produk AI",
   },
 

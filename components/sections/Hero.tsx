@@ -16,6 +16,7 @@ import { useTranslations } from "next-intl";
 import { m } from "framer-motion";
 import { staggerFast, riseIn, fadeIn } from "@/lib/motion";
 import { formatUrlPath } from "@/lib/forms/format";
+import { trackEvent } from "@/lib/analytics/events";
 
 /* ── blueprint palette (design-specific decorative blues, not theme tokens) ── */
 const INK = "#eaf2ff";
@@ -310,8 +311,7 @@ const useIsoLayoutEffect = typeof window !== "undefined" ? useLayoutEffect : use
 
    When `measure` is provided, the scale is computed from that hidden gauge
    instead of the live content. The headline passes a static gauge built from its
-   widest possible line (longest typewriter word), so the rotating word never
-   re-fits the block — the scale only changes when the viewport/ratio does. */
+   lines, so the scale only changes when the viewport/ratio does. */
 function ScaleToFit({ children, measure }: { children: ReactNode; measure?: ReactNode }) {
   const outer = useRef<HTMLDivElement>(null);
   const inner = useRef<HTMLDivElement>(null);
@@ -347,90 +347,6 @@ function ScaleToFit({ children, measure }: { children: ReactNode; measure?: Reac
   );
 }
 
-/* Typewriter that cycles a single word in place inside the headline — types it,
-   holds, deletes, then advances to the next. Width is dynamic: the word renders
-   inline so whatever follows it (e.g. "with") stays glued to its end. The
-   animated copy is aria-hidden, while an sr-only static word stays in the
-   heading for screen readers and crawlers. Honors prefers-reduced-motion. */
-const TYPEWRITER_TOKEN = "{typewriter}";
-
-function Typewriter({ words }: { words: string[] }) {
-  // Snapshot the word list once — it's fixed for the component's lifetime (a
-  // locale switch remounts), so this stays stable across renders.
-  const [list] = useState(words);
-  const [idx, setIdx] = useState(0);
-  const [text, setText] = useState(() => list[0] ?? "");
-  const [deleting, setDeleting] = useState(false);
-  const [reduced, setReduced] = useState(false);
-
-  // Detect reduced-motion (client only). Default false so the typing animation
-  // runs everywhere unless the OS asks us to calm it down.
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const sync = () => setReduced(mq.matches);
-    sync();
-    mq.addEventListener("change", sync);
-    return () => mq.removeEventListener("change", sync);
-  }, []);
-
-  // Reduced-motion: swap whole words on a calm interval (no per-character typing)
-  // so the rotation still reads through all of them without the jitter.
-  useEffect(() => {
-    if (!reduced || list.length < 2) return;
-    const iv = setInterval(() => setIdx((i) => (i + 1) % list.length), 2600);
-    return () => clearInterval(iv);
-  }, [reduced, list]);
-
-  // Normal motion: type → hold → delete → advance, one char per tick.
-  useEffect(() => {
-    if (reduced || list.length < 2) return;
-    const current = list[idx % list.length] ?? "";
-    const atFull = !deleting && text === current;
-    const atEmpty = deleting && text === "";
-    // hold on the full word, brief pause when empty, else type/delete one char
-    const delay = atFull ? 1900 : atEmpty ? 320 : deleting ? 42 : 85;
-    const timer = setTimeout(() => {
-      if (atFull) {
-        setDeleting(true);
-      } else if (atEmpty) {
-        setDeleting(false);
-        setIdx((i) => (i + 1) % list.length);
-      } else {
-        setText(deleting ? text.slice(0, -1) : current.slice(0, text.length + 1));
-      }
-    }, delay);
-    return () => clearTimeout(timer);
-  }, [text, deleting, idx, list, reduced]);
-
-  // Under reduced motion the visible word follows idx directly (full word);
-  // otherwise it's whatever the typing machine has built up so far.
-  const shown = reduced ? list[idx % list.length] ?? "" : text;
-
-  return (
-    <>
-      <span className="sr-only">{list[0]}</span>
-      <span aria-hidden="true" style={{ color: "var(--c-fg)", whiteSpace: "nowrap" }}>
-        {shown}
-        <span className="pio-caret" style={{ fontWeight: 400 }}>|</span>
-      </span>
-    </>
-  );
-}
-
-/* Splits a title line on the {typewriter} token, dropping the rotating
-   Typewriter in its place; lines without the token render verbatim. */
-function renderTitleLine(line: string, words: string[]): ReactNode {
-  if (!line.includes(TYPEWRITER_TOKEN) || words.length === 0) return line.replace(TYPEWRITER_TOKEN, words[0] ?? "");
-  const [before, after] = line.split(TYPEWRITER_TOKEN);
-  return (
-    <>
-      {before}
-      <Typewriter words={words} />
-      {after}
-    </>
-  );
-}
-
 /* Jump to the Engage section with the right tab pre-selected (hash drives the
    tab; smooth-scrolls the section into view). Mirrors the footer/pricing CTAs. */
 function goEngage(tab: "diagnostic" | "meet") {
@@ -438,18 +354,12 @@ function goEngage(tab: "diagnostic" | "meet") {
   document.getElementById("engage")?.scrollIntoView({ behavior: "smooth" });
 }
 
-export function Hero({ onNotify }: { onNotify?: () => void }) {
+export function Hero() {
   const t = useTranslations("Hero");
   const titleLines = t.raw("title_lines") as string[];
-  const typewriterWords = (t.raw("title_typewriter") as string[]) ?? [];
-  const longestTypewriter = typewriterWords.reduce((a, b) => (b.length > a.length ? b : a), "");
-  // isolate the "AI"/"IA" token (wherever it sits per locale) for the Saturn ring
-  const shimmer = t("title_shimmer");
-  const aiWord = t("title_ai");
-  const aiIdx = shimmer.indexOf(aiWord);
-  const shimBefore = aiIdx === -1 ? "" : shimmer.slice(0, aiIdx);
-  const shimAi = aiIdx === -1 ? shimmer : aiWord;
-  const shimAfter = aiIdx === -1 ? "" : shimmer.slice(aiIdx + aiWord.length);
+  // second half of the headline, rendered with the shimmer gradient
+  const shimmerLines = t.raw("title_shimmer_lines") as string[];
+  const ctaNote = t.raw("cta_note") as string[];
   const industries = t.raw("industries") as string[];
   const bottlenecks = t.raw("bottlenecks") as string[][];
   const stages = t.raw("stages") as string[];
@@ -558,7 +468,6 @@ export function Hero({ onNotify }: { onNotify?: () => void }) {
           setPhase("done");
           setAiThinking(false);
           // diagnostic done → invite to the AI Consultation waitlist
-          genTimers.current.push(setTimeout(() => onNotify?.(), 1100));
         },
         300 + steps.length * 520 + 480,
       ),
@@ -721,17 +630,20 @@ export function Hero({ onNotify }: { onNotify?: () => void }) {
 
         {/* headline (Black Han Sans) — forced line breaks kept identical at every
             width; ScaleToFit shrinks the whole block so it never re-wraps. The
-            gauge (widest possible line, longest typewriter word) drives the scale
-            so the rotating word never re-fits the heading — only the viewport does. */}
+            gauge (a hidden static copy) drives the scale. */}
         <ScaleToFit
           measure={
             <div className="font-display" aria-hidden="true" style={headlineStyle}>
               {titleLines.map((line, i) => (
                 <span key={i} style={{ display: "block" }}>
-                  {line.replace(TYPEWRITER_TOKEN, `${longestTypewriter}|`)}
+                  {line}
                 </span>
               ))}
-              <span style={{ display: "block" }}>{shimmer}</span>
+              {shimmerLines.map((line, i) => (
+                <span key={`s-${i}`} style={{ display: "block" }}>
+                  {line}
+                </span>
+              ))}
             </div>
           }
         >
@@ -742,7 +654,7 @@ export function Hero({ onNotify }: { onNotify?: () => void }) {
           >
             {titleLines.map((line, i) => (
               <span key={i} style={{ display: "block" }}>
-                {renderTitleLine(line, typewriterWords)}
+                {line}
               </span>
             ))}
             <span
@@ -760,29 +672,42 @@ export function Hero({ onNotify }: { onNotify?: () => void }) {
                 animationIterationCount: "infinite",
               }}
             >
-              {shimBefore}
-              <span className="ai-saturn">
-                <span className="ai-ring ai-ring-back" aria-hidden="true" />
-                <span className="ai-text">{shimAi}</span>
-                <span className="ai-ring ai-ring-front" aria-hidden="true" />
-                <span className="ai-orbit" aria-hidden="true">
-                  <span className="ai-orbit-spin">
-                    <span className="ai-orbit-moon" />
-                  </span>
+              {shimmerLines.map((line, i) => (
+                <span key={i} style={{ display: "block" }}>
+                  {line}
                 </span>
-                <svg className="ai-extra-spark" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="currentColor" />
-                </svg>
-              </span>
-              {shimAfter}
+              ))}
             </span>
           </m.h1>
         </ScaleToFit>
 
         {/* subhead */}
-        <m.p variants={riseIn} style={{ fontSize: "clamp(9px,2.7vw,17px)", lineHeight: 1.6, color: "var(--c-soft)", maxWidth: 600, margin: "0 0 42px" }}>
+        <m.p variants={riseIn} style={{ fontSize: "clamp(13px,2.7vw,17px)", lineHeight: 1.6, color: "var(--c-soft)", maxWidth: 600, margin: "0 0 26px" }}>
           {t("subhead")}
         </m.p>
+
+        {/* primary CTAs: the €300 start, and the proof */}
+        <m.div variants={riseIn} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, margin: "0 0 16px" }}>
+          <a
+            href="#engage?tab=diagnostic"
+            onClick={(e) => { e.preventDefault(); trackEvent("hero_cta_click", { cta: "start" }); goEngage("diagnostic"); }}
+            style={{ display: "inline-flex", alignItems: "center", gap: 8, height: 50, padding: "0 26px", background: "var(--c-accent)", color: "#fff", borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: 15, textDecoration: "none" }}
+          >
+            {t("cta_primary")} <span style={{ fontSize: 12, opacity: 0.8 }}>→</span>
+          </a>
+          <a
+            href="#selected-work"
+            onClick={(e) => { e.preventDefault(); trackEvent("hero_cta_click", { cta: "work" }); document.getElementById("selected-work")?.scrollIntoView({ behavior: "smooth" }); }}
+            style={{ display: "inline-flex", alignItems: "center", height: 50, padding: "0 26px", background: "rgba(13,22,40,0.72)", color: "var(--c-fg)", border: `1px solid ${LINE_STRONG}`, borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 600, fontSize: 15, textDecoration: "none" }}
+          >
+            {t("cta_work")}
+          </a>
+        </m.div>
+        <m.ul variants={riseIn} style={{ listStyle: "none", padding: 0, margin: "0 0 56px", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 18px", fontSize: 13, lineHeight: 1.6, color: "var(--c-muted)", maxWidth: 640 }}>
+          {ctaNote.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </m.ul>
 
         {/* ───── DIAGNOSTIC (input + preview), expandable to a modal ───── */}
         <DiagShell modalOpen={modalOpen} onClose={() => setModalOpen(false)}>

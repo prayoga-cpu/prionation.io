@@ -74,34 +74,24 @@ export const TEAM = [
   },
 ] as const;
 
-// Pricing offers (EUR, locale-independent) — mirrors the Pricing section + llms.txt.
+// Offers (locale-independent) — mirrors the Pricing section + llms.txt. Only the
+// Blueprint Sprint has a public price (EUR); MVP Launch and Development Partner
+// are quoted after the demo, so they carry none.
 export const OFFERS = [
   {
-    name: "Diagnostic",
-    price: "5000",
-    minPrice: "5000",
-    maxPrice: "7000",
+    name: "Blueprint Sprint",
+    price: "300",
     description:
-      "2-week bottleneck mapping. Identifies the single highest-ROI AI surface.",
+      "2 weeks. A blueprint, a roadmap and a working demo. The fee counts toward the MVP.",
   },
   {
-    name: "Build",
-    price: "25000",
-    minPrice: "25000",
-    maxPrice: "55000",
+    name: "MVP Launch",
     description:
-      "8-week production AI build. Fixed scope, fixed price, lean pod.",
+      "1 month, fixed price given after the demo. System set up, tools connected, first version launched.",
   },
   {
-    name: "Retainer",
-    price: "4000",
-    minPrice: "4000",
-    maxPrice: "9000",
-    description: "Monthly ongoing pod access. Minimum 6-month commitment.",
-  },
-  {
-    name: "Express Site",
-    price: "1500",
-    description: "3-page Next.js site. 5 business days. Base price.",
+    name: "Development Partner",
+    description:
+      "3 to 6 months, billed monthly. Support, fixes from feedback and new features.",
   },
 ] as const;

@@ -16,7 +16,7 @@ Rules:
 
 ## Changelog & versioning
 
-Public changelog: `lib/content/changelog.ts` (data, incl. `CURRENT_VERSION`) → `app/[locale]/changelog/page.tsx` (rendered page, linked from the footer's version dropdown as "Full changelog"). English-only by design, same convention as `NotifyModal`.
+Public changelog: `lib/content/changelog.ts` (data, incl. `CURRENT_VERSION`) → `app/[locale]/changelog/page.tsx` (rendered page, linked from the footer's version dropdown as "Full changelog"). English-only by design.
 
 `CURRENT_VERSION` in `lib/content/changelog.ts` is the **single source of truth** for the version number — `package.json`, the footer pill (`SiteFooter.tsx`), the internal-notification email footer (`lib/notify/templates.ts`), and `README.md`'s H1 all must display the same value. Never hardcode a version string in a new place; import `CURRENT_VERSION` (or, for non-JS files like `README.md`, update it by hand alongside every other reference) so it can't drift again the way `package.json` silently sat on `3.1.0` for two months of real shipped work before this was caught.
 

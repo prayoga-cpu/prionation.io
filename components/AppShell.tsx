@@ -1,7 +1,7 @@
 "use client";
 
-import { useRef, useEffect, useState } from "react";
-import { m, AnimatePresence } from "framer-motion";
+import { useRef, useEffect } from "react";
+import { m } from "framer-motion";
 import dynamic from "next/dynamic";
 import { Header } from "./Header";
 import { Hero } from "./sections/Hero";
@@ -21,10 +21,6 @@ const Engage = dynamic(() => import("./sections/Engage").then((m) => m.Engage));
 const Faq = dynamic(() => import("./sections/Faq").then((m) => m.Faq));
 const ContentHighlight = dynamic(() => import("./sections/ContentHighlight").then((m) => m.ContentHighlight));
 const SiteFooter = dynamic(() => import("./sections/SiteFooter").then((m) => m.SiteFooter));
-
-/* Interaction-only modal (bundles Cloudflare Turnstile) — fully client-side and
-   never shown until the diagnostic runs, so keep it out of the initial bundle. */
-const NotifyModal = dynamic(() => import("./NotifyModal").then((m) => m.NotifyModal), { ssr: false });
 
 /** Wraps each section with whileInView reveal */
 function FadeSection({
@@ -72,8 +68,6 @@ function CursorGlow() {
 }
 
 export default function AppShell() {
-  const [notifyOpen, setNotifyOpen] = useState(false);
-
   return (
     <div>
       <ScrollProgress />
@@ -81,7 +75,7 @@ export default function AppShell() {
       <Header />
       <main>
         {/* Hero has its own internal stagger, no FadeSection wrapper */}
-        <Hero onNotify={() => setNotifyOpen(true)} />
+        <Hero />
         <LogoMarquee />
         <FadeSection>
           <HowWeWork />
@@ -109,11 +103,6 @@ export default function AppShell() {
         </FadeSection>
       </main>
       <SiteFooter />
-
-      {/* NotifyModal with AnimatePresence spring pop */}
-      <AnimatePresence>
-        {notifyOpen && <NotifyModal onClose={() => setNotifyOpen(false)} />}
-      </AnimatePresence>
     </div>
   );
 }

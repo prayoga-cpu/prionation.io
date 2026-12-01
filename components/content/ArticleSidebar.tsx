@@ -84,13 +84,13 @@ export function ArticleSidebar({
       {/* CTA */}
       <div className="bg-card border border-accent/20 rounded-2xl p-5 text-center">
         <p className="text-soft text-[12px] leading-[1.6] mb-4">
-          Ready to map your bottleneck?
+          A blueprint and a working demo in 2 weeks.
         </p>
         <Link
           href="/#engage"
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-accent text-white font-sans font-semibold text-[12px] hover:bg-accent/90 transition-colors"
         >
-          Start a Diagnostic <span className="opacity-80">→</span>
+          Start for €300 <span className="opacity-80">→</span>
         </Link>
       </div>
     </aside>

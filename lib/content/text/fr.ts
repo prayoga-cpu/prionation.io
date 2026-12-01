@@ -4,10 +4,10 @@ export const pagesFr: LocalePages = {
   common: {
     backToHome: "← Retour à l'accueil",
     faqTitle: "Questions fréquentes",
-    ctaTitle: "Commencez par un Diagnostic",
+    ctaTitle: "Commencez par un Blueprint Sprint",
     ctaBody:
-      "Deux semaines. 5 000 €. Un goulot d'étranglement cartographié et un plan prêt pour la production — sans obligation de poursuivre vers un Build.",
-    ctaButton: "Démarrer un Diagnostic",
+      "Deux semaines. 300 €. Un plan, une feuille de route et une démo fonctionnelle à tester. Les 300 € sont déduits de votre projet, et vous pouvez arrêter après le sprint.",
+    ctaButton: "Démarrer pour 300 €",
     anchorLabel: "Ingénierie produit IA",
   },
 

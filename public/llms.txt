@@ -1,12 +1,12 @@
-# PRIONATION.io — AI Product Engineering for Mid-Market Companies
+# PRIONATION.io — Operations systems that replace spreadsheets
 
-> PRIONATION.io is an AI product engineering foundation that ships production AI systems for mid-market companies (EUR 5–50M revenue, 30–300 employees) across the European Union and United States in 8 weeks, on a fixed-scope, fixed-price model. Clients retain full ownership of all code, data, models, and infrastructure.
+> PRIONATION.io builds the operations system, dashboard and app that owner-led businesses use every day, for teams of 20 to 200 staff in France, Australia and Southeast Asia. Work starts with a 2-week Blueprint Sprint for EUR 300: a blueprint, a roadmap and a working demo. Clients own their code, their accounts and all logins.
 
-We are not a consultancy. Engagements start with a two-week Diagnostic that maps your biggest operational bottleneck and defines measurable eval criteria, followed by a fixed-price eight-week Build, with an optional ongoing Retainer. The PRIONATION Method rests on four principles: evals before features, telemetry from day one, owned infrastructure, and lean pods on fixed clocks.
+The pains we solve are human errors, boring manual work, too many tools, and spreadsheets that cannot keep up. Darwin Prayoga leads every project and a senior team in Bali builds it; automation and AI do the boring work. The engagement has three steps: Blueprint Sprint (2 weeks, EUR 300, counted toward the build), MVP Launch (1 month, fixed price given after the demo), and Development Partner (3 to 6 months, billed monthly).
 
 ## Core pages
 
-- [Home](https://www.prionation.io/en): The offer, method, pricing, and a live diagnostic preview
+- [Home](https://www.prionation.io/en): The offer, proof, prices, and a live preview of a Blueprint Sprint
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
@@ -56,7 +56,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 
 ### French (Français) — /fr
 
-- [Home](https://www.prionation.io/fr): The offer, method, and pricing
+- [Home](https://www.prionation.io/fr): The offer, proof, and prices
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
@@ -69,7 +69,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 
 ### Indonesian (Bahasa Indonesia) — /id
 
-- [Home](https://www.prionation.io/id): The offer, method, and pricing
+- [Home](https://www.prionation.io/id): The offer, proof, and prices
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
@@ -84,35 +84,35 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 
 - Name: PRIONATION.io
 - Legal Name: PRIORITY FOUNDATION
-- Type: AI Product Engineering Foundation
+- Type: Software studio building custom operations systems
 - Founded: 2026
 - Headquarters: Bali, Indonesia (operated remotely)
 - Website: https://www.prionation.io
 - Contact Email: consult@prionation.io
 - Response Time: Within 24 hours
-- Primary Markets: European Union, United States
-- Target Clients: Mid-market companies (EUR 5–50M revenue, 30–300 employees)
-- Service Model: Remote-first, client-owned infrastructure
+- Primary Markets: France, Australia, Southeast Asia
+- Target Clients: Owner-led businesses with 20 to 200 staff (logistics, wholesale, field services, property, restaurant groups)
+- Languages: English, French, Indonesian
+- Service Model: Remote-first, client-owned code and accounts
 
 ## Pricing (all prices in EUR)
 
-- Diagnostic: €5,000–7,000 · 2 weeks · Maps the operational bottleneck and defines success criteria
-- Build: €25,000–55,000 · 8 weeks · Production AI system delivery (fixed scope, fixed price)
-- Retainer: €4,000–9,000/month · Minimum 6 months · Ongoing pod access for continuous improvement
-- Express Site: €1,500 base · 5 business days · 3-page Next.js website (marketing site only)
+- Blueprint Sprint: €300 · 2 weeks · Week 1: a blueprint and roadmap from the client's problems and data. Week 2: a working demo. Half paid to start, half when the demo is ready. The €300 counts toward the MVP.
+- MVP Launch: fixed price, given after the demo · 1 month · System set up, tools connected, first version launched
+- Development Partner: billed monthly · 3 to 6 months · Support, fixes from feedback, new features
 
 ## Engagement flow
 
-1. Two-week Diagnostic to map the bottleneck and set eval criteria (no obligation to proceed)
-2. Fixed-price Build engagement to deliver the production AI system
-3. Optional Retainer for ongoing improvement and warranty support
+1. Two-week Blueprint Sprint: blueprint, roadmap and working demo (the client can stop here and keeps all three)
+2. MVP Launch at a fixed price given after the demo
+3. Optional Development Partner months for support and new features
 
-## Key performance metrics
+## Timing
 
-- Time to first deliverable: 2 weeks
-- Time to production deployment: 8 weeks
-- Post-launch warranty period: 4 weeks
-- Client response time SLA: Within 24 hours
+- Working demo: 2 weeks
+- First version live: about 6 weeks
+- Reply to a new enquiry: within 24 hours
+- New projects taken: 3 a month
 
 ## Technical specifications
 
@@ -123,17 +123,16 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - Performance: Static Site Generation, AVIF/WebP images, font-display swap
 - Internationalization: next-intl for trilingual support (en, fr, id)
 
-## Data & AI principles
+## Principles
 
-- Client ownership: all code, data, models, and infrastructure belong to the client
-- No vendor lock-in: built directly in the client's environment with full transfer
-- Production-first: systems designed for production deployment from day one
-- Measurable outcomes: success defined through eval suites before development
-- Transparent process: fixed scope, fixed price, regular telemetry-driven updates
+- Client ownership: the code, the accounts and all logins are handed over
+- Built around how the team already works, on phones, tablets and computers, with nothing to download
+- AI is how, not what: automation and AI take over the boring work inside the system
+- Works with the tools a business already has: Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp, Claude
 
 ## Machine-readable summary
 
-PRIONATION.io is an AI product engineering foundation serving European and US-based mid-market companies (€5–50M revenue). We deliver production AI systems in 8 weeks through a fixed-price, fixed-scope model built on four core principles: evals before features, telemetry from day one, owned infrastructure, and lean pods. Clients retain ownership of all code, data, and infrastructure. Typical engagements start with a €5,000–7,000 two-week Diagnostic, followed by a €25,000–55,000 eight-week Build, with an optional €4,000–9,000/month Retainer for ongoing support.
+PRIONATION.io builds operations systems, dashboards and apps that replace spreadsheets for owner-led businesses with 20 to 200 staff in France, Australia and Southeast Asia. Engagements start with a €300 two-week Blueprint Sprint that delivers a blueprint, a roadmap and a working demo, followed by a one-month fixed-price MVP Launch and an optional monthly Development Partner plan. Clients own the code, the accounts and all logins.
 
 ## Licensing & usage
 

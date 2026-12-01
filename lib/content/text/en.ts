@@ -4,10 +4,10 @@ export const pagesEn: LocalePages = {
   common: {
     backToHome: "← Back to home",
     faqTitle: "Frequently asked questions",
-    ctaTitle: "Start with a Diagnostic",
+    ctaTitle: "Start with a Blueprint Sprint",
     ctaBody:
-      "Two weeks. €5,000. A mapped bottleneck and a production-ready plan — with no obligation to proceed to a Build.",
-    ctaButton: "Start a Diagnostic",
+      "Two weeks. €300. A blueprint, a roadmap and a working demo you can click. The €300 counts toward your build, and you can stop after the sprint.",
+    ctaButton: "Start for €300",
     anchorLabel: "AI Product Engineering",
   },
 

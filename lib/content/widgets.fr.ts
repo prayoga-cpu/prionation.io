@@ -114,6 +114,6 @@ export const fr: WidgetText = {
       },
     },
     weakLabel: "Domaines à consolider d'abord",
-    cta: "Démarrer un Diagnostic",
+    cta: "Démarrer pour 300 €",
   },
 };
