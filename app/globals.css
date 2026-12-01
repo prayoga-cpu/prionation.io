@@ -527,6 +527,14 @@ select option {
   .animate-scroll-logos {
     animation: none;
   }
+  /* no motion: let the row be scrolled by hand instead of being cut off */
+  .pn-marquee {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .pn-marquee::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 /* Showcase slideshow (components/ui/ShowcaseSlideshow.tsx) for any number of

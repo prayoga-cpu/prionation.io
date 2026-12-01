@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.13.2";
+export const CURRENT_VERSION = "3.13.3";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.13.3",
+    bump: "patch",
+    date: "2026-12-01",
+    title: "Logo rows scroll in opposite directions, with sharp logos on phones",
+    items: [
+      "The Shipped and Works with rows are now two infinite marquees that move in opposite directions, pause on hover, and can be scrolled by hand when reduced motion is on.",
+      "Logos were blurry on phones because they were whitened with filters, which phones render at low resolution. Every logo is now a flat white vector with no filter, in public/logos/mono.",
+      "Sizes are consistent: client logos are scaled by their shape so wide and compact marks carry the same visual weight, and every tool is the same 22px icon with its name beside it.",
+      "Expeditop and Expedion appear as one connected lockup, and the ACTE wordmark was re-captured at higher resolution.",
+    ],
+  },
   {
     version: "3.13.2",
     bump: "patch",
