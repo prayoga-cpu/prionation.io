@@ -1,16 +1,16 @@
 # Graph Report - prionation.io  (2026-12-01)
 
 ## Corpus Check
-- 223 files · ~521,082 words
+- 223 files · ~523,635 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1115 nodes · 2264 edges · 72 communities (61 shown, 11 thin omitted)
+- 1121 nodes · 2271 edges · 64 communities (55 shown, 9 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 60 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `43ed36da`
+- Built from commit: `6f74eb52`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -75,17 +75,9 @@
 - [[_COMMUNITY_Community 58|Community 58]]
 - [[_COMMUNITY_Community 59|Community 59]]
 - [[_COMMUNITY_Community 60|Community 60]]
-- [[_COMMUNITY_Community 61|Community 61]]
-- [[_COMMUNITY_Community 62|Community 62]]
-- [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
-- [[_COMMUNITY_Community 65|Community 65]]
 - [[_COMMUNITY_Community 66|Community 66]]
 - [[_COMMUNITY_Community 67|Community 67]]
-- [[_COMMUNITY_Community 68|Community 68]]
-- [[_COMMUNITY_Community 69|Community 69]]
-- [[_COMMUNITY_Community 70|Community 70]]
-- [[_COMMUNITY_Community 71|Community 71]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `T` - 36 edges
@@ -100,16 +92,16 @@
 10. `shell()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Problem()` --calls--> `T`  [INFERRED]
-  components/sections/OwnerStory.tsx → lib/notify/templates.ts
-- `Alternatives()` --calls--> `T`  [INFERRED]
-  components/sections/OwnerStory.tsx → lib/notify/templates.ts
-- `BetterWay()` --calls--> `T`  [INFERRED]
-  components/sections/OwnerStory.tsx → lib/notify/templates.ts
+- `generateStaticParams()` --calls--> `getPublishedPages()`  [INFERRED]
+  app/[locale]/frameworks/[slug]/page.tsx → lib/content/pages.ts
+- `generateStaticParams()` --calls--> `getPublishedPages()`  [INFERRED]
+  app/[locale]/methodology/[slug]/page.tsx → lib/content/pages.ts
+- `generateMetadata()` --calls--> `T`  [INFERRED]
+  app/[locale]/ai-product-engineering-for-mid-market-companies/page.tsx → lib/notify/templates.ts
 - `generateMetadata()` --calls--> `T`  [INFERRED]
   app/[locale]/discord/page.tsx → lib/notify/templates.ts
 - `generateMetadata()` --calls--> `T`  [INFERRED]
-  app/[locale]/layout.tsx → lib/notify/templates.ts
+  app/[locale]/ai-product-engineering-for-mid-market-companies/glossary/page.tsx → lib/notify/templates.ts
 
 ## Import Cycles
 - None detected.
@@ -132,15 +124,15 @@
 - **Prionation Portfolio Work Items** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.85]
 - **SaaS Landing Page Designs** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.75]
 
-## Communities (72 total, 11 thin omitted)
+## Communities (64 total, 9 thin omitted)
 
 ### Community 0 - "Community 0"
-Cohesion: 0.18
-Nodes (20): BudgetLines, BudgetVsActual(), CurrencyContext, CurrencyContextValue, CurrencyProvider(), useCurrency(), DetailModal(), ExpandableText() (+12 more)
+Cohesion: 0.05
+Nodes (72): BudgetLines, BudgetVsActual(), ChartTooltip(), Props, CurrencyContext, CurrencyContextValue, CurrencyProvider(), useCurrency() (+64 more)
 
 ### Community 1 - "Form Submission & Backend"
-Cohesion: 0.19
-Nodes (17): CalBookingRef, base(), DiscordEmbed, DiscordField, postEmbed(), sendBookingToDiscord(), sendCallbackToDiscord(), sendCalUpdateToDiscord() (+9 more)
+Cohesion: 0.20
+Nodes (13): base(), postEmbed(), sendBookingToDiscord(), sendCalUpdateToDiscord(), sendCareerToDiscord(), sendWaitlistToDiscord(), booking, career (+5 more)
 
 ### Community 2 - "Package Dependencies & Scripts"
 Cohesion: 0.05
@@ -151,24 +143,24 @@ Cohesion: 0.10
 Nodes (22): Attribution, captureAttribution(), classifyChannel(), getAttribution(), EventParams, trackEvent(), EMPTY_FORM, FieldKey (+14 more)
 
 ### Community 4 - "Community 4"
-Cohesion: 0.13
-Nodes (14): OrganizationSchema(), PEOPLE, ServiceSchema(), WebSiteSchema(), MotionProvider(), blackHanSans, generateMetadata(), OG_LOCALE (+6 more)
+Cohesion: 0.15
+Nodes (10): OrganizationSchema(), ServiceSchema(), WebSiteSchema(), MotionProvider(), blackHanSans, generateMetadata(), OG_LOCALE, pressStart2P (+2 more)
 
 ### Community 5 - "Engage Forms & UI Tabs"
 Cohesion: 0.70
 Nodes (4): collectFromSitemap(), fetchText(), locs(), main()
 
 ### Community 6 - "Community 6"
-Cohesion: 0.14
-Nodes (13): ic(), Icon(), IconProps, Faq(), FaqItem, Foundation(), TeamMember, PlanData (+5 more)
+Cohesion: 0.19
+Nodes (7): ic(), Icon(), IconProps, Foundation(), TeamMember, PlanData, Pricing()
 
 ### Community 7 - "SEO/AEO/GEO Strategy"
 Cohesion: 0.16
 Nodes (18): BRAND, buildXmp(), checkOnly, crc32(), CRC_TABLE, __dirname, filter, MANIFEST (+10 more)
 
 ### Community 8 - "Header, Modal & Motion Library"
-Cohesion: 0.08
-Nodes (23): Header(), DiscordPageClient(), generateMetadata(), OG_LOCALE, CareersTab(), backdrop, easeCinematic, easeFast (+15 more)
+Cohesion: 0.10
+Nodes (19): Header(), CareersTab(), backdrop, easeCinematic, easeFast, fadeIn, fadeUp, pageFade (+11 more)
 
 ### Community 9 - "TypeScript Config"
 Cohesion: 0.10
@@ -183,36 +175,36 @@ Cohesion: 0.10
 Nodes (24): BUILD_VS_BUY_WEIGHTS, BuildVsBuyText, buildVsBuyVerdict(), BuyBuildVerdict, en, fr, getWidgetText(), id (+16 more)
 
 ### Community 12 - "Community 12"
-Cohesion: 0.21
-Nodes (18): generateMetadata(), Page(), SECTION, generateMetadata(), Page(), SECTION, generateMetadata(), Page() (+10 more)
+Cohesion: 0.14
+Nodes (23): generateMetadata(), generateStaticParams(), Page(), SECTION, generateMetadata(), Page(), generateMetadata(), Page() (+15 more)
 
 ### Community 13 - "Anchor Landing Pages"
 Cohesion: 0.09
 Nodes (22): 2026-07-29 — Bing Webmaster Tools audit (D11), 2026-07-29 — GSC Page Indexing audit (D10), D1 · Unique title + meta description per page, per locale, D2 · Canonical + hreflang on every page, D3 · UTM + referrer attribution → Notion (Phase A1), D4 · Link GA4 to Google Ads, import the lead conversion, D5 · IndexNow (clears Bing's High flag, instant re-crawl), D6 · GSC validate fix + resubmit (after D1 ships) (+14 more)
 
 ### Community 14 - "Community 14"
-Cohesion: 0.20
-Nodes (4): AnchorSection, Faq, SCHEMA_HUE, SECTIONS_META
+Cohesion: 0.11
+Nodes (11): generateMetadata(), OG_LOCALE, PEOPLE, AnchorPage(), AnchorSection, Faq, SCHEMA_HUE, SECTIONS_META (+3 more)
 
 ### Community 15 - "Community 15"
-Cohesion: 0.10
-Nodes (16): Alternatives, AppShell(), BetterWay, ContentHighlight, Engage, Faq, Foundation, Pricing (+8 more)
+Cohesion: 0.11
+Nodes (14): Alternatives, AppShell(), BetterWay, ContentHighlight, Engage, Faq, Foundation, Pricing (+6 more)
 
 ### Community 16 - "Community 16"
 Cohesion: 0.12
 Nodes (15): BACKLOG, GROUND TRUTH (verified — do not re-derive), HARD RULES (non-negotiable — violating any aborts the cycle with STATUS=aborted), ONE-TIME BOOTSTRAP (human/console only — surface as QUESTIONS, never automate), Open (work top-down, ONE logical change per cycle), PHASE 0 — RESUME, PHASE 1 — CRAWL (read GSC), PHASE 2 — AUDIT (pick ONE change) (+7 more)
 
 ### Community 17 - "Community 17"
-Cohesion: 0.40
-Nodes (3): FooterColumns(), LINK_LABELS, publishedLinks()
+Cohesion: 0.15
+Nodes (7): GlossaryPage(), Term, {Link, redirect, usePathname, useRouter, getPathname}, routing, FooterColumns(), LINK_LABELS, publishedLinks()
 
 ### Community 18 - "Community 18"
-Cohesion: 0.14
-Nodes (12): OtpForm(), Props, PillLogo(), FINANCE_TEAM, TeamMember, TeamRoleCard(), EASE, ERROR_COPY (+4 more)
+Cohesion: 0.20
+Nodes (8): DiscordPageClient(), generateMetadata(), OG_LOCALE, staggerFast, Btn(), SectionHead(), Dot(), Eyebrow()
 
 ### Community 19 - "Community 19"
-Cohesion: 0.22
-Nodes (13): POST(), bookingManageUrl(), CalBooking, calConfigured(), CalError, createBooking(), eventTypeId(), getSlots() (+5 more)
+Cohesion: 0.16
+Nodes (18): POST(), bookingManageUrl(), CalBooking, calConfigured(), CalError, createBooking(), eventTypeId(), getSlots() (+10 more)
 
 ### Community 20 - "Community 20"
 Cohesion: 0.29
@@ -223,8 +215,8 @@ Cohesion: 0.11
 Nodes (16): useCountUp(), bodyStyle, buildBlueprint(), buildRoad(), errorLabel, eyebrowStyle, headlineStyle, Hero() (+8 more)
 
 ### Community 22 - "Community 22"
-Cohesion: 0.20
-Nodes (17): POST(), POST(), POST(), notion, DB, callbackToNotionProperties(), careerToNotionProperties(), intakeContact() (+9 more)
+Cohesion: 0.26
+Nodes (10): POST(), POST(), sendIntakeToDiscord(), truncate(), notion, DB, careerToNotionProperties(), intakeContact() (+2 more)
 
 ### Community 23 - "Community 23"
 Cohesion: 0.34
@@ -240,19 +232,19 @@ Nodes (3): pad(), run(), THRESHOLDS
 
 ### Community 27 - "Founders & Foundation"
 Cohesion: 0.17
-Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.13.2, Project structure (+3 more)
+Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.13.3, Project structure (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.10
 Nodes (18): fetchBudgetLines, fetchBudgetLinesUncached(), P, financeNotion, FINANCE_DATA_SOURCE, FINANCE_DB, Props, fetchPipeline (+10 more)
 
 ### Community 34 - "Community 34"
-Cohesion: 0.15
-Nodes (17): getAllSlugs(), latestPublishedDate(), PageAudience, pages, PageSection, PageStatus, SchemaType, ShowcaseImages (+9 more)
+Cohesion: 0.16
+Nodes (16): getAllSlugs(), latestPublishedDate(), PageAudience, pages, PageSection, PageStatus, ShowcaseImages, coreEntries() (+8 more)
 
 ### Community 35 - "Community 35"
-Cohesion: 0.12
-Nodes (12): SHOWCASE_IMAGES, Reveal(), Case, CASE_SLUGS, CLIENT_LOGOS, Faq, GLYPHS, Item (+4 more)
+Cohesion: 0.10
+Nodes (13): SHOWCASE_IMAGES, Case, CASE_SLUGS, CLIENT_LOGOS, Faq, GLYPHS, Item, OWN_LOGOS (+5 more)
 
 ### Community 39 - "Community 39"
 Cohesion: 0.22
@@ -267,24 +259,24 @@ Cohesion: 0.20
 Nodes (9): CONTENT-LOOP OPERATOR — prionation.io, CURRENT DIAL & STAGE (decided by user), DISTRIBUTION (higher ROI than more pages), NON-NEGOTIABLE CONTEXT, PIPELINE (one run = at most ONE piece advanced), SECTIONS, STAGE GRADUATION, TAKEDOWN / KILL-SWITCH (built; use if anything looks wrong) (+1 more)
 
 ### Community 42 - "Community 42"
-Cohesion: 0.11
-Nodes (16): ArticleSidebar(), SECTION_LABEL, SECTIONS, Faq, findPhrase(), isLetter(), renderWithLinks(), Section (+8 more)
+Cohesion: 0.15
+Nodes (13): ArticleSidebar(), SECTION_LABEL, SECTIONS, Faq, findPhrase(), isLetter(), renderWithLinks(), Section (+5 more)
 
 ### Community 43 - "Community 43"
-Cohesion: 0.23
-Nodes (14): logSuccessfulLogin(), attemptsKey(), FinanceRole, generateCode(), hashCode(), otpKey(), redis, storeOtp() (+6 more)
+Cohesion: 0.05
+Nodes (47): POST(), logSuccessfulLogin(), attemptsKey(), FinanceRole, generateCode(), hashCode(), otpKey(), redis (+39 more)
 
 ### Community 44 - "Community 44"
 Cohesion: 0.11
-Nodes (22): VALID_BASE, VALID_BASE, VALID_BASE, VALID_BASE, BookingPayload, bookingSchema, CALLBACK_SLOTS, CallbackPayload (+14 more)
+Nodes (23): CalBookingRef, VALID_BASE, VALID_BASE, VALID_BASE, BookingPayload, bookingSchema, CALLBACK_SLOTS, CallbackPayload (+15 more)
 
 ### Community 45 - "Community 45"
 Cohesion: 0.23
 Nodes (11): PRIVACY, PrivacyBlock, PrivacyDoc, PrivacyLocale, PrivacySection, Block(), generateMetadata(), OG_LOCALE (+3 more)
 
 ### Community 46 - "Community 46"
-Cohesion: 0.09
-Nodes (23): generateMetadata(), OG_LOCALE, BlueprintSprintPage(), Fact, Proof, PROOF_SLUGS, Week, generateMetadata() (+15 more)
+Cohesion: 0.13
+Nodes (12): SECTION, ConsentSettingsLink(), ContentHeader(), ManifestoPage(), generateMetadata(), OG_LOCALE, SECTION, generateMetadata() (+4 more)
 
 ### Community 47 - "Community 47"
 Cohesion: 0.33
@@ -295,104 +287,80 @@ Cohesion: 0.29
 Nodes (6): CADENCE, DISTRIBUTION REPURPOSER — prionation.io, GROUND TRUTH, MEASUREMENT, PIPELINE (one run = ONE page repurposed), STAGE (current = A)
 
 ### Community 49 - "Community 49"
-Cohesion: 0.09
-Nodes (20): generateStaticParams(), generateStaticParams(), generateStaticParams(), generateStaticParams(), getPublishedPages(), PageMeta, ALL_SECTIONS, SCHEMA_HUE (+12 more)
+Cohesion: 0.10
+Nodes (17): generateStaticParams(), generateStaticParams(), getPublishedPages(), PageMeta, ALL_SECTIONS, SCHEMA_HUE, SECTION_META, SectionIndex() (+9 more)
 
 ### Community 50 - "Community 50"
-Cohesion: 0.15
-Nodes (22): acme, epidom, RATES, aggregateFinance(), computeBudgetVsActual(), computeDataQuality(), computeIncomeByCategory(), computeIncomeByMonth() (+14 more)
+Cohesion: 0.20
+Nodes (6): iconSize(), LogoMarquee(), Mark, SHIPPED, ToolItem(), WORKS_WITH
 
 ### Community 51 - "Community 51"
 Cohesion: 0.13
 Nodes (10): staggerSlow, ContentHighlight(), getFeatured(), SCHEMA_HUE, CASE_DEMOS, CASE_SLUGS, CaseData, FeaturedData (+2 more)
 
 ### Community 52 - "Community 52"
-Cohesion: 0.12
-Nodes (24): CHANNELS, FunnelRow, HitInput, keyFor(), LOCALES, Metric, parisDay(), pick() (+16 more)
+Cohesion: 0.11
+Nodes (24): CHANNELS, FunnelRow, HitInput, keyFor(), LOCALES, Metric, pick(), PLACEMENTS (+16 more)
 
 ### Community 53 - "Community 53"
 Cohesion: 0.32
 Nodes (5): initials(), Testimonial, TestimonialCard(), TESTIMONIALS, Stars()
 
 ### Community 54 - "Community 54"
-Cohesion: 0.19
-Nodes (13): adRef(), beaconTap(), qaSuffix(), TapChannel, tapUrl(), CallbackButton(), TelLink(), ContactSheet() (+5 more)
+Cohesion: 0.23
+Nodes (11): adRef(), beaconTap(), qaSuffix(), TapChannel, tapUrl(), ContactSheet(), SLOTS, Status (+3 more)
 
 ### Community 55 - "Community 55"
 Cohesion: 0.22
 Nodes (6): OG_LOCALE, ARCHIVED_VERSIONS, ArchivedVersion, ChangelogEntry, SemverBump, V3_ENTRIES
 
 ### Community 56 - "Community 56"
-Cohesion: 0.15
-Nodes (13): CurrencyToggle(), OPTIONS, DashboardHeader(), ROLE_LABEL, DataQualityPanel(), SectionShell(), Currency, fetchFxRates() (+5 more)
+Cohesion: 0.36
+Nodes (6): parisDay(), POST(), VALID_BASE, callbackSchema, sendCallbackToDiscord(), callbackToNotionProperties()
 
 ### Community 58 - "Community 58"
-Cohesion: 0.18
-Nodes (11): Consent, getConsent(), isConsentRequired(), resetConsent(), setConsent(), trackingAllowed(), usePixelAllowed(), useShowConsentBanner() (+3 more)
+Cohesion: 0.17
+Nodes (11): Consent, getConsent(), isConsentRequired(), resetConsent(), setConsent(), trackingAllowed(), usePixelAllowed(), useTrackingAllowed() (+3 more)
 
 ### Community 59 - "Community 59"
-Cohesion: 0.15
-Nodes (10): ChartTooltip(), Props, ByCategory, ByMonth, ByProject, IncomeByProject(), PipelineByStage(), Stages (+2 more)
+Cohesion: 0.38
+Nodes (4): useShowConsentBanner(), CallbackButton(), TelLink(), StickyCta()
 
 ### Community 60 - "Community 60"
 Cohesion: 0.23
 Nodes (9): LEGAL, LegalDoc, LegalLocale, generateMetadata(), LegalNoticePage(), OG_LOCALE, pickLocale(), HOSTING_PROVIDER (+1 more)
 
-### Community 61 - "Community 61"
-Cohesion: 0.27
-Nodes (8): DetailRow, KpiGrid(), Kpis, rowsFor(), TileKey, FxRates, RATES, toEur()
-
-### Community 62 - "Community 62"
-Cohesion: 0.19
-Nodes (11): POST(), getFinanceSession(), FinanceSessionClaims, AcknowledgeButton(), Acknowledgment, createAcknowledgment(), fetchLatestAcknowledgments(), FINANCE_CACHE_TAGS (+3 more)
-
-### Community 63 - "Community 63"
-Cohesion: 0.24
-Nodes (9): secretKey(), signFinanceSession(), verifyFinanceSession(), config, CONSENT_REQUIRED, financeGuard(), intlMiddleware, noStore() (+1 more)
-
 ### Community 64 - "Community 64"
-Cohesion: 0.32
-Nodes (7): pagesEn, pagesFr, pagesId, CommonContent, LocalePages, PageContent, SectionContent
-
-### Community 65 - "Community 65"
-Cohesion: 0.31
-Nodes (4): {Link, redirect, usePathname, useRouter, getPathname}, routing, LOCALES, LocaleSwitcher()
+Cohesion: 0.18
+Nodes (13): config, CONSENT_REQUIRED, financeGuard(), intlMiddleware, noStore(), proxy(), pagesEn, pagesFr (+5 more)
 
 ### Community 66 - "Community 66"
 Cohesion: 0.32
 Nodes (3): FloatingShareDesktop(), FloatingShareMobile(), usePageUrl()
 
 ### Community 67 - "Community 67"
-Cohesion: 0.33
-Nodes (5): staggerNormal, Alternatives(), BetterWay(), Item, Problem()
-
-### Community 68 - "Community 68"
-Cohesion: 0.40
-Nodes (4): T, REPLY_TO, resend, TO
-
-### Community 69 - "Community 69"
-Cohesion: 0.60
-Nodes (3): requestOtpSchema, roleSchema, verifyOtpSchema
+Cohesion: 0.14
+Nodes (16): BlueprintSprintPage(), Fact, Proof, PROOF_SLUGS, Week, generateMetadata(), OG_LOCALE, Page() (+8 more)
 
 ## Knowledge Gaps
 - **364 isolated node(s):** `Features`, `Tech stack`, `Project structure`, `Environment variables`, `Analytics & consent` (+359 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **11 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `T` connect `Community 46` to `Community 67`, `Community 4`, `Community 70`, `Community 6`, `Header, Modal & Motion Library`, `Community 12`, `Community 15`, `Community 17`, `Community 51`, `Hero Section & Animations`, `Community 54`, `Community 23`, `Community 53`, `Community 58`?**
-  _High betweenness centrality (0.097) - this node is a cross-community bridge._
-- **Why does `PillLogo()` connect `Community 18` to `Community 56`, `Community 35`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
-- **Why does `getFinanceSession()` connect `Community 62` to `Community 56`, `Community 52`, `Community 63`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+- **Why does `T` connect `Community 67` to `Community 35`, `Community 4`, `Community 6`, `Header, Modal & Motion Library`, `Community 12`, `Community 46`, `Community 14`, `Community 15`, `Community 17`, `Community 18`, `Community 50`, `Community 51`, `Hero Section & Animations`, `Community 54`, `Community 23`, `Community 53`, `Community 58`?**
+  _High betweenness centrality (0.092) - this node is a cross-community bridge._
+- **Why does `PillLogo()` connect `Community 43` to `Community 0`, `Community 35`?**
+  _High betweenness centrality (0.052) - this node is a cross-community bridge._
+- **Why does `verifyFinanceSession()` connect `Community 43` to `Community 64`?**
+  _High betweenness centrality (0.026) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `T` (e.g. with `generateMetadata()` and `BlueprintSprintPage()`) actually correct?**
   _`T` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 4 inferred relationships involving `getPublishedPages()` (e.g. with `generateStaticParams()` and `generateStaticParams()`) actually correct?**
   _`getPublishedPages()` has 4 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `Features`, `Tech stack`, `Project structure` to the rest of the system?**
   _364 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Package Dependencies & Scripts` be split into smaller, more focused modules?**
-  _Cohesion score 0.045454545454545456 - nodes in this community are weakly interconnected._
+- **Should `Community 0` be split into smaller, more focused modules?**
+  _Cohesion score 0.051089108910891086 - nodes in this community are weakly interconnected._
