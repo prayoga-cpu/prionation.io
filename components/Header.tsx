@@ -101,8 +101,8 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const NAV_ITEMS: [string, string][] = [
-    ["how-we-work", t("nav.how-we-work")],
-    ["methodology", t("nav.methodology")],
+    ["problem", t("nav.problem")],
+    ["better-way", t("nav.better-way")],
     ["selected-work", t("nav.work")],
     ["pricing", t("nav.pricing")],
     ["foundation", t("nav.foundation")],

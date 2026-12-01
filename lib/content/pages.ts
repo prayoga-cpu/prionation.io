@@ -73,8 +73,8 @@ export const SHOWCASE_IMAGES: Record<string, ShowcaseImages> = {
     "/work/epidom-store-dashboard-2026-11.png",
     "/work/epidom-claude-connector-2026-11.png",
   ],
-  // Slug stays "expeditoo" (URL /showcases/expeditoo) though the brand is Expeditop since 2026-11-20.
-  expeditoo: [
+  // Slug was "expeditoo" until 2026-12-01; next.config.ts redirects the old URL.
+  expeditop: [
     "/work/expeditop-home-2026-11.png",
     "/work/expeditop-app-request-2026-11.png",
     "/work/expeditop-app-offers-2026-11.png",
@@ -187,7 +187,7 @@ export const pages: PageMeta[] = [
     status: "published",
     seoTitle: "Lean pods, fixed clocks · PRIONATION.io",
     metaDescription:
-      "How 2–3 engineers and an 8-week clock make fixed-price AI delivery possible. The commercial-engineering link explained.",
+      "How a small senior team and a fixed clock make fixed-price AI delivery possible. The commercial-engineering link explained.",
     ogTitle: "Lean pods, fixed clocks · PRIONATION.io",
     audience: "ceo",
     schema: "TechArticle",
@@ -213,14 +213,14 @@ export const pages: PageMeta[] = [
     slug: "epidom",
     section: "showcases",
     status: "published",
-    seoTitle: "Epidom — online ordering, POS and Claude connector for cafés, France · PRIONATION",
+    seoTitle: "How we built a POS that 12 cafés and restaurants use every day · PRIONATION",
     metaDescription:
-      "Epidom is PRIONATION's own product: online ordering, a web POS, stock, staff and finance for cafés and restaurants, in four languages, with a Claude connector (MCP) that answers from the store's own data.",
-    ogTitle: "Epidom — our own F&B product, with a Claude connector · PRIONATION.io",
+      "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day.",
+    ogTitle: "Epidom: a POS that 12 cafés and restaurants use every day · PRIONATION.io",
     audience: "mixed",
     schema: "CaseStudy",
     publishedAt: "2026-05-31",
-    updatedAt: "2026-11-25",
+    updatedAt: "2026-12-01",
     sitemapPriority: 0.9,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -235,17 +235,17 @@ export const pages: PageMeta[] = [
     ],
   },
   {
-    slug: "expeditoo",
+    slug: "expeditop",
     section: "showcases",
     status: "published",
-    seoTitle: "Expedion × Expeditop — auction logistics and transport marketplace, France · PRIONATION",
+    seoTitle: "Expeditop: from Airtable and n8n to its own platform · PRIONATION",
     metaDescription:
-      "Two connected products for one French logistics group: Expedion reads the auction invoice with a vision model and quotes a fixed delivery price; Expeditop (formerly Expeditoo) is a transport marketplace where vetted carriers send offers.",
-    ogTitle: "Expedion × Expeditop — auction shipping and transport marketplace · PRIONATION.io",
+      "Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form. About 70 updates shipped between 23 September and 26 November 2026.",
+    ogTitle: "Expeditop: from Airtable and n8n to its own platform · PRIONATION.io",
     audience: "mixed",
     schema: "CaseStudy",
     publishedAt: "2026-05-31",
-    updatedAt: "2026-11-25",
+    updatedAt: "2026-12-01",
     sitemapPriority: 0.9,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -437,7 +437,7 @@ export const pages: PageMeta[] = [
     status: "published",
     seoTitle: "AI consulting cost for mid-market companies",
     metaDescription:
-      "What AI engagements cost for €5–50M companies. Diagnostic €5–7K, Build €25–55K, Retainer €4–9K/month. Honest breakdown of all three pricing models.",
+      "What AI engagements cost for owner-led businesses: a €300 Blueprint Sprint, then a fixed MVP Launch price given after the demo. All three pricing models compared.",
     ogTitle: "AI consulting cost for mid-market companies · PRIONATION",
     audience: "ceo",
     schema: "Article",
@@ -530,7 +530,7 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/showcases/epidom",
-      "/showcases/expeditoo",
+      "/showcases/expeditop",
     ],
   },
   {

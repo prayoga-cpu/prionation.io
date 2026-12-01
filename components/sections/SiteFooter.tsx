@@ -51,7 +51,7 @@ export function SiteFooter() {
         {/* Left: Branding */}
         <div>
           <div className="mb-[18px]">
-            <Eyebrow>AI PRODUCT ENGINEERING</Eyebrow>
+            <Eyebrow>OPERATIONS SYSTEMS</Eyebrow>
           </div>
           <h3 className="font-display font-normal text-[clamp(28px,2.6vw,36px)] tracking-[0.01em] leading-[1.05] text-white m-[0_0_18px] uppercase">
             {t("title")}

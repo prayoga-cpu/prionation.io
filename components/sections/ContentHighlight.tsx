@@ -32,6 +32,7 @@ function getFeatured() {
 
 export function ContentHighlight() {
   const t = useTranslations("Header"); // reuses cta key
+  const tr = useTranslations("Resources");
   const featured = getFeatured();
 
   return (
@@ -47,17 +48,17 @@ export function ContentHighlight() {
           <div>
             <div className="text-muted font-pixel text-[10px] tracking-[0.15em] mb-4 flex items-center gap-2.5 uppercase">
               <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
-              06.5 · AI Product Engineering
+              {tr("eyebrow")}
             </div>
             <h2 className="font-sans font-extrabold text-[clamp(28px,3.6vw,48px)] leading-[1.06] tracking-[-0.03em] text-white uppercase max-w-[18ch]">
-              The knowledge base.
+              {tr("title")}
             </h2>
           </div>
           <Link
             href="/ai-product-engineering-for-mid-market-companies"
             className="shrink-0 inline-flex items-center gap-2 text-[13px] text-soft border-b border-line-soft pb-1 hover:text-white hover:border-white transition-colors"
           >
-            Explore all articles <span aria-hidden="true">→</span>
+            {tr("link")} <span aria-hidden="true">→</span>
           </Link>
         </m.div>
 

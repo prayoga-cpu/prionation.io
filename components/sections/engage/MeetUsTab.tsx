@@ -305,8 +305,8 @@ export function MeetUsTab() {
         </h3>
         <p className="text-soft text-[15px] leading-[1.6] max-w-[56ch]">
           No pitch. We&apos;ll listen to your bottleneck, ask two or three
-          sharper questions, and tell you honestly whether a Diagnostic is the
-          right next step.
+          sharper questions, and tell you honestly whether a Blueprint Sprint is
+          the right next step.
         </p>
       </div>
 

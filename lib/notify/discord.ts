@@ -1,4 +1,5 @@
 import type { CalBookingRef } from "@/lib/cal/types";
+import { intakeContact } from "@/lib/notion/mappers";
 import type {
   IntakePayload,
   BookingPayload,
@@ -64,29 +65,18 @@ function base(
 }
 
 export function sendIntakeToDiscord(p: IntakePayload) {
-  const context = [
-    `**Bottleneck**\n${truncate(p.bottleneck)}`,
-    `**Why Now**\n${truncate(p.whyNow)}`,
-    p.triedSoFar ? `**Tried So Far**\n${truncate(p.triedSoFar)}` : "",
-  ]
-    .filter(Boolean)
-    .join("\n\n");
-
   return postEmbed(
     base(
-      "🩺 New Diagnostic Intake",
+      "🧭 New Blueprint Sprint enquiry",
       [
         { name: "Company", value: p.company, inline: true },
-        { name: "Location", value: p.basedIn, inline: true },
-        { name: "Contact", value: `${p.yourName} · ${p.email}` },
-        { name: "Revenue Stage", value: p.stage, inline: true },
-        { name: "Budget", value: p.budget, inline: true },
-        { name: "Start Window", value: p.startWindow, inline: true },
-        { name: "Source", value: p.source || "n/a", inline: true },
+        { name: "Team size", value: p.teamSize, inline: true },
+        { name: "Contact", value: intakeContact(p) },
+        { name: "Source", value: p.source || p.channel || "n/a", inline: true },
       ],
       {
         url: `https://notion.so/${process.env.NOTION_DB_INTAKE}`,
-        description: context,
+        description: `**What slows them down**\n${truncate(p.bottleneck)}`,
       },
     ),
   );

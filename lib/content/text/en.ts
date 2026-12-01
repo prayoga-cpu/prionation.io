@@ -18,7 +18,7 @@ export const pagesEn: LocalePages = {
       metaDescription:
         "Why PRIONATION writes the eval suite before the prompt — the engineering principle that makes fixed-price production AI honest.",
       badge: "Methodology · 01",
-      tldr: "Evals before features means writing the test suite that defines 'working' before building the AI that has to pass it. It is the principle that makes a fixed price and a post-launch warranty possible: without an agreed measure of done, neither the client nor the builder can say whether the system succeeded.",
+      tldr: "Evals before features means writing the test suite that defines 'working' before building the AI that has to pass it. It is the principle that makes a fixed price possible: without an agreed measure of done, neither the client nor the builder can say whether the system succeeded.",
       h1: "Evals before features: the test suite before the prompt",
       intro: [
         "In conventional software, tests check that code does what it should. In AI, the equivalent — evals — do something more fundamental: they define what 'should' even means for a probabilistic system. PRIONATION writes them first, before any prompt or model is chosen.",
@@ -42,22 +42,22 @@ export const pagesEn: LocalePages = {
         {
           h2: "How PRIONATION implements it",
           body: [
-            "Every Build starts by constructing a golden dataset from real, representative inputs and defining the scoring rubric for each — exact-match where appropriate, model-graded where judgement is needed, with explicit thresholds. These become automated regression checks that run in CI on every change.",
-            "The eval suite is specified during the two-week Diagnostic, before the Build is quoted. That is deliberate: the suite is the contract. It is what the fixed price is priced against and what the four-week post-launch warranty is measured against.",
+            "Every MVP Launch starts by constructing a golden dataset from real, representative inputs and defining the scoring rubric for each — exact-match where appropriate, model-graded where judgement is needed, with explicit thresholds. These become automated regression checks that run in CI on every change.",
+            "The definition of 'working' is agreed during the two-week Blueprint Sprint, alongside the blueprint, the roadmap and a working demo you can click, before the MVP Launch price is given. That is deliberate: that definition is the contract, and the eval suite is how it is measured. It is what the fixed price is priced against.",
           ],
         },
         {
           h2: "How it connects to the other three principles",
           body: [
             "Evals feed telemetry: the same scoring logic that gates the build runs against production traffic, so live performance is measured on the same yardstick as the build. They depend on owned infrastructure, because the golden dataset and the eval harness are client assets that ship with the code.",
-            "And they make lean pods possible. A small team can move fast precisely because the eval suite catches regressions automatically, removing the manual QA that would otherwise slow a two-to-three-person pod to a crawl.",
+            "And they make lean pods possible. A small team can move fast precisely because the eval suite catches regressions automatically, removing the manual QA that would otherwise slow a small senior team to a crawl.",
           ],
         },
         {
           h2: "Why it is the structural foundation for fixed-price delivery",
           body: [
             "A fixed price is only honest if 'finished' is defined before the number is agreed. Evals are that definition. They convert an open-ended research problem into a bounded engineering one: build the system that scores above the threshold on the agreed suite.",
-            "This is why PRIONATION treats the eval specification as the real deliverable of the Diagnostic. Once it exists, the Build is de-risked for both sides — the scope cannot silently expand, and the result cannot be argued about.",
+            "This is why PRIONATION agrees the definition of done during the Blueprint Sprint, before the MVP Launch is priced. Once it exists, the MVP Launch is de-risked for both sides — the scope cannot silently expand, and the result cannot be argued about.",
           ],
         },
         {
@@ -75,15 +75,15 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Why write evals before the prompt?",
-          a: "Because the eval defines what 'working' means. Writing it first makes success measurable and agreed before the build, which is what allows a fixed price and a real warranty. Building first and testing later leaves 'done' undefined.",
+          a: "Because the eval defines what 'working' means. Writing it first makes success measurable and agreed before the build, which is what allows a fixed price. Building first and testing later leaves 'done' undefined.",
         },
         {
           q: "How does this make a fixed price possible?",
-          a: "A fixed price is only honest if the finish line is defined in advance. The eval suite is that finish line: the Build is priced and warrantied against passing it, so scope cannot silently expand.",
+          a: "A fixed price is only honest if the finish line is defined in advance. The eval suite is that finish line: the MVP Launch is priced against passing it, so scope cannot silently expand.",
         },
         {
           q: "Do evals slow the build down?",
-          a: "They speed it up. Automated eval checks in CI catch regressions instantly, removing manual QA cycles. That is what lets a two-to-three-person pod move quickly without breaking things.",
+          a: "They speed it up. Automated eval checks in CI catch regressions instantly, removing manual QA cycles. That is what lets a small senior team move quickly without breaking things.",
         },
         {
           q: "Who owns the eval suite?",
@@ -106,7 +106,7 @@ export const pagesEn: LocalePages = {
       metaDescription:
         "How PRIONATION instruments production AI from the first deployment — the observability practice that ends 'the model is wrong' debates.",
       badge: "Methodology · 02",
-      tldr: "Telemetry from day one means instrumenting an AI system to record what it did, on what input, and how well — from its very first production request. It turns 'the model feels off' into evidence, and it is how the retainer and every later iteration stay grounded in reality rather than opinion.",
+      tldr: "Telemetry from day one means instrumenting an AI system to record what it did, on what input, and how well — from its very first production request. It turns 'the model feels off' into evidence, and it is how the Development Partner phase and every later iteration stay grounded in reality rather than opinion.",
       h1: "Telemetry from day one: production data over opinion",
       intro: [
         "Most AI systems are deployed blind. They produce outputs, those outputs reach users, and no one can say afterwards what the system actually did or why. PRIONATION instruments from the first request, so the system explains itself.",
@@ -138,14 +138,14 @@ export const pagesEn: LocalePages = {
           h2: "How it connects to the other three principles",
           body: [
             "Telemetry is the runtime half of evals: the suite defines the standard, telemetry measures it continuously against real traffic. It lives on owned infrastructure, so the operational record — often the most valuable asset a build produces — belongs to the client.",
-            "It also keeps lean pods honest over time. A retainer is only worth paying for if its effect is visible; telemetry makes each iteration's impact measurable, so ongoing pod work is judged on movement in real numbers.",
+            "It also keeps lean pods honest over time. Ongoing support is only worth paying for if its effect is visible; telemetry makes each iteration's impact measurable, so Development Partner work is judged on movement in real numbers.",
           ],
         },
         {
           h2: "Why it is the structural foundation for fixed-price delivery",
           body: [
-            "A four-week post-launch warranty is meaningless without telemetry. To honour 'we fix it if it falls below the eval thresholds,' you must be able to see, in production, whether it has. Telemetry is what makes the warranty a measurable commitment rather than a slogan.",
-            "It also bounds the retainer. Because impact is observable, ongoing work is scoped against real signals instead of an open-ended 'keep improving it,' which is exactly the kind of variance that makes fixed, predictable pricing possible.",
+            "Fixes after launch are meaningless without telemetry. To fix what has fallen below the eval thresholds, you must be able to see, in production, whether it has. Telemetry is what makes post-launch support measurable rather than a slogan.",
+            "It also bounds the Development Partner phase. Because impact is observable, ongoing work is scoped against real signals instead of an open-ended 'keep improving it,' which is exactly the kind of variance that makes fixed, predictable pricing possible.",
           ],
         },
       ],
@@ -167,8 +167,8 @@ export const pagesEn: LocalePages = {
           a: "In the client's own infrastructure. It is part of owned infrastructure, so the operational record stays with the client and keeps working after the engagement ends.",
         },
         {
-          q: "How does telemetry support the warranty and retainer?",
-          a: "The warranty promises a fix if production quality falls below the agreed eval thresholds; telemetry is how you see that it has. For the retainer, it makes each iteration's impact measurable, so ongoing work is judged on real numbers.",
+          q: "How does telemetry support the work after launch?",
+          a: "After launch, the Development Partner phase covers support, fixes from feedback and new features. Telemetry is how you see when production quality has fallen below the agreed eval thresholds, and it makes each iteration's impact measurable, so ongoing work is judged on real numbers.",
         },
         {
           q: "What do you actually log in an AI system?",
@@ -211,7 +211,7 @@ export const pagesEn: LocalePages = {
         {
           h2: "How PRIONATION implements it",
           body: [
-            "Provisioning happens in the client's accounts on the first day of the Build. Code is committed to the client's repository; infrastructure is defined as code so it is reproducible and inspectable; secrets belong to the client from the start. A handover runbook documents every credential, service, and operational procedure.",
+            "Provisioning happens in the client's accounts on the first day of the MVP Launch. Code is committed to the client's repository; infrastructure is defined as code so it is reproducible and inspectable; secrets belong to the client from the start. A handover runbook documents every credential, service, and operational procedure.",
             "Nothing essential routes through PRIONATION-owned services. The test is simple and applied deliberately: if PRIONATION disappeared overnight, the system keeps running and the client's own team can operate it.",
           ],
         },
@@ -219,7 +219,7 @@ export const pagesEn: LocalePages = {
           h2: "How it connects to the other three principles",
           body: [
             "Owned infrastructure is where evals and telemetry come to rest: the golden dataset, the eval harness, and the production telemetry are all client assets, so the standards and the operational record stay with the client. It is what makes those principles durable rather than borrowed.",
-            "It also shapes the lean-pod relationship: because the client owns everything, the retainer is a genuine choice renewed on value, not a dependency they cannot exit.",
+            "It also shapes the lean-pod relationship: because the client owns everything, continuing with a Development Partner is a genuine choice made on value, not a dependency they cannot exit.",
           ],
         },
         {
@@ -245,7 +245,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Can we operate the system without PRIONATION?",
-          a: "Yes — that is the explicit design test. Infrastructure-as-code, a documented runbook, and client-held credentials mean your own team can run it, and an optional retainer is a choice rather than a necessity.",
+          a: "Yes — that is the explicit design test. Infrastructure-as-code, a documented runbook, and client-held credentials mean your own team can run it, and continuing with PRIONATION as a Development Partner is a choice rather than a necessity.",
         },
         {
           q: "How does ownership relate to data and compliance?",
@@ -253,7 +253,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Does owning the infrastructure mean we have to maintain it ourselves?",
-          a: "No. Ownership is about control and exit, not obligation. You hold the code, hosting, and accounts, and you can run them yourself, keep PRIONATION on a Retainer, or hand them to any other team — the point is that the choice is always yours, not locked to one vendor.",
+          a: "No. Ownership is about control and exit, not obligation. You hold the code, hosting, and accounts, and you can run them yourself, keep PRIONATION on as a Development Partner, or hand them to any other team — the point is that the choice is always yours, not locked to one vendor.",
         },
         {
           q: "What stops this from becoming our problem the day you leave?",
@@ -266,20 +266,20 @@ export const pagesEn: LocalePages = {
       navLabel: "Lean pods, fixed clocks",
       seoTitle: "Lean pods, fixed clocks · PRIONATION.io",
       metaDescription:
-        "How a 2–3 engineer pod and an 8-week clock make fixed-price AI delivery possible — the link between PRIONATION's methodology and its commercial model.",
+        "How a small senior team and a fixed clock make fixed-price AI delivery possible — the link between PRIONATION's methodology and its commercial model.",
       badge: "Methodology · 04",
-      tldr: "Lean pods, fixed clocks means a small senior team — two to three engineers — delivering on a fixed eight-week cadence rather than an open-ended timeline. It is the commercial expression of the other three principles: only because evals, telemetry, and owned infrastructure remove variance can a fixed clock and a fixed price be promised honestly.",
+      tldr: "Lean pods, fixed clocks means a small senior team delivering on a fixed clock — a working demo in two weeks, a first version live in about six — rather than an open-ended timeline. It is the commercial expression of the other three principles: only because evals, telemetry, and owned infrastructure remove variance can a fixed clock and a fixed price be promised honestly.",
       h1: "Lean pods, fixed clocks: how fixed price becomes possible",
       intro: [
         "Most AI engagements are sold by the hour or the month because the work feels unpredictable. PRIONATION sells a fixed scope on a fixed clock — and the reason it can is not optimism but method.",
-        "This principle is where the engineering meets the commercial model. It explains why the Diagnostic is mandatory and why a small team is a feature, not a limitation.",
+        "This principle is where the engineering meets the commercial model. It explains why the Blueprint Sprint comes first and why a small team is a feature, not a limitation.",
       ],
       sections: [
         {
           h2: "What this principle means",
           body: [
-            "A pod is a small, senior, cross-functional team — typically two to three engineers — that owns a build end to end. A fixed clock is the eight-week delivery unit the pod commits to. The combination is deliberately constrained: small enough to move without coordination overhead, time-boxed enough to force prioritisation.",
-            "The constraint is the point. A fixed clock turns 'what could we build?' into 'what is the single highest-value thing we can ship and harden in eight weeks?'",
+            "A pod is a small, senior, cross-functional team that owns a build end to end: Darwin leads every project, and a senior team in Bali builds it. A fixed clock is the schedule the pod commits to: a working demo in two weeks, a first version live in about six. The combination is deliberately constrained: small enough to move without coordination overhead, time-boxed enough to force prioritisation.",
+            "The constraint is the point. A fixed clock turns 'what could we build?' into 'what is the single highest-value thing we can ship in about six weeks?'",
           ],
         },
         {
@@ -292,8 +292,8 @@ export const pagesEn: LocalePages = {
         {
           h2: "How PRIONATION implements it",
           body: [
-            "The eight weeks have a shape: roughly two weeks of architecture and eval scaffolding, four weeks of build against those evals, and two weeks of hardening and telemetry-driven tuning. The pod is small enough that everyone holds the whole system in their head, which is what keeps a fixed clock realistic.",
-            "Crucially, the fixed price is only quoted after the two-week Diagnostic, because that is when scope is mapped and the eval criteria are set. PRIONATION does not quote a fixed Build price on an unmapped problem.",
+            "The clock has a shape. The two-week Blueprint Sprint comes first: week one produces a blueprint and a roadmap from your problems and data, week two a working demo you can click. The one-month MVP Launch follows: the system is set up, your tools are connected and the first version goes live. The pod is small enough that everyone holds the whole system in their head, which is what keeps a fixed clock realistic.",
+            "Crucially, the fixed MVP Launch price is only given after the demo, at the end of the two-week Blueprint Sprint, because that is when the scope is mapped. PRIONATION does not quote a fixed MVP Launch price on an unmapped problem.",
           ],
         },
         {
@@ -306,7 +306,7 @@ export const pagesEn: LocalePages = {
         {
           h2: "Why it is the structural foundation for fixed-price delivery",
           body: [
-            "Fixed price and fixed clock are the same promise viewed commercially and operationally. The promise is only safe to make when the methodology eats the variance — which is exactly what the Diagnostic verifies before a number is given.",
+            "Fixed price and fixed clock are the same promise viewed commercially and operationally. The promise is only safe to make when the methodology eats the variance — which is exactly what the Blueprint Sprint verifies before a number is given.",
             "This is why no honest fixed price exists without the method behind it. Agencies that quote fixed price on AI work without evals, telemetry, and owned infrastructure are either absorbing hidden risk or quietly converting to time-and-materials when it bites.",
           ],
         },
@@ -314,15 +314,15 @@ export const pagesEn: LocalePages = {
       faq: [
         {
           q: "What is a PRIONATION pod?",
-          a: "A small, senior team — typically two to three engineers — that owns a build end to end on a fixed eight-week clock. Small by design, so the team moves without coordination overhead and holds the whole system in mind.",
+          a: "A small, senior team that owns a build end to end on a fixed clock: Darwin leads every project, and a senior team in Bali builds it. Small by design, so the team moves without coordination overhead and holds the whole system in mind.",
         },
         {
-          q: "Why eight weeks?",
-          a: "A fixed clock forces prioritisation: it turns an open question into 'what is the single highest-value thing we can ship and harden in eight weeks?' The cadence is roughly two weeks architecture, four weeks build, two weeks hardening.",
+          q: "Why a fixed clock?",
+          a: "A fixed clock forces prioritisation: it turns an open question into 'what is the single highest-value thing we can ship in about six weeks?' The cadence is a two-week Blueprint Sprint that ends in a working demo, then a one-month MVP Launch that puts the first version live.",
         },
         {
-          q: "Why is the Diagnostic required before a fixed price?",
-          a: "Because a fixed price is only honest once scope is mapped and the eval criteria are set. The two-week Diagnostic does that; PRIONATION does not quote a fixed Build price on an unmapped problem.",
+          q: "Why does the Blueprint Sprint come before a fixed price?",
+          a: "Because a fixed price is only honest once the scope is mapped. The two-week Blueprint Sprint does that, with a blueprint, a roadmap and a working demo; PRIONATION does not quote a fixed MVP Launch price on an unmapped problem.",
         },
         {
           q: "Isn't a small team a limitation?",
@@ -347,14 +347,14 @@ export const pagesEn: LocalePages = {
       h1: "AI build vs buy: a decision framework for mid-market operators",
       intro: [
         "Every operator facing an AI decision asks the same question: do we build something custom, buy a SaaS product, or combine both? The wrong answer is expensive in either direction — a custom build for a generic problem wastes capital; a SaaS tool for a core differentiator caps your upside.",
-        "This framework reduces the decision to six inputs and a simple logic for weighing them. It is the same reasoning PRIONATION applies in a Diagnostic, made explicit.",
+        "This framework reduces the decision to six inputs and a simple logic for weighing them. It is the same reasoning PRIONATION applies in a Blueprint Sprint, made explicit.",
       ],
       sections: [
         {
           h2: "How to use this",
           body: [
             "Score your workflow against the six inputs below, honestly. The goal is not a precise number but a direction: most decisions become obvious once the variables are named. Where two inputs pull in opposite directions, the tie-breaker is almost always specificity — how unique the workflow is to how you compete.",
-            "Treat the output as the start of a scoping conversation, not a verdict. A 'build' signal still needs a Diagnostic to confirm the bottleneck is real and the scope is bounded.",
+            "Treat the output as the start of a scoping conversation, not a verdict. A 'build' signal still needs a Blueprint Sprint to confirm the bottleneck is real and the scope is bounded.",
           ],
         },
         {
@@ -374,7 +374,7 @@ export const pagesEn: LocalePages = {
         {
           h2: "What to do with the result",
           body: [
-            "A 'buy' result means your next step is vendor selection, not an engagement with PRIONATION. We will tell you so. A 'build' or 'hybrid' result means the next step is a two-week Diagnostic to map the bottleneck, confirm the scope, and price a fixed Build.",
+            "A 'buy' result means your next step is vendor selection, not an engagement with PRIONATION. We will tell you so. A 'build' or 'hybrid' result means the next step is a two-week, €300 Blueprint Sprint: a blueprint and a roadmap in week one, a working demo you can click in week two, and after the demo a fixed price for the MVP Launch.",
             "Either way, the framework has done its job if it stopped you from building something you should have bought, or buying something you should have built.",
           ],
         },
@@ -397,8 +397,8 @@ export const pagesEn: LocalePages = {
         {
           h2: "The most common ways operators misuse this framework",
           body: [
-            "The first misuse is scoring aspirationally rather than honestly. Operators mark specificity as 'high' because they want the workflow to be a differentiator, not because it is one. The discipline the framework demands is the same discipline a Diagnostic demands: describe the workflow as it actually runs today, with its real cost and its real uniqueness, not as the strategic narrative you would prefer. A workflow you wish were proprietary is still a commodity if a competitor could buy the same capability tomorrow. Aspirational scoring is how companies talk themselves into builds that the market has already solved.",
-            "The second misuse is using the framework to decide whether to build at all, rather than what to build first. The output is a direction for a single named workflow — not a verdict on your AI strategy. Operators who run the framework once, get a 'build' signal, and then commission a sprawling platform have skipped the step the framework exists to enforce: bounding the decision to one workflow whose cost, volume, and specificity you can actually state. If you cannot name the single workflow you are scoring, the framework has nothing to work on, and the right next move is a Diagnostic to find the bottleneck — not a build.",
+            "The first misuse is scoring aspirationally rather than honestly. Operators mark specificity as 'high' because they want the workflow to be a differentiator, not because it is one. The discipline the framework demands is the same discipline a Blueprint Sprint demands: describe the workflow as it actually runs today, with its real cost and its real uniqueness, not as the strategic narrative you would prefer. A workflow you wish were proprietary is still a commodity if a competitor could buy the same capability tomorrow. Aspirational scoring is how companies talk themselves into builds that the market has already solved.",
+            "The second misuse is using the framework to decide whether to build at all, rather than what to build first. The output is a direction for a single named workflow — not a verdict on your AI strategy. Operators who run the framework once, get a 'build' signal, and then commission a sprawling platform have skipped the step the framework exists to enforce: bounding the decision to one workflow whose cost, volume, and specificity you can actually state. If you cannot name the single workflow you are scoring, the framework has nothing to work on, and the right next move is a Blueprint Sprint to find the bottleneck — not a build.",
             "The third misuse is treating the result as permanent. A 'buy' decision made when no specific edge existed is correct on the day it is made and may stop being correct as the workflow becomes central to how you compete. The framework is a snapshot, not a standing policy. The honest limit is that it tells you the right call given today's cost, volume, specificity, and horizon — and says nothing about when those inputs will shift enough to change the answer, which is the subject of the section that follows.",
           ],
         },
@@ -430,7 +430,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "What is the next step after this framework?",
-          a: "If the result is build or hybrid, a two-week Diagnostic maps the bottleneck and prices a fixed Build. If it is buy, your next step is vendor selection — and we will say so plainly.",
+          a: "If the result is build or hybrid, a two-week Blueprint Sprint produces a blueprint, a roadmap and a working demo, after which a fixed MVP Launch price is given. If it is buy, your next step is vendor selection — and we will say so plainly.",
         },
         {
           q: "Two of my inputs point to build and two point to buy — how do I break the tie?",
@@ -457,7 +457,7 @@ export const pagesEn: LocalePages = {
       metaDescription:
         "The full loaded cost of a lean AI pod versus an in-house AI engineer hire — salary, benefits, recruitment, ramp, and risk, compared honestly.",
       badge: "Framework · Pod vs hire",
-      tldr: "Comparing a PRIONATION pod to an in-house AI hire on day rate alone is misleading. The honest comparison includes salary, benefits, recruitment, ramp time, and the risk of a bad hire. On a single eight-week build, a fixed-price pod is almost always cheaper and faster than hiring; over years, an internal team eventually wins. This model shows where the line is.",
+      tldr: "Comparing a PRIONATION pod to an in-house AI hire on day rate alone is misleading. The honest comparison includes salary, benefits, recruitment, ramp time, and the risk of a bad hire. On a single defined build, a fixed-price pod is almost always cheaper and faster than hiring; over years, an internal team eventually wins. This model shows where the line is.",
       h1: "Pod vs hire: the real cost of building AI",
       intro: [
         "The instinct is to compare a pod's price to an engineer's salary and conclude that hiring is cheaper. That comparison ignores most of the real cost of a hire and all of the risk.",
@@ -481,7 +481,7 @@ export const pagesEn: LocalePages = {
         {
           h2: "The full cost of a pod",
           body: [
-            "A PRIONATION pod is a fixed price for a defined eight-week build, with a small senior team, evals, telemetry, and a four-week warranty included. There is no recruitment, no ramp, and no hire-quality risk — the methodology and the fixed price absorb the variance.",
+            "A PRIONATION pod is a fixed price for a defined build — the one-month MVP Launch, priced after the demo — with a small senior team, evals, and telemetry included. There is no recruitment, no ramp, and no hire-quality risk — the methodology and the fixed price absorb the variance.",
             "The trade-off is that a pod is priced per engagement. For a continuous, open-ended stream of AI work, the recurring cost of pods eventually exceeds the cost of an internal team that has already ramped.",
           ],
         },
@@ -497,7 +497,7 @@ export const pagesEn: LocalePages = {
           body: [
             "Consider three operators. The first has one well-defined workflow — say, automating a document-heavy back-office process — and no plans beyond it. Here the calculation is barely a calculation: a pod ships the system, hands over owned infrastructure, and the relationship can end. Hiring for a single build means carrying a salary long after the work is done, which is why the pod wins so cleanly that price per day never enters into it.",
             "The second operator has a genuine roadmap — five or six AI initiatives they intend to pursue over two years. The instinct is to hire immediately, but the honest sequence is usually to run the first one or two as pods. They surface what the roadmap actually requires, prove the value to the people who hold the budget, and produce a running system the eventual hire inherits. Hiring against a proven roadmap is a far better bet than hiring against a hoped-for one.",
-            "The third operator does not yet know which they are — and that uncertainty is itself the answer. Committing to a permanent senior hire to resolve an open question is the most expensive way to learn. A Diagnostic, then a single pod, resolves the uncertainty for a fraction of a year's loaded salary, and leaves an asset behind whichever way the answer falls.",
+            "The third operator does not yet know which they are — and that uncertainty is itself the answer. Committing to a permanent senior hire to resolve an open question is the most expensive way to learn. A Blueprint Sprint, then a single pod, resolves the uncertainty for a fraction of a year's loaded salary, and leaves an asset behind whichever way the answer falls.",
           ],
         },
         {
@@ -505,14 +505,14 @@ export const pagesEn: LocalePages = {
           body: [
             "The time-horizon rule — pods for defined work, an internal team for a permanent roadmap — is a good default, but three things bend it. The first is hireability. 'Eventually an internal team wins' assumes you can actually recruit and retain senior AI engineers, which in a scarce market is not a given. A line on a spreadsheet that says 'hire' is worthless if the role sits open for nine months; the realistic comparison is not pod-versus-hire but pod-versus-the-hire-you-can-actually-make.",
             "The second is utilisation. An internal team only beats recurring pods if it is kept busy on AI work that justifies senior pay. Many mid-market roadmaps are lumpy — intense for a quarter, quiet for two — and a permanent team idling between initiatives erases the cost advantage the long horizon was supposed to deliver. Honest modelling counts the gaps, not just the peaks.",
-            "The third is the cost of being wrong, which the day-rate comparison omits entirely. A mis-hire in a hard-to-evaluate field can cost a year and ship nothing, while a fixed-price pod carries a defined eval threshold and a warranty. When the downside is asymmetric — and in scarce, specialist hiring it usually is — the cheaper-looking path can be the more expensive bet.",
+            "The third is the cost of being wrong, which the day-rate comparison omits entirely. A mis-hire in a hard-to-evaluate field can cost a year and ship nothing, while a fixed-price pod carries a defined eval threshold and a fixed price. When the downside is asymmetric — and in scarce, specialist hiring it usually is — the cheaper-looking path can be the more expensive bet.",
           ],
         },
         {
           h2: "How operators misuse this model",
           body: [
-            "The most common misuse is comparing the pod's eight-week price to a single year of base salary and stopping there. That flatters the hire on two counts: it ignores the loaded cost — taxes, benefits, recruitment, ramp, tooling — and it compares a finished, warrantied, shipped system to a salaried person who has, on day one, shipped nothing. A like-for-like comparison is loaded annual cost against the cost of the equivalent work delivered, not against a headline number.",
-            "The second misuse is treating the model as a verdict rather than a frame. It tells you which path is structurally favoured for your situation; it does not produce a quote, because a real quote depends on what the work actually is, and that is mapped in a Diagnostic. Operators who plug rough figures in, get 'hire', and skip straight to a job advert have used the model to justify a decision rather than to test one.",
+            "The most common misuse is comparing the pod's fixed price to a single year of base salary and stopping there. That flatters the hire on two counts: it ignores the loaded cost — taxes, benefits, recruitment, ramp, tooling — and it compares a finished, shipped system to a salaried person who has, on day one, shipped nothing. A like-for-like comparison is loaded annual cost against the cost of the equivalent work delivered, not against a headline number.",
+            "The second misuse is treating the model as a verdict rather than a frame. It tells you which path is structurally favoured for your situation; it does not produce a quote, because a real quote depends on what the work actually is, and that is mapped in a Blueprint Sprint. Operators who plug rough figures in, get 'hire', and skip straight to a job advert have used the model to justify a decision rather than to test one.",
             "The third is forgetting the asset. A pod does not just deliver an output; it leaves evals, telemetry, documentation, and owned infrastructure behind. Modelled purely as a cost, a pod looks like spend that ends when the engagement ends. Modelled honestly, part of what you are buying is a running system a future internal hire inherits — which changes both the comparison and the order in which you should make the two decisions.",
           ],
         },
@@ -521,7 +521,7 @@ export const pagesEn: LocalePages = {
           body: [
             "This is not a decision you make once. The inputs move. As an organisation runs its first builds, the size and certainty of its AI roadmap sharpen — vague ambition becomes a costed list of initiatives, and the case for an internal team either firms up or quietly evaporates. The right time to revisit pod-versus-hire is after the first one or two builds have shipped, not before any have, because that is when the roadmap stops being a guess.",
             "The external market moves too. Senior AI engineering talent has been scarce and expensive, and both the supply and the salaries shift year to year; so does the maturity of the tooling a small team can lean on. A comparison run today should not be treated as settled in eighteen months. The sensible cadence is to let the pods prove the roadmap, then re-run the model against real recruitment conditions rather than last year's assumptions.",
-            "This is also exactly where the framework feeds the Diagnostic. The model frames the structural choice; the two-week Diagnostic turns it into something actionable — it maps the specific bottleneck, sets the eval criteria, and produces a scope and fixed price for the first build. Whether you ultimately hire or stay with pods, the Diagnostic is the cheap, reversible step that resolves the unknowns before any committing spend, on either path.",
+            "This is also exactly where the framework feeds the Blueprint Sprint. The model frames the structural choice; the two-week Blueprint Sprint turns it into something actionable — a blueprint and a roadmap built from your problems and data, a working demo you can click, and after the demo a fixed price for the first build. Whether you ultimately hire or stay with pods, the Blueprint Sprint is the cheap, reversible step that resolves the unknowns before any committing spend, on either path: it costs €300, and you keep the blueprint, the roadmap and the demo even if you stop.",
           ],
         },
       ],
@@ -544,7 +544,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Does the pod price include maintenance?",
-          a: "Each Build includes a four-week post-launch warranty. Ongoing maintenance is an optional retainer, scoped against real telemetry, not an open-ended commitment.",
+          a: "The fixed MVP Launch price covers setting up the system, connecting your tools and launching the first version. Support, fixes from feedback and new features come afterwards in the Development Partner phase, which runs three to six months and is billed monthly.",
         },
         {
           q: "How many builds before hiring internally pays off?",
@@ -559,8 +559,8 @@ export const pagesEn: LocalePages = {
           a: "It tends to make it easier. By the time you hire, the first builds have proven which AI work is worth a permanent role, and the new engineer inherits evals, telemetry, documentation, and owned infrastructure — a running system, not a black box. You are also hiring against a costed roadmap rather than a hoped-for one, which is a far better bet.",
         },
         {
-          q: "Should we keep a retainer instead of hiring?",
-          a: "A Retainer suits ongoing but bounded work — iteration scoped against real telemetry, at €4,000–9,000/month with a six-month minimum — without the fixed overhead of a permanent senior salary. It is a genuine choice rather than a dependency, because you own the infrastructure. For a permanent, high-volume roadmap an internal team eventually wins; for lumpy or uncertain demand, a Retainer often fits better.",
+          q: "Should we keep a Development Partner instead of hiring?",
+          a: "A Development Partner suits ongoing but bounded work — support, fixes from feedback and new features, over three to six months, billed monthly — without the fixed overhead of a permanent senior salary. It is a genuine choice rather than a dependency, because you own the code, the accounts and all logins. For a permanent, high-volume roadmap an internal team eventually wins; for lumpy or uncertain demand, a Development Partner often fits better.",
         },
       ],
     },
@@ -569,40 +569,40 @@ export const pagesEn: LocalePages = {
       navLabel: "Build readiness checklist",
       seoTitle: "8-week build readiness checklist · PRIONATION",
       metaDescription:
-        "A self-assessment across data, stakeholders, success criteria, infrastructure, and commitment — find out whether your company is ready for an 8-week AI build.",
+        "A self-assessment across data, stakeholders, success criteria, infrastructure, and commitment — find out whether your company is ready for a fixed-price AI build.",
       badge: "Framework · Readiness",
-      tldr: "Most AI builds that fail were not ready to start. This checklist assesses readiness across five areas — data, stakeholder alignment, success criteria, infrastructure access, and commercial commitment. If you are weak on more than one, a Diagnostic comes first; if you are strong across all five, you are ready to build.",
+      tldr: "Most AI builds that fail were not ready to start. This checklist assesses readiness across five areas — data, stakeholder alignment, success criteria, infrastructure access, and commercial commitment. If you are weak on more than one, a Blueprint Sprint comes first; if you are strong across all five, you are ready to build.",
       h1: "Are you ready for an 8-week AI build? A readiness checklist",
       intro: [
-        "An eight-week fixed-price build only works if the ground is prepared. The most common reason a build slips is not the engineering — it is that one of five preconditions was missing and nobody checked.",
-        "Use this checklist before committing to a Build. It is the readiness assessment a Diagnostic performs, made into something you can run yourself.",
+        "A fixed-price build on a fixed clock only works if the ground is prepared. The most common reason a build slips is not the engineering — it is that one of five preconditions was missing and nobody checked.",
+        "Use this checklist before committing to an MVP Launch. It is the readiness assessment a Blueprint Sprint performs, made into something you can run yourself.",
       ],
       sections: [
         {
           h2: "How to use this",
           body: [
             "Score yourself honestly across the five areas below. A 'no' is not a disqualification — it is a thing to fix before the clock starts. The point of the checklist is to surface the gaps now, when they are cheap to close, rather than in week three of a build, when they are expensive.",
-            "Strong across all five means you are build-ready. Weak in one means close it first. Weak in two or more means start with a Diagnostic, which exists precisely to resolve these unknowns.",
+            "Strong across all five means you are build-ready. Weak in one means close it first. Weak in two or more means start with a Blueprint Sprint, which exists precisely to resolve these unknowns.",
           ],
         },
         {
           h2: "The five areas",
           body: [
-            "1) Data readiness — does representative data exist, is it accessible, and is it good enough to build evals from? 2) Stakeholder alignment — is there one decision-maker who owns the outcome, not a committee? 3) Success criteria — can you state what 'working' means in measurable terms? 4) Infrastructure access — can a team provision in your environment without a months-long approval chain? 5) Commercial commitment — is the budget and the eight-week calendar genuinely committed?",
+            "1) Data readiness — does representative data exist, is it accessible, and is it good enough to build evals from? 2) Stakeholder alignment — is there one decision-maker who owns the outcome, not a committee? 3) Success criteria — can you state what 'working' means in measurable terms? 4) Infrastructure access — can a team provision in your environment without a months-long approval chain? 5) Commercial commitment — are the budget and the calendar genuinely committed?",
             "These map directly onto the four principles: data and success criteria feed evals; infrastructure access enables owned infrastructure; commitment makes the fixed clock real.",
           ],
         },
         {
           h2: "Reading your score",
           body: [
-            "If you are strong on all five, a Build can start with confidence and the fixed price is low-risk. If data or success criteria are weak, those are exactly what a Diagnostic produces — it maps the bottleneck and writes the eval spec, turning a 'not yet' into a 'ready'.",
+            "If you are strong on all five, an MVP Launch can start with confidence and the fixed price is low-risk. If data or success criteria are weak, those are exactly what a Blueprint Sprint works through — its blueprint is built from your problems and data — turning a 'not yet' into a 'ready'.",
             "If stakeholder alignment or commitment is the gap, fix that before spending on engineering at all. No methodology survives a build that the organisation has not actually committed to.",
           ],
         },
         {
           h2: "What to do with the result",
           body: [
-            "A strong score means your next step is a Diagnostic to lock scope and price the Build — short, because you are already prepared. A mixed score means the Diagnostic does double duty: it closes the readiness gaps and produces the build plan.",
+            "A strong score means your next step is a Blueprint Sprint to lock scope and price the MVP Launch — straightforward, because you are already prepared. A mixed score means the Blueprint Sprint does double duty: it closes the readiness gaps and produces the build plan.",
             "Either way, the checklist has done its job if it moved a problem from week three of a build to the week before it starts.",
           ],
         },
@@ -610,8 +610,8 @@ export const pagesEn: LocalePages = {
           h2: "How the five areas trade off against each other",
           body: [
             "The checklist reads as five independent scores, but in practice they interact, and the interactions are where the real judgement lives. Strength in one area can compensate for weakness in another — or expose it. A committed decision-maker with a cleared calendar can pull messy data into shape fast, so a 'no' on data alongside a strong 'yes' on stakeholder alignment is a recoverable position. The reverse is not: pristine data behind a committee with no owner tends to stay unused, because nobody is empowered to decide what 'good enough' means.",
-            "The two areas that cannot be compensated for are stakeholder alignment and commitment. They are upstream of everything else — they are what funds the work that fixes the other gaps. Data, success criteria, and infrastructure access are all things a Diagnostic can resolve, because they are engineering and information problems. Alignment and commitment are organisational, and no amount of method substitutes for them. If you are weighing a mixed score, weight those two heavily and treat the technical three as closeable.",
-            "There is also a hidden coupling between data and success criteria: you often cannot write a measurable definition of 'working' until you have looked at representative data, and you cannot judge whether your data is good enough until you know what you are trying to measure. They are chicken-and-egg, which is exactly why the Diagnostic tackles both in the same two weeks rather than sequentially — the eval spec and the data assessment are written together because each depends on the other.",
+            "The two areas that cannot be compensated for are stakeholder alignment and commitment. They are upstream of everything else — they are what funds the work that fixes the other gaps. Data, success criteria, and infrastructure access are all things a Blueprint Sprint can resolve, because they are engineering and information problems. Alignment and commitment are organisational, and no amount of method substitutes for them. If you are weighing a mixed score, weight those two heavily and treat the technical three as closeable.",
+            "There is also a hidden coupling between data and success criteria: you often cannot write a measurable definition of 'working' until you have looked at representative data, and you cannot judge whether your data is good enough until you know what you are trying to measure. They are chicken-and-egg, which is exactly why the Blueprint Sprint tackles both in the same two weeks rather than sequentially — the definition of done and the data assessment are worked out together because each depends on the other.",
           ],
         },
         {
@@ -619,7 +619,7 @@ export const pagesEn: LocalePages = {
           body: [
             "The rule — strong on five, build; weak on two or more, diagnose first — holds in the ordinary case, but a few situations break it, and they are worth naming plainly. The first is the false 'yes' on data. Many operators score themselves strong because the data exists somewhere, only to discover in week two that it is unlabelled, inconsistent across systems, or locked behind an export that takes legal six weeks to approve. Existing is not the same as accessible-and-representative; if you cannot put a sample in front of an engineer this week, score it honestly as a 'not yet'.",
             "The second is the false 'yes' on success criteria. A target like 'reduce handling time' feels measurable but is not an eval — it is an outcome with no per-input definition of a correct answer. The genuine test is narrower: for a single representative input, can you say what the system should output and how you would score whether it did? If you cannot, you have a business goal, not a success criterion, and the gap is larger than the checklist score suggests.",
-            "The third edge case is the inverse: a perfect five-out-of-five on a problem that is too small to need an eight-week Build at all. Readiness measures whether you can build, not whether you should. A fully ready company with a one-week problem is better served by a tightly scoped piece of work than by paying for a clock it does not need — and an honest Diagnostic will say so rather than upsell the Build.",
+            "The third edge case is the inverse: a perfect five-out-of-five on a problem that is too small to need an MVP Launch at all. Readiness measures whether you can build, not whether you should. A fully ready company with a one-week problem is better served by a tightly scoped piece of work than by paying for a clock it does not need — and an honest Blueprint Sprint will say so rather than upsell the MVP Launch.",
           ],
         },
         {
@@ -631,11 +631,11 @@ export const pagesEn: LocalePages = {
           ],
         },
         {
-          h2: "How the result feeds the Diagnostic",
+          h2: "How the result feeds the Blueprint Sprint",
           body: [
-            "The checklist is not a substitute for the Diagnostic — it is the input that determines what the Diagnostic costs you in time and attention. A clean five-out-of-five does not mean you skip scoping; it means the two-week Diagnostic spends its time confirming and locking rather than discovering, and the resulting Build quote arrives faster and with a tighter range. A mixed score means the same two weeks do double duty, closing the open preconditions and producing the build plan in one pass, which is precisely what the Diagnostic is scoped to absorb.",
-            "What changes between the two cases is where the Diagnostic's effort goes, not whether you need it. With strong data and criteria, the Diagnostic concentrates on architecture and the eval thresholds; with weak ones, it spends its first days on data access and on turning a business goal into a scorable definition of done. Either way the deliverable is the same — a mapped bottleneck, an eval spec, and a fixed-price Build scope — but the readiness score tells you in advance which conversations will be hard.",
-            "This is also why the Diagnostic makes the Build predictable: by the time the Diagnostic ends, the readiness gaps that would otherwise have surfaced mid-build have already been resolved or named. The honest limit of the checklist is that it cannot do this resolution itself — it can only tell you whether the Diagnostic will be a short confirmation or a longer piece of groundwork. Both are legitimate starting points; the only wrong move is starting the Build clock with the gaps still open.",
+            "The checklist is not a substitute for the Blueprint Sprint — it is the input that determines what the Blueprint Sprint costs you in time and attention. A clean five-out-of-five does not mean you skip scoping; it means the two-week Blueprint Sprint spends its time confirming and locking rather than discovering, and the MVP Launch price given after the demo rests on firmer ground. A mixed score means the same two weeks do double duty, closing the open preconditions and producing the build plan in one pass, which is precisely what the Blueprint Sprint is scoped to absorb.",
+            "What changes between the two cases is where the Blueprint Sprint's effort goes, not whether you need it. With strong data and criteria, the Blueprint Sprint concentrates on the blueprint and the demo; with weak ones, it spends its first days on data access and on turning a business goal into a scorable definition of done. Either way the deliverable is the same — a blueprint, a roadmap, and a working demo you can click, followed by a fixed MVP Launch price — but the readiness score tells you in advance which conversations will be hard.",
+            "This is also why the Blueprint Sprint makes the MVP Launch predictable: by the time the Blueprint Sprint ends, the readiness gaps that would otherwise have surfaced mid-build have already been resolved or named. The honest limit of the checklist is that it cannot do this resolution itself — it can only tell you whether the Blueprint Sprint will be a confirmation or real groundwork. Both are legitimate starting points; the only wrong move is starting the MVP Launch clock with the gaps still open.",
           ],
         },
       ],
@@ -646,35 +646,35 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "What if our data isn't ready?",
-          a: "Then a Diagnostic comes first. Building the eval suite requires representative data; if it is missing or messy, the Diagnostic surfaces that and defines what is needed before a fixed-price Build is sensible.",
+          a: "Then a Blueprint Sprint comes first. Building the eval suite requires representative data; if it is missing or messy, the Blueprint Sprint surfaces that and defines what is needed before a fixed-price MVP Launch is sensible.",
         },
         {
           q: "Do we need success metrics before starting?",
-          a: "Yes — or a Diagnostic to define them. 'Working' must be measurable before a build, because the eval suite and the fixed price are written against it. Undefined success is the most common cause of open-ended AI projects.",
+          a: "Yes — or a Blueprint Sprint to define them. 'Working' must be measurable before a build, because the eval suite and the fixed price are written against it. Undefined success is the most common cause of open-ended AI projects.",
         },
         {
           q: "Why does stakeholder alignment matter so much?",
-          a: "Because a build with a committee and no single owner stalls on decisions. One accountable decision-maker keeps an eight-week clock realistic; a build the organisation has not truly committed to will slip regardless of method.",
+          a: "Because a build with a committee and no single owner stalls on decisions. One accountable decision-maker keeps a fixed clock realistic; a build the organisation has not truly committed to will slip regardless of method.",
         },
         {
           q: "What is the next step after the checklist?",
-          a: "A two-week Diagnostic — short if you scored strongly, or doing double duty to close gaps and produce the build plan if your score was mixed.",
+          a: "A two-week Blueprint Sprint — a confirmation if you scored strongly, or doing double duty to close gaps and produce the build plan if your score was mixed.",
         },
         {
-          q: "Can we start a Build with a single weak area, or must everything be green first?",
-          a: "A single weak area is usually closeable without delaying the Build, especially if it is one of the technical three — data, success criteria, or infrastructure access. Close it first if it is quick; otherwise the Diagnostic resolves it as part of scoping. The areas you cannot start weak on are stakeholder alignment and commitment, because no method compensates for an organisation that has not truly decided to build.",
+          q: "Can we start an MVP Launch with a single weak area, or must everything be green first?",
+          a: "A single weak area is usually closeable without delaying the MVP Launch, especially if it is one of the technical three — data, success criteria, or infrastructure access. Close it first if it is quick; otherwise the Blueprint Sprint resolves it as part of scoping. The areas you cannot start weak on are stakeholder alignment and commitment, because no method compensates for an organisation that has not truly decided to build.",
         },
         {
           q: "How long does readiness last once we have it?",
           a: "Treat readiness as a state, not a permanent pass. It can decay when an owner is reassigned, a budget is re-allocated mid-quarter, or a data source is migrated. A score taken months before the work starts can be stale by the time the clock begins, so re-run the checklist close to the actual start date — a precondition that quietly lapsed costs the same as one that was never there.",
         },
         {
-          q: "We scored strongly on all five — do we still need a Diagnostic?",
-          a: "Yes, but it is shorter and lower-risk. A strong score does not remove the need to map the bottleneck and write the eval spec the fixed Build price is quoted against; it means the Diagnostic confirms and locks rather than discovers. Skipping straight to a fixed-price Build without that step means the price is a guess, however ready you are.",
+          q: "We scored strongly on all five — do we still need a Blueprint Sprint?",
+          a: "Yes, but it is lower-risk. A strong score does not remove the need for the blueprint and the working demo the fixed MVP Launch price is based on; it means the Blueprint Sprint confirms and locks rather than discovers. Skipping straight to a fixed-price MVP Launch without that step means the price is a guess, however ready you are.",
         },
         {
-          q: "Does a perfect score mean an eight-week Build is the right move?",
-          a: "Not necessarily. The checklist measures whether you can build, not whether you should. A fully ready company with a problem that needs only a week of work is better served by tightly scoped work than by paying for a clock it does not need. Readiness is a precondition for a Build, not an argument for one — an honest Diagnostic will tell you if your problem is smaller than the engagement.",
+          q: "Does a perfect score mean an MVP Launch is the right move?",
+          a: "Not necessarily. The checklist measures whether you can build, not whether you should. A fully ready company with a problem that needs only a week of work is better served by tightly scoped work than by paying for a clock it does not need. Readiness is a precondition for an MVP Launch, not an argument for one — an honest Blueprint Sprint will tell you if your problem is smaller than the engagement.",
         },
       ],
     },
@@ -685,20 +685,20 @@ export const pagesEn: LocalePages = {
       navLabel: "AI consulting cost",
       seoTitle: "AI consulting cost for mid-market companies",
       metaDescription:
-        "What AI engagements actually cost for €5–50M companies — Diagnostic, Build, and Retainer pricing, the three models compared, and where the hidden costs hide.",
+        "What AI engagements actually cost for owner-led businesses — Blueprint Sprint, MVP Launch, and Development Partner pricing, the three models compared, and where the hidden costs hide.",
       badge: "Guide · Pricing",
-      tldr: "For a mid-market company, AI engagements typically run €5,000–7,000 for a two-week Diagnostic, €25,000–55,000 for an eight-week Build, and €4,000–9,000/month for an ongoing Retainer. The number that matters more than the headline price is the pricing model, because it determines who carries the risk when the work turns out to be harder than expected.",
+      tldr: "At PRIONATION, an AI engagement starts with a two-week Blueprint Sprint at €300; the one-month MVP Launch is a fixed price given after the demo; and the Development Partner phase runs three to six months, billed monthly. The number that matters more than the headline price is the pricing model, because it determines who carries the risk when the work turns out to be harder than expected.",
       h1: "AI consulting cost for mid-market companies",
       intro: [
-        "The honest answer to 'what does AI consulting cost?' for a €5–50M company is a range — and a warning that the range is the least important part. How the work is priced matters more than the number, because it decides who absorbs the inevitable variance.",
+        "The honest answer to 'what does AI consulting cost?' for an owner-led business with 20 to 200 staff starts with one small fixed number — and a warning that the number is the least important part. How the work is priced matters more than the number, because it decides who absorbs the inevitable variance.",
         "This guide gives the real figures, compares the three pricing models, and names the costs that vendors tend not to mention upfront.",
       ],
       sections: [
         {
           h2: "The real figures",
           body: [
-            "PRIONATION's structure is fixed and public: a Diagnostic at €5,000–7,000 over two weeks maps the bottleneck and sets the scope; a Build at €25,000–55,000 over eight weeks ships the production system; a Retainer at €4,000–9,000/month keeps a pod available afterwards, with a six-month minimum. A three-page Express Site starts at €1,500.",
-            "The Diagnostic is scoped to qualify the work, not to sell the next stage regardless.",
+            "PRIONATION's structure is fixed and public: a Blueprint Sprint at €300 over two weeks produces a blueprint and a roadmap from your problems and data in week one, and a working demo you can click in week two; an MVP Launch over one month, at a fixed price given after the demo, sets up the system, connects your tools and launches the first version; a Development Partner phase of three to six months, billed monthly, covers support, fixes from feedback and new features.",
+            "The Blueprint Sprint is paid half to start and half when the demo is ready. The €300 counts toward the MVP, and you keep the blueprint, the roadmap and the demo even if you stop.",
           ],
         },
         {
@@ -718,15 +718,15 @@ export const pagesEn: LocalePages = {
         {
           h2: "How to budget",
           body: [
-            "Budget the Diagnostic first — it is small, and it is what makes the Build price reliable. Treat any vendor who quotes a fixed Build price without a scoping step as either guessing or planning to bill the difference later.",
-            "For total cost of ownership, count what you keep: with owned infrastructure the Build is a capital asset your team can run, not a subscription to someone else's system.",
+            "Budget the Blueprint Sprint first — it is small, and it is what makes the MVP Launch price reliable. Treat any vendor who quotes a fixed build price without a scoping step as either guessing or planning to bill the difference later.",
+            "For total cost of ownership, count what you keep: with owned infrastructure the build is a capital asset your team can run, not a subscription to someone else's system.",
           ],
         },
         {
           h2: "Comparing quotes that are not comparable",
           body: [
             "The hardest part of an AI buying decision is rarely the headline number — it is that two quotes for the 'same' project describe different things. One vendor's €30,000 covers a working prototype; another's covers a production system with evals, telemetry and a handover. Neither is lying, but they are not comparable, and a side-by-side spreadsheet of day rates obscures exactly the difference that matters. The only way to compare honestly is to normalise on the deliverable, not the price: what runs in production at the end, who holds it, and how 'done' is defined.",
-            "A practical method is to write your own definition of done first — the workflow, the measurable success criterion, the systems it must connect to — and ask every vendor to price against that single specification. When the deliverable is fixed, the prices become comparable and the gaps become visible: a quote far below the others is usually missing integration, evals, or ownership, and that omission is a cost you will pay later rather than a saving. This is the same discipline a Diagnostic produces, which is why a quote anchored to a scoped Diagnostic is more reliable than one given cold.",
+            "A practical method is to write your own definition of done first — the workflow, the measurable success criterion, the systems it must connect to — and ask every vendor to price against that single specification. When the deliverable is fixed, the prices become comparable and the gaps become visible: a quote far below the others is usually missing integration, evals, or ownership, and that omission is a cost you will pay later rather than a saving. This is the same discipline a Blueprint Sprint applies, which is why a price given after a Blueprint Sprint is more reliable than one given cold.",
             "The honest limit is that no specification removes all judgement — a cheaper team may simply be more efficient, and a dearer one may be padding. But a fixed deliverable converts a vague 'who is cheaper?' into a precise 'what is each price actually buying?', and that question almost always answers itself once the deliverables are laid side by side.",
           ],
         },
@@ -734,31 +734,31 @@ export const pagesEn: LocalePages = {
           h2: "The cost of the cheap quote",
           body: [
             "The lowest quote is frequently the most expensive engagement, because the gap between it and the others is rarely margin — it is scope that has been quietly left out. A price that omits eval scaffolding ships a system no one can prove is working; one that omits telemetry ships a system no one can debug; one that omits owned infrastructure ships a dependency you pay for indefinitely through a hosting or 'platform' fee. The cheap number buys the build and defers the rest into costs that surface after the contract is signed, when your leverage is lowest.",
-            "The pattern to watch for is the fixed price quoted with no scoping step. A vendor who names a Build figure before mapping your data, your integration points and your definition of 'working' is either absorbing hidden risk they will later renegotiate, or planning to convert to time-and-materials the moment the work proves harder than the demo suggested. Both routes end at the same place: the quoted number was a marketing figure, not a commitment, and the real cost is discovered in flight.",
+            "The pattern to watch for is the fixed price quoted with no scoping step. A vendor who names a build figure before mapping your data, your integration points and your definition of 'working' is either absorbing hidden risk they will later renegotiate, or planning to convert to time-and-materials the moment the work proves harder than the demo suggested. Both routes end at the same place: the quoted number was a marketing figure, not a commitment, and the real cost is discovered in flight.",
             "What this cannot fix is a buyer who optimises for the lowest line on a quote regardless of what it contains. The defence is to price total cost of ownership, not the build alone — count the recurring fees, the work you will have to redo, and the exit cost — and to treat a suspiciously low quote as a question to ask rather than a saving to bank.",
           ],
         },
         {
           h2: "Total cost of ownership over a multi-year horizon",
           body: [
-            "A build is a one-off line; ownership is a recurring one, and the two behave very differently over three to five years. A rented system — hosted by the vendor, with the logic in a proprietary layer — has a low entry price and a monthly fee that never ends, plus an exit cost that grows the longer you stay. An owned system has a higher visible build cost and then a running cost you control: model-provider usage, hosting in your own accounts, and whatever maintenance you choose, whether that is an optional Retainer or your own team. Over a multi-year horizon, the recurring line dominates the comparison, and the cheaper-looking rented option is frequently dearer by the second year.",
-            "The variable most buyers underweight is the exit. With a rented system, leaving means rebuilding, because nothing portable comes with you. With owned infrastructure — code in your repository, infrastructure defined as code, model accounts and telemetry in your names — the exit cost is effectively zero, and that optionality is worth real money even if you never use it. A Retainer in this model is a choice renewed on value rather than a fee you cannot escape, which keeps the ongoing cost honest because it can always be cancelled at the six-month boundary.",
-            "Modelling total cost of ownership properly also reframes the build figure itself. A €25,000–55,000 Build that produces a capital asset your team can run is not the same kind of spend as the same sum paid for access to a system you never hold — the first appears once on the balance sheet as something you own, the second recurs forever as something you rent.",
+            "A build is a one-off line; ownership is a recurring one, and the two behave very differently over three to five years. A rented system — hosted by the vendor, with the logic in a proprietary layer — has a low entry price and a monthly fee that never ends, plus an exit cost that grows the longer you stay. An owned system has a higher visible build cost and then a running cost you control: model-provider usage, hosting in your own accounts, and whatever maintenance you choose, whether that is an optional Development Partner or your own team. Over a multi-year horizon, the recurring line dominates the comparison, and the cheaper-looking rented option is frequently dearer by the second year.",
+            "The variable most buyers underweight is the exit. With a rented system, leaving means rebuilding, because nothing portable comes with you. With owned infrastructure — code in your repository, infrastructure defined as code, model accounts and telemetry in your names — the exit cost is effectively zero, and that optionality is worth real money even if you never use it. A Development Partner in this model is a choice made on value rather than a fee you cannot escape, which keeps the ongoing cost honest: it runs three to six months, is billed monthly, and you own the code, the accounts and all logins throughout.",
+            "Modelling total cost of ownership properly also reframes the build figure itself. A fixed-price build that produces a capital asset your team can run is not the same kind of spend as the same sum paid for access to a system you never hold — the first appears once on the balance sheet as something you own, the second recurs forever as something you rent.",
           ],
         },
         {
           h2: "What to ask a vendor before you commit",
           body: [
             "The most useful questions about price are not about the number at all. Ask who holds the code, the cloud accounts and the model keys at the end — if the answer is 'we host it for you', the headline price is an entry fee to a subscription, not the cost of an asset. Ask how 'done' is defined and measured — if there is no eval suite, there is no agreed finish line, and any fixed price quoted against an undefined finish is a guess. Ask what happens if production quality drifts after launch — a real warranty names a measurable threshold and a window; a vague 'we'll support you' is not a commitment you can hold anyone to.",
-            "Then ask the incentive question directly: under your model, do you earn more by finishing or by continuing? The answer reveals whether the vendor's interest is aligned with yours before a single line is written. Pair it with a request to see the scoping step — a vendor confident in a fixed price will have a mechanism, like a paid Diagnostic, that maps the variance before committing to a number, and will be able to explain why the price holds rather than asking you to trust that it will.",
-            "A red flag worth naming plainly: a vendor who resists every one of these questions, or who answers them only with reassurance rather than mechanism. Ownership, evals, warranty and a scoping step are not premium extras — they are the structure that makes a fixed price honest, and their absence is not a discount but a deferred bill.",
+            "Then ask the incentive question directly: under your model, do you earn more by finishing or by continuing? The answer reveals whether the vendor's interest is aligned with yours before a single line is written. Pair it with a request to see the scoping step — a vendor confident in a fixed price will have a mechanism, like a paid scoping sprint, that maps the variance before committing to a number, and will be able to explain why the price holds rather than asking you to trust that it will.",
+            "A red flag worth naming plainly: a vendor who resists every one of these questions, or who answers them only with reassurance rather than mechanism. Ownership, evals and a scoping step are not premium extras — they are the structure that makes a fixed price honest, and their absence is not a discount but a deferred bill.",
           ],
         },
       ],
       faq: [
         {
           q: "How much does AI consulting cost for a mid-market company?",
-          a: "Typically €5,000–7,000 for a two-week Diagnostic, €25,000–55,000 for an eight-week Build, and €4,000–9,000/month for an ongoing Retainer. All fixed scope, fixed price, quoted in euros.",
+          a: "At PRIONATION: €300 for a two-week Blueprint Sprint, then a one-month MVP Launch at a fixed price given after the demo, then a Development Partner phase of three to six months, billed monthly. Quoted in euros.",
         },
         {
           q: "Why is the pricing model more important than the price?",
@@ -769,12 +769,12 @@ export const pagesEn: LocalePages = {
           a: "Ramp (weeks billed while a team learns your domain), integration (vaguely scoped connection work that expands), and lock-in (a system you cannot operate or leave). Fixed scope with owned infrastructure removes all three.",
         },
         {
-          q: "Why start with a Diagnostic?",
-          a: "Because it makes the Build price reliable. A fixed Build price quoted without a scoping step is a guess. The Diagnostic maps the bottleneck and sets the eval criteria the price is based on.",
+          q: "Why start with a Blueprint Sprint?",
+          a: "Because it makes the MVP Launch price reliable. A fixed build price quoted without a scoping step is a guess. The Blueprint Sprint produces the blueprint, the roadmap and the working demo the price is based on.",
         },
         {
-          q: "What can we cancel, and what's the warranty?",
-          a: "The Diagnostic carries no obligation to proceed to a Build. Each Build includes a four-week post-launch warranty against the agreed eval thresholds; the Retainer has a six-month minimum and is otherwise ongoing.",
+          q: "What can we cancel, and what do we keep?",
+          a: "The Blueprint Sprint carries no obligation to proceed to an MVP Launch: you keep the blueprint, the roadmap and the demo even if you stop, and if you continue the €300 counts toward the MVP. The Development Partner phase runs three to six months and is billed monthly.",
         },
         {
           q: "How do we compare AI consulting quotes fairly?",
@@ -782,11 +782,11 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Why might the cheapest quote cost the most?",
-          a: "Because the gap is usually omitted scope, not margin. A low price that skips eval scaffolding, telemetry, or owned infrastructure defers those costs past the signature, where your leverage is lowest. Watch especially for a fixed Build price quoted with no scoping step — it is either hiding risk to renegotiate later or planning to convert to time-and-materials when the work gets hard.",
+          a: "Because the gap is usually omitted scope, not margin. A low price that skips eval scaffolding, telemetry, or owned infrastructure defers those costs past the signature, where your leverage is lowest. Watch especially for a fixed build price quoted with no scoping step — it is either hiding risk to renegotiate later or planning to convert to time-and-materials when the work gets hard.",
         },
         {
           q: "What is the total cost of owning an AI system over several years?",
-          a: "Over three to five years the recurring line dominates. A rented system has a low entry price but a monthly fee that never ends and an exit cost that grows. An owned system costs more visibly upfront, then runs on costs you control — model usage, your own hosting, optional Retainer — with an effectively zero exit cost. The owned route is frequently cheaper by the second year.",
+          a: "Over three to five years the recurring line dominates. A rented system has a low entry price but a monthly fee that never ends and an exit cost that grows. An owned system costs more visibly upfront, then runs on costs you control — model usage, your own hosting, an optional Development Partner — with an effectively zero exit cost. The owned route is frequently cheaper by the second year.",
         },
         {
           q: "What should we ask a vendor before committing to a price?",
@@ -825,7 +825,7 @@ export const pagesEn: LocalePages = {
         {
           h2: "Good scope vs bad scope",
           body: [
-            "Bad: 'Use AI to improve customer support.' Good: 'Draft first-response replies for billing tickets, scored against a 200-ticket golden set, integrated with our help desk, with no customer data leaving our cloud, live in eight weeks.' The second is buildable and quotable; the first is an invitation to bill by the hour.",
+            "Bad: 'Use AI to improve customer support.' Good: 'Draft first-response replies for billing tickets, scored against a 200-ticket golden set, integrated with our help desk, with no customer data leaving our cloud, live in six weeks.' The second is buildable and quotable; the first is an invitation to bill by the hour.",
             "The test for any scope line is whether two vendors would price it the same. If they would not, the line is too vague to commit to.",
           ],
         },
@@ -833,14 +833,14 @@ export const pagesEn: LocalePages = {
           h2: "The mistakes that kill projects",
           body: [
             "The fatal scoping mistakes are: defining a capability instead of a workflow; leaving success undefined; discovering the data is unusable after signing; and treating integration as a detail. Each one converts a fixed engagement into an open-ended one.",
-            "A Diagnostic exists to produce exactly this scope — but you can do much of it yourself first, and arrive at the conversation with the unknowns already narrowed.",
+            "A Blueprint Sprint exists to produce exactly this scope — but you can do much of it yourself first, and arrive at the conversation with the unknowns already narrowed.",
           ],
         },
         {
           h2: "How scope connects to the four principles",
           body: [
             "Scope is not a procurement formality that happens before the real engineering; it is the first engineering act, and each of its six components feeds directly into one of the four methodology principles. The success metric becomes the eval suite — evals before features only works if the scope already names what 'working' looks like in numbers. The data inventory and integration points decide where telemetry must be instrumented, because you cannot record quality on a path the scope never traced. The constraints — data residency, latency, budget — determine how owned infrastructure is shaped, since they dictate which cloud, which model accounts, and which storage the system has to run on.",
-            "The timeline anchor is what makes a lean pod on a fixed clock viable at all. A two-to-three-person pod working an eight-week clock can only commit to a date if the scope has bounded what it is committing to. Read the other way round, this is a useful test of your own scope: take each line and ask which principle it serves. If a line maps to none of them — if it neither defines done, nor names where to measure, nor shapes what you own, nor paces the clock — it is probably decoration, and decoration in a scope is where cost quietly accumulates.",
+            "The timeline anchor is what makes a lean pod on a fixed clock viable at all. A small senior pod working a fixed clock can only commit to a date if the scope has bounded what it is committing to. Read the other way round, this is a useful test of your own scope: take each line and ask which principle it serves. If a line maps to none of them — if it neither defines done, nor names where to measure, nor shapes what you own, nor paces the clock — it is probably decoration, and decoration in a scope is where cost quietly accumulates.",
             "This is also why a vendor's methodology and your scope cannot be assessed separately. A scope written for a vendor who has no eval discipline will still drift, because there is nothing downstream to hold the success metric to account. The strongest scope in the world cannot rescue a delivery model that profits from the work continuing — and the leanest, most disciplined pod cannot rescue a scope that never said what done means.",
           ],
         },
@@ -848,7 +848,7 @@ export const pagesEn: LocalePages = {
           h2: "Questions to ask a vendor before you sign",
           body: [
             "A scope is tested in the conversation that follows it, and the questions a vendor asks back tell you more than the proposal they send. The first thing to probe is the success metric: ask how they intend to turn your definition of done into something automated and repeatable. A serious vendor will talk about a golden dataset, scoring rubrics, and thresholds; a weaker one will reassure you that they will 'know it when they see it,' which is precisely the open-endedness good scope exists to prevent. Ask, too, what they would refuse to quote until they had seen your data — a vendor who will price any scope sight-unseen is either padding heavily or planning to bill the difference later.",
-            "The second line of questioning is about variance and what happens when the build turns out harder than expected. Ask directly: under your model, do you earn more by finishing or by continuing? Ask what the scoping step produces, whether the price is fixed against it, and what the warranty is measured on. The honest answers here are specific — a fixed price quoted only after a Diagnostic, a warranty measured against the agreed eval thresholds, a clear statement of what is out of scope. Vagueness in the answers is a forecast of vagueness in the invoice.",
+            "The second line of questioning is about variance and what happens when the build turns out harder than expected. Ask directly: under your model, do you earn more by finishing or by continuing? Ask what the scoping step produces, whether the price is fixed against it, and how 'done' is measured. The honest answers here are specific — a fixed price quoted only after a scoping step, a definition of done measured against agreed eval thresholds, a clear statement of what is out of scope. Vagueness in the answers is a forecast of vagueness in the invoice.",
             "Finally, ask what you will hold when the engagement ends. Where will the code live, whose cloud account runs it, who owns the model keys and the telemetry store. The answers separate a builder from a landlord — and the distinction matters most precisely when the relationship is going well, because that is when a buyer is least inclined to check. Scope the exit before you scope the build; it is far cheaper to negotiate ownership on the way in than to discover its absence on the way out.",
           ],
         },
@@ -857,15 +857,15 @@ export const pagesEn: LocalePages = {
           body: [
             "The six components are not equally urgent, and trying to perfect all of them in parallel is itself a scoping mistake. There is an order that de-risks the work fastest. Settle the data inventory first, because it is the component most likely to be wrong in a way that invalidates everything downstream — a workflow target and a success metric built on data that turns out to be incomplete, inaccessible, or legally encumbered are sophisticated answers to the wrong question. Confirm the data exists, that you can lawfully use it, and that it is representative of production before you invest effort anywhere else.",
             "With the data confirmed, fix the workflow target and the success metric together, because they constrain each other: the metric is only meaningful against a specific operation, and the operation is only worth changing if its success can be measured. Then map integration points, which is where the largest unbudgeted cost usually hides — the unglamorous work of connecting to systems that behave nothing like their documentation. Constraints and the timeline anchor come last not because they matter least but because they are the easiest to state once the substance is settled; a date and a residency rule are quick to write and quick to verify.",
-            "The honest limit of doing this yourself is the data and integration work. You can write a strong workflow target, a testable success metric, and a clear set of constraints without a vendor in the room. What you usually cannot fully resolve alone is whether the data will actually support the metric and whether the integrations are as clean as they look — and that uncertainty is exactly what the two-week Diagnostic is built to price down before the Build is quoted.",
+            "The honest limit of doing this yourself is the data and integration work. You can write a strong workflow target, a testable success metric, and a clear set of constraints without a vendor in the room. What you usually cannot fully resolve alone is whether the data will actually support the metric and whether the integrations are as clean as they look — and that uncertainty is exactly what the two-week Blueprint Sprint is built to resolve before the MVP Launch price is given.",
           ],
         },
         {
           h2: "Common misconceptions about scoping",
           body: [
             "The most persistent misconception is that detailed scope slows a project down — that pinning everything before the build is bureaucratic overhead that delays the interesting work. The opposite is true for AI specifically, because the uncertainty that loose scope leaves unresolved does not disappear; it is merely deferred to a moment when it is far more expensive to confront. A success metric left vague at signing becomes a dispute at delivery. An integration assumed at scoping becomes a fortnight of unplanned work at build. Detail is not the cost; it is the thing that prevents the cost.",
-            "A second misconception is that a longer scope is a better scope. Length is not the signal — testability is. A page of buildable, priceable lines beats ten pages of aspiration, and padding a scope with capabilities the project does not need is a reliable way to inflate both the quote and the risk surface. The discipline is subtractive: a good scope is as much a record of what is explicitly out of bounds as of what is in. Naming the exclusions plainly is what keeps an eight-week clock honest.",
-            "The third misconception is that scope is fixed once signed. In practice scope is a living constraint that telemetry and evals keep honest — the success metric agreed up front is the yardstick production data is later measured against, and a regression below it is a warranty matter rather than a renegotiation. What must not move is the definition of done; what can be learned is how reality compares to it. Treating scope as a one-time document rather than a measured commitment is how engagements that started well still drift in their second half.",
+            "A second misconception is that a longer scope is a better scope. Length is not the signal — testability is. A page of buildable, priceable lines beats ten pages of aspiration, and padding a scope with capabilities the project does not need is a reliable way to inflate both the quote and the risk surface. The discipline is subtractive: a good scope is as much a record of what is explicitly out of bounds as of what is in. Naming the exclusions plainly is what keeps a fixed clock honest.",
+            "The third misconception is that scope is fixed once signed. In practice scope is a living constraint that telemetry and evals keep honest — the success metric agreed up front is the yardstick production data is later measured against, and a regression below it is measured against that same yardstick rather than reopening the scope. What must not move is the definition of done; what can be learned is how reality compares to it. Treating scope as a one-time document rather than a measured commitment is how engagements that started well still drift in their second half.",
           ],
         },
       ],
@@ -887,12 +887,12 @@ export const pagesEn: LocalePages = {
           a: "The success metric in the scope becomes the eval suite. A scope with no measurable success criterion cannot produce evals, which is why such projects end up open-ended and disputed.",
         },
         {
-          q: "Can the Diagnostic do the scoping for us?",
-          a: "Yes — producing this scope is exactly what the two-week Diagnostic delivers. Doing the groundwork yourself first makes the Diagnostic faster and the resulting Build cheaper.",
+          q: "Can the Blueprint Sprint do the scoping for us?",
+          a: "Yes — producing this scope is exactly what the two-week Blueprint Sprint delivers, as a blueprint and a roadmap with a working demo to test them against. Doing the groundwork yourself first lets the Blueprint Sprint go further in its two weeks.",
         },
         {
           q: "Who should write the scope — us or the vendor?",
-          a: "Both, in sequence. You can write the workflow target, the success metric, and the constraints before any vendor is involved, which sharpens every conversation that follows. What you usually cannot finish alone is confirming the data supports the metric and the integrations are clean — that is what the two-week Diagnostic prices down before a Build is quoted. Arriving with the unknowns already narrowed makes the Diagnostic faster and the Build cheaper.",
+          a: "Both, in sequence. You can write the workflow target, the success metric, and the constraints before any vendor is involved, which sharpens every conversation that follows. What you usually cannot finish alone is confirming the data supports the metric and the integrations are clean — that is what the two-week Blueprint Sprint resolves before an MVP Launch price is given. Arriving with the unknowns already narrowed lets the Blueprint Sprint go further in its two weeks.",
         },
         {
           q: "How detailed should an AI scope be before we talk to a vendor?",
@@ -900,11 +900,11 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "What scope red flags should make us walk away from a vendor?",
-          a: "Three. A fixed Build price quoted with no scoping step is a guess or a plan to bill the difference later. A success criterion the vendor describes as 'we'll know it when we see it' has no eval behind it and will drift. And a system that lives in the vendor's cloud, repo, or model accounts is lock-in by design. Each red flag converts a defined engagement into an open-ended one.",
+          a: "Three. A fixed build price quoted with no scoping step is a guess or a plan to bill the difference later. A success criterion the vendor describes as 'we'll know it when we see it' has no eval behind it and will drift. And a system that lives in the vendor's cloud, repo, or model accounts is lock-in by design. Each red flag converts a defined engagement into an open-ended one.",
         },
         {
-          q: "Can scope change after the Build starts?",
-          a: "The definition of done should not. That is the one thing the fixed price, the warranty, and the eval suite all depend on — move it mid-Build and the engagement becomes open-ended. What can change is your understanding of how reality compares to that definition, surfaced by telemetry. A regression below the agreed thresholds is a warranty matter, not a renegotiation. Genuine new scope is new work, quoted separately, not absorbed silently into the original clock.",
+          q: "Can scope change after the MVP Launch starts?",
+          a: "The definition of done should not. That is the one thing the fixed price and the eval suite both depend on — move it mid-launch and the engagement becomes open-ended. What can change is your understanding of how reality compares to that definition, surfaced by telemetry. A regression below the agreed thresholds is measured against that same definition, not a reason to renegotiate it. Genuine new scope is new work, quoted separately, not absorbed silently into the original clock.",
         },
       ],
     },
@@ -940,13 +940,13 @@ export const pagesEn: LocalePages = {
           h2: "Why fixed-price AI is different",
           body: [
             "Fixed price is the model most aligned with the buyer — but it is also the one most vendors cannot honestly offer for AI, because AI work carries variance that a fixed price has to absorb. Offered without a method, a fixed price is either padded heavily or quietly abandoned the moment the work gets hard.",
-            "This is why PRIONATION couples fixed price to evals, telemetry, and owned infrastructure. The methodology removes the variance that would otherwise make a fixed price reckless — and the mandatory Diagnostic is where that variance is measured before a number is given.",
+            "This is why PRIONATION couples fixed price to evals, telemetry, and owned infrastructure. The methodology removes the variance that would otherwise make a fixed price reckless — and the Blueprint Sprint is where that variance is measured before a number is given.",
           ],
         },
         {
           h2: "How to choose",
           body: [
-            "Prefer fixed-scope for a defined build, and insist on seeing the method that makes it safe — a scoping step, an eval-based definition of done, and a warranty. Use a retainer for genuinely ongoing work, scoped against telemetry. Be cautious of hourly for anything that can be defined, and of a fixed price offered with no scoping step at all.",
+            "Prefer fixed-scope for a defined build, and insist on seeing the method that makes it safe — a scoping step and an eval-based definition of done. Use a retainer for genuinely ongoing work, scoped against telemetry. Be cautious of hourly for anything that can be defined, and of a fixed price offered with no scoping step at all.",
             "The right model is the one under which the vendor only wins when you do.",
           ],
         },
@@ -954,8 +954,8 @@ export const pagesEn: LocalePages = {
           h2: "Reading the change-request clause",
           body: [
             "The pricing model on the cover page is not where the real incentive lives — it lives in how change is handled once work begins. An hourly contract has no change-request clause because everything is a change: every new idea simply adds hours. A fixed-scope contract must define what happens when the brief moves, and that definition is where an honest vendor and an opportunistic one separate. The clause to read is the one that says what is in scope, what is explicitly out, and how an out-of-scope request gets priced.",
-            "A vendor with a method writes a tight scope precisely because they intend to hit it; the scope is their commitment, not a trap for you. A vendor without one writes a loose scope so that almost anything can be billed as an extra. The tell is specificity: a real fixed-scope agreement names the eval thresholds the build is priced against, so a change is anything that moves those thresholds — not anything the vendor would prefer to bill separately. PRIONATION sets that line in the Diagnostic, before the Build is quoted, which is why the scope can be tight without being adversarial.",
-            "The honest limit is that genuine changes do happen, and a fixed price cannot pretend otherwise. What it can do is make the boundary legible: when a new requirement appears mid-Build, it is quoted as its own bounded piece of work against a revised eval, not absorbed silently or argued about at the deadline. That is the difference between a fixed price that holds and one that quietly becomes time-and-materials the first time the brief shifts.",
+            "A vendor with a method writes a tight scope precisely because they intend to hit it; the scope is their commitment, not a trap for you. A vendor without one writes a loose scope so that almost anything can be billed as an extra. The tell is specificity: a real fixed-scope agreement names the eval thresholds the build is priced against, so a change is anything that moves those thresholds — not anything the vendor would prefer to bill separately. PRIONATION sets that line in the Blueprint Sprint, before the MVP Launch price is given, which is why the scope can be tight without being adversarial.",
+            "The honest limit is that genuine changes do happen, and a fixed price cannot pretend otherwise. What it can do is make the boundary legible: when a new requirement appears mid-build, it is quoted as its own bounded piece of work against a revised eval, not absorbed silently or argued about at the deadline. That is the difference between a fixed price that holds and one that quietly becomes time-and-materials the first time the brief shifts.",
           ],
         },
         {
@@ -970,8 +970,8 @@ export const pagesEn: LocalePages = {
           h2: "Total cost of ownership beyond the invoice",
           body: [
             "The headline price is the smallest part of what an AI engagement costs you. The larger costs arrive afterwards: the model-provider usage bills, the hosting, the engineering time to keep the system current as models and dependencies move, and — most expensively — the cost of switching vendors if the relationship sours. A cheap hourly rate that produces a system you cannot operate or exit is not cheap; it is a deferred bill with no ceiling. A fixed price that hands you a system your own team can run is the opposite: a known cost now in exchange for a controllable cost later.",
-            "This is where owned infrastructure changes the arithmetic. When the code, the hosting, the data, and the model accounts sit in your environment from day one, the post-engagement cost is one you control and can shop around — you can run it in-house, keep PRIONATION on a Retainer, or move to another team. When any of those sit with the vendor, the post-engagement cost is whatever they decide to charge, because leaving means rebuilding. The pricing model on the proposal tells you almost nothing about this; the ownership terms tell you everything.",
-            "Weigh the Retainer in the same frame. At four to nine thousand euros a month on a six-month minimum, it is a real commitment, and it should be measured against the telemetry that shows what each iteration changed — not bought as insurance against a system you were never given the keys to. A Retainer attached to owned infrastructure is a choice you renew on value. A Retainer attached to a system you cannot run is just lock-in with a monthly invoice.",
+            "This is where owned infrastructure changes the arithmetic. When the code, the hosting, the data, and the model accounts sit in your environment from day one, the post-engagement cost is one you control and can shop around — you can run it in-house, keep PRIONATION on as a Development Partner, or move to another team. When any of those sit with the vendor, the post-engagement cost is whatever they decide to charge, because leaving means rebuilding. The pricing model on the proposal tells you almost nothing about this; the ownership terms tell you everything.",
+            "Weigh ongoing support in the same frame. PRIONATION's Development Partner phase runs three to six months and is billed monthly; it is a real commitment, and it should be measured against the telemetry that shows what each iteration changed — not bought as insurance against a system you were never given the keys to. Ongoing support attached to owned infrastructure is a choice you make on value. Ongoing support attached to a system you cannot run is just lock-in with a monthly invoice.",
           ],
         },
       ],
@@ -986,7 +986,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "How can a fixed price be honest for unpredictable AI work?",
-          a: "Only if a methodology removes the unpredictability first. Evals define done, telemetry makes iteration measurable, owned infrastructure prevents integration surprises, and a Diagnostic measures the variance before the price is set.",
+          a: "Only if a methodology removes the unpredictability first. Evals define done, telemetry makes iteration measurable, owned infrastructure prevents integration surprises, and a Blueprint Sprint maps the scope before the price is set.",
         },
         {
           q: "What is milestone-based pricing good for?",
@@ -994,31 +994,31 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "What should I ask a vendor about pricing?",
-          a: "One question: under your model, do you earn more by finishing or by continuing? Then ask to see the method — scoping step, eval-based definition of done, and warranty — that makes a fixed price safe.",
+          a: "One question: under your model, do you earn more by finishing or by continuing? Then ask to see the method — a scoping step and an eval-based definition of done — that makes a fixed price safe.",
         },
         {
           q: "Why a small pod instead of a larger team?",
-          a: "Because coordination cost grows faster than headcount. Two or three senior engineers who hold the whole system in their heads ship faster than a larger team that spends its time syncing. The fixed clock is what keeps the small pod honest about scope.",
+          a: "Because coordination cost grows faster than headcount. A small senior team that holds the whole system in its head ships faster than a larger team that spends its time syncing. The fixed clock is what keeps the small pod honest about scope.",
         },
         {
-          q: "What happens if the work doesn't fit in eight weeks?",
-          a: "Then the scope was wrong, and that is a scoping failure to fix in the Diagnostic, not a surprise to absorb mid-Build. The fixed clock forces the hard prioritisation conversations up front, where they are cheap, instead of at the deadline, where they are not.",
+          q: "What happens if the work doesn't fit the fixed clock?",
+          a: "Then the scope was wrong, and that is a scoping failure to fix in the Blueprint Sprint, not a surprise to absorb mid-launch. The fixed clock forces the hard prioritisation conversations up front, where they are cheap, instead of at the deadline, where they are not.",
         },
         {
           q: "Doesn't a fixed price just mean we pay a premium for the vendor's risk?",
-          a: "It does if there is no method behind it — an unmethodical vendor pads the number to cover variance they cannot control. The point of evals, telemetry, and owned infrastructure is to remove that variance before the price is set, in the Diagnostic. A fixed price built on a mapped scope is priced against known work, not padded against unknown risk.",
+          a: "It does if there is no method behind it — an unmethodical vendor pads the number to cover variance they cannot control. The point of evals, telemetry, and owned infrastructure is to remove that variance before the price is set, in the Blueprint Sprint. A fixed price built on a mapped scope is priced against known work, not padded against unknown risk.",
         },
         {
           q: "Can we start hourly and switch to fixed price later?",
-          a: "The Diagnostic is effectively that path, done deliberately. It is a small, two-week, fixed-price engagement that maps the bottleneck and sets the eval criteria — the scoping work an open-ended hourly arrangement would do unboundedly. Once it exists, a fixed Build price can be quoted honestly. Open-ended hourly that never converts to a defined scope is the pattern to avoid.",
+          a: "The Blueprint Sprint is effectively that path, done deliberately. It is a small, two-week, €300 engagement that produces a blueprint, a roadmap and a working demo — the scoping work an open-ended hourly arrangement would do unboundedly. Once it exists, a fixed MVP Launch price can be given honestly. Open-ended hourly that never converts to a defined scope is the pattern to avoid.",
         },
         {
           q: "How do we compare two fixed-price quotes that differ a lot?",
-          a: "Compare the scopes, not the totals. A higher quote with named eval thresholds, a warranty, and owned infrastructure may cost less in total ownership than a lower quote that omits them. Ask each vendor what their price is measured against and what you hold when they leave. If one cannot answer in concrete terms, the gap is risk you would absorb, not savings.",
+          a: "Compare the scopes, not the totals. A higher quote with named eval thresholds and owned infrastructure may cost less in total ownership than a lower quote that omits them. Ask each vendor what their price is measured against and what you hold when they leave. If one cannot answer in concrete terms, the gap is risk you would absorb, not savings.",
         },
         {
           q: "What pricing model fits ongoing improvement after launch?",
-          a: "A Retainer, but only scoped against telemetry so each iteration's impact is visible. At four to nine thousand euros a month on a six-month minimum, it buys ongoing senior capacity for a system you already own. Avoid an open-ended 'keep improving it' arrangement with no measure of value — that is the retainer drifting into the hourly anti-pattern under a different name.",
+          a: "A retainer-style arrangement, but only scoped against telemetry so each iteration's impact is visible. PRIONATION's version is the Development Partner phase: three to six months, billed monthly, covering support, fixes from feedback and new features for a system you already own. Avoid an open-ended 'keep improving it' arrangement with no measure of value — that is the retainer drifting into the hourly anti-pattern under a different name.",
         },
       ],
     },
@@ -1027,17 +1027,40 @@ export const pagesEn: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "Epidom — online ordering, POS and a Claude connector for cafés · PRIONATION",
+      seoTitle: "How we built a POS that 12 cafés and restaurants use every day · PRIONATION",
       metaDescription:
-        "Epidom is PRIONATION's own product: online ordering, a web POS, stock, staff and finance for cafés and restaurants, in four languages, with a Claude connector that answers from the store's own data.",
+        "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day.",
       badge: "Showcase · 🇫🇷 France · F&B · Our product",
       tldr: "Epidom is PRIONATION's own product, not a client engagement: an all-in-one system for cafés, restaurants and bakeries that starts with a free ordering page and grows into a web POS, kitchen display, stock, staff scheduling and finance reports. Our team builds it and runs it in production — 44 releases between mid-October and late November 2026 alone — and since November 2026 an owner can connect it to their own Claude and ask about sales, stock, staff and finance in plain words.",
-      h1: "Epidom: building and running our own F&B product",
+      h1: "How we built a POS that 12 cafés and restaurants use every day",
       intro: [
         "Epidom is the product PRIONATION builds and operates for itself. Its entry point today is a free public ordering page for food and beverage businesses — one link that replaces a link-in-bio page, a PDF menu and ordering over WhatsApp — and behind it sits a full operating system: a web POS that keeps selling offline, kitchen and customer displays, recipe-level stock, staff rosters with clock-in, and finance reports across outlets. It is live at epidom.fr, for France first, then Indonesia, and since November 2026 in Thai as well.",
-        "Because Epidom is ours, this page is not a client profile. It shows what it takes to ship and operate a production product end to end: the architecture, where AI sits in it, the compliance work, and what was deliberately kept out. No customer results are claimed here; usage figures will be published only when they can be checked.",
+        "Because Epidom is ours, this page is not a client profile. It starts with the problem, what we built and the result, then shows what it takes to ship and operate a production product end to end: the architecture, where AI sits in it, the compliance work, and what was deliberately kept out.",
       ],
+      quote: {
+        text: "I started Epidom with one café and a spreadsheet that broke. Darwin's team turned it into a POS that 12 cafés, bakeries and restaurants use every day.",
+        name: "Evan Cao",
+        role: "Founder of Epidom, Chief Revenue Officer at PRIONATION",
+      },
       sections: [
+        {
+          h2: "The problem",
+          body: [
+            "One café, one spreadsheet. Orders, stock and staff hours were typed by hand, and the sheet kept breaking.",
+          ],
+        },
+        {
+          h2: "What we built",
+          body: [
+            "A POS, stock and staff system that runs in the browser on any device. It works offline, and the data is backed up daily.",
+          ],
+        },
+        {
+          h2: "The result",
+          body: [
+            "12 cafés, bakeries and restaurants in France and Indonesia use it every day.",
+          ],
+        },
         {
           h2: "What Epidom is",
           body: [
@@ -1118,27 +1141,50 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Where are the usage numbers?",
-          a: "Not published yet. This page only states what can be checked in the product and its release history; usage figures will be added once they can be verified.",
+          a: "12 cafés, bakeries and restaurants in France and Indonesia use Epidom every day. Other usage figures will be added once they can be verified.",
         },
         {
           q: "How would a similar build start for my business?",
-          a: "With a two-week Diagnostic that maps the operation before anything is built. A group of four or more outlets, or a business that needs its own system, can also start from Epidom's Enterprise plan, which is scoped with the PRIONATION team.",
+          a: "With a two-week Blueprint Sprint for €300: a blueprint, a roadmap and a working demo before anything bigger is built. A group of four or more outlets, or a business that needs its own system, can also start from Epidom's Enterprise plan, which is scoped with the PRIONATION team.",
         },
       ],
     },
-    "expeditoo": {
-      navLabel: "Expedion × Expeditop",
-      seoTitle: "Expedion × Expeditop — auction logistics and transport marketplace · PRIONATION",
+    expeditop: {
+      navLabel: "Expeditop",
+      seoTitle: "Expeditop: from Airtable and n8n to its own platform · PRIONATION",
       metaDescription:
-        "Two connected products for one French logistics group: Expedion reads the auction invoice with a vision model and quotes a fixed price; Expeditop, formerly Expeditoo, is a transport marketplace where vetted carriers send offers.",
+        "Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form. About 70 updates shipped between 23 September and 26 November 2026.",
       badge: "Showcase · 🇫🇷 France · Logistics",
       tldr: "One French logistics group runs two brands. Expedion ships lots won at auction to the buyer's door. Expeditop — called Expeditoo until November 2026 — is a transport marketplace where anyone can post an item, furniture or a home move and vetted carriers send offers, and where the group's paid auction jobs go when its own drivers cannot take them. PRIONATION built both on one database: an LLM vision model reads the auction invoice, a shared pricing service quotes it, a paid job with no driver after 48 hours is posted to the marketplace automatically, and a second model turns a one-sentence request into a filled-in form.",
-      h1: "Expedion × Expeditop: one logistics group, two products, one source of truth",
+      h1: "From Airtable and n8n to its own platform, with about 70 updates in 2 months",
       intro: [
         "Expedion and Expeditop belong to the same French group. Expedion is the auction side: someone who has just won a lot at an auction house sends the auction invoice (the bordereau d'adjudication), gets a fixed delivery price, pays online and follows the delivery. Expeditop is the open side: a web marketplace at expeditop.fr where anyone describes what needs moving, in France or abroad, and vetted carriers send their price. It was called Expeditoo until 20 November 2026, when it was renamed and moved to its own domain.",
         "PRIONATION built both products — the Expedion app in Flutter and the Expeditop platform in Next.js — and the integration between them. This page covers how the two share one system, where AI actually sits in it, and what was deliberately left out. Business results will be published once the client has measured them.",
       ],
+      quote: {
+        text: "We moved off Airtable and n8n to our own platform. Darwin's team shipped about 70 updates in 2 months.",
+        name: "Nicolas Rémy",
+        role: "Expeditop",
+      },
       sections: [
+        {
+          h2: "The problem",
+          body: [
+            "A French transport marketplace running on Airtable and n8n. It worked, but it was slow to change and hard to grow.",
+          ],
+        },
+        {
+          h2: "What we built",
+          body: [
+            "Its own platform, with Stripe payments and an AI request form.",
+          ],
+        },
+        {
+          h2: "The result",
+          body: [
+            "About 70 updates shipped between 23 September and 26 November 2026.",
+          ],
+        },
         {
           h2: "Two businesses, one shipment",
           body: [
@@ -1658,7 +1704,7 @@ export const pagesEn: LocalePages = {
           h2: "What AI cannot fix in logistics",
           body: [
             "AI does not fix a broken physical process, a counterparty who will not share data, or an operation that has not decided what 'correct' means. It removes the manual tax around a process; it does not invent the process. Where the constraint is physical or organisational, software makes it visible but cannot resolve it.",
-            "This is the honest limit: AI in logistics is leverage on a sound operation, not a substitute for one. The Diagnostic exists partly to tell operators when the bottleneck is not one AI should touch.",
+            "This is the honest limit: AI in logistics is leverage on a sound operation, not a substitute for one. The Blueprint Sprint exists partly to tell operators when the bottleneck is not one AI should touch.",
           ],
         },
         {
@@ -1672,14 +1718,14 @@ export const pagesEn: LocalePages = {
           h2: "Why the integration surface is the real cost in logistics",
           body: [
             "The published patterns describe what AI breaks; the part operators underestimate is what it costs to reach those systems in the first place. A mid-market logistics estate is rarely one stack — it is a transport management system bought a decade ago, a warehouse system from a different vendor, carrier portals that each speak their own dialect, a finance package, and a layer of spreadsheets and email that quietly holds the operation together. Centralising the source of truth means reconciling all of these, and the difficulty is almost never the model — it is the connectors, the field-by-field mapping, and the silent disagreements between systems about what a shipment, a stop, or a status even means.",
-            "This is why PRIONATION treats the integration surface as scope, not detail. During the Diagnostic the bottleneck is mapped against the systems it actually touches, because a connector to a legacy TMS with no clean API behaves very differently from a modern carrier with a documented webhook. The honest framing is that data plumbing — not modelling — is where a logistics build spends most of its eight weeks, and pricing that does not say so is hiding the work. Owned infrastructure matters most precisely here: the connectors and the canonical data model are the durable asset, and they belong to the client so the next integration does not start from zero.",
+            "This is why PRIONATION treats the integration surface as scope, not detail. During the Blueprint Sprint the bottleneck is mapped against the systems it actually touches, because a connector to a legacy TMS with no clean API behaves very differently from a modern carrier with a documented webhook. The honest framing is that data plumbing — not modelling — is where a logistics build spends most of its time, and pricing that does not say so is hiding the work. Owned infrastructure matters most precisely here: the connectors and the canonical data model are the durable asset, and they belong to the client so the next integration does not start from zero.",
           ],
         },
         {
           h2: "Data quality sets the ceiling before any model does",
           body: [
             "No amount of model sophistication lifts an output above the quality of the data feeding it, and logistics data is unusually dirty: addresses that do not geocode, weights and dimensions entered by hand, carrier statuses that lag the physical reality by hours, and reference numbers that mean different things in two systems. An AI that reasons over this without acknowledging it produces answers that are confident and wrong — the most dangerous failure mode in an operation where a routing decision moves a real lorry.",
-            "The discipline that contains this is evals before features. The golden dataset is built from the operator's own messy records, not idealised examples, so the eval suite scores the system against the data it will actually meet — including the malformed, the missing, and the contradictory. Where the data simply cannot support a reliable decision, the right design is to surface that uncertainty to a human rather than to guess. The transferable rule is blunt: measure the data before promising the outcome. A Diagnostic that finds the underlying records cannot support the desired decision has done its job, even when the answer is 'fix the data capture first.'",
+            "The discipline that contains this is evals before features. The golden dataset is built from the operator's own messy records, not idealised examples, so the eval suite scores the system against the data it will actually meet — including the malformed, the missing, and the contradictory. Where the data simply cannot support a reliable decision, the right design is to surface that uncertainty to a human rather than to guess. The transferable rule is blunt: measure the data before promising the outcome. A Blueprint Sprint that finds the underlying records cannot support the desired decision has done its job, even when the answer is 'fix the data capture first.'",
           ],
         },
         {
@@ -1716,11 +1762,11 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "Where should a logistics operator start?",
-          a: "With a two-week Diagnostic that identifies which bottleneck is both highest-cost and appropriate for AI — and, just as importantly, which are not.",
+          a: "With a two-week Blueprint Sprint that identifies which bottleneck is both highest-cost and appropriate for AI — and, just as importantly, which are not.",
         },
         {
           q: "We have a dozen disconnected systems — does that rule us out?",
-          a: "No, that is the typical mid-market starting point and usually the reason there is a bottleneck at all. It does mean the integration surface is real scope, mapped during the Diagnostic, not a detail. The connectors and canonical data model built to reconcile those systems become a durable, client-owned asset, so each later integration starts from the foundation rather than from zero.",
+          a: "No, that is the typical mid-market starting point and usually the reason there is a bottleneck at all. It does mean the integration surface is real scope, mapped during the Blueprint Sprint, not a detail. The connectors and canonical data model built to reconcile those systems become a durable, client-owned asset, so each later integration starts from the foundation rather than from zero.",
         },
         {
           q: "Should we automate exception handling first, since it hurts most?",
@@ -1732,7 +1778,7 @@ export const pagesEn: LocalePages = {
         },
         {
           q: "What if our data is too messy to trust?",
-          a: "Then the eval suite is built from that messy data, not idealised examples, so the system is scored against what it will actually meet. Where the records cannot support a reliable decision, the right design surfaces the uncertainty to a human rather than guessing. A Diagnostic that concludes 'fix the data capture before building' has done its job — measuring the data ceiling before promising the outcome.",
+          a: "Then the eval suite is built from that messy data, not idealised examples, so the system is scored against what it will actually meet. Where the records cannot support a reliable decision, the right design surfaces the uncertainty to a human rather than guessing. A Blueprint Sprint that concludes 'fix the data capture before building' has done its job — measuring the data ceiling before promising the outcome.",
         },
       ],
     },
@@ -1782,7 +1828,7 @@ export const pagesEn: LocalePages = {
           h2: "The qualification layer is the real build, not the responses",
           body: [
             "The visible part of lead-gen AI is the drafted reply or the booked meeting, so that is what operators ask for first. The part that actually carries the leverage is upstream and invisible: a qualification layer that scores every inbound lead against the same criteria, in the same way, on every shift. Human qualification drifts — by agent, by mood, by how busy the queue is — and that drift is the quiet reason throughput caps below where the offer should take it. A consistent scoring layer is what turns an erratic manual filter into a predictable one.",
-            "Building it well is an evals problem before it is a model problem. 'Qualified' is not a universal definition; it is this operation's definition, and it usually lives only in a senior agent's head. The work in a Diagnostic is to extract that definition into a golden dataset of real past leads — the ones that converted, the ones that wasted a slot, the borderline cases that experienced agents argue about — and to agree the scoring thresholds before any prompt is written. Without that, the system automates a standard nobody actually wrote down, and it will be confidently wrong on exactly the leads that matter.",
+            "Building it well is an evals problem before it is a model problem. 'Qualified' is not a universal definition; it is this operation's definition, and it usually lives only in a senior agent's head. The work in a Blueprint Sprint is to extract that definition into a golden dataset of real past leads — the ones that converted, the ones that wasted a slot, the borderline cases that experienced agents argue about — and to agree the scoring thresholds before any prompt is written. Without that, the system automates a standard nobody actually wrote down, and it will be confidently wrong on exactly the leads that matter.",
             "The second-order effect is that qualification becomes auditable. Once every lead carries a score and the reasoning behind it, a sales manager can ask why a lead was deprioritised and get an answer, rather than a shrug. That auditability is what makes the rest of the pipeline safe to automate — you can hand off routing and scheduling with confidence only when the decision feeding them is consistent and inspectable.",
           ],
         },
@@ -1790,15 +1836,15 @@ export const pagesEn: LocalePages = {
           h2: "Sequencing: instrument the pipeline before you automate it",
           body: [
             "The instinct is to automate the most painful step first — usually the back-and-forth of scheduling. The more reliable order is to instrument before automating: measure where leads actually stall between arrival and a booked conversation, with timestamps at each stage, before deciding what to build. Operators are routinely wrong about their own bottleneck. The step that feels painful is not always the step that loses the most leads; the loss often hides in a silent gap — a queue that ages overnight, a routing rule that sends good leads to a busy desk — that nobody is measuring because nobody is timing it.",
-            "With that telemetry in place, the build targets the stage with the largest measurable leak, not the loudest complaint. This is the same discipline the methodology applies everywhere: telemetry from day one, so the first iteration is aimed at evidence rather than anecdote. It also makes the eight-week clock realistic — a pod can ship a bounded improvement to one stage and prove its effect, instead of attempting a full pipeline rebuild that has no honest finish line.",
-            "The sequencing has a commercial benefit too. A narrow, instrumented first build is exactly what a fixed-price Diagnostic-then-Build is designed to scope. It surfaces whether the constraint is one AI should touch at all — sometimes the leak is a CRM misconfiguration or an offer problem, and the honest outcome of the Diagnostic is that no AI build is warranted yet.",
+            "With that telemetry in place, the build targets the stage with the largest measurable leak, not the loudest complaint. This is the same discipline the methodology applies everywhere: telemetry from day one, so the first iteration is aimed at evidence rather than anecdote. It also makes the fixed clock realistic — a pod can ship a bounded improvement to one stage and prove its effect, instead of attempting a full pipeline rebuild that has no honest finish line.",
+            "The sequencing has a commercial benefit too. A narrow, instrumented first build is exactly what a Blueprint Sprint followed by a fixed-price MVP Launch is designed to scope. It surfaces whether the constraint is one AI should touch at all — sometimes the leak is a CRM misconfiguration or an offer problem, and the honest outcome of the Blueprint Sprint is that no AI build is warranted yet.",
           ],
         },
         {
           h2: "Second-order effects on the team and the data",
           body: [
             "Automating qualification and coordination changes what the sales team spends its day on, and that shift is the point — but it has to be designed for, not assumed. When the manual triage disappears, agents are left with more conversations and fewer excuses to avoid the hard ones. Teams that treat the AI as a way to do the same job faster see modest gains; teams that reorganise around the new constraint — more selling time, tighter follow-up on the conversations that reach a human — see the real movement. The technology raises capacity; the operating model decides whether that capacity is used.",
-            "There is also a data flywheel that compounds quietly. Every qualified-and-converted lead, every booked-but-no-show, every human override of the AI's score becomes labelled data flowing back into the golden dataset. Over a retainer, that feedback is what keeps qualification accurate as the lead mix shifts — a new campaign, a new market, a new product all change what 'good' looks like. The honest framing is that this flywheel only turns if the telemetry and override capture were built in from the start; bolted on later, the early months of signal are simply lost.",
+            "There is also a data flywheel that compounds quietly. Every qualified-and-converted lead, every booked-but-no-show, every human override of the AI's score becomes labelled data flowing back into the golden dataset. Over a Development Partner phase, that feedback is what keeps qualification accurate as the lead mix shifts — a new campaign, a new market, a new product all change what 'good' looks like. The honest framing is that this flywheel only turns if the telemetry and override capture were built in from the start; bolted on later, the early months of signal are simply lost.",
           ],
         },
         {

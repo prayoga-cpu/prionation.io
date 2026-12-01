@@ -17,8 +17,8 @@ function lightPages(full: LocalePages): Record<string, unknown> {
     }
     const section: Record<string, unknown> = {};
     for (const [slug, page] of Object.entries(value)) {
-      const {intro, sections, faq, ...light} = page;
-      void [intro, sections, faq]; // stripped from the client payload by design
+      const {intro, sections, faq, quote, ...light} = page;
+      void [intro, sections, faq, quote]; // stripped from the client payload by design
       section[slug] = light;
     }
     out[key] = section;

@@ -4,18 +4,30 @@ import { isValidTimeZone } from '@/lib/cal/format';
 const turnstileToken = z.string().min(1, 'Turnstile token required');
 const honeypot = z.string().max(0, 'Bot detected').optional();
 
+// Blueprint Sprint enquiry: four things to fill in (name, a way to reach the
+// person, company + team size, what slows them down). TEAM_SIZES are the
+// canonical values sent by every locale; the labels are translated client-side.
+export const TEAM_SIZES = ['Under 20', '20–50', '50–200', '200+'] as const;
+
 export const intakeSchema = z.object({
   type: z.literal('intake'),
-  company: z.string().min(1).max(200),
-  yourName: z.string().min(1).max(120),
-  email: z.string().email(),
-  basedIn: z.string().min(1).max(200),
-  stage: z.enum(['<€1M revenue', '€1–5M', '€5–50M', '€50M+', 'Not disclosed']),
-  bottleneck: z.string().min(100, 'Please describe in at least 100 characters').max(2000),
-  triedSoFar: z.string().max(2000).optional().default(''),
-  whyNow: z.string().min(20).max(2000),
-  budget: z.enum(['Yes', 'Need to confirm with team', 'Not yet']),
-  startWindow: z.enum(['Within 30 days', '30–90 days', 'Exploring']),
+  yourName: z.string().trim().min(1).max(120),
+  // Email or WhatsApp: either is enough, at least one is required (see refine).
+  email: z.union([z.string().email(), z.literal('')]).optional().default(''),
+  whatsapp: z
+    .union([
+      z
+        .string()
+        .trim()
+        .regex(/^\+?[0-9 ().-]{6,24}$/, 'Phone number: digits, spaces, + . - ( ) only')
+        .refine((v) => v.replace(/\D/g, '').length >= 6, 'Phone number too short'),
+      z.literal(''),
+    ])
+    .optional()
+    .default(''),
+  company: z.string().trim().min(1).max(200),
+  teamSize: z.enum(TEAM_SIZES),
+  bottleneck: z.string().trim().min(10, 'Please describe in at least 10 characters').max(2000),
   source: z.string().max(200).optional().default(''),
   // Machine attribution — auto-captured client-side (lib/analytics/attribution).
   // All optional, no PII; folded into the "Referral Source" Notion field.
@@ -30,6 +42,9 @@ export const intakeSchema = z.object({
   channel: z.string().max(40).optional(),
   turnstileToken,
   honeypot,
+}).refine((p) => p.email !== '' || p.whatsapp !== '', {
+  message: 'Email or WhatsApp is required',
+  path: ['email'],
 });
 
 export const bookingSchema = z.object({

@@ -1,19 +1,15 @@
 import { describe, it, expect } from 'vitest';
 import { intakeSchema } from '@/lib/forms/schemas';
-import { evaluateDisqualification } from '@/lib/forms/disqualification';
+import { intakeToNotionProperties, intakeContact } from '@/lib/notion/mappers';
 
 const VALID_BASE = {
   type: 'intake' as const,
-  company: 'Acme Logistics',
   yourName: 'Sarah Tan',
   email: 'sarah@acme.com',
-  basedIn: 'Amsterdam, Netherlands',
-  stage: '€5–50M' as const,
-  bottleneck: 'A'.repeat(120),
-  triedSoFar: 'Tried Zapier',
-  whyNow: 'Board approved Q3 expansion budget last week.',
-  budget: 'Yes' as const,
-  startWindow: 'Within 30 days' as const,
+  whatsapp: '',
+  company: 'Acme Logistics',
+  teamSize: '20–50' as const,
+  bottleneck: 'Orders are typed twice, in Excel and in WhatsApp.',
   source: 'LinkedIn',
   turnstileToken: 'mock-token',
 };
@@ -23,125 +19,77 @@ describe('intakeSchema', () => {
     expect(intakeSchema.safeParse(VALID_BASE).success).toBe(true);
   });
 
-  it('accepts payload without optional fields', () => {
-    const { triedSoFar, source, ...rest } = VALID_BASE;
+  it('accepts WhatsApp without an email', () => {
+    const result = intakeSchema.safeParse({ ...VALID_BASE, email: '', whatsapp: '+33 6 12 34 56 78' });
+    expect(result.success).toBe(true);
+  });
+
+  it('accepts a payload with the optional fields left out', () => {
+    const { whatsapp, source, ...rest } = VALID_BASE;
+    void [whatsapp, source];
     expect(intakeSchema.safeParse(rest).success).toBe(true);
   });
 
-  it('rejects missing company', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, company: '' });
+  it('rejects a payload with neither email nor WhatsApp', () => {
+    const result = intakeSchema.safeParse({ ...VALID_BASE, email: '', whatsapp: '' });
     expect(result.success).toBe(false);
+  });
+
+  it('rejects missing name', () => {
+    expect(intakeSchema.safeParse({ ...VALID_BASE, yourName: ' ' }).success).toBe(false);
+  });
+
+  it('rejects missing company', () => {
+    expect(intakeSchema.safeParse({ ...VALID_BASE, company: '' }).success).toBe(false);
   });
 
   it('rejects invalid email', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, email: 'not-an-email' });
-    expect(result.success).toBe(false);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, email: 'not-an-email' }).success).toBe(false);
   });
 
-  it('rejects bottleneck under 100 chars', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, bottleneck: 'Too short' });
-    expect(result.success).toBe(false);
+  it('rejects a WhatsApp number that is not dialable', () => {
+    expect(intakeSchema.safeParse({ ...VALID_BASE, whatsapp: 'call me' }).success).toBe(false);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, whatsapp: '+33' }).success).toBe(false);
+  });
+
+  it('rejects an unknown team size', () => {
+    expect(intakeSchema.safeParse({ ...VALID_BASE, teamSize: '5000+' }).success).toBe(false);
+  });
+
+  it('accepts a one-sentence answer but rejects an empty one', () => {
+    expect(intakeSchema.safeParse({ ...VALID_BASE, bottleneck: 'Too many tools.' }).success).toBe(true);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, bottleneck: 'Slow' }).success).toBe(false);
   });
 
   it('rejects bottleneck over 2000 chars', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, bottleneck: 'A'.repeat(2001) });
-    expect(result.success).toBe(false);
-  });
-
-  it('rejects whyNow under 20 chars', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, whyNow: 'short' });
-    expect(result.success).toBe(false);
-  });
-
-  it('rejects invalid stage enum', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, stage: '€100M+' });
-    expect(result.success).toBe(false);
-  });
-
-  it('rejects invalid budget enum', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, budget: 'Maybe' });
-    expect(result.success).toBe(false);
-  });
-
-  it('rejects invalid startWindow enum', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, startWindow: 'Next year' });
-    expect(result.success).toBe(false);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, bottleneck: 'A'.repeat(2001) }).success).toBe(false);
   });
 
   it('rejects honeypot with content', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, honeypot: 'bot-fill' });
-    expect(result.success).toBe(false);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, honeypot: 'bot-fill' }).success).toBe(false);
   });
 
   it('accepts empty honeypot', () => {
-    const result = intakeSchema.safeParse({ ...VALID_BASE, honeypot: '' });
-    expect(result.success).toBe(true);
+    expect(intakeSchema.safeParse({ ...VALID_BASE, honeypot: '' }).success).toBe(true);
   });
 });
 
-describe('evaluateDisqualification', () => {
-  const base = {
-    stage: '€5–50M' as const,
-    budget: 'Yes' as const,
-    bottleneck: 'A'.repeat(150),
-  };
+describe('intake → Notion', () => {
+  const parse = (over: object) => intakeSchema.parse({ ...VALID_BASE, ...over });
 
-  it('passes a qualified lead', () => {
-    const r = evaluateDisqualification({ ...VALID_BASE, ...base } as any);
-    expect(r.disqualified).toBe(false);
-    expect(r.reason).toBe('');
+  it('writes only existing PN_Intake columns', () => {
+    const props = intakeToNotionProperties(parse({}));
+    expect(Object.keys(props).sort()).toEqual(
+      ['Bottleneck', 'Company', 'Email', 'Lead Name', 'Referral Source', 'Sync Status'],
+    );
+    expect(props.Bottleneck.rich_text[0].text.content).toContain('[Team size: 20–50]');
   });
 
-  it('flags <€1M revenue + Not yet budget', () => {
-    const r = evaluateDisqualification({
-      ...VALID_BASE,
-      stage: '<€1M revenue',
-      budget: 'Not yet',
-      bottleneck: 'A'.repeat(150),
-    } as any);
-    expect(r.disqualified).toBe(true);
-    expect(r.reason).toContain('Revenue stage and budget');
-  });
-
-  it('does NOT flag <€1M revenue when budget is Yes', () => {
-    const r = evaluateDisqualification({
-      ...VALID_BASE,
-      stage: '<€1M revenue',
-      budget: 'Yes',
-      bottleneck: 'A'.repeat(150),
-    } as any);
-    expect(r.disqualified).toBe(false);
-  });
-
-  it('does NOT flag <€1M revenue when budget is Need to confirm', () => {
-    const r = evaluateDisqualification({
-      ...VALID_BASE,
-      stage: '<€1M revenue',
-      budget: 'Need to confirm with team',
-      bottleneck: 'A'.repeat(150),
-    } as any);
-    expect(r.disqualified).toBe(false);
-  });
-
-  it('flags thin bottleneck under 100 chars', () => {
-    const r = evaluateDisqualification({
-      ...VALID_BASE,
-      stage: '€5–50M',
-      budget: 'Yes',
-      bottleneck: 'Short answer',
-    } as any);
-    expect(r.disqualified).toBe(true);
-    expect(r.reason).toContain('100 characters');
-  });
-
-  it('applies disqualification rules in priority order (revenue+budget checked first)', () => {
-    const r = evaluateDisqualification({
-      ...VALID_BASE,
-      stage: '<€1M revenue',
-      budget: 'Not yet',
-      bottleneck: 'Short', // also disqualifiable, but revenue rule fires first
-    } as any);
-    expect(r.disqualified).toBe(true);
-    expect(r.reason).toContain('Revenue stage and budget');
+  it('omits Email and carries WhatsApp in the lead name when only WhatsApp is given', () => {
+    const p = parse({ email: '', whatsapp: '+62 812 3456 789' });
+    const props = intakeToNotionProperties(p);
+    expect('Email' in props).toBe(false);
+    expect(props['Lead Name'].rich_text[0].text.content).toBe('Sarah Tan · WhatsApp +62 812 3456 789');
+    expect(intakeContact(p)).toBe('Sarah Tan · WhatsApp +62 812 3456 789');
   });
 });

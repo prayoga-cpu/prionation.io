@@ -62,7 +62,7 @@ function DiagramGap() {
         <ellipse cx="300" cy="128" rx="108" ry="62" fill="url(#glow-gap)" stroke="#5865f2" strokeWidth="1.5" strokeDasharray="5 3"/>
         <ellipse cx="300" cy="128" rx="108" ry="62" fill="url(#glow-accent)" opacity="0.5"/>
         <text x="300" y="118" fill="#fff" fontSize="13" fontWeight="700" textAnchor="middle" fontFamily="sans-serif">Mid-market</text>
-        <text x="300" y="134" fill="#5865f2" fontSize="9" textAnchor="middle" fontFamily="monospace">€5M – €50M</text>
+        <text x="300" y="134" fill="#5865f2" fontSize="9" textAnchor="middle" fontFamily="monospace">20 – 200 staff</text>
         <text x="300" y="148" fill="#5865f2" fontSize="9" textAnchor="middle" fontFamily="monospace">THE GAP</text>
 
         {/* Arrow from gap to PRIONATION label */}
@@ -82,7 +82,7 @@ function DiagramPrinciples() {
     { n: "01", title: "Evals before features", desc: "Test suite written before the prompt", icon: "M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" },
     { n: "02", title: "Telemetry from day one", desc: "Production data drives iteration", icon: "M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" },
     { n: "03", title: "Owned infrastructure", desc: "Client holds the keys, always", icon: "M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" },
-    { n: "04", title: "Lean pods, fixed clocks", desc: "2–3 engineers, 8-week delivery", icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" },
+    { n: "04", title: "Lean pods, fixed clocks", desc: "Senior team, demo in 2 weeks", icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" },
   ];
 
   return (
@@ -114,9 +114,9 @@ function DiagramPrinciples() {
 
 function DiagramTimeline() {
   const steps = [
-    { phase: "Diagnostic", duration: "2 weeks", price: "€5–7K", desc: "Map the bottleneck. Define the eval criteria. Price the build.", color: "#5865f2" },
-    { phase: "Build", duration: "8 weeks", price: "€25–55K", desc: "Ship production AI into the client's environment.", color: "#eb459f" },
-    { phase: "Retainer", duration: "6 mo min", price: "€4–9K/mo", desc: "Ongoing pod access. Iteration driven by telemetry.", color: "#57f287" },
+    { phase: "Blueprint Sprint", duration: "2 weeks", price: "€300", desc: "A blueprint, a roadmap and a working demo you can click.", color: "#5865f2" },
+    { phase: "MVP Launch", duration: "1 month", price: "fixed price", desc: "Set up the system, connect your tools, launch the first version.", color: "#eb459f" },
+    { phase: "Development Partner", duration: "3–6 months", price: "billed monthly", desc: "Support, fixes from feedback, new features.", color: "#57f287" },
   ];
 
   return (
@@ -144,7 +144,7 @@ function DiagramTimeline() {
         ))}
       </div>
       <figcaption className="text-center text-muted text-[11px] font-pixel tracking-[0.1em] uppercase mt-8">
-        The commercial path — Diagnostic is the required entry point before a Build is quoted
+        The commercial path — the Blueprint Sprint comes first; the MVP Launch price is given after the demo
       </figcaption>
     </figure>
   );

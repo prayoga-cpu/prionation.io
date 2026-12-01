@@ -3,88 +3,71 @@
 import { useTranslations } from "next-intl";
 
 /**
- * Trust/▸specialization marquee under the hero. Infinite horizontal scroll with
- * masked edges and pause-on-hover.
+ * Two rows under the hero: "Shipped" (teams we built for) and "Works with"
+ * (tools we connect to). Kept apart on purpose: a client and a vendor are not
+ * the same kind of proof, and we never call a tool a partner.
  *
- * ── Adding real logos ──────────────────────────────────────────────────────
- * Replace the placeholder slots below with entries that have a `src`:
- *   { name: "Acme", src: "/logos/acme.svg" }
- * Drop the asset in `public/logos/`. ONLY use marks you have the right to show
- * (your own clients/partners, or tech you actually use) — no borrowed logos.
+ * ── Rules ──────────────────────────────────────────────────────────────────
+ * SHIPPED: only products we actually built. Add a `src` when the client's mark
+ * is in `public/logos/`; without one the name renders as text.
+ * WORKS_WITH: plain names only, no borrowed logos.
  */
-type Logo = { name: string; src?: string; sizeClass?: string };
+type Shipped = { name: string; src?: string; sizeClass?: string };
 
-const LOGOS: Logo[] = [
+const SHIPPED: Shipped[] = [
   { name: "Epidom", src: "/logos/epidom.svg" },
-  { name: "Claude", src: "/logos/claude.svg" },
-  { name: "Vercel", src: "/logos/vercel.svg", sizeClass: "h-6" },
-  { name: "The Lead Agent", src: "/logos/the-lead-agent.svg" },
-  { name: "Expedion", src: "/logos/expedion.svg", sizeClass: "h-6" },
   { name: "Expeditop", src: "/logos/expeditop.svg" },
+  { name: "ACTE" },
+  { name: "The Lead Agent", src: "/logos/the-lead-agent.svg" },
   { name: "Serrurier Paris Express", src: "/logos/serrurier-paris-express.svg", sizeClass: "h-8" },
   { name: "GLVitr'Clean", src: "/logos/glvitr-clean.svg", sizeClass: "h-8" },
-  { name: "Stripe", src: "/logos/stripe.svg" },
 ];
 
-function LogoItem({ logo }: { logo: Logo }) {
-  return (
-    <div className="flex-shrink-0 px-3 md:px-4">
-      <div className="flex h-11 items-center justify-center">
-        {logo.src ? (
-          // Plain <img>: variable-aspect SVG logos render at a uniform height
-          // (h-7) with natural width; next/image would force one aspect ratio.
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={logo.src}
-            alt={logo.name}
-            loading="lazy"
-            decoding="async"
-            style={{ filter: "brightness(0) invert(1)" }}
-            className={`${logo.sizeClass ?? "h-7"} w-auto max-w-[200px] object-contain opacity-75 hover:opacity-100 transition-opacity duration-300`}
-          />
-        ) : (
-          <span className="flex h-7 w-[120px] items-center justify-center rounded-md border border-dashed border-white/10 bg-white/[0.02] px-3 font-sans text-[11px] font-semibold uppercase tracking-wider text-white/25">
-            {logo.name}
-          </span>
-        )}
-      </div>
-    </div>
-  );
-}
+const WORKS_WITH = ["Stripe", "Notion", "Google Sheets", "Airtable", "Slack", "WhatsApp", "Claude"];
+
+const ROW_LABEL =
+  "shrink-0 w-full sm:w-[150px] font-pixel text-[10px] tracking-[0.15em] text-muted uppercase";
 
 export function LogoMarquee() {
   const t = useTranslations("Marquee");
-  const maskImage =
-    "linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%)";
 
   return (
-    <section className="border-t border-white/10 py-8" aria-label={t("heading")}>
-      <div className="max-w-max-w mx-auto px-page-x mb-5">
-        <h2 className="font-sans text-[7px] sm:text-[11px] font-semibold uppercase tracking-[0.1em] text-white/30">
-          {t("heading")}
-        </h2>
-      </div>
+    <section className="border-t border-white/10 py-10" aria-label={t("heading")}>
+      <div className="max-w-max-w mx-auto px-page-x flex flex-col gap-7">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-x-6 gap-y-4">
+          <h2 className={`${ROW_LABEL} m-0`}>{t("shipped")}</h2>
+          <ul className="list-none p-0 m-0 flex flex-wrap items-center gap-x-9 gap-y-5">
+            {SHIPPED.map((logo) => (
+              <li key={logo.name} className="flex h-9 items-center">
+                {logo.src ? (
+                  // Plain <img>: variable-aspect SVG logos render at a uniform
+                  // height with natural width; next/image would force one ratio.
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={logo.src}
+                    alt={logo.name}
+                    loading="lazy"
+                    decoding="async"
+                    style={{ filter: "brightness(0) invert(1)" }}
+                    className={`${logo.sizeClass ?? "h-7"} w-auto max-w-[180px] object-contain opacity-75`}
+                  />
+                ) : (
+                  <span className="font-sans font-extrabold text-[20px] tracking-[0.04em] text-white/75">{logo.name}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </div>
 
-      <div
-        className="relative w-full overflow-hidden"
-        style={{ maskImage, WebkitMaskImage: maskImage }}
-      >
-        <div
-          className="flex w-max animate-scroll-logos hover:[animation-play-state:paused]"
-          style={{ animationDuration: "120s" }}
-        >
-          {/* One real set + a duplicate for the seamless loop. The duplicate is
-              hidden from assistive tech and crawlers (single crawlable copy). */}
-          <div className="flex">
-            {LOGOS.map((logo, i) => (
-              <LogoItem key={`a-${i}`} logo={logo} />
+        <div className="flex flex-col sm:flex-row sm:items-center gap-x-6 gap-y-3">
+          <h2 className={`${ROW_LABEL} m-0`}>{t("works_with")}</h2>
+          <ul className="list-none p-0 m-0 flex flex-wrap items-center gap-x-7 gap-y-2">
+            {WORKS_WITH.map((name) => (
+              <li key={name} className="font-sans font-semibold text-[15px] text-soft">
+                {name}
+              </li>
             ))}
-          </div>
-          <div className="flex" aria-hidden="true">
-            {LOGOS.map((logo, i) => (
-              <LogoItem key={`b-${i}`} logo={logo} />
-            ))}
-          </div>
+          </ul>
         </div>
       </div>
     </section>

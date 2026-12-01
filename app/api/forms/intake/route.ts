@@ -11,7 +11,6 @@ import {
 } from "@/lib/notify/templates";
 import { sendIntakeToDiscord } from "@/lib/notify/discord";
 import { syncIntakeToSalesPipeline } from "@/lib/notion/sync";
-import { evaluateDisqualification } from "@/lib/forms/disqualification";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -58,42 +57,26 @@ export async function POST(req: NextRequest) {
       properties: intakeToNotionProperties(parsed.data),
     });
 
-    // 6. Disqualification check
-    const disq = evaluateDisqualification(parsed.data);
-    if (disq.disqualified) {
+    // 6. Sync to Sales Pipeline. (The old revenue/budget disqualification rules
+    // went away with the 4-field Blueprint Sprint form: every enquiry is synced.)
+    try {
+      const pipelineUrl = await syncIntakeToSalesPipeline(parsed.data, page.id);
       await notion.pages.update({
         page_id: page.id,
         properties: {
-          "Sync Status": { select: { name: "Disqualified" } },
-          "Disqualification Reason": {
-            rich_text: [{ text: { content: disq.reason } }],
-          },
+          "Sync Status": { select: { name: "Synced" } },
+          "Sales Pipeline Link": { url: pipelineUrl },
         },
       });
-    } else {
-      // 7. Sync to Sales Pipeline
-      try {
-        const pipelineUrl = await syncIntakeToSalesPipeline(
-          parsed.data,
-          page.id,
-        );
-        await notion.pages.update({
-          page_id: page.id,
-          properties: {
-            "Sync Status": { select: { name: "Synced" } },
-            "Sales Pipeline Link": { url: pipelineUrl },
-          },
-        });
-      } catch (syncError) {
-        console.error("[intake] Sales Pipeline sync failed", syncError);
-        await notion.pages.update({
-          page_id: page.id,
-          properties: { "Sync Status": { select: { name: "Failed" } } },
-        });
-      }
+    } catch (syncError) {
+      console.error("[intake] Sales Pipeline sync failed", syncError);
+      await notion.pages.update({
+        page_id: page.id,
+        properties: { "Sync Status": { select: { name: "Failed" } } },
+      });
     }
 
-    // 8. Notify team + confirm to submitter (fire-and-forget)
+    // 7. Notify team + confirm to submitter (fire-and-forget)
     sendIntakeNotification(parsed.data).catch((e) =>
       console.error("[intake] Notification failed", e),
     );

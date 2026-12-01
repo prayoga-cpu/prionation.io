@@ -1,19 +1,18 @@
 import { notion } from './client';
 import { DB } from './databases';
 import type { IntakePayload } from '@/lib/forms/types';
+import { intakeContact } from './mappers';
 
 export async function syncIntakeToSalesPipeline(
   payload: IntakePayload,
   intakePageId: string
 ): Promise<string> {
-  const geography = inferGeography(payload.basedIn);
+  const geography = inferGeography(payload);
 
   const notes = [
     `Auto-synced from PN_Intake (${intakePageId}).`,
-    `Why now: ${payload.whyNow}`,
-    `Tried: ${payload.triedSoFar || 'n/a'}`,
-    `Budget: ${payload.budget}`,
-    `Start: ${payload.startWindow}`,
+    `Team size: ${payload.teamSize}`,
+    `Offer: Blueprint Sprint enquiry`,
   ].join('\n');
 
   const page = await notion.pages.create({
@@ -21,7 +20,7 @@ export async function syncIntakeToSalesPipeline(
     properties: {
       'Company': { title: [{ text: { content: payload.company } }] },
       'Contact': {
-        rich_text: [{ text: { content: `${payload.yourName} · ${payload.email}` } }],
+        rich_text: [{ text: { content: intakeContact(payload) } }],
       },
       'Geography': { select: { name: geography } },
       'Stage': { select: { name: 'Prospect' } },
@@ -34,15 +33,13 @@ export async function syncIntakeToSalesPipeline(
   return `https://www.notion.so/${page.id.replace(/-/g, '')}`;
 }
 
-function inferGeography(location: string): 'EU' | 'ID' | 'Other' {
-  const lower = location.toLowerCase();
-  const idMarkers = ['indonesia', 'jakarta', 'bali', 'bandung', 'surabaya', 'tarakan'];
-  const euMarkers = [
-    'france', 'germany', 'netherlands', 'paris', 'berlin', 'amsterdam',
-    'spain', 'italy', 'belgium', 'austria', 'portugal', 'sweden',
-    'denmark', 'finland', 'poland', 'czech', 'ireland',
-  ];
-  if (idMarkers.some((m) => lower.includes(m))) return 'ID';
-  if (euMarkers.some((m) => lower.includes(m))) return 'EU';
+// The form no longer asks where the lead is based, so the pipeline geography
+// is a best guess from the WhatsApp country code, then the page language.
+function inferGeography(p: IntakePayload): 'EU' | 'ID' | 'Other' {
+  const phone = p.whatsapp.replace(/[^+0-9]/g, '');
+  if (phone.startsWith('+62')) return 'ID';
+  if (/^\+(33|32|31|34|39|49|351|352|353|43|45|46|48|358|420)/.test(phone)) return 'EU';
+  if (p.landingLocale === 'id') return 'ID';
+  if (p.landingLocale === 'fr') return 'EU';
   return 'Other';
 }

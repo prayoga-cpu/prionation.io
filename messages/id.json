@@ -3,7 +3,9 @@
     "homeTitle": "PRIONATION | Sistem operasional yang menggantikan spreadsheet Anda",
     "homeDescription": "Kami membangun sistem operasional, dashboard, dan aplikasi yang dipakai tim Anda setiap hari. Lebih sedikit kesalahan manusia, lebih sedikit kerja manual. Mulai dengan Blueprint Sprint 2 minggu seharga €300.",
     "discordTitle": "Gabung Komunitas Discord Kami · PRIONATION.io",
-    "discordDescription": "Terhubung dengan insinyur produk AI, penguji QA, dan pembuat konten. Ikuti acara peluncuran, tantangan grafis, dan amankan posisi Anda di pusat kumpulan talenta kami."
+    "discordDescription": "Terhubung dengan insinyur produk AI, penguji QA, dan pembuat konten. Ikuti acara peluncuran, tantangan grafis, dan amankan posisi Anda di pusat kumpulan talenta kami.",
+    "blueprintTitle": "Blueprint Sprint: rencana dan demo yang berfungsi dalam 2 minggu, seharga €300 · PRIONATION",
+    "blueprintDescription": "Untuk pemilik bisnis dengan 20 sampai 200 karyawan yang masih bergantung pada spreadsheet dan terlalu banyak tool. Minggu 1: blueprint dan roadmap. Minggu 2: demo yang berfungsi. €300, dipotong dari biaya MVP Anda."
   },
   "Glossary": {
     "seoTitle": "Glosarium rekayasa AI · PRIONATION.io",
@@ -13,7 +15,7 @@
     "backToHome": "← Kembali ke beranda",
     "intro": [
       "Kosakata seputar AI produksi penuh kebisingan, dan kebisingan itu menyembunyikan keputusan yang berbiaya nyata. Glosarium ini mendefinisikan istilah yang dipakai PRIONATION saat menyusun lingkup dan membangun sistem — dalam bahasa yang jelas, dari sudut pandang pelaku usaha mid-market yang harus membayarnya.",
-      "Setiap definisi ditulis agar berguna sebelum Diagnostic: cukup untuk mengikuti percakapan penentuan lingkup, menantang vendor, dan membedakan fitur dari liabilitas."
+      "Setiap definisi ditulis agar berguna sebelum Blueprint Sprint: cukup untuk mengikuti percakapan penentuan lingkup, menantang vendor, dan membedakan fitur dari liabilitas."
     ],
     "terms": [
       {
@@ -22,7 +24,7 @@
       },
       {
         "term": "Eval (suite evaluasi)",
-        "def": "Uji yang dapat diulang untuk menilai keluaran sistem AI terhadap standar yang ditetapkan: masukan representatif, perilaku yang diharapkan, dan metode penilaian. Menulis suite-nya sebelum membangun adalah yang membuat harga tetap dan garansi menjadi jujur."
+        "def": "Uji yang dapat diulang untuk menilai keluaran sistem AI terhadap standar yang ditetapkan: masukan representatif, perilaku yang diharapkan, dan metode penilaian. Menulis suite-nya sebelum membangun adalah yang membuat harga tetap menjadi jujur."
       },
       {
         "term": "Dataset acuan (golden dataset)",
@@ -117,13 +119,13 @@
     "gap2Bold": "Kami tidak merekomendasikan infrastruktur.",
     "gap2Normal": " Kami membangunnya dan menyerahkan kuncinya kepada Anda.",
     "gap3Bold": "Kami tidak menjalankan proyek discovery selama 6 bulan.",
-    "gap3Normal": " Kami menjalankan Diagnostik + Build selama 8 minggu, lingkup tetap, harga tetap, atau kami tidak mengambil pekerjaan tersebut.",
+    "gap3Normal": " Kami menjalankan Blueprint Sprint dua minggu, lalu MVP Launch dengan harga tetap, atau kami tidak mengambil pekerjaan tersebut.",
     "accTitle": "Akuntabilitasnya bersifat struktural",
     "accList": [
       "Eval sebelum fitur. Selalu.",
       "Telemetri sejak hari pertama. Selalu.",
       "Infrastruktur yang dimiliki sendiri. Selalu.",
-      "Kami hanya mengambil proyek yang secara hitungan masuk akal — Diagnostic ada untuk mengkualifikasi pekerjaan, bukan untuk menjual Build."
+      "Kami hanya mengambil proyek yang secara hitungan masuk akal — Blueprint Sprint ada untuk mengkualifikasi pekerjaan, bukan untuk menjual MVP Launch."
     ],
     "p7": "Ada generasi perusahaan mid-market yang merasa kapok karena gelombang pertama \"transformasi AI\".",
     "p8": "Saya berbicara dengan para pelaku operasional mereka setiap minggu.",
@@ -136,7 +138,9 @@
     "ctaButton": "Mulai Intake"
   },
   "Marquee": {
-    "heading": "Sudah dirilis untuk tim ini, dengan tool yang kami hubungkan"
+    "heading": "Sudah dirilis untuk tim ini, dengan tool yang kami hubungkan",
+    "shipped": "Sudah dirilis",
+    "works_with": "Terhubung dengan"
   },
   "Testimonials": {
     "heading": "Kata Klien Kami"
@@ -160,62 +164,24 @@
     "website_hint": "Hanya dipakai untuk pratinjau ini — tidak ada yang dikirim.",
     "industry_label": "INDUSTRI",
     "stage_label": "UKURAN TIM",
-    "bottleneck_label": "HAMBATAN PALING UMUM",
+    "bottleneck_label": "MASALAH TERBESAR",
     "bottleneck_custom_placeholder": "Atau jelaskan sendiri…",
     "generate": "Lihat pratinjau saya →",
     "analyzing": "Menganalisis…",
     "required": "Wajib diisi",
     "industries": [
-      "F&B / Perhotelan",
-      "Logistik & Rantai Pasok",
+      "Logistik",
+      "Grosir",
+      "Layanan lapangan",
       "Properti",
-      "E-commerce & Ritel",
-      "Jasa Profesional",
-      "Manufaktur",
-      "Kesehatan",
+      "Grup restoran",
       "Lainnya"
     ],
     "bottlenecks": [
-      [
-        "Pelacakan pesanan & inventaris manual",
-        "Data terfragmentasi antar lokasi",
-        "Alur operasi & reservasi lambat"
-      ],
-      [
-        "Pelacakan pengiriman manual",
-        "Penawaran & tender terputus",
-        "Tanpa visibilitas real-time"
-      ],
-      [
-        "Respons prospek lambat",
-        "Pengelolaan pipeline manual",
-        "Beban penjadwalan janji temu"
-      ],
-      [
-        "Data katalog produk berantakan",
-        "Volume tiket dukungan tinggi",
-        "Peramalan permintaan"
-      ],
-      [
-        "Pelaporan manual",
-        "Pembuatan proposal & penawaran",
-        "Onboarding klien"
-      ],
-      [
-        "Penjadwalan produksi",
-        "Pencatatan inspeksi kualitas",
-        "Pelacakan pemeliharaan"
-      ],
-      [
-        "Administrasi pendaftaran pasien",
-        "Beban penjadwalan",
-        "Rekonsiliasi rekam medis"
-      ],
-      [
-        "Entri data manual berulang",
-        "Alat internal terputus",
-        "Beban pelaporan & analitik"
-      ]
+      "Kesalahan manusia",
+      "Kerja manual",
+      "Terlalu banyak tool",
+      "Angka hari ini tidak terlihat"
     ],
     "stages": [
       "Di bawah 20",
@@ -279,98 +245,34 @@
   },
   "Header": {
     "nav": {
-      "how-we-work": "Cara kerja kami",
-      "methodology": "Metodologi",
+      "problem": "Masalahnya",
+      "better-way": "Solusinya",
       "work": "Karya",
-      "pricing": "Penawaran",
-      "foundation": "Fondasi"
+      "pricing": "Harga",
+      "foundation": "Tim"
     },
     "cta": "Mulai dengan €300"
   },
-  "HowWeWork": {
-    "eyebrow": "01 · CARA KERJA KAMI",
-    "title": "Satu pod mengalahkan satu rekrutmen, setiap saat.",
-    "col_metric": "METRIK",
-    "col_inhouse": "REKRUT INTERNAL",
-    "col_pod": "POD PRIONATION",
-    "rows": [
-      {
-        "label": "Waktu ke nilai",
-        "them": "4–6 bulan untuk rekrut & orientasi",
-        "us": "8 minggu ke produksi"
-      },
-      {
-        "label": "Biaya (pengiriman pertama)",
-        "them": "€120–180K/tahun all-in",
-        "us": "Harga tetap per proyek, disepakati sebelum mulai"
-      },
-      {
-        "label": "Yang Anda dapatkan",
-        "them": "Satu orang",
-        "us": "Satu pod, 2–3 Insinyur Produk AI"
-      },
-      {
-        "label": "Risiko lingkup",
-        "them": "Perubahan terus-menerus tanpa batas",
-        "us": "Kontrak lingkup ketat dari Hari 1"
-      },
-      {
-        "label": "Biaya retainer",
-        "them": "≈ satu insinyur/tahun = €120K+",
-        "us": "Paket bulanan untuk seluruh pod"
-      },
-      {
-        "label": "Risiko",
-        "them": "Rekrutan buruk = 6 bulan + €50K terbuang",
-        "us": "Bisa keluar setelah Diagnostik"
-      }
-    ]
-  },
-  "Methodology": {
-    "label": "METODOLOGI",
-    "title": "DISIPLIN REKAYASA AI NATIVE.",
-    "link": "Prinsip rekayasa",
-    "principles": [
-      {
-        "title": "Evaluasi sebelum fitur.",
-        "body": "Kami menulis rangkaian tes sebelum menulis prompt. AI produksi tanpa evaluasi adalah demo yang menunggu untuk gagal."
-      },
-      {
-        "title": "Telemetri dari hari pertama.",
-        "body": "Data produksi mendorong iterasi berikutnya. 'Model salah' tidak dapat difalsifikasi tanpa instrumentasi, jadi kami instrumentasi terlebih dahulu."
-      },
-      {
-        "title": "Infrastruktur yang dimiliki.",
-        "body": "Anda memegang kuncinya: kode, hosting, data, model. Nilai kami ada pada disiplin pembangunan, bukan penguncian infrastruktur."
-      },
-      {
-        "title": "Tim ramping, jadwal tetap.",
-        "body": "Dua hingga tiga insinyur, satu unit pengiriman delapan minggu. Tim kecil dengan jadwal tetap menjaga lingkup tetap jujur dan harga tetap memungkinkan."
-      }
-    ]
-  },
   "SelectedWork": {
-    "label": "KARYA TERPILIH",
-    "title": "TRANSFORMASI OPERASIONAL YANG TERBUKTI.",
-    "link": "Lihat arsip",
-    "view_project": "LIHAT PROYEK",
+    "label": "BUKTI",
+    "title": "Sudah dibangun dan berjalan hari ini",
+    "link": "Semua studi kasus",
+    "view_project": "BACA STUDI KASUS",
     "live_demo": "DEMO LANGSUNG",
-    "view_more": "Lihat lebih banyak",
-    "view_less": "Lihat lebih sedikit",
     "cases": [
       {
         "name": "EPIDOM",
         "geo": "🇫🇷 PRANCIS · EROPA",
-        "tag": "F&B · PRODUK KAMI",
+        "tag": "F&B · POS",
         "year": "2026",
-        "body": "Produk kami sendiri, dibangun dan dijalankan oleh tim kami: pemesanan online, POS web yang tetap berfungsi saat offline, stok, staf, dan keuangan untuk kafe dan restoran, dalam empat bahasa, dengan konektor Claude yang menjawab dari data toko itu sendiri."
+        "body": "12 kafe, toko roti, dan restoran memakainya setiap hari. Tetap berfungsi saat offline. Data dicadangkan setiap hari."
       },
       {
-        "name": "EXPEDION × EXPEDITOP",
+        "name": "EXPEDITOP",
         "geo": "🇫🇷 PRANCIS · EROPA",
-        "tag": "LOGISTIK · AI",
+        "tag": "LOGISTIK · MARKETPLACE",
         "year": "2026",
-        "body": "Membangun dua produk yang terhubung untuk satu grup logistik: aplikasi pembeli yang membaca faktur lelang dengan model vision dan memberi harga pengiriman tetap, serta Expeditop, marketplace transportasi tempat kurir terverifikasi mengirim tawaran, di atas satu database bersama."
+        "body": "Pindah dari Airtable dan n8n ke platform sendiri. Sekitar 70 pembaruan dalam 2 bulan."
       },
       {
         "name": "ACTE",
@@ -400,10 +302,38 @@
         "year": "2026",
         "body": "Membangun situs dua bahasa untuk perusahaan kebersihan di Essonne: 224 halaman untuk pencarian lokal, foto sebelum-sesudah dari pekerjaan nyata, formulir penawaran di edge function, dan pemeriksaan kepatuhan atas klaim kredit pajak."
       }
+    ],
+    "more_label": "Karya lainnya",
+    "cta": "Mulai dengan €300",
+    "featured": [
+      {
+        "kicker": "POS untuk kafe dan restoran",
+        "quote": "Saya memulai Epidom dengan satu kafe dan satu spreadsheet yang rusak. Tim Darwin mengubahnya menjadi POS yang dipakai 12 kafe, toko roti, dan restoran setiap hari.",
+        "by": "Evan Cao, Pendiri, Epidom"
+      },
+      {
+        "kicker": "Marketplace transportasi di Prancis",
+        "quote": "Kami pindah dari Airtable dan n8n ke platform kami sendiri. Tim Darwin merilis sekitar 70 pembaruan dalam 2 bulan.",
+        "by": "Nicolas Rémy, Expeditop"
+      }
+    ],
+    "stats": [
+      {
+        "value": "20+",
+        "label": "sistem dirilis pada 2026"
+      },
+      {
+        "value": "62%",
+        "label": "Blueprint Sprint berlanjut menjadi MVP"
+      },
+      {
+        "value": "3",
+        "label": "pasar"
+      }
     ]
   },
   "Pricing": {
-    "eyebrow": "04 · CARA KERJA DAN HARGA",
+    "eyebrow": "05 · CARA KERJA DAN HARGA",
     "title": "Mulai dari kecil. Bayar saat hasilnya terlihat.",
     "most_popular": "Mulai di sini",
     "plans": [
@@ -455,29 +385,29 @@
     "note": "Kebanyakan agensi memasang tarif €5.000+ hanya untuk perencanaan. Kami mulai dari €300 dan berakhir dengan demo."
   },
   "Foundation": {
-    "label": "FONDASI",
-    "title": "PRODUK KELAS DUNIA, BUATAN BALI.",
+    "label": "SIAPA YANG MEMBANGUN",
+    "title": "Dibangun di Bali, dijalankan bersama Anda di zona waktu Anda",
     "powered_by": "Didukung oleh LinkedIn",
-    "pod_title": "Pod Pengiriman",
-    "pod_role": "REKAYASA PRODUK AI",
-    "pod_desc": "Unit fleksibel 2–3 Insinyur Produk AI. Pakar domain yang dikonversi menjadi operator AI native, menghasilkan infrastruktur siap produksi dari ujung ke ujung.",
+    "pod_title": "Tim",
+    "pod_role": "ENGINEER SENIOR · BALI",
+    "pod_desc": "Engineer senior di Bali, dikelola secara remote, bekerja dengan klien di Prancis, Australia, dan Asia Tenggara.",
     "team": [
       {
-        "pixel": "PERAN · PENDIRI / CEO",
+        "pixel": "PERAN · PENDIRI",
         "name": "Darwin Prayoga",
-        "role": "Pendiri & CEO",
-        "bio": "Teknolog dan arsitek produk Indonesia. Mantan pemimpin di beberapa startup pertumbuhan tinggi di Asia Tenggara. Mengorkestrasikan transformasi PRIONATION, memiliki visi dan strategi produk."
+        "role": "Pendiri",
+        "bio": "Memimpin setiap proyek. Membangun Epidom serta sistem booking dan POS untuk Fadedlines Barbershop di Melbourne."
       },
       {
-        "pixel": "PERAN · CRO",
+        "pixel": "PERAN · CRO · PARIS",
         "name": "Evan Cao",
-        "role": "Chief Revenue Officer",
-        "bio": "Operator berbasis di Paris dan pendiri Epidom. Ahli dalam ekspansi pasar menengah Eropa dan kemitraan strategis. Menjembatani kesenjangan antara pengiriman Asia dan permintaan Eropa."
+        "role": "Chief Revenue Officer, Paris",
+        "bio": "Pendiri Epidom. Kontak Anda di Paris, dalam bahasa Inggris atau Prancis."
       }
     ]
   },
   "Engage": {
-    "label": "HUBUNGI KAMI",
+    "label": "MULAI SEKARANG",
     "title": "KAMI MENERIMA 3 PROYEK BARU PER BULAN.",
     "tab_meet": "Temui Kami",
     "tab_diagnostic": "Blueprint Sprint",
@@ -498,50 +428,6 @@
       "diagnostic": "Buka formulir"
     },
     "modal_form": "FORMULIR",
-    "diagnostic": {
-      "fields_count": "10",
-      "response": "DALAM 24 JAM",
-      "email_label": "EMAIL",
-      "step1_label": "DATA PERUSAHAAN",
-      "step2_label": "KONTEKS HAMBATAN",
-      "fields": {
-        "company": "Nama perusahaan + situs web",
-        "yourName": "Nama Anda + peran",
-        "email": "Email",
-        "basedIn": "Di mana Anda berbasis?",
-        "stage": "Tahap perusahaan",
-        "bottleneck": "Hambatan operasional, jelaskan dalam 2–3 kalimat",
-        "triedSoFar": "Apa yang sudah Anda coba sejauh ini?",
-        "whyNow": "Mengapa ini penting sekarang?",
-        "budget": "Apakah Anda memiliki anggaran untuk Diagnostic 2 minggu berbayar dengan harga tetap?",
-        "startWindow": "Jendela mulai yang ideal",
-        "source": "Bagaimana Anda mendengar tentang kami?"
-      },
-      "placeholders": {
-        "company": "mis. Acme Logistics, acme.fr",
-        "yourName": "mis. Budi Santoso, COO",
-        "email": "budi@perusahaan.com",
-        "basedIn": "Kota, negara",
-        "stage": "Pilih kisaran pendapatan",
-        "bottleneck": "Proses ops manual apa yang tumbuh linear dengan pendapatan, di mana pengetahuan terkunci, atau di mana volume melampaui batasnya. (min. 100 karakter)",
-        "triedSoFar": "Peralatan internal, SaaS siap pakai, konsultan, apa yang telah dicoba dan di mana kegagalannya.",
-        "whyNow": "Target pertumbuhan, tekanan margin, risiko orang kunci, integrasi mendatang, apa yang membuat ini waktu yang tepat.",
-        "source": "Referensi, pencarian, media sosial, semuanya dihitung."
-      },
-      "optional": "opsional",
-      "continue": "Lanjutkan",
-      "back": "Kembali",
-      "submit": "Buka percakapan",
-      "sending": "Mengirim…",
-      "error_email": "Masukkan alamat email yang valid.",
-      "error_bottleneck_short": "Butuh lebih banyak konteks, {count}/100 karakter.",
-      "error_bottleneck_empty": "Mohon jelaskan hambatannya.",
-      "error_whynow_short": "Lanjutkan, {count}/20 karakter minimum.",
-      "error_whynow_empty": "Jelaskan mengapa ini penting sekarang.",
-      "ai_label": "LEBIH SUKA BICARA DULU?",
-      "ai_desc": "Pesan panggilan 30 menit di tab Temui Kami.",
-      "email_us": "ATAU EMAIL KAMI"
-    },
     "success": {
       "title": "Terima kasih. Kami merespons dalam 24 jam.",
       "desc": "Pesan Anda sudah kami terima. Anda akan mendapat catatan singkat berisi dua atau tiga pertanyaan, lalu panggilan 30 menit untuk melihat apakah Blueprint Sprint adalah langkah berikutnya yang tepat.",
@@ -552,24 +438,25 @@
       "stat3_label": "HASIL",
       "stat3_value": "BLUEPRINT SPRINT?",
       "reset": "Kirim pesan lain"
-    }
+    },
+    "desc": "Ceritakan apa yang memperlambat Anda. Kami membalas dalam 24 jam, dalam bahasa Inggris atau Prancis."
   },
   "Footer": {
     "title": "Satu sistem, bukan sepuluh spreadsheet.",
     "description": "PRIONATION membangun sistem operasional, dashboard, dan aplikasi untuk bisnis yang dipimpin pemiliknya di Prancis, Australia, dan Asia Tenggara. Mulai dengan Blueprint Sprint 2 minggu seharga €300.",
     "labels": {
       "product": "PRODUK",
-      "resources": "SUMBER DAYA",
+      "resources": "DI HALAMAN INI",
       "connect": "HUBUNGI KAMI",
       "use_cases": "BASIS PENGETAHUAN",
       "delivered": "TERKIRIM"
     },
     "nav": {
-      "how_we_work": "Cara kerja kami",
-      "methodology": "Metodologi",
-      "selected_work": "Karya terpilih",
-      "pricing": "Penawaran",
-      "foundation": "Fondasi",
+      "how_we_work": "Masalahnya",
+      "methodology": "Solusinya",
+      "selected_work": "Bukti",
+      "pricing": "Harga",
+      "foundation": "Tim",
       "meet_us": "Temui Kami",
       "diagnostic_form": "Mulai dengan €300",
       "careers": "Karir",
@@ -621,14 +508,14 @@
   },
   "Anchor": {
     "seoTitle": "Rekayasa Produk AI untuk Mid-Market · PRIONATION",
-    "metaDescription": "Apa arti rekayasa produk AI bagi perusahaan €5–50 jt: build ruang lingkup tetap, infrastruktur yang dimiliki, eval sejak hari pertama. Panduan lengkap PRIONATION.",
+    "metaDescription": "Apa arti rekayasa produk AI bagi bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan: build ruang lingkup tetap, infrastruktur yang dimiliki, eval sejak hari pertama. Panduan lengkap PRIONATION.",
     "badge": "Panduan topik",
     "backToHome": "← Kembali ke beranda",
-    "tldr": "Rekayasa produk AI adalah praktik membangun infrastruktur AI produksi — perangkat lunak yang berjalan di dalam operasi bisnis nyata — bukan presentasi atau proof-of-concept. Untuk perusahaan mid-market di Eropa dan Amerika Serikat (pendapatan €5–50 jt), PRIONATION mengirimkannya dengan ruang lingkup tetap, harga tetap, dan dalam 8 minggu, lalu menyerahkan setiap baris kode, setiap kredensial, dan seluruh data di akhir. Proyek dimulai dengan Diagnostic dua minggu seharga €5.000.",
+    "tldr": "Rekayasa produk AI adalah praktik membangun infrastruktur AI produksi — perangkat lunak yang berjalan di dalam operasi bisnis nyata — bukan presentasi atau proof-of-concept. Untuk bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan di Prancis, Australia, dan Asia Tenggara, PRIONATION mengirimkannya dengan ruang lingkup tetap, harga tetap, dan jam tetap — demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu — lalu menyerahkan setiap baris kode, setiap kredensial, dan seluruh data di akhir. Proyek dimulai dengan Blueprint Sprint dua minggu seharga €300.",
     "h1": "Rekayasa produk AI untuk perusahaan mid-market",
     "intro": [
       "Sebagian besar perusahaan mid-market tidak butuh satu lagi presentasi strategi AI. Mereka butuh sistem yang berfungsi, yang menghilangkan satu hambatan operasional spesifik dan terus berjalan setelah para konsultan pergi. Itulah yang diberikan rekayasa produk AI, dan ini disiplin yang berbeda dari konsultasi.",
-      "Halaman ini menjelaskan apa arti rekayasa produk AI bagi perusahaan €5–50 jt, mengapa segmen ini kurang terlayani, bagaimana PRIONATION membangun, dan apa yang benar-benar Anda miliki saat proyek berakhir."
+      "Halaman ini menjelaskan apa arti rekayasa produk AI bagi bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan, mengapa segmen ini kurang terlayani, bagaimana PRIONATION membangun, dan apa yang benar-benar Anda miliki saat proyek berakhir."
     ],
     "sections": [
       {
@@ -643,7 +530,7 @@
         "id": "mid-market-gap",
         "h2": "Kesenjangan AI mid-market",
         "body": [
-          "Perusahaan dengan pendapatan €5–50 jt berada di celah. Mereka terlalu kecil untuk praktik AI enterprise dari konsultan besar, yang proyeknya dimulai dari ratusan ribu euro dan mengandaikan tim internal khusus. Mereka terlalu kompleks untuk SaaS siap pakai, yang menyelesaikan 80% generik dan membiarkan hambatan operasional — 20% spesifik yang benar-benar memakan biaya — tak tersentuh.",
+          "Bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan berada di celah. Mereka terlalu kecil untuk praktik AI enterprise dari konsultan besar, yang proyeknya dimulai dari ratusan ribu euro dan mengandaikan tim internal khusus. Mereka terlalu kompleks untuk SaaS siap pakai, yang menyelesaikan 80% generik dan membiarkan hambatan operasional — 20% spesifik yang benar-benar memakan biaya — tak tersentuh.",
           "Akibatnya, pekerjaan AI dengan daya ungkit tertinggi bagi operator mid-market biasanya tidak terselesaikan. PRIONATION hadir untuk menutup celah itu: praktik rekayasa setara enterprise, dikirim dengan ruang lingkup dan harga yang bisa dikomitmenkan perusahaan mid-market."
         ]
       },
@@ -651,8 +538,8 @@
         "id": "how-we-build",
         "h2": "Bagaimana PRIONATION membangun",
         "body": [
-          "Setiap proyek berjalan di atas empat prinsip: eval sebelum fitur (suite uji ditulis sebelum prompt), telemetri sejak hari pertama (data produksi memandu setiap iterasi), infrastruktur yang dimiliki klien (klien memegang kunci), dan pod ramping berjam tetap (dua hingga tiga insinyur, satu unit pengiriman delapan minggu). Bersama-sama, itulah yang membuat harga tetap menjadi jujur.",
-          "Jalur komersial mencerminkan rekayasanya. Diagnostic dua minggu memetakan hambatan dengan ROI tertinggi dan menentukan ruang lingkup build. Build delapan minggu mengirimkan sistem produksi. Retainer opsional menjaga pod tetap tersedia sesudahnya."
+          "Setiap proyek berjalan di atas empat prinsip: eval sebelum fitur (suite uji ditulis sebelum prompt), telemetri sejak hari pertama (data produksi memandu setiap iterasi), infrastruktur yang dimiliki klien (klien memegang kunci), dan pod ramping berjam tetap (tim senior yang kecil, demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu). Bersama-sama, itulah yang membuat harga tetap menjadi jujur.",
+          "Jalur komersial mencerminkan rekayasanya. Blueprint Sprint dua minggu mengubah masalah dan data Anda menjadi blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba. MVP Launch selama satu bulan menyiapkan sistem, menghubungkan tool Anda, dan meluncurkan versi pertama. Fase Development Partner yang opsional kemudian mencakup dukungan, perbaikan dari masukan, dan fitur baru."
         ]
       },
       {
@@ -668,23 +555,23 @@
         "h2": "Apa yang Anda miliki di akhir",
         "body": [
           "Kendali atas ketergantungan adalah prinsip inti. Saat serah terima, klien memegang repositori GitHub, kredensial infrastruktur cloud, akun penyedia model, dan seluruh data telemetri. PRIONATION membangun di dalam lingkungan klien sejak hari pertama, sehingga tidak ada migrasi dan tidak ada keterkuncian vendor.",
-          "Saat retainer berakhir, klien tetap mengoperasikan sistem secara mandiri. Kebalikannya — vendor yang memegang infrastruktur dan menyewakannya kembali — justru mode kegagalan yang dicegah prinsip ini."
+          "Saat fase Development Partner berakhir, klien tetap mengoperasikan sistem secara mandiri. Kebalikannya — vendor yang memegang infrastruktur dan menyewakannya kembali — justru mode kegagalan yang dicegah prinsip ini."
         ]
       },
       {
         "id": "pricing",
         "h2": "Harga dan jadwal",
         "body": [
-          "Proyek ditagih dalam euro, dengan ruang lingkup dan harga tetap. Diagnostic €5.000–7.000 selama dua minggu. Build €25.000–55.000 selama delapan minggu. Retainer €4.000–9.000 per bulan, minimum enam bulan. Situs Express tiga halaman tersedia mulai €1.500.",
-          "Diagnostic adalah titik masuk wajib. Itulah yang memungkinkan PRIONATION menetapkan harga tetap pada Build dengan percaya diri: ruang lingkup dipetakan dan kriteria eval disepakati sebelum siapa pun berkomitmen pada angka."
+          "Proyek ditagih dalam euro. Blueprint Sprint seharga €300 selama dua minggu: separuh di awal, separuh saat demo siap, dan €300 itu dipotong dari biaya MVP Anda. MVP Launch berlangsung satu bulan dengan harga tetap yang diberikan setelah demo. Fase Development Partner berlangsung tiga hingga enam bulan dan ditagih bulanan.",
+          "Blueprint Sprint adalah titik masuknya. Itulah yang memungkinkan PRIONATION memberikan harga tetap untuk MVP Launch dengan percaya diri: ruang lingkup dipetakan dan demo sudah ada di tangan Anda sebelum siapa pun berkomitmen pada angka."
         ]
       },
       {
         "id": "is-it-right",
         "h2": "Apakah PRIONATION cocok untuk perusahaan Anda?",
         "body": [
-          "PRIONATION cocok ketika Anda punya hambatan operasional yang spesifik dan mahal, kepemimpinan yang bersedia berkomitmen pada build delapan minggu, dan preferensi untuk memiliki hasilnya alih-alih menyewanya. Tidak cocok jika Anda butuh proyek riset terbuka atau penyediaan tenaga kerja.",
-          "Jika ragu, Diagnostic dirancang untuk menjawab persis pertanyaan itu dalam dua minggu, dengan biaya rendah dan tanpa kewajiban melanjutkan."
+          "PRIONATION cocok ketika Anda punya hambatan operasional yang spesifik dan mahal, kepemimpinan yang bersedia berkomitmen pada build berjam tetap, dan preferensi untuk memiliki hasilnya alih-alih menyewanya. Tidak cocok jika Anda butuh proyek riset terbuka atau penyediaan tenaga kerja.",
+          "Jika ragu, Blueprint Sprint dirancang untuk menjawab persis pertanyaan itu dalam dua minggu, dengan biaya rendah dan tanpa kewajiban melanjutkan."
         ]
       }
     ],
@@ -699,20 +586,20 @@
         "a": "Konsultasi dibayar untuk nasihat dan biasanya berakhir dengan presentasi dan pilot. Rekayasa produk AI dibayar untuk sistem produksi yang berfungsi, diukur terhadap kriteria yang disepakati sebelum build. PRIONATION adalah fondasi rekayasa produk, bukan firma penasihat."
       },
       {
-        "q": "Apa saja yang termasuk dalam Diagnostic?",
-        "a": "Proyek ruang lingkup tetap dua minggu (€5.000–7.000) yang memetakan hambatan ROI tertinggi, menentukan ruang lingkup build, menghasilkan spesifikasi suite eval, dan menyampaikan proposal arsitektur siap produksi. Ini titik masuk wajib sebelum setiap Build."
+        "q": "Apa saja yang termasuk dalam Blueprint Sprint?",
+        "a": "Proyek dua minggu seharga €300. Minggu pertama menghasilkan blueprint dan roadmap dari masalah dan data Anda; minggu kedua menghasilkan demo yang berfungsi dan bisa Anda coba. Anda membayar separuh di awal dan separuh saat demo siap, €300 itu dipotong dari biaya MVP Anda, dan blueprint, roadmap, serta demo tetap menjadi milik Anda meski Anda berhenti. Ini dilakukan sebelum setiap MVP Launch."
       },
       {
         "q": "Berapa biayanya?",
-        "a": "Diagnostic €5.000–7.000, Build €25.000–55.000, Retainer €4.000–9.000/bulan (minimum enam bulan), situs Express mulai €1.500. Semua ditagih dalam euro, ruang lingkup dan harga tetap."
+        "a": "Blueprint Sprint: €300 untuk dua minggu. MVP Launch: satu bulan dengan harga tetap yang diberikan setelah demo. Development Partner: tiga hingga enam bulan, ditagih bulanan. Semua ditagih dalam euro."
       },
       {
         "q": "Siapa yang memiliki kodenya?",
         "a": "Klien. Di akhir setiap proyek, Anda memegang repositori, kredensial infrastruktur, akun penyedia model, dan seluruh data telemetri. PRIONATION membangun di dalam lingkungan Anda, jadi tidak ada keterkuncian."
       },
       {
-        "q": "Apa yang terjadi setelah delapan minggu?",
-        "a": "Setiap Build mencakup garansi pasca-peluncuran empat minggu terhadap ambang eval yang ditetapkan di awal. Setelah itu, Retainer opsional menjaga pod tetap tersedia, atau Anda mengoperasikan sistem sepenuhnya sendiri."
+        "q": "Apa yang terjadi setelah peluncuran?",
+        "a": "Setelah MVP Launch, fase Development Partner yang opsional selama tiga hingga enam bulan mencakup dukungan, perbaikan dari masukan, dan fitur baru, atau Anda mengoperasikan sistem sepenuhnya sendiri. Apa pun pilihannya, kode, akun, dan semua login adalah milik Anda."
       }
     ],
     "ctaTitle": "Mulai dengan Blueprint Sprint",
@@ -786,7 +673,7 @@
   },
   "Sales": {
     "metaTitle": "Alat khusus untuk menggantikan spreadsheet Anda · PRIONATION.io",
-    "metaDescription": "Untuk usaha kecil dan menengah: Diagnostic 2 minggu, lalu alat khusus Anda selesai dalam 8 minggu dengan harga tetap. Kirim pesan WhatsApp ke Evan.",
+    "metaDescription": "Untuk usaha kecil dan menengah: Blueprint Sprint 2 minggu seharga €300, dengan demo yang berfungsi, lalu versi pertama Anda tayang dalam sekitar 6 minggu. Kirim pesan WhatsApp ke Evan.",
     "refLabel": "ref.",
     "whatsappMessage": "Halo Evan, saya datang dari halaman PRIONATION Anda. Saya ingin tahu apakah sebagian pekerjaan manual kami bisa diotomatisasi, dan berapa biayanya.",
     "whatsappMessageStory": "Halo Evan, saya sudah membaca kisah Epidom. Di tempat kami juga masih banyak pekerjaan manual. Bisakah Anda memberi tahu apa yang bisa diotomatisasi?",
@@ -803,7 +690,7 @@
     "hero": {
       "eyebrow": "Untuk usaha kecil dan menengah · Kontak di Paris",
       "title": "Alat khusus untuk menggantikan spreadsheet Anda.",
-      "sub": "Pesanan, stok, jadwal, penawaran: kami mengganti input data manual dengan alat yang dibuat untuk tim Anda. Diagnostic dalam 2 minggu, lalu alat selesai dalam 8 minggu, dengan harga tetap.",
+      "sub": "Pesanan, stok, jadwal, penawaran: kami mengganti input data manual dengan alat yang dibuat untuk tim Anda. Demo yang berfungsi dalam 2 minggu seharga €300, lalu versi pertama Anda tayang dalam sekitar 6 minggu.",
       "cta": "Kirim pesan ke Evan di WhatsApp",
       "evanName": "Evan Cao, direktur penjualan di Paris",
       "evanLine": "Ia membalas sendiri, dalam 24 jam. Percakapan pertama gratis, tanpa komitmen.",
@@ -814,12 +701,12 @@
           "value": "Gratis"
         },
         {
-          "label": "Diagnostic",
-          "value": "2 minggu"
+          "label": "Blueprint Sprint",
+          "value": "2 minggu · €300"
         },
         {
-          "label": "Alat selesai",
-          "value": "8 minggu"
+          "label": "Versi pertama tayang",
+          "value": "~6 minggu"
         }
       ],
       "altLabel": "Tidak pakai WhatsApp?",
@@ -865,44 +752,44 @@
         {
           "title": "Percakapan pertama",
           "meta": "Gratis · WhatsApp atau telepon",
-          "body": "Anda menjelaskan tugas yang menyita waktu. Evan memberi tahu apakah tugas itu bisa diotomatisasi, bagaimana caranya, dan memberi perkiraan awal."
+          "body": "Anda menjelaskan tugas yang menyita waktu. Evan memberi tahu apakah tugas itu bisa diotomatisasi dan bagaimana caranya."
         },
         {
-          "title": "Diagnostic",
-          "meta": "2 minggu · harga tetap",
-          "body": "Kami menganalisis operasional Anda, menemukan hambatan terbesar, dan menulis spesifikasinya. Spesifikasi itu milik Anda, meskipun Anda membangun di tempat lain."
+          "title": "Blueprint Sprint",
+          "meta": "2 minggu · €300",
+          "body": "Minggu 1: blueprint dan roadmap dari masalah dan data Anda. Minggu 2: demo yang berfungsi dan bisa Anda coba. Bayar setengah di awal, setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda."
         },
         {
-          "title": "Build",
-          "meta": "8 minggu · harga tetap",
-          "body": "Tim berisi 2–3 engineer membangun dan menerapkan alat di lingkungan Anda, dengan pengujian dan pemantauan performa sejak hari pertama. Harga tetap, tertulis di kontrak sebelum mulai."
+          "title": "MVP Launch",
+          "meta": "1 bulan · harga tetap",
+          "body": "Kami menyiapkan sistem, menghubungkan tool Anda, dan merilis versi pertama Anda. Anda mendapat harga setelah demo, jadi tidak ada kejutan."
         },
         {
-          "title": "Dukungan bulanan (opsional)",
-          "meta": "Paket bulanan · minimum 6 bulan",
-          "body": "Kami merawat alat tersebut dan mengembangkannya seiring bisnis Anda, bulan demi bulan."
+          "title": "Development Partner (opsional)",
+          "meta": "3–6 bulan · bulanan",
+          "body": "Kami menjadi tim teknologi Anda: dukungan, perbaikan dari masukan Anda, dan fitur baru seiring Anda tumbuh."
         }
       ],
       "guaranteesTitle": "Jaminan kami",
       "guarantees": [
         {
           "title": "Semuanya milik Anda",
-          "body": "Kode yang dibuat untuk Anda, hosting, data, dan akun penyedia AI atas nama Anda. Tanpa ketergantungan pada kami."
+          "body": "Kode Anda, akun Anda, semua login diserahkan. Tanpa ketergantungan pada kami."
         },
         {
-          "title": "Jaminan 4 minggu",
-          "body": "Setelah alat beroperasi, jika kualitasnya turun di bawah ambang yang kita sepakati di awal, kami memperbaikinya tanpa biaya."
+          "title": "Demo sebelum Anda berkomitmen",
+          "body": "Anda mencoba demo yang berfungsi di minggu 2, dan baru membayar setengah sisanya saat demo siap."
         },
         {
-          "title": "Lingkup tertulis, harga tetap",
-          "body": "Semuanya ditetapkan dalam kontrak sebelum mulai. Tanpa biaya tambahan yang mengejutkan."
+          "title": "Harga tetap setelah demo",
+          "body": "Anda mendapat harga versi pertama setelah melihat demo. Tanpa biaya tambahan yang mengejutkan."
         },
         {
-          "title": "Bebas berhenti setelah Diagnostic",
-          "body": "Spesifikasinya tetap milik Anda, meskipun Anda memutuskan membangun di tempat lain."
+          "title": "Bebas berhenti setelah sprint",
+          "body": "Blueprint, roadmap, dan demo tetap milik Anda, meskipun Anda berhenti."
         }
       ],
-      "cta": "Minta perkiraan harga"
+      "cta": "Mulai dengan €300"
     },
     "story": {
       "eyebrow": "Mengapa PRIONATION ada",
@@ -938,7 +825,7 @@
         },
         {
           "tag": "Klien · Logistik · Prancis",
-          "name": "Expedion × Expeditop",
+          "name": "Expeditop",
           "body": "Dua aplikasi yang terhubung untuk satu grup logistik: pembacaan faktur lelang dan harga tetap untuk pembeli, serta marketplace transportasi tempat kurir terverifikasi mengirim tawaran.",
           "alt": "Aplikasi pembeli Expedion"
         },
@@ -962,7 +849,7 @@
       "items": [
         {
           "q": "Berapa biaya sebuah proyek?",
-          "a": "Setiap proyek dihitung dengan harga tetap, berdasarkan apa yang ingin Anda otomatisasi dan lingkup yang kita sepakati bersama. Nilainya tertulis di kontrak sebelum mulai, dan Anda bisa berhenti setelah Diagnostic sambil menyimpan spesifikasinya. Percakapan pertama gratis: jelaskan kebutuhan Anda kepada Evan dan ia akan memberi perkiraan awal."
+          "a": "Semuanya dimulai dengan Blueprint Sprint 2 minggu seharga €300: blueprint, roadmap, dan demo yang berfungsi. €300 itu dipotong dari biaya proyek Anda. Setelah demo, Anda mendapat harga tetap untuk versi pertama, dan Anda bisa berhenti di situ sambil menyimpan semuanya. Percakapan pertama gratis."
         },
         {
           "q": "Apa yang terjadi saat saya menghubungi Evan?",
@@ -978,7 +865,7 @@
         },
         {
           "q": "Mengapa tidak merekrut developer saja?",
-          "a": "Rekrutmen butuh waktu, orang baru perlu dilatih, dan satu orang jarang menguasai produk, data, dan AI sekaligus. Tim berisi 2–3 engineer menyelesaikan dalam 8 minggu, dengan harga tetap, pengujian, dan jaminan."
+          "a": "Rekrutmen butuh waktu, orang baru perlu dilatih, dan satu orang jarang menguasai produk, data, dan AI sekaligus. Bersama kami, Darwin memimpin proyek dan tim senior membangunnya: demo dalam 2 minggu, dan versi pertama tayang dalam sekitar 6 minggu."
         },
         {
           "q": "Anda di Bali: bagaimana kerja samanya?",
@@ -1042,7 +929,7 @@
       "Beranda Store Dashboard Epidom di demo langsung hanya-baca: aksi cepat untuk menjual, mengelola, dan meninjau (data contoh)",
       "Halaman konektor Claude Epidom: tanyakan kepada Claude tentang penjualan, stok, staf, dan keuangan, dijawab dari data toko itu sendiri (beta)"
     ],
-    "expeditoo": [
+    "expeditop": [
       "Formulir permintaan Expeditop: jelaskan pekerjaannya dalam satu kalimat, diketik atau didiktekan, dan asisten mengisi formulirnya (akun demo, nama fiktif)",
       "Tawaran di Expeditop: harga, slot waktu, dan kendaraan dari para kurir berdampingan, dengan tawaran balik dari pelanggan (akun demo, nama fiktif)",
       "Panel admin Expeditop: daftar pengemudi dan pendaftaran untuk operator, di komputer dan ponsel (akun demo, nama fiktif)",
@@ -1064,5 +951,157 @@
       "Slider sebelum-sesudah GLVitr'Clean: tiga pekerjaan nyata, teras keramik, atap kaca beranda, dan teras paving",
       "GLVitr'Clean di ponsel: beranda dan perbandingan sebelum-sesudah"
     ]
+  },
+  "BlueprintForm": {
+    "meta_fields": "KOLOM",
+    "meta_response": "RESPONS",
+    "meta_email": "EMAIL",
+    "response": "DALAM 24 JAM",
+    "labels": {
+      "name": "Nama Anda",
+      "contact": "Email atau WhatsApp",
+      "company": "Perusahaan dan ukuran tim",
+      "bottleneck": "Apa yang memperlambat Anda?"
+    },
+    "placeholders": {
+      "name": "mis. Sari Wijaya",
+      "email": "sari@perusahaan.co.id",
+      "whatsapp": "WhatsApp, mis. +62 812 3456 789",
+      "company": "mis. Acme Logistik",
+      "team_size": "Ukuran tim",
+      "bottleneck": "Satu kalimat sudah cukup. mis. Pesanan diketik dua kali, di Excel dan di WhatsApp."
+    },
+    "team_sizes": [
+      "Di bawah 20 orang",
+      "20–50 orang",
+      "50–200 orang",
+      "Lebih dari 200 orang"
+    ],
+    "contact_hint": "Salah satu saja sudah cukup.",
+    "errors": {
+      "required": "Mohon isi kolom ini.",
+      "contact": "Tambahkan email atau nomor WhatsApp.",
+      "email": "Mohon masukkan alamat email yang valid.",
+      "whatsapp": "Mohon masukkan nomor yang valid, dengan kode negara.",
+      "bottleneck": "Ceritakan sedikit lagi: satu kalimat sudah cukup.",
+      "api": "Terjadi kesalahan. Silakan coba lagi, atau kirim email kepada kami."
+    },
+    "submit": "Mulai dengan €300",
+    "sending": "Mengirim…",
+    "submit_note": "Belum ada yang perlu dibayar. Kami membalas dalam 24 jam.",
+    "call_label": "LEBIH SUKA BICARA DULU?",
+    "call_cta": "Pesan panggilan 30 menit",
+    "email_us": "ATAU EMAIL KAMI"
+  },
+  "BlueprintSprint": {
+    "eyebrow": "BLUEPRINT SPRINT · 2 MINGGU · €300",
+    "title": "Rencana dan demo yang berfungsi dalam 2 minggu, seharga €300",
+    "who_label": "Untuk siapa",
+    "who": "Pemilik bisnis dengan 20 sampai 200 karyawan yang masih bergantung pada spreadsheet dan terlalu banyak tool.",
+    "weeks_label": "Dua minggu itu",
+    "weeks": [
+      {
+        "label": "MINGGU 1",
+        "title": "Blueprint dan roadmap",
+        "body": "Kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap."
+      },
+      {
+        "label": "MINGGU 2",
+        "title": "Demo yang berfungsi",
+        "body": "Kami membangun demo yang berfungsi dan bisa Anda coba."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Harga",
+        "title": "€300",
+        "body": "Setengah di awal, setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan."
+      },
+      {
+        "label": "Yang tetap milik Anda",
+        "title": "Semuanya",
+        "body": "Blueprint, roadmap, dan demo, meskipun Anda berhenti."
+      },
+      {
+        "label": "Langkah berikutnya",
+        "title": "62% melanjutkan",
+        "body": "62% Blueprint Sprint berlanjut menjadi MVP Launch. Anda mendapat harga tetap setelah demo."
+      },
+      {
+        "label": "Batas",
+        "title": "3 per bulan",
+        "body": "Kami menerima 3 proyek baru per bulan."
+      }
+    ],
+    "form_label": "MULAI",
+    "form_title": "Mulai Blueprint Sprint saya",
+    "form_desc": "Ceritakan apa yang memperlambat Anda. Kami membalas dalam 24 jam, dalam bahasa Inggris atau Prancis.",
+    "success_title": "Terima kasih. Kami membalas dalam 24 jam.",
+    "success_desc": "Pesan Anda sudah kami terima. Anda akan mendapat catatan singkat berisi dua atau tiga pertanyaan, lalu panggilan 30 menit untuk merencanakan Blueprint Sprint Anda.",
+    "success_back": "Kembali ke beranda",
+    "proof_label": "Sudah dibangun dan berjalan hari ini",
+    "proof": [
+      {
+        "name": "Epidom",
+        "body": "POS yang dipakai 12 kafe, toko roti, dan restoran setiap hari.",
+        "cta": "Baca studi kasus"
+      },
+      {
+        "name": "Expeditop",
+        "body": "Dari Airtable dan n8n ke platform sendiri, dengan sekitar 70 pembaruan dalam 2 bulan.",
+        "cta": "Baca studi kasus"
+      }
+    ]
+  },
+  "Problem": {
+    "label": "HARGA DARI MASALAH INI",
+    "title": "Kesalahan manusia. Kerja manual yang membosankan. Terlalu banyak tool.",
+    "body": "Pesanan, stok, dan pekerjaan tersebar di Excel, WhatsApp, dan lima aplikasi lain. Tim Anda mengetik data yang sama dua kali. Ada saja yang terlewat. Anda kehilangan waktu dan uang setiap minggu."
+  },
+  "Alternatives": {
+    "label": "YANG BIASA DICOBA PEMILIK BISNIS",
+    "title": "Yang biasanya dicoba pemilik bisnis lebih dulu",
+    "items": [
+      {
+        "title": "Menambah staf admin.",
+        "body": "Biaya naik. Kesalahan tetap ada."
+      },
+      {
+        "title": "Membeli aplikasi siap pakai.",
+        "body": "Tidak cocok dengan cara kerja Anda, jadi tim kembali ke Excel."
+      },
+      {
+        "title": "Menyewa agensi besar.",
+        "body": "Rapat berbulan-bulan, dan tagihan €5.000+ hanya untuk perencanaan."
+      }
+    ]
+  },
+  "BetterWay": {
+    "label": "CARA YANG LEBIH BAIK",
+    "title": "Satu sistem, dibangun mengikuti cara kerja Anda",
+    "benefits": [
+      {
+        "title": "Lebih sedikit kesalahan manusia",
+        "body": "Data diketik sekali dan diperiksa secara otomatis."
+      },
+      {
+        "title": "Lebih sedikit kerja manual",
+        "body": "Otomatisasi dan AI mengerjakan tugas yang membosankan."
+      },
+      {
+        "title": "Di perangkat apa pun",
+        "body": "Berjalan di ponsel, tablet, dan komputer. Tidak perlu mengunduh apa pun."
+      },
+      {
+        "title": "Satu dashboard",
+        "body": "Pembayaran, akuntansi, pesan, dan berkas di satu tempat."
+      }
+    ],
+    "footer": "Kode Anda, akun Anda, semua login diserahkan."
+  },
+  "Resources": {
+    "eyebrow": "09 · SUMBER DAYA",
+    "title": "Basis pengetahuan.",
+    "link": "Jelajahi semua artikel"
   }
 }

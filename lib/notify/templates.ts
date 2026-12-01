@@ -1,6 +1,6 @@
 import { resend, FROM, FROM_NOTIFY, REPLY_TO, TO } from "./resend";
 import { CURRENT_VERSION } from "@/lib/content/changelog";
-import { CALLBACK_SLOT_LABELS } from "@/lib/notion/mappers";
+import { CALLBACK_SLOT_LABELS, intakeContact } from "@/lib/notion/mappers";
 import type { CalBookingRef } from "@/lib/cal/types";
 import type {
   IntakePayload,
@@ -171,23 +171,16 @@ function txt(lines: string[]) {
 
 export async function sendIntakeNotification(p: IntakePayload) {
   const html = shell(
-    "[INTAKE]",
+    "[BLUEPRINT SPRINT]",
     `
     ${sectionHead("Lead")}
     ${field("Company", p.company, true)}
-    ${field("Contact", `${p.yourName} · ${p.email}`)}
-    ${field("Location", p.basedIn)}
-    ${divider()}
-    ${sectionHead("Qualification")}
-    ${field("Revenue Stage", p.stage)}
-    ${field("Budget", p.budget)}
-    ${field("Start Window", p.startWindow)}
-    ${field("Source", p.source || "n/a")}
+    ${field("Contact", intakeContact(p))}
+    ${field("Team size", p.teamSize)}
+    ${field("Source", p.source || p.channel || "n/a")}
     ${divider()}
     ${sectionHead("Context")}
-    ${blockField("Bottleneck", p.bottleneck)}
-    ${blockField("Why Now", p.whyNow)}
-    ${p.triedSoFar ? blockField("Tried So Far", p.triedSoFar) : ""}
+    ${blockField("What slows them down", p.bottleneck)}
     ${ctaBtn("Open in Notion", `https://notion.so/${process.env.NOTION_DB_INTAKE}`)}
   `,
   );
@@ -196,26 +189,19 @@ export async function sendIntakeNotification(p: IntakePayload) {
     from: FROM_NOTIFY,
     to: TO,
     replyTo: REPLY_TO,
-    subject: `[Intake] ${p.company}, ${p.stage}`,
+    subject: `[Blueprint Sprint] ${p.company}, team ${p.teamSize}`,
     html,
     text: txt([
-      "New diagnostic intake submission.",
+      "New Blueprint Sprint enquiry.",
       "",
       `Company: ${p.company}`,
-      `Lead: ${p.yourName} <${p.email}>`,
-      `Location: ${p.basedIn}`,
-      `Revenue: ${p.stage}`,
-      `Budget: ${p.budget}`,
-      `Start: ${p.startWindow}`,
+      `Contact: ${intakeContact(p)}`,
+      `Team size: ${p.teamSize}`,
       "",
-      "Bottleneck:",
+      "What slows them down:",
       p.bottleneck,
       "",
-      "Why now:",
-      p.whyNow,
-      "",
-      `Tried so far: ${p.triedSoFar || "n/a"}`,
-      `Source: ${p.source || "n/a"}`,
+      `Source: ${p.source || p.channel || "n/a"}`,
       "",
       `Open in Notion: https://notion.so/${process.env.NOTION_DB_INTAKE}`,
     ]),
@@ -380,6 +366,8 @@ export async function sendWaitlistNotification(p: WaitlistPayload) {
 // ─── 4 submitter confirmation functions ────────────────────────────────────
 
 export async function sendIntakeConfirmation(p: IntakePayload) {
+  // WhatsApp-only enquiries have no address to confirm to.
+  if (!p.email) return;
   const html = shell(
     "[RECEIVED]",
     `
@@ -387,21 +375,20 @@ export async function sendIntakeConfirmation(p: IntakePayload) {
     <tr>
       <td colspan="2" style="padding:0 0 20px;">
         <p style="margin:0;font-family:'Rubik',system-ui,sans-serif;font-size:15px;color:${T.white};line-height:1.6;">
-          Hi <strong>${p.yourName}</strong>, we've received your diagnostic submission for <strong style="color:${T.accent};">${p.company}</strong>.
+          Hi <strong>${p.yourName}</strong>, we've received your Blueprint Sprint request for <strong style="color:${T.accent};">${p.company}</strong>.
         </p>
       </td>
     </tr>
     <tr>
       <td colspan="2" style="padding:0 0 20px;">
         <p style="margin:0;font-family:'Rubik',system-ui,sans-serif;font-size:13px;color:${T.soft};line-height:1.7;">
-          We review every submission personally. If there's a strong fit, you'll hear from us within <strong style="color:${T.white};">24 hours</strong>, directly from the founder, not a template.
+          We read every request ourselves. You'll hear from us within <strong style="color:${T.white};">24 hours</strong>, with two or three questions and a time for a 30-minute call.
         </p>
       </td>
     </tr>
     ${divider()}
     ${field("Submitted for", p.company)}
-    ${field("Revenue stage", p.stage)}
-    ${field("Start window", p.startWindow)}
+    ${field("Team size", p.teamSize)}
     <tr>
       <td colspan="2" style="padding:16px 0 0;">
         <div style="background:${T.accentDim};border:1px solid ${T.accentBdr};border-radius:10px;padding:14px 16px;">
@@ -416,19 +403,18 @@ export async function sendIntakeConfirmation(p: IntakePayload) {
     from: FROM,
     to: p.email,
     replyTo: REPLY_TO,
-    subject: `We received your Diagnostic, PRIONATION.io`,
+    subject: `We received your Blueprint Sprint request, PRIONATION.io`,
     headers: { 'List-Unsubscribe': `<mailto:${REPLY_TO}?subject=Unsubscribe>` },
     html,
     text: txt([
       `Hi ${p.yourName},`,
       "",
-      `We've received your diagnostic submission for ${p.company}.`,
+      `We've received your Blueprint Sprint request for ${p.company}.`,
       "",
-      "We review every submission personally. If there's a strong fit, you'll hear from us within 24 hours, directly from the founder, not a template.",
+      "We read every request ourselves. You'll hear from us within 24 hours, with two or three questions and a time for a 30-minute call.",
       "",
       `Submitted for: ${p.company}`,
-      `Revenue stage: ${p.stage}`,
-      `Start window: ${p.startWindow}`,
+      `Team size: ${p.teamSize}`,
       "",
       "Questions? Reply to this email or reach us at consult@prionation.io",
       "",

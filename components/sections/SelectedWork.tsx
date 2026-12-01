@@ -1,12 +1,13 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { useTranslations } from "next-intl";
 import { m } from "framer-motion";
-import { SectionHead } from "../ui/Atoms";
+import { SectionHead, Btn } from "../ui/Atoms";
 import { Link } from "@/i18n/routing";
 import { staggerSlow, fadeUp } from "@/lib/motion";
 import { ShowcaseSlideshow } from "../ui/ShowcaseSlideshow";
+import { trackEvent } from "@/lib/analytics/events";
 
 type CaseData = {
   name: string;
@@ -16,14 +17,16 @@ type CaseData = {
   body: string;
 };
 
-// Index-aligned with messages/*.json → SelectedWork.cases. On desktop the first
-// VISIBLE_CASES (product and platform work) show; the rest (the local-business
-// sites) sit behind the "View more" toggle. The phone carousel shows them all.
-const CASE_SLUGS = ["epidom", "expeditoo", "acte", "the-lead-agent", "serrurier-paris-express", "glvitr-clean"];
-const VISIBLE_CASES = 4;
-// null = no public demo. The "expeditoo" slug is the Expedion × Expeditop case
-// (Expeditoo was renamed Expeditop on 2026-11-20); its demo is the live
-// marketplace at www.expeditop.fr, which leads its slideshow.
+// Index-aligned with messages/*.json → SelectedWork.cases. The first FEATURED
+// cases lead the section as large cards with a quote (SelectedWork.featured,
+// same order); the rest follow as "More builds" tiles.
+const CASE_SLUGS = ["epidom", "expeditop", "acte", "the-lead-agent", "serrurier-paris-express", "glvitr-clean"];
+const FEATURED = 2;
+
+type FeaturedData = { kicker: string; quote: string; by: string };
+type Stat = { value: string; label: string };
+// null = no public demo. The Expeditop demo is the live marketplace at
+// www.expeditop.fr, which leads its slideshow.
 // Epidom's demo is its read-only live demo café on epidom.fr (the old
 // epidom-eight.vercel.app deployment was paused when Epidom moved hosting).
 const CASE_DEMOS: (string | null)[] = [
@@ -93,7 +96,7 @@ function MobileCarousel({ children }: { children: React.ReactNode[] }) {
   return (
     <div
       ref={scrollRef}
-      className="relative w-[100vw] -ml-[var(--page-x)] flex overflow-x-auto snap-x snap-mandatory md:hidden mt-8 py-4 scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+      className="relative w-[100vw] -ml-[var(--page-x)] flex overflow-x-auto snap-x snap-mandatory md:hidden mt-4 py-4 scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
       style={{ scrollPaddingLeft: "var(--page-x)" }}
     >
       <div className="flex gap-4 px-[var(--page-x)] w-max">
@@ -116,90 +119,111 @@ function MobileCarousel({ children }: { children: React.ReactNode[] }) {
   );
 }
 
+/* Lead case: the picture, one line of fact, and the client's own words. Only
+   confirmed quotes and numbers go in messages/*.json → SelectedWork.featured. */
+function FeaturedCase({
+  c, f, slug, demo, viewLabel, demoLabel,
+}: {
+  c: CaseData; f: FeaturedData; slug: string; demo: string | null; viewLabel: string; demoLabel: string;
+}) {
+  return (
+    <m.article
+      variants={fadeUp}
+      className="bg-card rounded-[24px] p-5 md:p-7 flex flex-col gap-5 border border-line h-full"
+    >
+      <div className="rounded-xl aspect-[16/10] shrink-0 relative overflow-hidden bg-card-soft border border-line-soft">
+        <ShowcaseSlideshow slug={slug} alt={c.name} sizes="(min-width: 768px) 50vw, 100vw" />
+      </div>
+      <div>
+        <h3 className="font-sans font-extrabold text-[22px] md:text-[26px] text-white tracking-tight uppercase m-0">{c.name}</h3>
+        <div className="font-pixel text-[9px] tracking-[0.16em] text-accent uppercase mt-1.5">{f.kicker}</div>
+      </div>
+      <p className="text-white text-[15px] md:text-[17px] leading-[1.55] font-medium m-0">{c.body}</p>
+      <figure className="m-0 border-l-2 border-accent pl-5">
+        <blockquote className="m-0 text-soft text-[14px] md:text-[15px] leading-[1.65]">“{f.quote}”</blockquote>
+        <figcaption className="mt-3 text-[12px] md:text-[13px] text-muted font-semibold">{f.by}</figcaption>
+      </figure>
+      <div className="mt-auto pt-2 flex items-center justify-between gap-3">
+        <Link href={`/showcases/${slug}`} className="group inline-flex items-center gap-2 text-[12px] font-bold text-accent">
+          {viewLabel}{" "}
+          <span aria-hidden="true" className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
+        </Link>
+        {demo && (
+          <a
+            href={demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${c.name} — ${demoLabel}`}
+            className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted hover:text-white transition-colors"
+          >
+            {demoLabel} <span aria-hidden="true">↗</span>
+          </a>
+        )}
+      </div>
+    </m.article>
+  );
+}
+
 export function SelectedWork() {
   const t = useTranslations("SelectedWork");
   const cases = t.raw("cases") as CaseData[];
+  const featured = t.raw("featured") as FeaturedData[];
+  const stats = t.raw("stats") as Stat[];
 
-  const caseCards = cases.map((c, i) => (
-    <CaseTile key={i} c={c} slug={CASE_SLUGS[i]} demo={CASE_DEMOS[i]} viewLabel={t("view_project")} demoLabel={t("live_demo")} />
+  const moreCards = cases.slice(FEATURED).map((c, i) => (
+    <CaseTile key={i} c={c} slug={CASE_SLUGS[i + FEATURED]} demo={CASE_DEMOS[i + FEATURED]} viewLabel={t("view_project")} demoLabel={t("live_demo")} />
   ));
 
-  // `open` drives the reveal; `settled` lifts the clipping once the row has fully
-  // opened, so the tiles' hover lift and shadow aren't cut off.
-  const [open, setOpen] = useState(false);
-  const [settled, setSettled] = useState(false);
-  const toggle = () => {
-    const next = !open;
-    setOpen(next);
-    // With reduced motion there is no transition, so no transitionend to wait for.
-    setSettled(next && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const goStart = () => {
+    trackEvent("proof_cta_click");
+    window.location.hash = "engage?tab=diagnostic";
+    document.getElementById("engage")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
     <section id="selected-work" className="relative px-page-x py-[140px] max-w-max-w mx-auto">
-      <SectionHead n="03" label={t("label")} title={t("title")} link={t("link")} linkHref="/showcases" />
+      <SectionHead n="04" label={t("label")} title={t("title")} link={t("link")} linkHref="/showcases" />
 
-      {/* Desktop Grid */}
+      {/* Lead cases, with quotes */}
       <m.div
         variants={staggerSlow}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="hidden md:grid md:grid-cols-2 gap-5 mt-10"
+        className="grid grid-cols-1 md:grid-cols-2 gap-5"
       >
-        {caseCards.slice(0, VISIBLE_CASES)}
+        {cases.slice(0, FEATURED).map((c, i) => (
+          <FeaturedCase key={c.name} c={c} f={featured[i]} slug={CASE_SLUGS[i]} demo={CASE_DEMOS[i]} viewLabel={t("view_project")} demoLabel={t("live_demo")} />
+        ))}
       </m.div>
 
-      {/* Desktop "View more": the remaining tiles stay in the DOM (crawlable) but
-          collapsed and inert until opened; the 0fr→1fr grid row animates the height. */}
-      <div
-        id="selected-work-more"
-        inert={!open}
-        onTransitionEnd={(e) => {
-          if (e.target === e.currentTarget && e.propertyName === "grid-template-rows") setSettled(open);
-        }}
-        className={`hidden md:grid transition-[grid-template-rows,opacity] duration-500 ease-out motion-reduce:transition-none ${open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+      {/* More builds */}
+      <h3 className="font-pixel text-[10px] tracking-[0.15em] text-muted uppercase mt-16 mb-0">{t("more_label")}</h3>
+      <m.div
+        variants={staggerSlow}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: "-80px" }}
+        className="hidden md:grid md:grid-cols-2 gap-5 mt-6"
       >
-        <div className={`min-h-0 ${settled ? "overflow-visible" : "overflow-hidden"}`}>
-          <m.div
-            variants={staggerSlow}
-            initial="hidden"
-            animate={open ? "visible" : "hidden"}
-            className="grid md:grid-cols-2 gap-5 pt-5"
-          >
-            {caseCards.slice(VISIBLE_CASES)}
-          </m.div>
-        </div>
-      </div>
+        {moreCards}
+      </m.div>
+      <MobileCarousel>{moreCards}</MobileCarousel>
 
-      <div className="hidden md:flex justify-center mt-8">
-        <button
-          type="button"
-          onClick={toggle}
-          aria-expanded={open}
-          aria-controls="selected-work-more"
-          className={`group inline-flex items-center gap-2 rounded-full px-4 py-2 font-sans text-[12px] font-bold uppercase tracking-[0.14em] text-muted transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${open ? "" : "view-more-pulse"}`}
-        >
-          {open ? t("view_less") : t("view_more")}
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={2.2}
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            className={`h-3.5 w-3.5 transition-transform duration-300 ${open ? "rotate-180" : "view-more-bob"}`}
-          >
-            <path d="M12 5v14M6 13l6 6 6-6" />
-          </svg>
-        </button>
+      {/* Stats + the next step */}
+      <dl className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-[1px] bg-line rounded-[20px] overflow-hidden border border-line m-0">
+        {stats.map((s) => (
+          <div key={s.label} className="bg-card p-6 md:p-7 flex flex-col-reverse gap-2">
+            <dt className="text-soft text-[14px] leading-[1.5]">{s.label}</dt>
+            <dd className="m-0 font-sans font-extrabold text-white text-[34px] md:text-[42px] tracking-[-0.03em] leading-none">{s.value}</dd>
+          </div>
+        ))}
+      </dl>
+      <div className="mt-10 flex justify-center">
+        <Btn variant="primary" onClick={goStart}>
+          {t("cta")} <span className="text-[12px] opacity-80">→</span>
+        </Btn>
       </div>
-
-      {/* Mobile Carousel */}
-      <MobileCarousel>
-        {caseCards}
-      </MobileCarousel>
     </section>
   );
 }

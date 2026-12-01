@@ -18,7 +18,7 @@ export const pagesId: LocalePages = {
       metaDescription:
         "Mengapa PRIONATION menulis suite eval sebelum prompt — prinsip rekayasa yang membuat AI produksi harga tetap menjadi jujur.",
       badge: "Metodologi · 01",
-      tldr: "Eval sebelum fitur berarti menulis suite uji yang mendefinisikan 'berfungsi' sebelum membangun AI yang harus melewatinya. Inilah prinsip yang memungkinkan harga tetap dan garansi pasca-peluncuran: tanpa ukuran 'selesai' yang disepakati, baik klien maupun pembangun tidak bisa mengatakan apakah sistem berhasil.",
+      tldr: "Eval sebelum fitur berarti menulis suite uji yang mendefinisikan 'berfungsi' sebelum membangun AI yang harus melewatinya. Inilah prinsip yang memungkinkan harga tetap: tanpa ukuran 'selesai' yang disepakati, baik klien maupun pembangun tidak bisa mengatakan apakah sistem berhasil.",
       h1: "Eval sebelum fitur: suite uji sebelum prompt",
       intro: [
         "Dalam perangkat lunak konvensional, uji memeriksa bahwa kode melakukan yang seharusnya. Dalam AI, padanannya — eval — melakukan sesuatu yang lebih mendasar: mendefinisikan apa arti 'seharusnya' bagi sistem probabilistik. PRIONATION menulisnya lebih dulu, sebelum prompt atau model mana pun dipilih.",
@@ -42,22 +42,22 @@ export const pagesId: LocalePages = {
         {
           h2: "Bagaimana PRIONATION menerapkannya",
           body: [
-            "Setiap Build dimulai dengan menyusun dataset acuan dari input nyata dan representatif, serta menentukan rubrik penilaian masing-masing — pencocokan persis bila sesuai, penilaian oleh model bila perlu pertimbangan, dengan ambang eksplisit. Ini menjadi pemeriksaan regresi otomatis yang berjalan di CI pada setiap perubahan.",
-            "Suite eval dispesifikasikan selama Diagnostic dua minggu, sebelum Build ditawarkan. Itu disengaja: suite adalah kontraknya. Itulah dasar penetapan harga tetap dan tolok ukur garansi pasca-peluncuran empat minggu.",
+            "Setiap MVP Launch dimulai dengan menyusun dataset acuan dari input nyata dan representatif, serta menentukan rubrik penilaian masing-masing — pencocokan persis bila sesuai, penilaian oleh model bila perlu pertimbangan, dengan ambang eksplisit. Ini menjadi pemeriksaan regresi otomatis yang berjalan di CI pada setiap perubahan.",
+            "Definisi 'berfungsi' disepakati selama Blueprint Sprint dua minggu, bersama blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba, sebelum harga MVP Launch diberikan. Itu disengaja: definisi itulah kontraknya, dan suite eval adalah cara mengukurnya. Itulah dasar penetapan harga tetap.",
           ],
         },
         {
           h2: "Bagaimana kaitannya dengan tiga prinsip lain",
           body: [
             "Eval memberi makan telemetri: logika penilaian yang sama yang menjadi gerbang build dijalankan terhadap trafik produksi, sehingga performa langsung diukur dengan tolok ukur yang sama dengan build. Eval bergantung pada infrastruktur yang dimiliki, karena dataset acuan dan harness eval adalah aset klien yang dikirim bersama kode.",
-            "Dan eval membuat pod ramping menjadi mungkin. Tim kecil bisa bergerak cepat justru karena suite eval menangkap regresi secara otomatis, menghapus QA manual yang jika tidak akan memperlambat pod dua hingga tiga orang.",
+            "Dan eval membuat pod ramping menjadi mungkin. Tim kecil bisa bergerak cepat justru karena suite eval menangkap regresi secara otomatis, menghapus QA manual yang jika tidak akan memperlambat tim senior yang kecil.",
           ],
         },
         {
           h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
           body: [
             "Harga tetap hanya jujur jika 'selesai' didefinisikan sebelum angka disepakati. Eval adalah definisi itu. Eval mengubah masalah riset terbuka menjadi masalah rekayasa yang berbatas: bangun sistem yang skornya di atas ambang pada suite yang disepakati.",
-            "Itulah sebabnya PRIONATION memperlakukan spesifikasi eval sebagai keluaran sebenarnya dari Diagnostic. Begitu ia ada, Build menjadi minim risiko bagi kedua pihak — ruang lingkup tidak bisa membengkak diam-diam, dan hasilnya tidak bisa diperdebatkan.",
+            "Itulah sebabnya PRIONATION menyepakati definisi 'selesai' selama Blueprint Sprint, sebelum MVP Launch dihargai. Begitu ia ada, MVP Launch menjadi minim risiko bagi kedua pihak — ruang lingkup tidak bisa membengkak diam-diam, dan hasilnya tidak bisa diperdebatkan.",
           ],
         },
         {
@@ -75,15 +75,15 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Mengapa menulis eval sebelum prompt?",
-          a: "Karena eval mendefinisikan apa arti 'berfungsi'. Menulisnya lebih dulu membuat keberhasilan terukur dan disepakati sebelum build, yang memungkinkan harga tetap dan garansi nyata. Membangun dulu dan menguji belakangan membuat 'selesai' tak terdefinisi.",
+          a: "Karena eval mendefinisikan apa arti 'berfungsi'. Menulisnya lebih dulu membuat keberhasilan terukur dan disepakati sebelum build, yang memungkinkan harga tetap. Membangun dulu dan menguji belakangan membuat 'selesai' tak terdefinisi.",
         },
         {
           q: "Bagaimana ini memungkinkan harga tetap?",
-          a: "Harga tetap hanya jujur jika garis akhir ditentukan di muka. Suite eval adalah garis akhir itu: Build dihargai dan digaransi atas kelulusannya, sehingga ruang lingkup tidak bisa membengkak diam-diam.",
+          a: "Harga tetap hanya jujur jika garis akhir ditentukan di muka. Suite eval adalah garis akhir itu: MVP Launch dihargai atas kelulusannya, sehingga ruang lingkup tidak bisa membengkak diam-diam.",
         },
         {
           q: "Apakah eval memperlambat build?",
-          a: "Justru mempercepat. Pemeriksaan eval otomatis di CI menangkap regresi seketika, menghapus siklus QA manual. Itulah yang memungkinkan pod dua hingga tiga orang bergerak cepat tanpa merusak.",
+          a: "Justru mempercepat. Pemeriksaan eval otomatis di CI menangkap regresi seketika, menghapus siklus QA manual. Itulah yang memungkinkan tim senior yang kecil bergerak cepat tanpa merusak.",
         },
         {
           q: "Siapa yang memiliki suite eval?",
@@ -106,7 +106,7 @@ export const pagesId: LocalePages = {
       metaDescription:
         "Bagaimana PRIONATION menginstrumentasi AI produksi sejak penerapan pertama — praktik observabilitas yang mengakhiri perdebatan 'modelnya salah'.",
       badge: "Metodologi · 02",
-      tldr: "Telemetri sejak hari pertama berarti menginstrumentasi sistem AI untuk mencatat apa yang dilakukannya, pada input apa, dan seberapa baik — sejak permintaan produksi pertamanya. Ini mengubah 'modelnya terasa aneh' menjadi bukti, dan begitulah retainer dan setiap iterasi berikutnya tetap berpijak pada kenyataan, bukan opini.",
+      tldr: "Telemetri sejak hari pertama berarti menginstrumentasi sistem AI untuk mencatat apa yang dilakukannya, pada input apa, dan seberapa baik — sejak permintaan produksi pertamanya. Ini mengubah 'modelnya terasa aneh' menjadi bukti, dan begitulah fase Development Partner dan setiap iterasi berikutnya tetap berpijak pada kenyataan, bukan opini.",
       h1: "Telemetri sejak hari pertama: data produksi di atas opini",
       intro: [
         "Sebagian besar sistem AI diterapkan secara buta. Mereka menghasilkan keluaran, keluaran itu sampai ke pengguna, dan tak seorang pun bisa mengatakan setelahnya apa yang sebenarnya dilakukan sistem atau mengapa. PRIONATION menginstrumentasi sejak permintaan pertama, agar sistem menjelaskan dirinya sendiri.",
@@ -138,14 +138,14 @@ export const pagesId: LocalePages = {
           h2: "Bagaimana kaitannya dengan tiga prinsip lain",
           body: [
             "Telemetri adalah separuh 'saat berjalan' dari eval: suite mendefinisikan standar, telemetri mengukurnya terus-menerus terhadap trafik nyata. Ia berada di infrastruktur yang dimiliki, sehingga catatan operasional — sering kali aset paling berharga yang dihasilkan sebuah build — menjadi milik klien.",
-            "Ia juga menjaga kejujuran pod ramping dari waktu ke waktu. Retainer hanya layak dibayar jika efeknya terlihat; telemetri membuat dampak setiap iterasi terukur, sehingga pekerjaan pod yang berkelanjutan dinilai dari pergerakan angka nyata.",
+            "Ia juga menjaga kejujuran pod ramping dari waktu ke waktu. Dukungan berkelanjutan hanya layak dibayar jika efeknya terlihat; telemetri membuat dampak setiap iterasi terukur, sehingga pekerjaan Development Partner dinilai dari pergerakan angka nyata.",
           ],
         },
         {
           h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
           body: [
-            "Garansi pasca-peluncuran empat minggu tak berarti tanpa telemetri. Untuk menghormati 'kami perbaiki jika turun di bawah ambang eval', Anda harus bisa melihat, di produksi, apakah memang demikian. Telemetri yang membuat garansi menjadi komitmen terukur, bukan slogan.",
-            "Ia juga membatasi retainer. Karena dampak dapat diamati, pekerjaan berkelanjutan dilingkupi terhadap sinyal nyata alih-alih 'terus tingkatkan' yang tak berujung — justru jenis variansi yang harus dihapus agar penetapan harga tetap dan terprediksi mungkin.",
+            "Perbaikan setelah peluncuran tak berarti tanpa telemetri. Untuk memperbaiki apa yang turun di bawah ambang eval, Anda harus bisa melihat, di produksi, apakah memang demikian. Telemetri yang membuat dukungan pasca-peluncuran terukur, bukan slogan.",
+            "Ia juga membatasi fase Development Partner. Karena dampak dapat diamati, pekerjaan berkelanjutan dilingkupi terhadap sinyal nyata alih-alih 'terus tingkatkan' yang tak berujung — justru jenis variansi yang harus dihapus agar penetapan harga tetap dan terprediksi mungkin.",
           ],
         },
       ],
@@ -167,8 +167,8 @@ export const pagesId: LocalePages = {
           a: "Di infrastruktur klien sendiri. Ia bagian dari infrastruktur yang dimiliki, sehingga catatan operasional tetap pada klien dan terus berfungsi setelah proyek berakhir.",
         },
         {
-          q: "Bagaimana telemetri mendukung garansi dan retainer?",
-          a: "Garansi menjanjikan perbaikan jika kualitas produksi turun di bawah ambang eval yang disepakati; telemetri yang membuat Anda melihatnya. Untuk retainer, ia membuat dampak setiap iterasi terukur, sehingga pekerjaan berkelanjutan dinilai dari angka nyata.",
+          q: "Bagaimana telemetri mendukung pekerjaan setelah peluncuran?",
+          a: "Setelah peluncuran, fase Development Partner mencakup dukungan, perbaikan dari masukan, dan fitur baru. Telemetri yang membuat Anda melihat kapan kualitas produksi turun di bawah ambang eval yang disepakati, dan ia membuat dampak setiap iterasi terukur, sehingga pekerjaan berkelanjutan dinilai dari angka nyata.",
         },
         {
           q: "Apa yang sebenarnya Anda catat dalam sistem AI?",
@@ -211,7 +211,7 @@ export const pagesId: LocalePages = {
         {
           h2: "Bagaimana PRIONATION menerapkannya",
           body: [
-            "Penyediaan dilakukan di akun klien pada hari pertama Build. Kode dikomit ke repositori klien; infrastruktur didefinisikan sebagai kode agar dapat direproduksi dan diperiksa; rahasia menjadi milik klien sejak awal. Sebuah runbook serah terima mendokumentasikan setiap kredensial, layanan, dan prosedur operasional.",
+            "Penyediaan dilakukan di akun klien pada hari pertama MVP Launch. Kode dikomit ke repositori klien; infrastruktur didefinisikan sebagai kode agar dapat direproduksi dan diperiksa; rahasia menjadi milik klien sejak awal. Sebuah runbook serah terima mendokumentasikan setiap kredensial, layanan, dan prosedur operasional.",
             "Tidak ada yang esensial melewati layanan milik PRIONATION. Ujinya sederhana dan diterapkan dengan sengaja: jika PRIONATION lenyap dalam semalam, sistem tetap berjalan dan tim klien sendiri dapat mengoperasikannya.",
           ],
         },
@@ -219,7 +219,7 @@ export const pagesId: LocalePages = {
           h2: "Bagaimana kaitannya dengan tiga prinsip lain",
           body: [
             "Infrastruktur yang dimiliki adalah tempat eval dan telemetri berlabuh: dataset acuan, harness eval, dan telemetri produksi semuanya aset klien, sehingga standar dan catatan operasional tetap pada klien. Inilah yang membuat prinsip-prinsip itu tahan lama, bukan pinjaman.",
-            "Ia juga membentuk hubungan pod ramping: karena klien memiliki segalanya, retainer adalah pilihan sejati yang diperbarui atas nilai, bukan ketergantungan yang tak bisa ditinggalkan.",
+            "Ia juga membentuk hubungan pod ramping: karena klien memiliki segalanya, melanjutkan dengan Development Partner adalah pilihan sejati yang diambil atas nilai, bukan ketergantungan yang tak bisa ditinggalkan.",
           ],
         },
         {
@@ -245,7 +245,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Bisakah kami mengoperasikan sistem tanpa PRIONATION?",
-          a: "Ya — itulah uji desain yang eksplisit. Infrastruktur sebagai kode, runbook terdokumentasi, dan kredensial yang dipegang klien berarti tim Anda sendiri dapat menjalankannya, dan retainer opsional adalah pilihan, bukan keharusan.",
+          a: "Ya — itulah uji desain yang eksplisit. Infrastruktur sebagai kode, runbook terdokumentasi, dan kredensial yang dipegang klien berarti tim Anda sendiri dapat menjalankannya, dan melanjutkan dengan PRIONATION sebagai Development Partner adalah pilihan, bukan keharusan.",
         },
         {
           q: "Bagaimana kepemilikan terkait data dan kepatuhan?",
@@ -253,7 +253,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Apakah memiliki infrastruktur berarti kami harus memeliharanya sendiri?",
-          a: "Tidak. Kepemilikan adalah soal kendali dan jalan keluar, bukan kewajiban. Anda memegang kode, hosting, dan akun, dan Anda bisa menjalankannya sendiri, menahan PRIONATION lewat Retainer, atau menyerahkannya ke tim lain — intinya pilihan selalu ada di tangan Anda, tidak terkunci pada satu vendor.",
+          a: "Tidak. Kepemilikan adalah soal kendali dan jalan keluar, bukan kewajiban. Anda memegang kode, hosting, dan akun, dan Anda bisa menjalankannya sendiri, mempertahankan PRIONATION sebagai Development Partner, atau menyerahkannya ke tim lain — intinya pilihan selalu ada di tangan Anda, tidak terkunci pada satu vendor.",
         },
         {
           q: "Apa yang mencegah ini menjadi masalah kami begitu Anda pergi?",
@@ -266,20 +266,20 @@ export const pagesId: LocalePages = {
       navLabel: "Pod ramping, jam tetap",
       seoTitle: "Pod ramping, jam tetap · PRIONATION",
       metaDescription:
-        "Bagaimana pod 2–3 insinyur dan jam 8 minggu memungkinkan pengiriman AI harga tetap — kaitan antara metodologi PRIONATION dan model komersialnya.",
+        "Bagaimana tim senior kecil dan jam tetap memungkinkan pengiriman AI harga tetap — kaitan antara metodologi PRIONATION dan model komersialnya.",
       badge: "Metodologi · 04",
-      tldr: "Pod ramping, jam tetap berarti tim senior kecil — dua hingga tiga insinyur — yang mengirim pada irama tetap delapan minggu alih-alih jadwal terbuka. Ini ekspresi komersial dari tiga prinsip lain: hanya karena eval, telemetri, dan infrastruktur yang dimiliki menghapus variansi, maka jam tetap dan harga tetap bisa dijanjikan dengan jujur.",
+      tldr: "Pod ramping, jam tetap berarti tim senior kecil yang mengirim pada jam tetap — demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu — alih-alih jadwal terbuka. Ini ekspresi komersial dari tiga prinsip lain: hanya karena eval, telemetri, dan infrastruktur yang dimiliki menghapus variansi, maka jam tetap dan harga tetap bisa dijanjikan dengan jujur.",
       h1: "Pod ramping, jam tetap: bagaimana harga tetap menjadi mungkin",
       intro: [
         "Sebagian besar proyek AI dijual per jam atau per bulan karena pekerjaannya terasa tak terprediksi. PRIONATION menjual ruang lingkup tetap pada jam tetap — dan alasan ia bisa bukanlah optimisme melainkan metode.",
-        "Prinsip ini adalah tempat rekayasa bertemu model komersial. Ia menjelaskan mengapa Diagnostic wajib dan mengapa tim kecil adalah keunggulan, bukan keterbatasan.",
+        "Prinsip ini adalah tempat rekayasa bertemu model komersial. Ia menjelaskan mengapa Blueprint Sprint didahulukan dan mengapa tim kecil adalah keunggulan, bukan keterbatasan.",
       ],
       sections: [
         {
           h2: "Apa arti prinsip ini",
           body: [
-            "Pod adalah tim senior lintas fungsi yang kecil — biasanya dua hingga tiga insinyur — yang memiliki sebuah build dari ujung ke ujung. Jam tetap adalah unit pengiriman delapan minggu yang dikomitmenkan pod. Kombinasinya sengaja dibatasi: cukup kecil untuk bergerak tanpa beban koordinasi, cukup terbatas waktu untuk memaksa prioritas.",
-            "Batasan itulah intinya. Jam tetap mengubah 'apa yang bisa kita bangun?' menjadi 'apa satu hal paling bernilai yang bisa kita kirim dan keraskan dalam delapan minggu?'",
+            "Pod adalah tim senior lintas fungsi yang kecil yang memiliki sebuah build dari ujung ke ujung: Darwin memimpin setiap proyek, dan tim senior di Bali membangunnya. Jam tetap adalah jadwal yang dikomitmenkan pod: demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu. Kombinasinya sengaja dibatasi: cukup kecil untuk bergerak tanpa beban koordinasi, cukup terbatas waktu untuk memaksa prioritas.",
+            "Batasan itulah intinya. Jam tetap mengubah 'apa yang bisa kita bangun?' menjadi 'apa satu hal paling bernilai yang bisa kita kirim dalam sekitar enam minggu?'",
           ],
         },
         {
@@ -292,8 +292,8 @@ export const pagesId: LocalePages = {
         {
           h2: "Bagaimana PRIONATION menerapkannya",
           body: [
-            "Delapan minggu punya bentuk: kira-kira dua minggu arsitektur dan penyiapan eval, empat minggu build terhadap eval itu, dan dua minggu pengerasan serta penyetelan yang dipandu telemetri. Pod cukup kecil sehingga setiap orang memegang seluruh sistem di kepalanya, dan itulah yang menjaga jam tetap tetap realistis.",
-            "Yang penting, harga tetap baru ditawarkan setelah Diagnostic dua minggu, karena saat itulah ruang lingkup dipetakan dan kriteria eval ditetapkan. PRIONATION tidak menawarkan harga Build tetap pada masalah yang belum dipetakan.",
+            "Jam itu punya bentuk. Blueprint Sprint dua minggu lebih dulu: minggu pertama menghasilkan blueprint dan roadmap dari masalah dan data Anda, minggu kedua demo yang berfungsi dan bisa Anda coba. MVP Launch satu bulan menyusul: sistem disiapkan, tool Anda dihubungkan, dan versi pertama tayang. Pod cukup kecil sehingga setiap orang memegang seluruh sistem di kepalanya, dan itulah yang menjaga jam tetap tetap realistis.",
+            "Yang penting, harga MVP Launch tetap baru diberikan setelah demo, di akhir Blueprint Sprint dua minggu, karena saat itulah ruang lingkup dipetakan. PRIONATION tidak menawarkan harga MVP Launch tetap pada masalah yang belum dipetakan.",
           ],
         },
         {
@@ -306,7 +306,7 @@ export const pagesId: LocalePages = {
         {
           h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
           body: [
-            "Harga tetap dan jam tetap adalah janji yang sama dilihat secara komersial dan operasional. Janji itu hanya aman dibuat ketika metodologi menyerap variansi — yang persis diverifikasi Diagnostic sebelum sebuah angka diberikan.",
+            "Harga tetap dan jam tetap adalah janji yang sama dilihat secara komersial dan operasional. Janji itu hanya aman dibuat ketika metodologi menyerap variansi — yang persis diverifikasi Blueprint Sprint sebelum sebuah angka diberikan.",
             "Itulah sebabnya tak ada harga tetap yang jujur tanpa metode di baliknya. Agensi yang menawarkan harga tetap untuk AI tanpa eval, telemetri, dan infrastruktur yang dimiliki sedang menyerap risiko tersembunyi, atau diam-diam beralih ke tagihan per jam saat risiko itu menggigit.",
           ],
         },
@@ -314,15 +314,15 @@ export const pagesId: LocalePages = {
       faq: [
         {
           q: "Apa itu pod PRIONATION?",
-          a: "Tim senior kecil — biasanya dua hingga tiga insinyur — yang memiliki sebuah build dari ujung ke ujung pada jam tetap delapan minggu. Kecil secara desain, agar tim bergerak tanpa beban koordinasi dan memegang seluruh sistem di kepala.",
+          a: "Tim senior kecil yang memiliki sebuah build dari ujung ke ujung pada jam tetap: Darwin memimpin setiap proyek, dan tim senior di Bali membangunnya. Kecil secara desain, agar tim bergerak tanpa beban koordinasi dan memegang seluruh sistem di kepala.",
         },
         {
-          q: "Mengapa delapan minggu?",
-          a: "Jam tetap memaksa prioritas: ia mengubah pertanyaan terbuka menjadi 'apa satu hal paling bernilai yang bisa kita kirim dan keraskan dalam delapan minggu?' Iramanya kira-kira dua minggu arsitektur, empat minggu build, dua minggu pengerasan.",
+          q: "Mengapa jam tetap?",
+          a: "Jam tetap memaksa prioritas: ia mengubah pertanyaan terbuka menjadi 'apa satu hal paling bernilai yang bisa kita kirim dalam sekitar enam minggu?' Iramanya adalah Blueprint Sprint dua minggu yang berakhir dengan demo yang berfungsi, lalu MVP Launch satu bulan yang menayangkan versi pertama.",
         },
         {
-          q: "Mengapa Diagnostic wajib sebelum harga tetap?",
-          a: "Karena harga tetap hanya jujur setelah ruang lingkup dipetakan dan kriteria eval ditetapkan. Diagnostic dua minggu melakukannya; PRIONATION tidak menawarkan harga Build tetap pada masalah yang belum dipetakan.",
+          q: "Mengapa Blueprint Sprint mendahului harga tetap?",
+          a: "Karena harga tetap hanya jujur setelah ruang lingkup dipetakan. Blueprint Sprint dua minggu melakukannya, dengan blueprint, roadmap, dan demo yang berfungsi; PRIONATION tidak menawarkan harga MVP Launch tetap pada masalah yang belum dipetakan.",
         },
         {
           q: "Bukankah tim kecil adalah keterbatasan?",
@@ -347,14 +347,14 @@ export const pagesId: LocalePages = {
       h1: "AI build vs buy: kerangka keputusan untuk operator mid-market",
       intro: [
         "Setiap operator yang menghadapi keputusan AI menanyakan hal yang sama: membangun yang khusus, membeli produk SaaS, atau menggabungkan keduanya? Jawaban yang salah mahal di kedua arah — build khusus untuk masalah generik memboroskan modal; SaaS untuk pembeda inti membatasi potensi Anda.",
-        "Kerangka ini menyederhanakan keputusan menjadi enam masukan dan logika sederhana untuk menimbangnya. Inilah penalaran yang diterapkan PRIONATION dalam Diagnostic, dibuat eksplisit.",
+        "Kerangka ini menyederhanakan keputusan menjadi enam masukan dan logika sederhana untuk menimbangnya. Inilah penalaran yang diterapkan PRIONATION dalam Blueprint Sprint, dibuat eksplisit.",
       ],
       sections: [
         {
           h2: "Cara menggunakannya",
           body: [
             "Nilai alur kerja Anda terhadap enam masukan di bawah, dengan jujur. Tujuannya bukan angka presisi melainkan arah: sebagian besar keputusan menjadi jelas begitu variabelnya dinamai. Bila dua masukan menarik ke arah berlawanan, penentunya hampir selalu spesifisitas — seberapa unik alur kerja itu bagi cara Anda bersaing.",
-            "Perlakukan hasilnya sebagai awal percakapan pelingkupan, bukan vonis. Sinyal 'bangun' tetap butuh Diagnostic untuk memastikan hambatannya nyata dan ruang lingkupnya berbatas.",
+            "Perlakukan hasilnya sebagai awal percakapan pelingkupan, bukan vonis. Sinyal 'bangun' tetap butuh Blueprint Sprint untuk memastikan hambatannya nyata dan ruang lingkupnya berbatas.",
           ],
         },
         {
@@ -374,7 +374,7 @@ export const pagesId: LocalePages = {
         {
           h2: "Apa yang dilakukan dengan hasilnya",
           body: [
-            "Hasil 'beli' berarti langkah berikutnya adalah pemilihan vendor, bukan proyek dengan PRIONATION. Kami akan mengatakannya. Hasil 'bangun' atau 'hibrida' berarti langkah berikutnya adalah Diagnostic dua minggu untuk memetakan hambatan, memastikan ruang lingkup, dan menetapkan harga Build tetap.",
+            "Hasil 'beli' berarti langkah berikutnya adalah pemilihan vendor, bukan proyek dengan PRIONATION. Kami akan mengatakannya. Hasil 'bangun' atau 'hibrida' berarti langkah berikutnya adalah Blueprint Sprint dua minggu seharga €300: blueprint dan roadmap di minggu pertama, demo yang berfungsi dan bisa Anda coba di minggu kedua, dan setelah demo, harga tetap untuk MVP Launch.",
             "Bagaimanapun, kerangka ini berhasil jika menghentikan Anda membangun yang seharusnya dibeli, atau membeli yang seharusnya dibangun.",
           ],
         },
@@ -397,8 +397,8 @@ export const pagesId: LocalePages = {
         {
           h2: "Cara paling umum operator menyalahgunakan kerangka ini",
           body: [
-            "Penyalahgunaan pertama adalah menilai secara aspiratif alih-alih jujur. Operator menandai spesifisitas sebagai 'tinggi' karena mereka ingin alur kerja itu menjadi pembeda, bukan karena memang demikian. Disiplin yang dituntut kerangka ini sama dengan disiplin yang dituntut sebuah Diagnostic: gambarkan alur kerja sebagaimana ia benar-benar berjalan hari ini, dengan biaya nyatanya dan keunikannya yang nyata, bukan sebagai narasi strategis yang Anda inginkan. Alur kerja yang Anda harap eksklusif tetaplah komoditas jika kompetitor bisa membeli kemampuan yang sama besok. Penilaian aspiratif adalah cara perusahaan meyakinkan diri untuk membangun apa yang sudah dipecahkan pasar.",
-            "Penyalahgunaan kedua adalah memakai kerangka ini untuk memutuskan apakah membangun sama sekali, alih-alih apa yang dibangun lebih dulu. Keluarannya adalah arah untuk satu alur kerja bernama — bukan vonis atas strategi AI Anda. Operator yang menjalankan kerangka ini sekali, mendapat sinyal 'build', lalu memesan platform yang meluas ke mana-mana telah melewatkan langkah yang justru ada untuk ditegakkan kerangka ini: membatasi keputusan pada satu alur kerja yang biaya, volume, dan spesifisitasnya benar-benar bisa Anda sebutkan. Jika Anda tak bisa menyebut satu alur kerja yang Anda nilai, kerangka ini tak punya apa pun untuk dikerjakan, dan langkah berikut yang tepat adalah Diagnostic untuk menemukan hambatan — bukan sebuah build.",
+            "Penyalahgunaan pertama adalah menilai secara aspiratif alih-alih jujur. Operator menandai spesifisitas sebagai 'tinggi' karena mereka ingin alur kerja itu menjadi pembeda, bukan karena memang demikian. Disiplin yang dituntut kerangka ini sama dengan disiplin yang dituntut sebuah Blueprint Sprint: gambarkan alur kerja sebagaimana ia benar-benar berjalan hari ini, dengan biaya nyatanya dan keunikannya yang nyata, bukan sebagai narasi strategis yang Anda inginkan. Alur kerja yang Anda harap eksklusif tetaplah komoditas jika kompetitor bisa membeli kemampuan yang sama besok. Penilaian aspiratif adalah cara perusahaan meyakinkan diri untuk membangun apa yang sudah dipecahkan pasar.",
+            "Penyalahgunaan kedua adalah memakai kerangka ini untuk memutuskan apakah membangun sama sekali, alih-alih apa yang dibangun lebih dulu. Keluarannya adalah arah untuk satu alur kerja bernama — bukan vonis atas strategi AI Anda. Operator yang menjalankan kerangka ini sekali, mendapat sinyal 'build', lalu memesan platform yang meluas ke mana-mana telah melewatkan langkah yang justru ada untuk ditegakkan kerangka ini: membatasi keputusan pada satu alur kerja yang biaya, volume, dan spesifisitasnya benar-benar bisa Anda sebutkan. Jika Anda tak bisa menyebut satu alur kerja yang Anda nilai, kerangka ini tak punya apa pun untuk dikerjakan, dan langkah berikut yang tepat adalah Blueprint Sprint untuk menemukan hambatan — bukan sebuah build.",
             "Penyalahgunaan ketiga adalah memperlakukan hasilnya sebagai permanen. Keputusan 'buy' yang dibuat ketika tak ada keunggulan spesifik adalah benar pada hari ia dibuat dan bisa berhenti benar saat alur kerja menjadi sentral dalam cara Anda bersaing. Kerangka ini adalah potret sesaat, bukan kebijakan tetap. Batas jujurnya: ia memberi tahu Anda keputusan yang tepat berdasarkan biaya, volume, spesifisitas, dan horizon hari ini — dan tak berkata apa pun tentang kapan masukan-masukan itu akan bergeser cukup jauh untuk mengubah jawabannya, yang menjadi pokok bagian berikutnya.",
           ],
         },
@@ -430,7 +430,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Apa langkah berikutnya setelah kerangka ini?",
-          a: "Jika hasilnya bangun atau hibrida, Diagnostic dua minggu memetakan hambatan dan menetapkan harga Build tetap. Jika beli, langkah berikutnya adalah pemilihan vendor — dan kami akan mengatakannya terus terang.",
+          a: "Jika hasilnya bangun atau hibrida, Blueprint Sprint dua minggu menghasilkan blueprint, roadmap, dan demo yang berfungsi, lalu harga MVP Launch tetap diberikan. Jika beli, langkah berikutnya adalah pemilihan vendor — dan kami akan mengatakannya terus terang.",
         },
         {
           q: "Dua masukan saya menunjuk ke build dan dua ke buy — bagaimana memecah serinya?",
@@ -457,7 +457,7 @@ export const pagesId: LocalePages = {
       metaDescription:
         "Biaya penuh pod AI ramping versus merekrut insinyur AI internal — gaji, tunjangan, rekrutmen, waktu adaptasi, dan risiko, dibandingkan dengan jujur.",
       badge: "Kerangka · Pod vs rekrut",
-      tldr: "Membandingkan pod PRIONATION dengan rekrutan AI internal hanya berdasarkan tarif harian itu menyesatkan. Perbandingan jujur mencakup gaji, tunjangan, rekrutmen, waktu adaptasi, dan risiko salah rekrut. Pada satu build delapan minggu, pod berharga tetap hampir selalu lebih murah dan cepat; selama bertahun-tahun, tim internal akhirnya menang. Model ini menunjukkan di mana batasnya.",
+      tldr: "Membandingkan pod PRIONATION dengan rekrutan AI internal hanya berdasarkan tarif harian itu menyesatkan. Perbandingan jujur mencakup gaji, tunjangan, rekrutmen, waktu adaptasi, dan risiko salah rekrut. Pada satu build terdefinisi, pod berharga tetap hampir selalu lebih murah dan cepat; selama bertahun-tahun, tim internal akhirnya menang. Model ini menunjukkan di mana batasnya.",
       h1: "Pod vs rekrut: biaya sebenarnya membangun AI",
       intro: [
         "Naluri kita membandingkan harga pod dengan gaji insinyur lalu menyimpulkan merekrut lebih murah. Perbandingan itu mengabaikan sebagian besar biaya nyata sebuah rekrutan dan seluruh risikonya.",
@@ -481,7 +481,7 @@ export const pagesId: LocalePages = {
         {
           h2: "Biaya penuh sebuah pod",
           body: [
-            "Pod PRIONATION adalah harga tetap untuk build terdefinisi delapan minggu, dengan tim senior kecil, eval, telemetri, dan garansi empat minggu termasuk. Tidak ada rekrutmen, tidak ada adaptasi, tidak ada risiko mutu rekrut — metodologi dan harga tetap menyerap variansi.",
+            "Pod PRIONATION adalah harga tetap untuk build terdefinisi — MVP Launch satu bulan, dihargai setelah demo — dengan tim senior kecil, eval, dan telemetri termasuk. Tidak ada rekrutmen, tidak ada adaptasi, tidak ada risiko mutu rekrut — metodologi dan harga tetap menyerap variansi.",
             "Imbangannya, pod dihargai per proyek. Untuk aliran pekerjaan AI yang berkelanjutan dan terbuka, biaya berulang pod akhirnya melampaui biaya tim internal yang sudah beradaptasi.",
           ],
         },
@@ -497,7 +497,7 @@ export const pagesId: LocalePages = {
           body: [
             "Bayangkan tiga operator. Yang pertama punya satu alur kerja yang terdefinisi baik — katakanlah mengotomasi proses back-office yang padat dokumen — dan tak ada rencana di luar itu. Di sini perhitungannya nyaris bukan perhitungan: sebuah pod mengirim sistemnya, menyerahkan infrastruktur yang dimiliki, dan hubungan bisa berakhir. Merekrut untuk satu build berarti memikul gaji jauh setelah pekerjaan selesai, dan itulah sebabnya pod menang begitu jelas hingga harga per hari tak pernah ikut diperhitungkan.",
             "Operator kedua punya peta jalan sungguhan — lima atau enam inisiatif AI yang ingin mereka jalankan selama dua tahun. Nalurinya adalah langsung merekrut, tetapi urutan yang jujur biasanya adalah menjalankan satu atau dua yang pertama sebagai pod. Pod itu memunculkan apa yang sebenarnya dibutuhkan peta jalan, membuktikan nilainya kepada pemegang anggaran, dan menghasilkan sistem yang berjalan yang akan diwarisi rekrutan akhir. Merekrut terhadap peta jalan yang terbukti adalah taruhan yang jauh lebih baik daripada merekrut terhadap peta jalan yang diharapkan.",
-            "Operator ketiga belum tahu mereka yang mana — dan ketidakpastian itu sendiri adalah jawabannya. Berkomitmen pada rekrutan senior permanen untuk menjawab pertanyaan yang masih terbuka adalah cara belajar yang paling mahal. Sebuah Diagnostic, lalu satu pod, menyelesaikan ketidakpastian itu dengan sebagian kecil dari gaji setahun dalam biaya penuh, dan meninggalkan aset apa pun arah jawabannya nanti.",
+            "Operator ketiga belum tahu mereka yang mana — dan ketidakpastian itu sendiri adalah jawabannya. Berkomitmen pada rekrutan senior permanen untuk menjawab pertanyaan yang masih terbuka adalah cara belajar yang paling mahal. Sebuah Blueprint Sprint, lalu satu pod, menyelesaikan ketidakpastian itu dengan sebagian kecil dari gaji setahun dalam biaya penuh, dan meninggalkan aset apa pun arah jawabannya nanti.",
           ],
         },
         {
@@ -505,14 +505,14 @@ export const pagesId: LocalePages = {
           body: [
             "Aturan horizon waktu — pod untuk pekerjaan terdefinisi, tim internal untuk peta jalan permanen — adalah patokan default yang baik, tetapi tiga hal membengkokkannya. Pertama adalah kemudahan merekrut. 'Pada akhirnya tim internal menang' mengasumsikan Anda benar-benar bisa merekrut dan mempertahankan insinyur AI senior, yang di pasar yang langka bukanlah hal yang pasti. Satu baris di spreadsheet yang berbunyi 'rekrut' tak berharga jika posisi itu lowong sembilan bulan; perbandingan yang realistis bukan pod versus rekrut, melainkan pod versus rekrutan yang benar-benar bisa Anda dapatkan.",
             "Kedua adalah tingkat pemanfaatan. Tim internal hanya mengalahkan pod berulang jika ia tetap sibuk dengan pekerjaan AI yang membenarkan bayaran senior. Banyak peta jalan mid-market bersifat tak merata — intens satu kuartal, sepi dua kuartal — dan tim permanen yang menganggur di antara inisiatif menghapus keunggulan biaya yang seharusnya diberikan horizon panjang. Pemodelan yang jujur menghitung celahnya, bukan hanya puncaknya.",
-            "Ketiga adalah biaya kesalahan, yang sepenuhnya diabaikan oleh perbandingan tarif harian. Salah rekrut di bidang yang sulit dinilai bisa memakan setahun tanpa mengirim apa pun, sementara pod berharga tetap membawa ambang eval yang terdefinisi dan garansi. Ketika sisi buruknya asimetris — dan dalam perekrutan spesialis yang langka biasanya memang begitu — jalur yang tampak lebih murah bisa jadi taruhan yang lebih mahal.",
+            "Ketiga adalah biaya kesalahan, yang sepenuhnya diabaikan oleh perbandingan tarif harian. Salah rekrut di bidang yang sulit dinilai bisa memakan setahun tanpa mengirim apa pun, sementara pod berharga tetap membawa ambang eval yang terdefinisi dan harga tetap. Ketika sisi buruknya asimetris — dan dalam perekrutan spesialis yang langka biasanya memang begitu — jalur yang tampak lebih murah bisa jadi taruhan yang lebih mahal.",
           ],
         },
         {
           h2: "Bagaimana operator menyalahgunakan model ini",
           body: [
-            "Penyalahgunaan paling umum adalah membandingkan harga pod delapan minggu dengan satu tahun gaji pokok lalu berhenti di situ. Itu menyanjung rekrutan dalam dua hal: ia mengabaikan biaya penuh — pajak, tunjangan, rekrutmen, adaptasi, perkakas — dan ia membandingkan sistem yang sudah jadi, bergaransi, dan terkirim dengan orang bergaji yang, pada hari pertama, belum mengirim apa pun. Perbandingan yang setara mengadu biaya tahunan penuh dengan biaya pekerjaan setara yang terkirim, bukan dengan angka utama.",
-            "Penyalahgunaan kedua adalah memperlakukan model sebagai vonis alih-alih kerangka. Ia memberi tahu jalur mana yang secara struktural diunggulkan untuk situasi Anda; ia tidak menghasilkan penawaran, karena penawaran sungguhan bergantung pada apa pekerjaannya sebenarnya, dan itu dipetakan dalam sebuah Diagnostic. Operator yang memasukkan angka kasar, mendapat 'rekrut', lalu langsung beralih ke iklan lowongan telah memakai model untuk membenarkan keputusan alih-alih mengujinya.",
+            "Penyalahgunaan paling umum adalah membandingkan harga tetap pod dengan satu tahun gaji pokok lalu berhenti di situ. Itu menyanjung rekrutan dalam dua hal: ia mengabaikan biaya penuh — pajak, tunjangan, rekrutmen, adaptasi, perkakas — dan ia membandingkan sistem yang sudah jadi dan terkirim dengan orang bergaji yang, pada hari pertama, belum mengirim apa pun. Perbandingan yang setara mengadu biaya tahunan penuh dengan biaya pekerjaan setara yang terkirim, bukan dengan angka utama.",
+            "Penyalahgunaan kedua adalah memperlakukan model sebagai vonis alih-alih kerangka. Ia memberi tahu jalur mana yang secara struktural diunggulkan untuk situasi Anda; ia tidak menghasilkan penawaran, karena penawaran sungguhan bergantung pada apa pekerjaannya sebenarnya, dan itu dipetakan dalam sebuah Blueprint Sprint. Operator yang memasukkan angka kasar, mendapat 'rekrut', lalu langsung beralih ke iklan lowongan telah memakai model untuk membenarkan keputusan alih-alih mengujinya.",
             "Ketiga adalah melupakan asetnya. Pod tidak sekadar mengirim keluaran; ia meninggalkan eval, telemetri, dokumentasi, dan infrastruktur yang dimiliki. Dimodelkan murni sebagai biaya, pod tampak seperti pengeluaran yang berakhir saat keterlibatan berakhir. Dimodelkan dengan jujur, sebagian dari yang Anda beli adalah sistem yang berjalan yang akan diwarisi rekrutan internal di masa depan — yang mengubah baik perbandingannya maupun urutan pengambilan kedua keputusan itu.",
           ],
         },
@@ -521,7 +521,7 @@ export const pagesId: LocalePages = {
           body: [
             "Ini bukan keputusan yang Anda ambil sekali saja. Masukannya bergeser. Saat sebuah organisasi menjalankan build pertamanya, ukuran dan kepastian peta jalan AI-nya menajam — ambisi yang kabur menjadi daftar inisiatif yang sudah dihargai, dan argumen untuk tim internal entah mengeras atau diam-diam menguap. Waktu yang tepat untuk meninjau ulang pod versus rekrut adalah setelah satu atau dua build pertama terkirim, bukan sebelum satu pun terkirim, karena saat itulah peta jalan berhenti menjadi tebakan.",
             "Pasar eksternal juga bergeser. Talenta senior rekayasa AI selama ini langka dan mahal, dan baik pasokan maupun gajinya berubah dari tahun ke tahun; begitu pula kematangan perkakas yang bisa diandalkan tim kecil. Perbandingan yang dijalankan hari ini tidak boleh dianggap final dalam delapan belas bulan. Irama yang masuk akal adalah membiarkan pod membuktikan peta jalan, lalu menjalankan ulang model terhadap kondisi rekrutmen nyata alih-alih asumsi tahun lalu.",
-            "Di sinilah pula kerangka ini memberi makan Diagnostic. Model membingkai pilihan strukturalnya; Diagnostic dua minggu mengubahnya menjadi sesuatu yang bisa ditindaklanjuti — ia memetakan hambatan spesifiknya, menetapkan kriteria eval, dan menghasilkan lingkup serta harga tetap untuk build pertama. Apakah Anda akhirnya merekrut atau tetap dengan pod, Diagnostic adalah langkah murah dan dapat dibalik yang menyelesaikan hal-hal tak diketahui sebelum pengeluaran yang mengikat, di jalur mana pun.",
+            "Di sinilah pula kerangka ini memberi makan Blueprint Sprint. Model membingkai pilihan strukturalnya; Blueprint Sprint dua minggu mengubahnya menjadi sesuatu yang bisa ditindaklanjuti — blueprint dan roadmap yang disusun dari masalah dan data Anda, demo yang berfungsi dan bisa Anda coba, dan setelah demo, harga tetap untuk build pertama. Apakah Anda akhirnya merekrut atau tetap dengan pod, Blueprint Sprint adalah langkah murah dan dapat dibalik yang menyelesaikan hal-hal tak diketahui sebelum pengeluaran yang mengikat, di jalur mana pun: biayanya €300, dan blueprint, roadmap, serta demonya tetap milik Anda meskipun Anda berhenti.",
           ],
         },
       ],
@@ -544,7 +544,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Apakah harga pod termasuk pemeliharaan?",
-          a: "Setiap Build mencakup garansi pasca-peluncuran empat minggu. Pemeliharaan berkelanjutan adalah retainer opsional, dilingkupi terhadap telemetri nyata, bukan komitmen terbuka.",
+          a: "Harga MVP Launch tetap mencakup penyiapan sistem, penghubungan tool Anda, dan peluncuran versi pertama. Dukungan, perbaikan dari masukan, dan fitur baru menyusul di fase Development Partner, yang berlangsung tiga hingga enam bulan dan ditagih bulanan.",
         },
         {
           q: "Berapa banyak build sebelum merekrut internal menguntungkan?",
@@ -559,8 +559,8 @@ export const pagesId: LocalePages = {
           a: "Cenderung membuatnya lebih mudah. Saat Anda merekrut, build pertama telah membuktikan pekerjaan AI mana yang layak diberi posisi permanen, dan insinyur baru mewarisi eval, telemetri, dokumentasi, dan infrastruktur yang dimiliki — sistem yang berjalan, bukan kotak hitam. Anda juga merekrut terhadap peta jalan yang sudah dihargai alih-alih yang diharapkan, yang merupakan taruhan jauh lebih baik.",
         },
         {
-          q: "Sebaiknya kami mempertahankan retainer alih-alih merekrut?",
-          a: "Retainer cocok untuk pekerjaan berkelanjutan tetapi terbatas — iterasi yang dilingkupi terhadap telemetri nyata, seharga €4.000–9.000/bulan dengan minimum enam bulan — tanpa beban tetap gaji senior permanen. Ia adalah pilihan sejati alih-alih ketergantungan, karena Anda memiliki infrastrukturnya. Untuk peta jalan permanen bervolume tinggi, tim internal akhirnya menang; untuk permintaan yang tak merata atau tak pasti, Retainer sering lebih cocok.",
+          q: "Sebaiknya kami mempertahankan Development Partner alih-alih merekrut?",
+          a: "Development Partner cocok untuk pekerjaan berkelanjutan tetapi terbatas — dukungan, perbaikan dari masukan, dan fitur baru, selama tiga hingga enam bulan, ditagih bulanan — tanpa beban tetap gaji senior permanen. Ia adalah pilihan sejati alih-alih ketergantungan, karena Anda memiliki kode, akun, dan semua loginnya. Untuk peta jalan permanen bervolume tinggi, tim internal akhirnya menang; untuk permintaan yang tak merata atau tak pasti, Development Partner sering lebih cocok.",
         },
       ],
     },
@@ -569,40 +569,40 @@ export const pagesId: LocalePages = {
       navLabel: "Daftar kesiapan build",
       seoTitle: "Daftar kesiapan build 8 minggu · PRIONATION",
       metaDescription:
-        "Penilaian mandiri atas data, pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen — apakah perusahaan Anda siap untuk build AI 8 minggu?",
+        "Penilaian mandiri atas data, pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen — apakah perusahaan Anda siap untuk build AI berharga tetap?",
       badge: "Kerangka · Kesiapan",
-      tldr: "Sebagian besar build AI yang gagal memang belum siap dimulai. Daftar ini menilai kesiapan di lima area — data, keselarasan pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen komersial. Lemah di lebih dari satu: Diagnostic dulu; kuat di kelimanya: Anda siap membangun.",
+      tldr: "Sebagian besar build AI yang gagal memang belum siap dimulai. Daftar ini menilai kesiapan di lima area — data, keselarasan pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen komersial. Lemah di lebih dari satu: Blueprint Sprint dulu; kuat di kelimanya: Anda siap membangun.",
       h1: "Apakah Anda siap untuk build AI 8 minggu? Daftar kesiapan",
       intro: [
-        "Build berharga tetap delapan minggu hanya berhasil jika lahannya disiapkan. Alasan paling umum sebuah build meleset bukan rekayasanya — melainkan salah satu dari lima prasyarat hilang dan tak ada yang memeriksanya.",
-        "Gunakan daftar ini sebelum berkomitmen pada Build. Inilah penilaian kesiapan yang dilakukan Diagnostic, dijadikan sesuatu yang bisa Anda jalankan sendiri.",
+        "Build berharga tetap dengan jam tetap hanya berhasil jika lahannya disiapkan. Alasan paling umum sebuah build meleset bukan rekayasanya — melainkan salah satu dari lima prasyarat hilang dan tak ada yang memeriksanya.",
+        "Gunakan daftar ini sebelum berkomitmen pada MVP Launch. Inilah penilaian kesiapan yang dilakukan Blueprint Sprint, dijadikan sesuatu yang bisa Anda jalankan sendiri.",
       ],
       sections: [
         {
           h2: "Cara menggunakannya",
           body: [
             "Nilai diri Anda dengan jujur di lima area di bawah. 'Tidak' bukan diskualifikasi — itu hal yang harus diperbaiki sebelum jam berjalan. Inti daftar ini adalah memunculkan celah sekarang, saat murah ditutup, alih-alih di minggu ketiga build, saat mahal.",
-            "Kuat di kelimanya berarti siap membangun. Lemah di satu, perbaiki dulu. Lemah di dua atau lebih, mulai dengan Diagnostic, yang ada justru untuk menyelesaikan ketidakpastian ini.",
+            "Kuat di kelimanya berarti siap membangun. Lemah di satu, perbaiki dulu. Lemah di dua atau lebih, mulai dengan Blueprint Sprint, yang ada justru untuk menyelesaikan ketidakpastian ini.",
           ],
         },
         {
           h2: "Lima area",
           body: [
-            "1) Kesiapan data — apakah data representatif ada, dapat diakses, dan cukup baik untuk membangun eval? 2) Keselarasan pemangku kepentingan — apakah ada satu pengambil keputusan yang memiliki hasilnya, bukan komite? 3) Kriteria sukses — bisakah Anda menyatakan apa arti 'berfungsi' secara terukur? 4) Akses infrastruktur — bisakah tim menyediakan di lingkungan Anda tanpa rantai persetujuan berbulan-bulan? 5) Komitmen komersial — apakah anggaran dan kalender delapan minggu benar-benar dikomitmenkan?",
+            "1) Kesiapan data — apakah data representatif ada, dapat diakses, dan cukup baik untuk membangun eval? 2) Keselarasan pemangku kepentingan — apakah ada satu pengambil keputusan yang memiliki hasilnya, bukan komite? 3) Kriteria sukses — bisakah Anda menyatakan apa arti 'berfungsi' secara terukur? 4) Akses infrastruktur — bisakah tim menyediakan di lingkungan Anda tanpa rantai persetujuan berbulan-bulan? 5) Komitmen komersial — apakah anggaran dan kalender benar-benar dikomitmenkan?",
             "Area ini memetakan langsung ke empat prinsip: data dan kriteria sukses memberi makan eval; akses infrastruktur memungkinkan infrastruktur yang dimiliki; komitmen membuat jam tetap menjadi nyata.",
           ],
         },
         {
           h2: "Membaca skor Anda",
           body: [
-            "Jika kuat di kelimanya, Build bisa dimulai dengan percaya diri dan harga tetap minim risiko. Jika data atau kriteria sukses lemah, itulah persis yang dihasilkan Diagnostic — ia memetakan hambatan dan menulis spesifikasi eval, mengubah 'belum' menjadi 'siap'.",
+            "Jika kuat di kelimanya, MVP Launch bisa dimulai dengan percaya diri dan harga tetap minim risiko. Jika data atau kriteria sukses lemah, itulah persis yang digarap Blueprint Sprint — blueprint-nya disusun dari masalah dan data Anda — mengubah 'belum' menjadi 'siap'.",
             "Jika celahnya keselarasan atau komitmen, perbaiki itu sebelum membelanjakan apa pun untuk rekayasa. Tak ada metodologi yang bertahan pada build yang sebenarnya belum dikomitmenkan organisasi.",
           ],
         },
         {
           h2: "Apa yang dilakukan dengan hasilnya",
           body: [
-            "Skor kuat berarti langkah berikutnya adalah Diagnostic untuk mengunci ruang lingkup dan menetapkan harga Build — singkat, karena Anda sudah siap. Skor campuran berarti Diagnostic merangkap: menutup celah kesiapan dan menghasilkan rencana build.",
+            "Skor kuat berarti langkah berikutnya adalah Blueprint Sprint untuk mengunci ruang lingkup dan menetapkan harga MVP Launch — lugas, karena Anda sudah siap. Skor campuran berarti Blueprint Sprint merangkap: menutup celah kesiapan dan menghasilkan rencana build.",
             "Bagaimanapun, daftar ini berhasil jika memindahkan masalah dari minggu ketiga build ke minggu sebelum ia mulai.",
           ],
         },
@@ -610,8 +610,8 @@ export const pagesId: LocalePages = {
           h2: "Bagaimana kelima area saling mengimbangi",
           body: [
             "Daftar ini terbaca sebagai lima skor independen, tetapi dalam praktik mereka saling berinteraksi, dan di interaksi itulah pertimbangan sejati berada. Kekuatan di satu area bisa mengimbangi kelemahan di area lain — atau justru menyingkapnya. Pengambil keputusan yang berkomitmen dengan kalender yang dikosongkan bisa cepat membenahi data yang berantakan, jadi 'tidak' pada data yang berdampingan dengan 'ya' yang kuat pada keselarasan pemangku kepentingan adalah posisi yang masih bisa dipulihkan. Sebaliknya tidak: data yang rapi di balik komite tanpa pemilik cenderung tetap tak terpakai, karena tak ada yang berwenang memutuskan apa arti 'cukup baik'.",
-            "Dua area yang tak bisa diimbangi adalah keselarasan pemangku kepentingan dan komitmen. Keduanya berada di hulu segala hal lain — keduanyalah yang mendanai pekerjaan yang menutup celah-celah lainnya. Data, kriteria sukses, dan akses infrastruktur semua adalah hal yang bisa diselesaikan Diagnostic, karena keduanya masalah rekayasa dan informasi. Keselarasan dan komitmen bersifat organisasional, dan tak ada banyaknya metode yang menggantikannya. Jika Anda menimbang skor campuran, beri bobot besar pada dua itu dan anggap tiga area teknis sebagai bisa ditutup.",
-            "Ada juga kaitan tersembunyi antara data dan kriteria sukses: Anda sering tak bisa menulis definisi terukur dari 'berfungsi' sebelum melihat data representatif, dan tak bisa menilai apakah data Anda cukup baik sebelum tahu apa yang ingin Anda ukur. Keduanya seperti ayam dan telur, dan itulah persis mengapa Diagnostic menangani keduanya dalam dua minggu yang sama alih-alih berurutan — spesifikasi eval dan penilaian data ditulis bersama karena masing-masing bergantung pada yang lain.",
+            "Dua area yang tak bisa diimbangi adalah keselarasan pemangku kepentingan dan komitmen. Keduanya berada di hulu segala hal lain — keduanyalah yang mendanai pekerjaan yang menutup celah-celah lainnya. Data, kriteria sukses, dan akses infrastruktur semua adalah hal yang bisa diselesaikan Blueprint Sprint, karena keduanya masalah rekayasa dan informasi. Keselarasan dan komitmen bersifat organisasional, dan tak ada banyaknya metode yang menggantikannya. Jika Anda menimbang skor campuran, beri bobot besar pada dua itu dan anggap tiga area teknis sebagai bisa ditutup.",
+            "Ada juga kaitan tersembunyi antara data dan kriteria sukses: Anda sering tak bisa menulis definisi terukur dari 'berfungsi' sebelum melihat data representatif, dan tak bisa menilai apakah data Anda cukup baik sebelum tahu apa yang ingin Anda ukur. Keduanya seperti ayam dan telur, dan itulah persis mengapa Blueprint Sprint menangani keduanya dalam dua minggu yang sama alih-alih berurutan — definisi 'selesai' dan penilaian data digarap bersama karena masing-masing bergantung pada yang lain.",
           ],
         },
         {
@@ -619,7 +619,7 @@ export const pagesId: LocalePages = {
           body: [
             "Aturannya — kuat di lima, bangun; lemah di dua atau lebih, diagnosis dulu — berlaku dalam kasus biasa, tetapi beberapa situasi mematahkannya, dan layak disebut dengan terus terang. Yang pertama adalah 'ya' palsu pada data. Banyak operator menilai diri kuat karena datanya ada di suatu tempat, lalu menemukan di minggu kedua bahwa data itu tak berlabel, tak konsisten antar sistem, atau terkunci di balik ekspor yang butuh enam minggu untuk disetujui tim hukum. Ada bukanlah sama dengan dapat-diakses-dan-representatif; jika Anda tak bisa menaruh sampel di depan seorang insinyur minggu ini, nilai jujur sebagai 'belum'.",
             "Yang kedua adalah 'ya' palsu pada kriteria sukses. Target seperti 'mengurangi waktu penanganan' terasa terukur tetapi bukan eval — itu hasil tanpa definisi per-masukan tentang jawaban yang benar. Uji yang sebenarnya lebih sempit: untuk satu masukan representatif, bisakah Anda menyatakan apa yang seharusnya dikeluarkan sistem dan bagaimana Anda menilai apakah ia melakukannya? Jika tidak bisa, Anda punya tujuan bisnis, bukan kriteria sukses, dan celahnya lebih besar daripada yang disiratkan skor.",
-            "Kasus tepi ketiga adalah kebalikannya: lima dari lima sempurna pada masalah yang terlalu kecil untuk membutuhkan Build delapan minggu sama sekali. Kesiapan mengukur apakah Anda bisa membangun, bukan apakah Anda sebaiknya membangun. Perusahaan yang sepenuhnya siap dengan masalah seminggu lebih terlayani oleh pekerjaan yang dilingkupi ketat daripada membayar jam yang tak ia butuhkan — dan Diagnostic yang jujur akan mengatakannya alih-alih menjual Build.",
+            "Kasus tepi ketiga adalah kebalikannya: lima dari lima sempurna pada masalah yang terlalu kecil untuk membutuhkan MVP Launch sama sekali. Kesiapan mengukur apakah Anda bisa membangun, bukan apakah Anda sebaiknya membangun. Perusahaan yang sepenuhnya siap dengan masalah seminggu lebih terlayani oleh pekerjaan yang dilingkupi ketat daripada membayar jam yang tak ia butuhkan — dan Blueprint Sprint yang jujur akan mengatakannya alih-alih menjual MVP Launch.",
           ],
         },
         {
@@ -631,11 +631,11 @@ export const pagesId: LocalePages = {
           ],
         },
         {
-          h2: "Bagaimana hasilnya memberi masukan ke Diagnostic",
+          h2: "Bagaimana hasilnya memberi masukan ke Blueprint Sprint",
           body: [
-            "Daftar ini bukan pengganti Diagnostic — ia adalah masukan yang menentukan berapa biaya Diagnostic bagi Anda dalam waktu dan perhatian. Lima dari lima yang bersih tak berarti Anda melewati pelingkupan; ia berarti Diagnostic dua minggu menghabiskan waktunya untuk mengonfirmasi dan mengunci alih-alih menemukan, dan penawaran Build yang dihasilkan tiba lebih cepat dengan rentang yang lebih sempit. Skor campuran berarti dua minggu yang sama merangkap, menutup prasyarat yang masih terbuka dan menghasilkan rencana build dalam satu jalan, yang persis ruang lingkup yang dirancang Diagnostic untuk menyerapnya.",
-            "Yang berubah di antara dua kasus adalah ke mana usaha Diagnostic mengarah, bukan apakah Anda membutuhkannya. Dengan data dan kriteria yang kuat, Diagnostic berfokus pada arsitektur dan ambang eval; dengan yang lemah, ia menghabiskan hari-hari pertamanya pada akses data dan mengubah tujuan bisnis menjadi definisi 'selesai' yang dapat dinilai. Bagaimanapun, hasil kerjanya sama — hambatan yang dipetakan, spesifikasi eval, dan ruang lingkup Build berharga tetap — tetapi skor kesiapan memberi tahu Anda di muka percakapan mana yang akan sulit.",
-            "Inilah juga mengapa Diagnostic membuat Build dapat diprediksi: pada saat Diagnostic berakhir, celah kesiapan yang jika tidak akan muncul di tengah build sudah diselesaikan atau dinamai. Batas jujur daftar ini adalah ia tak bisa melakukan penyelesaian itu sendiri — ia hanya bisa memberi tahu Anda apakah Diagnostic akan menjadi konfirmasi singkat atau pekerjaan dasar yang lebih panjang. Keduanya titik awal yang sah; satu-satunya langkah keliru adalah memulai jam Build dengan celah yang masih terbuka.",
+            "Daftar ini bukan pengganti Blueprint Sprint — ia adalah masukan yang menentukan berapa biaya Blueprint Sprint bagi Anda dalam waktu dan perhatian. Lima dari lima yang bersih tak berarti Anda melewati pelingkupan; ia berarti Blueprint Sprint dua minggu menghabiskan waktunya untuk mengonfirmasi dan mengunci alih-alih menemukan, dan harga MVP Launch yang diberikan setelah demo berpijak pada dasar yang lebih kokoh. Skor campuran berarti dua minggu yang sama merangkap, menutup prasyarat yang masih terbuka dan menghasilkan rencana build dalam satu jalan, yang persis ruang lingkup yang dirancang Blueprint Sprint untuk menyerapnya.",
+            "Yang berubah di antara dua kasus adalah ke mana usaha Blueprint Sprint mengarah, bukan apakah Anda membutuhkannya. Dengan data dan kriteria yang kuat, Blueprint Sprint berfokus pada blueprint dan demonya; dengan yang lemah, ia menghabiskan hari-hari pertamanya pada akses data dan mengubah tujuan bisnis menjadi definisi 'selesai' yang dapat dinilai. Bagaimanapun, hasil kerjanya sama — blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba, disusul harga MVP Launch tetap — tetapi skor kesiapan memberi tahu Anda di muka percakapan mana yang akan sulit.",
+            "Inilah juga mengapa Blueprint Sprint membuat MVP Launch dapat diprediksi: pada saat Blueprint Sprint berakhir, celah kesiapan yang jika tidak akan muncul di tengah build sudah diselesaikan atau dinamai. Batas jujur daftar ini adalah ia tak bisa melakukan penyelesaian itu sendiri — ia hanya bisa memberi tahu Anda apakah Blueprint Sprint akan menjadi konfirmasi atau pekerjaan dasar yang sesungguhnya. Keduanya titik awal yang sah; satu-satunya langkah keliru adalah memulai jam MVP Launch dengan celah yang masih terbuka.",
           ],
         },
       ],
@@ -646,35 +646,35 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Bagaimana jika data kami belum siap?",
-          a: "Maka Diagnostic dulu. Membangun suite eval butuh data representatif; jika hilang atau berantakan, Diagnostic memunculkannya dan menentukan apa yang dibutuhkan sebelum Build berharga tetap masuk akal.",
+          a: "Maka Blueprint Sprint dulu. Membangun suite eval butuh data representatif; jika hilang atau berantakan, Blueprint Sprint memunculkannya dan menentukan apa yang dibutuhkan sebelum MVP Launch berharga tetap masuk akal.",
         },
         {
           q: "Apakah perlu metrik sukses sebelum mulai?",
-          a: "Ya — atau Diagnostic untuk mendefinisikannya. 'Berfungsi' harus terukur sebelum build, karena suite eval dan harga tetap ditulis terhadapnya. Sukses yang tak terdefinisi adalah penyebab paling umum proyek AI tak berujung.",
+          a: "Ya — atau Blueprint Sprint untuk mendefinisikannya. 'Berfungsi' harus terukur sebelum build, karena suite eval dan harga tetap ditulis terhadapnya. Sukses yang tak terdefinisi adalah penyebab paling umum proyek AI tak berujung.",
         },
         {
           q: "Mengapa keselarasan pemangku kepentingan begitu penting?",
-          a: "Karena build dengan komite tanpa pemilik tunggal macet pada keputusan. Satu pengambil keputusan yang bertanggung jawab menjaga jam delapan minggu realistis; build yang belum benar-benar dikomitmenkan organisasi akan meleset apa pun metodenya.",
+          a: "Karena build dengan komite tanpa pemilik tunggal macet pada keputusan. Satu pengambil keputusan yang bertanggung jawab menjaga jam tetap itu realistis; build yang belum benar-benar dikomitmenkan organisasi akan meleset apa pun metodenya.",
         },
         {
           q: "Apa langkah berikutnya setelah daftar ini?",
-          a: "Diagnostic dua minggu — singkat jika skor Anda kuat, atau merangkap untuk menutup celah dan menghasilkan rencana build jika skor Anda campuran.",
+          a: "Blueprint Sprint dua minggu — sebuah konfirmasi jika skor Anda kuat, atau merangkap untuk menutup celah dan menghasilkan rencana build jika skor Anda campuran.",
         },
         {
-          q: "Bisakah kami memulai Build dengan satu area lemah, atau semuanya harus hijau dulu?",
-          a: "Satu area lemah biasanya bisa ditutup tanpa menunda Build, terutama jika ia salah satu dari tiga area teknis — data, kriteria sukses, atau akses infrastruktur. Tutup dulu jika cepat; jika tidak, Diagnostic menyelesaikannya sebagai bagian dari pelingkupan. Area yang tak bisa Anda mulai dengan lemah adalah keselarasan pemangku kepentingan dan komitmen, karena tak ada metode yang mengimbangi organisasi yang belum benar-benar memutuskan untuk membangun.",
+          q: "Bisakah kami memulai MVP Launch dengan satu area lemah, atau semuanya harus hijau dulu?",
+          a: "Satu area lemah biasanya bisa ditutup tanpa menunda MVP Launch, terutama jika ia salah satu dari tiga area teknis — data, kriteria sukses, atau akses infrastruktur. Tutup dulu jika cepat; jika tidak, Blueprint Sprint menyelesaikannya sebagai bagian dari pelingkupan. Area yang tak bisa Anda mulai dengan lemah adalah keselarasan pemangku kepentingan dan komitmen, karena tak ada metode yang mengimbangi organisasi yang belum benar-benar memutuskan untuk membangun.",
         },
         {
           q: "Berapa lama kesiapan bertahan setelah kami memilikinya?",
           a: "Perlakukan kesiapan sebagai keadaan, bukan tiket permanen. Ia bisa luruh saat pemilik dipindahtugaskan, anggaran direalokasi di tengah kuartal, atau sumber data dimigrasikan. Skor yang diambil berbulan-bulan sebelum pekerjaan mulai bisa kedaluwarsa saat jam mulai berjalan, jadi jalankan ulang daftar ini dekat dengan tanggal mulai sebenarnya — prasyarat yang diam-diam lewat berbiaya sama dengan yang tak pernah ada.",
         },
         {
-          q: "Kami mendapat skor kuat di kelimanya — apakah kami tetap butuh Diagnostic?",
-          a: "Ya, tetapi lebih singkat dan lebih kecil risikonya. Skor kuat tak menghilangkan kebutuhan memetakan hambatan dan menulis spesifikasi eval yang menjadi dasar harga Build tetap; ia berarti Diagnostic mengonfirmasi dan mengunci alih-alih menemukan. Melompat langsung ke Build berharga tetap tanpa langkah itu berarti harganya tebakan, seberapa pun siap Anda.",
+          q: "Kami mendapat skor kuat di kelimanya — apakah kami tetap butuh Blueprint Sprint?",
+          a: "Ya, tetapi lebih kecil risikonya. Skor kuat tak menghilangkan kebutuhan akan blueprint dan demo yang berfungsi yang menjadi dasar harga MVP Launch tetap; ia berarti Blueprint Sprint mengonfirmasi dan mengunci alih-alih menemukan. Melompat langsung ke MVP Launch berharga tetap tanpa langkah itu berarti harganya tebakan, seberapa pun siap Anda.",
         },
         {
-          q: "Apakah skor sempurna berarti Build delapan minggu adalah langkah yang tepat?",
-          a: "Belum tentu. Daftar ini mengukur apakah Anda bisa membangun, bukan apakah Anda sebaiknya membangun. Perusahaan yang sepenuhnya siap dengan masalah yang hanya butuh sepekan pekerjaan lebih terlayani oleh pekerjaan yang dilingkupi ketat daripada membayar jam yang tak ia butuhkan. Kesiapan adalah prasyarat untuk Build, bukan argumen untuk melakukannya — Diagnostic yang jujur akan memberi tahu Anda jika masalah Anda lebih kecil daripada keterlibatannya.",
+          q: "Apakah skor sempurna berarti MVP Launch adalah langkah yang tepat?",
+          a: "Belum tentu. Daftar ini mengukur apakah Anda bisa membangun, bukan apakah Anda sebaiknya membangun. Perusahaan yang sepenuhnya siap dengan masalah yang hanya butuh sepekan pekerjaan lebih terlayani oleh pekerjaan yang dilingkupi ketat daripada membayar jam yang tak ia butuhkan. Kesiapan adalah prasyarat untuk MVP Launch, bukan argumen untuk melakukannya — Blueprint Sprint yang jujur akan memberi tahu Anda jika masalah Anda lebih kecil daripada keterlibatannya.",
         },
       ],
     },
@@ -685,20 +685,20 @@ export const pagesId: LocalePages = {
       navLabel: "Biaya konsultasi AI",
       seoTitle: "Biaya konsultasi AI untuk mid-market · PRIONATION",
       metaDescription:
-        "Berapa biaya sebenarnya proyek AI untuk perusahaan €5–50 jt — harga Diagnostic, Build, dan Retainer, tiga model dibandingkan, dan di mana biaya tersembunyi berada.",
+        "Berapa biaya sebenarnya proyek AI untuk bisnis yang dipimpin pemiliknya — harga Blueprint Sprint, MVP Launch, dan Development Partner, tiga model dibandingkan, dan di mana biaya tersembunyi berada.",
       badge: "Panduan · Harga",
-      tldr: "Untuk perusahaan mid-market, proyek AI biasanya berkisar €5.000–7.000 untuk Diagnostic dua minggu, €25.000–55.000 untuk Build delapan minggu, dan €4.000–9.000/bulan untuk Retainer. Angka yang lebih penting daripada harga utama adalah model penetapan harga, karena ia menentukan siapa yang menanggung risiko saat pekerjaan ternyata lebih sulit dari perkiraan.",
+      tldr: "Di PRIONATION, proyek AI dimulai dengan Blueprint Sprint dua minggu seharga €300; MVP Launch satu bulan berharga tetap yang diberikan setelah demo; dan fase Development Partner berlangsung tiga hingga enam bulan, ditagih bulanan. Angka yang lebih penting daripada harga utama adalah model penetapan harga, karena ia menentukan siapa yang menanggung risiko saat pekerjaan ternyata lebih sulit dari perkiraan.",
       h1: "Biaya konsultasi AI untuk perusahaan mid-market",
       intro: [
-        "Jawaban jujur atas 'berapa biaya konsultasi AI?' untuk perusahaan €5–50 jt adalah sebuah rentang — dengan peringatan bahwa rentang itu bagian yang paling tidak penting. Bagaimana pekerjaan ditagih lebih penting daripada angkanya, karena itu menentukan siapa menyerap variansi yang tak terhindarkan.",
+        "Jawaban jujur atas 'berapa biaya konsultasi AI?' untuk bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan dimulai dengan satu angka tetap yang kecil — dengan peringatan bahwa angka itu bagian yang paling tidak penting. Bagaimana pekerjaan ditagih lebih penting daripada angkanya, karena itu menentukan siapa menyerap variansi yang tak terhindarkan.",
         "Panduan ini memberi angka nyata, membandingkan tiga model penetapan harga, dan menyebut biaya yang cenderung tak disebut vendor di muka.",
       ],
       sections: [
         {
           h2: "Angka nyata",
           body: [
-            "Struktur PRIONATION tetap dan terbuka: Diagnostic €5.000–7.000 selama dua minggu memetakan hambatan dan menetapkan ruang lingkup; Build €25.000–55.000 selama delapan minggu mengirim sistem produksi; Retainer €4.000–9.000/bulan menjaga pod tersedia sesudahnya, dengan minimum enam bulan. Situs Express tiga halaman mulai €1.500.",
-            "Diagnostic dilingkupi untuk mengkualifikasi pekerjaan, bukan menjual tahap berikutnya apa pun caranya.",
+            "Struktur PRIONATION tetap dan terbuka: Blueprint Sprint €300 selama dua minggu menghasilkan blueprint dan roadmap dari masalah dan data Anda di minggu pertama, dan demo yang berfungsi dan bisa Anda coba di minggu kedua; MVP Launch selama satu bulan, dengan harga tetap yang diberikan setelah demo, menyiapkan sistem, menghubungkan tool Anda, dan meluncurkan versi pertama; fase Development Partner selama tiga hingga enam bulan, ditagih bulanan, mencakup dukungan, perbaikan dari masukan, dan fitur baru.",
+            "Blueprint Sprint dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda, dan blueprint, roadmap, serta demonya tetap milik Anda meskipun Anda berhenti.",
           ],
         },
         {
@@ -718,15 +718,15 @@ export const pagesId: LocalePages = {
         {
           h2: "Cara menganggarkan",
           body: [
-            "Anggarkan Diagnostic dulu — ia kecil, dan itulah yang membuat harga Build andal. Anggap vendor mana pun yang menetapkan harga Build tetap tanpa langkah pelingkupan sebagai menebak, atau berniat menagih selisihnya nanti.",
-            "Untuk total biaya kepemilikan, hitung apa yang Anda simpan: dengan infrastruktur yang dimiliki, Build adalah aset modal yang bisa dijalankan tim Anda, bukan langganan sistem milik orang lain.",
+            "Anggarkan Blueprint Sprint dulu — ia kecil, dan itulah yang membuat harga MVP Launch andal. Anggap vendor mana pun yang menetapkan harga build tetap tanpa langkah pelingkupan sebagai menebak, atau berniat menagih selisihnya nanti.",
+            "Untuk total biaya kepemilikan, hitung apa yang Anda simpan: dengan infrastruktur yang dimiliki, build adalah aset modal yang bisa dijalankan tim Anda, bukan langganan sistem milik orang lain.",
           ],
         },
         {
           h2: "Membandingkan penawaran yang tidak sebanding",
           body: [
             "Bagian tersulit dari keputusan membeli AI jarang sekali angka utamanya — melainkan dua penawaran untuk proyek yang 'sama' menggambarkan hal yang berbeda. Angka €30.000 dari satu vendor mencakup prototipe yang berfungsi; milik vendor lain mencakup sistem produksi dengan eval, telemetri, dan serah terima. Tak satu pun berbohong, tetapi keduanya tidak sebanding, dan spreadsheet tarif harian yang berdampingan justru menyembunyikan perbedaan yang penting. Satu-satunya cara membandingkan dengan jujur adalah menormalkan pada hasil yang dikirim, bukan pada harga: apa yang berjalan di produksi pada akhirnya, siapa yang memegangnya, dan bagaimana 'selesai' didefinisikan.",
-            "Metode praktisnya adalah menulis definisi 'selesai' Anda sendiri lebih dulu — alur kerja, kriteria sukses yang terukur, sistem yang harus dihubungkan — dan meminta setiap vendor menetapkan harga terhadap satu spesifikasi itu. Saat hasilnya tetap, harga menjadi sebanding dan celahnya menjadi terlihat: penawaran yang jauh di bawah lainnya biasanya kehilangan integrasi, eval, atau kepemilikan, dan kelalaian itu adalah biaya yang akan Anda bayar nanti, bukan penghematan. Inilah disiplin yang sama yang dihasilkan sebuah Diagnostic, itulah mengapa penawaran yang berjangkar pada Diagnostic yang dilingkupi lebih andal daripada yang diberikan tanpa persiapan.",
+            "Metode praktisnya adalah menulis definisi 'selesai' Anda sendiri lebih dulu — alur kerja, kriteria sukses yang terukur, sistem yang harus dihubungkan — dan meminta setiap vendor menetapkan harga terhadap satu spesifikasi itu. Saat hasilnya tetap, harga menjadi sebanding dan celahnya menjadi terlihat: penawaran yang jauh di bawah lainnya biasanya kehilangan integrasi, eval, atau kepemilikan, dan kelalaian itu adalah biaya yang akan Anda bayar nanti, bukan penghematan. Inilah disiplin yang sama yang diterapkan sebuah Blueprint Sprint, itulah mengapa harga yang diberikan setelah Blueprint Sprint lebih andal daripada yang diberikan tanpa persiapan.",
             "Batas jujurnya adalah tak ada spesifikasi yang menghapus seluruh penilaian — tim yang lebih murah mungkin sekadar lebih efisien, dan yang lebih mahal mungkin menggelembungkan harga. Tetapi hasil yang tetap mengubah pertanyaan kabur 'siapa yang lebih murah?' menjadi pertanyaan tepat 'apa yang sebenarnya dibeli setiap harga?', dan pertanyaan itu hampir selalu terjawab sendiri begitu hasilnya disandingkan.",
           ],
         },
@@ -734,31 +734,31 @@ export const pagesId: LocalePages = {
           h2: "Biaya dari penawaran murah",
           body: [
             "Penawaran terendah kerap menjadi proyek termahal, karena celah antara dirinya dan yang lain jarang berupa margin — melainkan ruang lingkup yang diam-diam ditinggalkan. Harga yang menghilangkan kerangka eval mengirim sistem yang tak bisa dibuktikan berfungsi oleh siapa pun; yang menghilangkan telemetri mengirim sistem yang tak bisa di-debug oleh siapa pun; yang menghilangkan infrastruktur yang dimiliki mengirim ketergantungan yang Anda bayar tanpa batas lewat biaya hosting atau 'platform'. Angka murah itu membeli build dan menunda sisanya menjadi biaya yang muncul setelah kontrak ditandatangani, saat daya tawar Anda paling lemah.",
-            "Pola yang perlu diwaspadai adalah harga tetap yang ditetapkan tanpa langkah pelingkupan. Vendor yang menyebut angka Build sebelum memetakan data Anda, titik integrasi Anda, dan definisi 'berfungsi' Anda entah menyerap risiko tersembunyi yang akan ia negosiasikan ulang nanti, atau berniat beralih ke time-and-materials begitu pekerjaan ternyata lebih sulit dari yang disiratkan demo. Kedua jalur berakhir di tempat yang sama: angka yang ditawarkan adalah angka pemasaran, bukan komitmen, dan biaya sebenarnya ditemukan di tengah jalan.",
+            "Pola yang perlu diwaspadai adalah harga tetap yang ditetapkan tanpa langkah pelingkupan. Vendor yang menyebut angka build sebelum memetakan data Anda, titik integrasi Anda, dan definisi 'berfungsi' Anda entah menyerap risiko tersembunyi yang akan ia negosiasikan ulang nanti, atau berniat beralih ke time-and-materials begitu pekerjaan ternyata lebih sulit dari yang disiratkan demo. Kedua jalur berakhir di tempat yang sama: angka yang ditawarkan adalah angka pemasaran, bukan komitmen, dan biaya sebenarnya ditemukan di tengah jalan.",
             "Yang tak bisa diperbaiki ini adalah pembeli yang mengoptimalkan baris terendah pada penawaran tanpa peduli isinya. Pembelaannya adalah menghitung total biaya kepemilikan, bukan build saja — hitung biaya berulang, pekerjaan yang harus Anda ulang, dan biaya keluar — serta memperlakukan penawaran yang mencurigakan murah sebagai pertanyaan untuk diajukan, bukan penghematan untuk dikantongi.",
           ],
         },
         {
           h2: "Total biaya kepemilikan dalam horizon multitahun",
           body: [
-            "Build adalah baris sekali bayar; kepemilikan adalah baris berulang, dan keduanya berperilaku sangat berbeda selama tiga sampai lima tahun. Sistem yang disewa — di-hosting vendor, dengan logika di lapisan kepemilikannya — punya harga masuk rendah dan biaya bulanan yang tak pernah berakhir, ditambah biaya keluar yang membesar semakin lama Anda bertahan. Sistem yang dimiliki punya biaya build yang terlihat lebih tinggi lalu biaya jalan yang Anda kendalikan: penggunaan penyedia model, hosting di akun Anda sendiri, dan pemeliharaan apa pun yang Anda pilih, entah itu Retainer opsional atau tim Anda sendiri. Dalam horizon multitahun, baris berulang mendominasi perbandingan, dan opsi sewa yang tampak lebih murah kerap lebih mahal pada tahun kedua.",
-            "Variabel yang paling diremehkan kebanyakan pembeli adalah keluar. Dengan sistem yang disewa, pergi berarti membangun ulang, karena tak ada yang portabel ikut dengan Anda. Dengan infrastruktur yang dimiliki — kode di repositori Anda, infrastruktur yang didefinisikan sebagai kode, akun model dan telemetri atas nama Anda — biaya keluar praktis nol, dan keleluasaan itu bernilai uang nyata bahkan jika Anda tak pernah menggunakannya. Retainer dalam model ini adalah pilihan yang diperbarui atas nilai, bukan biaya yang tak bisa Anda lepas, yang menjaga biaya berjalan tetap jujur karena ia selalu bisa dibatalkan pada batas enam bulan.",
-            "Memodelkan total biaya kepemilikan dengan benar juga membingkai ulang angka build itu sendiri. Build €25.000–55.000 yang menghasilkan aset modal yang bisa dijalankan tim Anda bukanlah jenis pengeluaran yang sama dengan jumlah serupa yang dibayar untuk akses ke sistem yang tak pernah Anda pegang — yang pertama muncul sekali di neraca sebagai sesuatu yang Anda miliki, yang kedua berulang selamanya sebagai sesuatu yang Anda sewa.",
+            "Build adalah baris sekali bayar; kepemilikan adalah baris berulang, dan keduanya berperilaku sangat berbeda selama tiga sampai lima tahun. Sistem yang disewa — di-hosting vendor, dengan logika di lapisan kepemilikannya — punya harga masuk rendah dan biaya bulanan yang tak pernah berakhir, ditambah biaya keluar yang membesar semakin lama Anda bertahan. Sistem yang dimiliki punya biaya build yang terlihat lebih tinggi lalu biaya jalan yang Anda kendalikan: penggunaan penyedia model, hosting di akun Anda sendiri, dan pemeliharaan apa pun yang Anda pilih, entah itu Development Partner opsional atau tim Anda sendiri. Dalam horizon multitahun, baris berulang mendominasi perbandingan, dan opsi sewa yang tampak lebih murah kerap lebih mahal pada tahun kedua.",
+            "Variabel yang paling diremehkan kebanyakan pembeli adalah keluar. Dengan sistem yang disewa, pergi berarti membangun ulang, karena tak ada yang portabel ikut dengan Anda. Dengan infrastruktur yang dimiliki — kode di repositori Anda, infrastruktur yang didefinisikan sebagai kode, akun model dan telemetri atas nama Anda — biaya keluar praktis nol, dan keleluasaan itu bernilai uang nyata bahkan jika Anda tak pernah menggunakannya. Development Partner dalam model ini adalah pilihan yang diambil atas nilai, bukan biaya yang tak bisa Anda lepas, yang menjaga biaya berjalan tetap jujur: ia berlangsung tiga hingga enam bulan, ditagih bulanan, dan kode, akun, serta semua login tetap milik Anda sepanjang waktu.",
+            "Memodelkan total biaya kepemilikan dengan benar juga membingkai ulang angka build itu sendiri. Build berharga tetap yang menghasilkan aset modal yang bisa dijalankan tim Anda bukanlah jenis pengeluaran yang sama dengan jumlah serupa yang dibayar untuk akses ke sistem yang tak pernah Anda pegang — yang pertama muncul sekali di neraca sebagai sesuatu yang Anda miliki, yang kedua berulang selamanya sebagai sesuatu yang Anda sewa.",
           ],
         },
         {
           h2: "Apa yang harus ditanyakan ke vendor sebelum Anda berkomitmen",
           body: [
             "Pertanyaan paling berguna soal harga sama sekali bukan tentang angkanya. Tanyakan siapa yang memegang kode, akun cloud, dan kunci model pada akhirnya — jika jawabannya 'kami yang meng-hosting untuk Anda', harga utama itu adalah biaya masuk ke langganan, bukan biaya sebuah aset. Tanyakan bagaimana 'selesai' didefinisikan dan diukur — jika tak ada suite eval, tak ada garis akhir yang disepakati, dan harga tetap apa pun yang ditetapkan terhadap akhir yang tak terdefinisi adalah tebakan. Tanyakan apa yang terjadi jika mutu produksi melenceng setelah peluncuran — garansi sungguhan menyebut ambang yang terukur dan jendela waktu; 'kami akan mendukung Anda' yang kabur bukanlah komitmen yang bisa Anda tagih ke siapa pun.",
-            "Lalu ajukan pertanyaan insentif secara langsung: dalam model Anda, apakah Anda lebih banyak menghasilkan dengan menyelesaikan atau dengan melanjutkan? Jawabannya mengungkap apakah kepentingan vendor selaras dengan Anda sebelum satu baris pun ditulis. Padukan dengan permintaan untuk melihat langkah pelingkupan — vendor yang yakin pada harga tetap akan punya mekanisme, seperti Diagnostic berbayar, yang memetakan variansi sebelum berkomitmen pada angka, dan akan bisa menjelaskan mengapa harganya bertahan alih-alih meminta Anda percaya bahwa ia akan bertahan.",
-            "Tanda bahaya yang layak disebut terang-terangan: vendor yang menolak setiap pertanyaan ini, atau yang menjawabnya hanya dengan penenangan alih-alih mekanisme. Kepemilikan, eval, garansi, dan langkah pelingkupan bukan tambahan premium — itulah struktur yang membuat harga tetap menjadi jujur, dan ketiadaannya bukan diskon melainkan tagihan tertunda.",
+            "Lalu ajukan pertanyaan insentif secara langsung: dalam model Anda, apakah Anda lebih banyak menghasilkan dengan menyelesaikan atau dengan melanjutkan? Jawabannya mengungkap apakah kepentingan vendor selaras dengan Anda sebelum satu baris pun ditulis. Padukan dengan permintaan untuk melihat langkah pelingkupan — vendor yang yakin pada harga tetap akan punya mekanisme, seperti sprint pelingkupan berbayar, yang memetakan variansi sebelum berkomitmen pada angka, dan akan bisa menjelaskan mengapa harganya bertahan alih-alih meminta Anda percaya bahwa ia akan bertahan.",
+            "Tanda bahaya yang layak disebut terang-terangan: vendor yang menolak setiap pertanyaan ini, atau yang menjawabnya hanya dengan penenangan alih-alih mekanisme. Kepemilikan, eval, dan langkah pelingkupan bukan tambahan premium — itulah struktur yang membuat harga tetap menjadi jujur, dan ketiadaannya bukan diskon melainkan tagihan tertunda.",
           ],
         },
       ],
       faq: [
         {
           q: "Berapa biaya konsultasi AI untuk perusahaan mid-market?",
-          a: "Biasanya €5.000–7.000 untuk Diagnostic dua minggu, €25.000–55.000 untuk Build delapan minggu, dan €4.000–9.000/bulan untuk Retainer. Semua ruang lingkup tetap, harga tetap, ditagih dalam euro.",
+          a: "Di PRIONATION: €300 untuk Blueprint Sprint dua minggu, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu fase Development Partner selama tiga hingga enam bulan, ditagih bulanan. Harga dalam euro.",
         },
         {
           q: "Mengapa model penetapan harga lebih penting daripada harganya?",
@@ -769,12 +769,12 @@ export const pagesId: LocalePages = {
           a: "Adaptasi (minggu yang ditagih saat tim belajar domain Anda), integrasi (pekerjaan penghubungan yang dilingkupi kabur dan membengkak), dan keterkuncian (sistem yang tak bisa Anda operasikan atau tinggalkan). Ruang lingkup tetap dengan infrastruktur yang dimiliki menghapus ketiganya.",
         },
         {
-          q: "Mengapa mulai dengan Diagnostic?",
-          a: "Karena ia membuat harga Build andal. Harga Build tetap yang ditetapkan tanpa langkah pelingkupan adalah tebakan. Diagnostic memetakan hambatan dan menetapkan kriteria eval yang menjadi dasar harga.",
+          q: "Mengapa mulai dengan Blueprint Sprint?",
+          a: "Karena ia membuat harga MVP Launch andal. Harga build tetap yang ditetapkan tanpa langkah pelingkupan adalah tebakan. Blueprint Sprint menghasilkan blueprint, roadmap, dan demo yang berfungsi yang menjadi dasar harga.",
         },
         {
-          q: "Apa yang bisa dibatalkan, dan bagaimana garansinya?",
-          a: "Diagnostic tak mewajibkan melanjutkan ke Build. Setiap Build mencakup garansi pasca-peluncuran empat minggu terhadap ambang eval yang disepakati; Retainer punya minimum enam bulan dan selain itu berkelanjutan.",
+          q: "Apa yang bisa dibatalkan, dan apa yang tetap milik kami?",
+          a: "Blueprint Sprint tak mewajibkan melanjutkan ke MVP Launch: blueprint, roadmap, dan demonya tetap milik Anda meskipun Anda berhenti, dan jika Anda melanjutkan, €300 itu dipotong dari biaya MVP. Fase Development Partner berlangsung tiga hingga enam bulan dan ditagih bulanan.",
         },
         {
           q: "Bagaimana cara membandingkan penawaran konsultasi AI secara adil?",
@@ -782,11 +782,11 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Mengapa penawaran termurah bisa jadi paling mahal?",
-          a: "Karena celahnya biasanya ruang lingkup yang dihilangkan, bukan margin. Harga rendah yang melewatkan kerangka eval, telemetri, atau infrastruktur yang dimiliki menunda biaya-biaya itu melewati tanda tangan, di mana daya tawar Anda paling lemah. Waspadai terutama harga Build tetap yang ditetapkan tanpa langkah pelingkupan — entah ia menyembunyikan risiko untuk dinegosiasikan ulang nanti atau berniat beralih ke time-and-materials saat pekerjaan menjadi sulit.",
+          a: "Karena celahnya biasanya ruang lingkup yang dihilangkan, bukan margin. Harga rendah yang melewatkan kerangka eval, telemetri, atau infrastruktur yang dimiliki menunda biaya-biaya itu melewati tanda tangan, di mana daya tawar Anda paling lemah. Waspadai terutama harga build tetap yang ditetapkan tanpa langkah pelingkupan — entah ia menyembunyikan risiko untuk dinegosiasikan ulang nanti atau berniat beralih ke time-and-materials saat pekerjaan menjadi sulit.",
         },
         {
           q: "Berapa total biaya memiliki sistem AI selama beberapa tahun?",
-          a: "Selama tiga sampai lima tahun, baris berulang mendominasi. Sistem yang disewa punya harga masuk rendah tetapi biaya bulanan yang tak pernah berakhir dan biaya keluar yang membesar. Sistem yang dimiliki berbiaya lebih besar secara terlihat di muka, lalu berjalan dengan biaya yang Anda kendalikan — penggunaan model, hosting Anda sendiri, Retainer opsional — dengan biaya keluar yang praktis nol. Jalur kepemilikan kerap lebih murah pada tahun kedua.",
+          a: "Selama tiga sampai lima tahun, baris berulang mendominasi. Sistem yang disewa punya harga masuk rendah tetapi biaya bulanan yang tak pernah berakhir dan biaya keluar yang membesar. Sistem yang dimiliki berbiaya lebih besar secara terlihat di muka, lalu berjalan dengan biaya yang Anda kendalikan — penggunaan model, hosting Anda sendiri, Development Partner opsional — dengan biaya keluar yang praktis nol. Jalur kepemilikan kerap lebih murah pada tahun kedua.",
         },
         {
           q: "Apa yang harus ditanyakan ke vendor sebelum berkomitmen pada harga?",
@@ -825,7 +825,7 @@ export const pagesId: LocalePages = {
         {
           h2: "Ruang lingkup baik vs buruk",
           body: [
-            "Buruk: 'Gunakan AI untuk meningkatkan dukungan pelanggan.' Baik: 'Draf balasan pertama untuk tiket penagihan, dinilai terhadap golden set 200 tiket, terintegrasi dengan help desk kami, tanpa data pelanggan keluar cloud kami, tayang dalam delapan minggu.' Yang kedua dapat dibangun dan dihargai; yang pertama undangan untuk menagih per jam.",
+            "Buruk: 'Gunakan AI untuk meningkatkan dukungan pelanggan.' Baik: 'Draf balasan pertama untuk tiket penagihan, dinilai terhadap golden set 200 tiket, terintegrasi dengan help desk kami, tanpa data pelanggan keluar cloud kami, tayang dalam enam minggu.' Yang kedua dapat dibangun dan dihargai; yang pertama undangan untuk menagih per jam.",
             "Uji untuk tiap baris ruang lingkup: apakah dua vendor akan menghargainya sama. Jika tidak, barisnya terlalu kabur untuk dikomitmenkan.",
           ],
         },
@@ -833,14 +833,14 @@ export const pagesId: LocalePages = {
           h2: "Kesalahan yang membunuh proyek",
           body: [
             "Kesalahan pelingkupan yang fatal: mendefinisikan kapabilitas alih-alih alur kerja; membiarkan sukses tak terdefinisi; menemukan data tak terpakai setelah tanda tangan; dan menganggap integrasi sebagai detail. Masing-masing mengubah proyek tetap menjadi terbuka.",
-            "Diagnostic ada untuk menghasilkan persis ruang lingkup ini — tetapi Anda bisa mengerjakan sebagian besarnya sendiri dulu, dan tiba di percakapan dengan ketidakpastian sudah dipersempit.",
+            "Blueprint Sprint ada untuk menghasilkan persis ruang lingkup ini — tetapi Anda bisa mengerjakan sebagian besarnya sendiri dulu, dan tiba di percakapan dengan ketidakpastian sudah dipersempit.",
           ],
         },
         {
           h2: "Bagaimana ruang lingkup terhubung ke empat prinsip",
           body: [
             "Ruang lingkup bukan formalitas pengadaan yang terjadi sebelum rekayasa sebenarnya; ia adalah tindakan rekayasa pertama, dan masing-masing dari enam komponennya mengalir langsung ke salah satu dari empat prinsip metodologi. Metrik sukses menjadi suite eval — eval sebelum fitur hanya berhasil jika ruang lingkup sudah menamai seperti apa 'berfungsi' dalam angka. Inventaris data dan titik integrasi menentukan di mana telemetri harus diinstrumentasi, karena Anda tak bisa merekam mutu pada jalur yang tak pernah dilacak ruang lingkup. Batasan — residensi data, latensi, anggaran — menentukan bentuk infrastruktur yang dimiliki, sebab merekalah yang menetapkan cloud mana, akun model mana, dan penyimpanan mana yang harus dijalankan sistem.",
-            "Jangkar jadwal adalah yang membuat pod ramping pada jam tetap sama sekali memungkinkan. Pod dua hingga tiga orang yang bekerja pada jam delapan minggu hanya bisa berkomitmen pada sebuah tanggal jika ruang lingkup telah membatasi apa yang dikomitmenkannya. Dibaca sebaliknya, ini uji yang berguna untuk ruang lingkup Anda sendiri: ambil tiap baris dan tanyakan prinsip mana yang dilayaninya. Jika sebuah baris tak memetakan ke satu pun darinya — jika ia tak mendefinisikan selesai, tak menamai di mana mengukur, tak membentuk apa yang Anda miliki, dan tak mengatur irama jam — ia mungkin sekadar hiasan, dan hiasan dalam ruang lingkup adalah tempat biaya menumpuk diam-diam.",
+            "Jangkar jadwal adalah yang membuat pod ramping pada jam tetap sama sekali memungkinkan. Pod senior kecil yang bekerja pada jam tetap hanya bisa berkomitmen pada sebuah tanggal jika ruang lingkup telah membatasi apa yang dikomitmenkannya. Dibaca sebaliknya, ini uji yang berguna untuk ruang lingkup Anda sendiri: ambil tiap baris dan tanyakan prinsip mana yang dilayaninya. Jika sebuah baris tak memetakan ke satu pun darinya — jika ia tak mendefinisikan selesai, tak menamai di mana mengukur, tak membentuk apa yang Anda miliki, dan tak mengatur irama jam — ia mungkin sekadar hiasan, dan hiasan dalam ruang lingkup adalah tempat biaya menumpuk diam-diam.",
             "Inilah juga mengapa metodologi vendor dan ruang lingkup Anda tak bisa dinilai terpisah. Ruang lingkup yang ditulis untuk vendor tanpa disiplin eval tetap akan menyimpang, karena tak ada apa pun di hilir untuk meminta pertanggungjawaban metrik sukses. Ruang lingkup terkuat di dunia tak bisa menyelamatkan model pengiriman yang untung dari pekerjaan yang terus berlanjut — dan pod paling ramping dan paling disiplin tak bisa menyelamatkan ruang lingkup yang tak pernah menyatakan arti selesai.",
           ],
         },
@@ -848,7 +848,7 @@ export const pagesId: LocalePages = {
           h2: "Pertanyaan untuk diajukan ke vendor sebelum Anda tanda tangan",
           body: [
             "Ruang lingkup diuji dalam percakapan yang mengikutinya, dan pertanyaan yang diajukan balik oleh vendor mengatakan lebih banyak daripada proposal yang mereka kirim. Hal pertama yang harus disusupi adalah metrik sukses: tanyakan bagaimana mereka berniat mengubah definisi selesai Anda menjadi sesuatu yang otomatis dan dapat diulang. Vendor serius akan bicara tentang golden dataset, rubrik penilaian, dan ambang batas; yang lebih lemah akan meyakinkan Anda bahwa mereka 'akan tahu begitu melihatnya', yang justru keterbukaan tanpa batas yang ruang lingkup baik ada untuk mencegahnya. Tanyakan pula apa yang akan mereka tolak untuk dihargai sampai mereka melihat data Anda — vendor yang menghargai ruang lingkup apa pun tanpa melihat entah melebihkan banyak atau berencana menagih selisihnya nanti.",
-            "Rangkaian pertanyaan kedua adalah tentang variansi dan apa yang terjadi saat build ternyata lebih sulit dari perkiraan. Tanyakan langsung: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau dengan melanjutkan? Tanyakan apa yang dihasilkan langkah pelingkupan, apakah harga dipatok terhadapnya, dan terhadap apa garansi diukur. Jawaban jujur di sini spesifik — harga tetap yang dihargai hanya setelah Diagnostic, garansi yang diukur terhadap ambang eval yang disepakati, pernyataan jelas tentang apa yang di luar ruang lingkup. Kekaburan dalam jawaban adalah ramalan kekaburan dalam tagihan.",
+            "Rangkaian pertanyaan kedua adalah tentang variansi dan apa yang terjadi saat build ternyata lebih sulit dari perkiraan. Tanyakan langsung: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau dengan melanjutkan? Tanyakan apa yang dihasilkan langkah pelingkupan, apakah harga dipatok terhadapnya, dan bagaimana 'selesai' diukur. Jawaban jujur di sini spesifik — harga tetap yang dihargai hanya setelah langkah pelingkupan, definisi 'selesai' yang diukur terhadap ambang eval yang disepakati, pernyataan jelas tentang apa yang di luar ruang lingkup. Kekaburan dalam jawaban adalah ramalan kekaburan dalam tagihan.",
             "Terakhir, tanyakan apa yang akan Anda pegang saat keterlibatan berakhir. Di mana kode akan tinggal, akun cloud siapa yang menjalankannya, siapa yang memiliki kunci model dan penyimpanan telemetri. Jawabannya memisahkan pembangun dari tuan tanah — dan perbedaannya paling penting justru saat hubungan berjalan baik, karena saat itulah pembeli paling enggan memeriksa. Lingkupi pintu keluar sebelum Anda melingkupi build; jauh lebih murah menegosiasikan kepemilikan saat masuk daripada menemukan ketiadaannya saat keluar.",
           ],
         },
@@ -857,15 +857,15 @@ export const pagesId: LocalePages = {
           body: [
             "Enam komponen itu tidak sama mendesaknya, dan mencoba menyempurnakan semuanya secara paralel itu sendiri kesalahan pelingkupan. Ada urutan yang mengurangi risiko pekerjaan paling cepat. Tetapkan inventaris data lebih dulu, karena ia komponen yang paling mungkin keliru dengan cara yang menggugurkan segala sesuatu di hilir — target alur kerja dan metrik sukses yang dibangun di atas data yang ternyata tak lengkap, tak terakses, atau terbebani secara hukum adalah jawaban canggih untuk pertanyaan yang salah. Pastikan data itu ada, bahwa Anda bisa menggunakannya secara sah, dan bahwa ia representatif terhadap produksi sebelum Anda menanam usaha di tempat lain.",
             "Dengan data terkonfirmasi, tetapkan target alur kerja dan metrik sukses bersama-sama, karena keduanya saling membatasi: metrik hanya bermakna terhadap operasi spesifik, dan operasi hanya layak diubah jika suksesnya bisa diukur. Lalu petakan titik integrasi, di mana biaya tak teranggarkan terbesar biasanya bersembunyi — pekerjaan tak gemerlap menghubungkan ke sistem yang berperilaku sama sekali tak seperti dokumentasinya. Batasan dan jangkar jadwal datang terakhir bukan karena paling tak penting tetapi karena paling mudah dinyatakan begitu substansinya beres; sebuah tanggal dan aturan residensi cepat ditulis dan cepat diverifikasi.",
-            "Batas jujur dari mengerjakan ini sendiri adalah pekerjaan data dan integrasi. Anda bisa menulis target alur kerja yang kuat, metrik sukses yang dapat diuji, dan seperangkat batasan yang jelas tanpa vendor di ruangan. Yang biasanya tak bisa Anda tuntaskan sendiri adalah apakah data benar-benar akan mendukung metrik dan apakah integrasinya sebersih tampaknya — dan ketidakpastian itulah yang justru dirancang untuk dikurangi harganya oleh Diagnostic dua minggu sebelum Build dihargai.",
+            "Batas jujur dari mengerjakan ini sendiri adalah pekerjaan data dan integrasi. Anda bisa menulis target alur kerja yang kuat, metrik sukses yang dapat diuji, dan seperangkat batasan yang jelas tanpa vendor di ruangan. Yang biasanya tak bisa Anda tuntaskan sendiri adalah apakah data benar-benar akan mendukung metrik dan apakah integrasinya sebersih tampaknya — dan ketidakpastian itulah yang justru dirancang untuk diselesaikan oleh Blueprint Sprint dua minggu sebelum harga MVP Launch diberikan.",
           ],
         },
         {
           h2: "Kesalahpahaman umum tentang pelingkupan",
           body: [
             "Kesalahpahaman paling membandel adalah bahwa ruang lingkup terperinci memperlambat proyek — bahwa mematok segalanya sebelum build adalah beban birokrasi yang menunda pekerjaan menarik. Yang sebaliknya benar khusus untuk AI, karena ketidakpastian yang dibiarkan tak terselesaikan oleh ruang lingkup longgar tak hilang; ia hanya ditunda ke saat ketika jauh lebih mahal untuk dihadapi. Metrik sukses yang dibiarkan kabur saat tanda tangan menjadi sengketa saat pengiriman. Integrasi yang diasumsikan saat pelingkupan menjadi dua pekan pekerjaan tak terencana saat build. Perincian bukanlah biayanya; ia hal yang mencegah biaya itu.",
-            "Kesalahpahaman kedua adalah bahwa ruang lingkup lebih panjang adalah ruang lingkup lebih baik. Panjang bukanlah sinyalnya — keterujian-lah sinyalnya. Satu halaman baris yang dapat dibangun dan dihargai mengalahkan sepuluh halaman aspirasi, dan menjejali ruang lingkup dengan kapabilitas yang tak dibutuhkan proyek adalah cara andal untuk menggelembungkan baik penawaran maupun permukaan risiko. Disiplinnya bersifat mengurangi: ruang lingkup yang baik sama-sama merupakan catatan apa yang secara eksplisit di luar batas dan apa yang di dalam. Menamai pengecualian secara jelas adalah yang menjaga jam delapan minggu tetap jujur.",
-            "Kesalahpahaman ketiga adalah bahwa ruang lingkup tetap begitu ditandatangani. Dalam praktik ruang lingkup adalah batasan hidup yang dijaga jujur oleh telemetri dan eval — metrik sukses yang disepakati di awal adalah tolok ukur yang nanti dipakai untuk mengukur data produksi, dan regresi di bawahnya adalah perkara garansi alih-alih negosiasi ulang. Yang tak boleh bergeser adalah definisi selesai; yang bisa dipelajari adalah bagaimana realitas dibandingkan dengannya. Memperlakukan ruang lingkup sebagai dokumen sekali jadi alih-alih komitmen terukur adalah cara keterlibatan yang mulai baik tetap menyimpang di paruh keduanya.",
+            "Kesalahpahaman kedua adalah bahwa ruang lingkup lebih panjang adalah ruang lingkup lebih baik. Panjang bukanlah sinyalnya — keterujian-lah sinyalnya. Satu halaman baris yang dapat dibangun dan dihargai mengalahkan sepuluh halaman aspirasi, dan menjejali ruang lingkup dengan kapabilitas yang tak dibutuhkan proyek adalah cara andal untuk menggelembungkan baik penawaran maupun permukaan risiko. Disiplinnya bersifat mengurangi: ruang lingkup yang baik sama-sama merupakan catatan apa yang secara eksplisit di luar batas dan apa yang di dalam. Menamai pengecualian secara jelas adalah yang menjaga jam tetap itu tetap jujur.",
+            "Kesalahpahaman ketiga adalah bahwa ruang lingkup tetap begitu ditandatangani. Dalam praktik ruang lingkup adalah batasan hidup yang dijaga jujur oleh telemetri dan eval — metrik sukses yang disepakati di awal adalah tolok ukur yang nanti dipakai untuk mengukur data produksi, dan regresi di bawahnya diukur dengan tolok ukur yang sama itu alih-alih membuka kembali ruang lingkup. Yang tak boleh bergeser adalah definisi selesai; yang bisa dipelajari adalah bagaimana realitas dibandingkan dengannya. Memperlakukan ruang lingkup sebagai dokumen sekali jadi alih-alih komitmen terukur adalah cara keterlibatan yang mulai baik tetap menyimpang di paruh keduanya.",
           ],
         },
       ],
@@ -887,12 +887,12 @@ export const pagesId: LocalePages = {
           a: "Metrik sukses dalam ruang lingkup menjadi suite eval. Ruang lingkup tanpa kriteria sukses terukur tak bisa menghasilkan eval, itulah mengapa proyek semacam itu berakhir terbuka dan disengketakan.",
         },
         {
-          q: "Bisakah Diagnostic melakukan pelingkupan untuk kami?",
-          a: "Ya — menghasilkan ruang lingkup ini persis yang diberikan Diagnostic dua minggu. Mengerjakan dasarnya sendiri dulu membuat Diagnostic lebih cepat dan Build yang dihasilkan lebih murah.",
+          q: "Bisakah Blueprint Sprint melakukan pelingkupan untuk kami?",
+          a: "Ya — menghasilkan ruang lingkup ini persis yang diberikan Blueprint Sprint dua minggu, berupa blueprint dan roadmap dengan demo yang berfungsi untuk mengujinya. Mengerjakan dasarnya sendiri dulu membuat Blueprint Sprint melangkah lebih jauh dalam dua minggunya.",
         },
         {
           q: "Siapa yang harus menulis ruang lingkup — kami atau vendor?",
-          a: "Keduanya, secara berurutan. Anda bisa menulis target alur kerja, metrik sukses, dan batasan sebelum vendor mana pun terlibat, yang mempertajam tiap percakapan yang menyusul. Yang biasanya tak bisa Anda selesaikan sendiri adalah memastikan data mendukung metrik dan integrasinya bersih — itulah yang dikurangi harganya oleh Diagnostic dua minggu sebelum sebuah Build dihargai. Tiba dengan ketidakpastian sudah dipersempit membuat Diagnostic lebih cepat dan Build lebih murah.",
+          a: "Keduanya, secara berurutan. Anda bisa menulis target alur kerja, metrik sukses, dan batasan sebelum vendor mana pun terlibat, yang mempertajam tiap percakapan yang menyusul. Yang biasanya tak bisa Anda selesaikan sendiri adalah memastikan data mendukung metrik dan integrasinya bersih — itulah yang diselesaikan Blueprint Sprint dua minggu sebelum harga MVP Launch diberikan. Tiba dengan ketidakpastian sudah dipersempit membuat Blueprint Sprint melangkah lebih jauh dalam dua minggunya.",
         },
         {
           q: "Seberapa terperinci ruang lingkup AI sebelum kami bicara dengan vendor?",
@@ -900,11 +900,11 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Tanda bahaya ruang lingkup apa yang seharusnya membuat kami menjauh dari vendor?",
-          a: "Tiga. Harga Build tetap yang dihargai tanpa langkah pelingkupan adalah tebakan atau rencana menagih selisihnya nanti. Kriteria sukses yang digambarkan vendor sebagai 'kami akan tahu begitu melihatnya' tak punya eval di baliknya dan akan menyimpang. Dan sistem yang tinggal di cloud, repo, atau akun model vendor adalah penguncian secara rancangan. Tiap tanda bahaya mengubah keterlibatan terdefinisi menjadi terbuka.",
+          a: "Tiga. Harga build tetap yang dihargai tanpa langkah pelingkupan adalah tebakan atau rencana menagih selisihnya nanti. Kriteria sukses yang digambarkan vendor sebagai 'kami akan tahu begitu melihatnya' tak punya eval di baliknya dan akan menyimpang. Dan sistem yang tinggal di cloud, repo, atau akun model vendor adalah penguncian secara rancangan. Tiap tanda bahaya mengubah keterlibatan terdefinisi menjadi terbuka.",
         },
         {
-          q: "Bisakah ruang lingkup berubah setelah Build dimulai?",
-          a: "Definisi selesai tak boleh. Itulah satu hal yang menjadi sandaran harga tetap, garansi, dan suite eval — geser ia di tengah Build dan keterlibatan menjadi terbuka. Yang bisa berubah adalah pemahaman Anda tentang bagaimana realitas dibandingkan dengan definisi itu, yang dimunculkan oleh telemetri. Regresi di bawah ambang yang disepakati adalah perkara garansi, bukan negosiasi ulang. Ruang lingkup baru yang sejati adalah pekerjaan baru, dihargai terpisah, bukan diserap diam-diam ke dalam jam asli.",
+          q: "Bisakah ruang lingkup berubah setelah MVP Launch dimulai?",
+          a: "Definisi selesai tak boleh. Itulah satu hal yang menjadi sandaran harga tetap dan suite eval — geser ia di tengah peluncuran dan keterlibatan menjadi terbuka. Yang bisa berubah adalah pemahaman Anda tentang bagaimana realitas dibandingkan dengan definisi itu, yang dimunculkan oleh telemetri. Regresi di bawah ambang yang disepakati diukur terhadap definisi yang sama itu, bukan alasan untuk menegosiasikannya ulang. Ruang lingkup baru yang sejati adalah pekerjaan baru, dihargai terpisah, bukan diserap diam-diam ke dalam jam asli.",
         },
       ],
     },
@@ -940,13 +940,13 @@ export const pagesId: LocalePages = {
           h2: "Mengapa harga tetap AI berbeda",
           body: [
             "Harga tetap adalah model yang paling selaras dengan pembeli — tetapi juga yang paling tak bisa ditawarkan jujur oleh sebagian besar vendor untuk AI, karena pekerjaan AI membawa variansi yang harus diserap harga tetap. Ditawarkan tanpa metode, harga tetap entah dilebihkan banyak atau diam-diam ditinggalkan begitu pekerjaan menyulitkan.",
-            "Itulah mengapa PRIONATION memasangkan harga tetap dengan eval, telemetri, dan infrastruktur yang dimiliki. Metodologi menghapus variansi yang jika tidak akan membuat harga tetap sembrono — dan Diagnostic wajib adalah tempat variansi itu diukur sebelum sebuah angka diberikan.",
+            "Itulah mengapa PRIONATION memasangkan harga tetap dengan eval, telemetri, dan infrastruktur yang dimiliki. Metodologi menghapus variansi yang jika tidak akan membuat harga tetap sembrono — dan Blueprint Sprint adalah tempat variansi itu diukur sebelum sebuah angka diberikan.",
           ],
         },
         {
           h2: "Cara memilih",
           body: [
-            "Utamakan ruang lingkup tetap untuk build terdefinisi, dan bersikeras melihat metode yang membuatnya aman — langkah pelingkupan, definisi 'selesai' berbasis eval, dan garansi. Gunakan retainer untuk pekerjaan yang benar-benar berkelanjutan, dilingkupi terhadap telemetri. Berhati-hatilah dengan per jam untuk apa pun yang bisa didefinisikan, dan dengan harga tetap yang ditawarkan tanpa langkah pelingkupan sama sekali.",
+            "Utamakan ruang lingkup tetap untuk build terdefinisi, dan bersikeras melihat metode yang membuatnya aman — langkah pelingkupan dan definisi 'selesai' berbasis eval. Gunakan retainer untuk pekerjaan yang benar-benar berkelanjutan, dilingkupi terhadap telemetri. Berhati-hatilah dengan per jam untuk apa pun yang bisa didefinisikan, dan dengan harga tetap yang ditawarkan tanpa langkah pelingkupan sama sekali.",
             "Model yang tepat adalah yang membuat vendor hanya menang ketika Anda menang.",
           ],
         },
@@ -954,8 +954,8 @@ export const pagesId: LocalePages = {
           h2: "Membaca klausul permintaan perubahan",
           body: [
             "Model penetapan harga di halaman sampul bukan tempat insentif sesungguhnya berada — ia berada pada cara perubahan ditangani begitu pekerjaan dimulai. Kontrak per jam tidak punya klausul permintaan perubahan karena segalanya adalah perubahan: setiap ide baru cuma menambah jam. Kontrak ruang lingkup tetap harus mendefinisikan apa yang terjadi ketika brief bergeser, dan dalam definisi itulah vendor jujur berpisah dari vendor oportunistik. Klausul yang perlu dibaca adalah yang menyatakan apa yang masuk lingkup, apa yang secara eksplisit di luar, dan bagaimana permintaan di luar lingkup dihargai.",
-            "Vendor yang punya metode menulis ruang lingkup ketat justru karena ia berniat mencapainya; ruang lingkup itu komitmennya, bukan jebakan bagi Anda. Vendor yang tak punya menulis ruang lingkup longgar agar hampir apa pun bisa ditagih sebagai tambahan. Petunjuknya adalah kespesifikan: kesepakatan ruang lingkup tetap yang nyata menyebut ambang eval yang menjadi dasar harga build, sehingga sebuah perubahan adalah apa pun yang menggeser ambang itu — bukan apa pun yang lebih disukai vendor untuk ditagih terpisah. PRIONATION menetapkan garis itu di Diagnostic, sebelum Build dihargai, itulah mengapa ruang lingkup bisa ketat tanpa menjadi adversarial.",
-            "Batas jujurnya adalah perubahan sejati memang terjadi, dan harga tetap tak bisa berpura-pura sebaliknya. Yang bisa ia lakukan adalah membuat batasnya terbaca: ketika persyaratan baru muncul di tengah Build, ia dihargai sebagai potongan pekerjaan terbatasnya sendiri terhadap eval yang direvisi, bukan diserap diam-diam atau diperdebatkan saat tenggat. Itulah beda antara harga tetap yang bertahan dan harga tetap yang diam-diam menjadi time-and-materials begitu brief pertama kali bergeser.",
+            "Vendor yang punya metode menulis ruang lingkup ketat justru karena ia berniat mencapainya; ruang lingkup itu komitmennya, bukan jebakan bagi Anda. Vendor yang tak punya menulis ruang lingkup longgar agar hampir apa pun bisa ditagih sebagai tambahan. Petunjuknya adalah kespesifikan: kesepakatan ruang lingkup tetap yang nyata menyebut ambang eval yang menjadi dasar harga build, sehingga sebuah perubahan adalah apa pun yang menggeser ambang itu — bukan apa pun yang lebih disukai vendor untuk ditagih terpisah. PRIONATION menetapkan garis itu di Blueprint Sprint, sebelum harga MVP Launch diberikan, itulah mengapa ruang lingkup bisa ketat tanpa menjadi adversarial.",
+            "Batas jujurnya adalah perubahan sejati memang terjadi, dan harga tetap tak bisa berpura-pura sebaliknya. Yang bisa ia lakukan adalah membuat batasnya terbaca: ketika persyaratan baru muncul di tengah build, ia dihargai sebagai potongan pekerjaan terbatasnya sendiri terhadap eval yang direvisi, bukan diserap diam-diam atau diperdebatkan saat tenggat. Itulah beda antara harga tetap yang bertahan dan harga tetap yang diam-diam menjadi time-and-materials begitu brief pertama kali bergeser.",
           ],
         },
         {
@@ -970,8 +970,8 @@ export const pagesId: LocalePages = {
           h2: "Total biaya kepemilikan di luar faktur",
           body: [
             "Harga utama adalah bagian terkecil dari apa yang dibebankan sebuah misi AI kepada Anda. Biaya yang lebih besar datang kemudian: tagihan penggunaan penyedia model, hosting, waktu rekayasa untuk menjaga sistem tetap mutakhir seiring model dan dependensi bergerak, dan — yang paling mahal — biaya berpindah vendor jika hubungan memburuk. Tarif per jam murah yang menghasilkan sistem yang tak bisa Anda operasikan atau tinggalkan tidaklah murah; ia tagihan tertunda tanpa plafon. Harga tetap yang menyerahkan sistem yang bisa dijalankan tim Anda sendiri adalah kebalikannya: biaya yang diketahui sekarang sebagai ganti biaya yang terkendali nanti.",
-            "Di sinilah infrastruktur yang dimiliki mengubah hitungannya. Ketika kode, hosting, data, dan akun model berada di lingkungan Anda sejak hari pertama, biaya pasca-misi adalah biaya yang Anda kendalikan dan bisa Anda bandingkan — Anda bisa menjalankannya secara internal, menahan PRIONATION pada Retainer, atau pindah ke tim lain. Ketika salah satunya berada pada vendor, biaya pasca-misi adalah berapa pun yang mereka putuskan untuk dibebankan, karena pergi berarti membangun ulang. Model penetapan harga pada proposal hampir tak memberi tahu Anda apa pun soal ini; ketentuan kepemilikanlah yang memberi tahu segalanya.",
-            "Timbang Retainer dalam kerangka yang sama. Pada empat hingga sembilan ribu euro per bulan dengan minimum enam bulan, ia komitmen nyata, dan harus diukur terhadap telemetri yang menunjukkan apa yang diubah tiap iterasi — bukan dibeli sebagai asuransi terhadap sistem yang kuncinya tak pernah diserahkan kepada Anda. Retainer yang menempel pada infrastruktur yang dimiliki adalah pilihan yang Anda perbarui atas nilai. Retainer yang menempel pada sistem yang tak bisa Anda jalankan hanyalah penguncian dengan faktur bulanan.",
+            "Di sinilah infrastruktur yang dimiliki mengubah hitungannya. Ketika kode, hosting, data, dan akun model berada di lingkungan Anda sejak hari pertama, biaya pasca-misi adalah biaya yang Anda kendalikan dan bisa Anda bandingkan — Anda bisa menjalankannya secara internal, mempertahankan PRIONATION sebagai Development Partner, atau pindah ke tim lain. Ketika salah satunya berada pada vendor, biaya pasca-misi adalah berapa pun yang mereka putuskan untuk dibebankan, karena pergi berarti membangun ulang. Model penetapan harga pada proposal hampir tak memberi tahu Anda apa pun soal ini; ketentuan kepemilikanlah yang memberi tahu segalanya.",
+            "Timbang dukungan berkelanjutan dalam kerangka yang sama. Fase Development Partner PRIONATION berlangsung tiga hingga enam bulan dan ditagih bulanan; ia komitmen nyata, dan harus diukur terhadap telemetri yang menunjukkan apa yang diubah tiap iterasi — bukan dibeli sebagai asuransi terhadap sistem yang kuncinya tak pernah diserahkan kepada Anda. Dukungan berkelanjutan yang menempel pada infrastruktur yang dimiliki adalah pilihan yang Anda ambil atas nilai. Dukungan berkelanjutan yang menempel pada sistem yang tak bisa Anda jalankan hanyalah penguncian dengan faktur bulanan.",
           ],
         },
       ],
@@ -986,7 +986,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Bagaimana harga tetap bisa jujur untuk pekerjaan AI yang tak terprediksi?",
-          a: "Hanya jika metodologi menghapus ketidakterprediksian dulu. Eval mendefinisikan selesai, telemetri membuat iterasi terukur, infrastruktur yang dimiliki mencegah kejutan integrasi, dan Diagnostic mengukur variansi sebelum harga ditetapkan.",
+          a: "Hanya jika metodologi menghapus ketidakterprediksian dulu. Eval mendefinisikan selesai, telemetri membuat iterasi terukur, infrastruktur yang dimiliki mencegah kejutan integrasi, dan Blueprint Sprint memetakan ruang lingkup sebelum harga ditetapkan.",
         },
         {
           q: "Untuk apa penetapan harga berbasis milestone?",
@@ -994,31 +994,31 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Apa yang harus saya tanyakan ke vendor soal harga?",
-          a: "Satu pertanyaan: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau melanjutkan? Lalu minta lihat metodenya — langkah pelingkupan, definisi 'selesai' berbasis eval, dan garansi — yang membuat harga tetap aman.",
+          a: "Satu pertanyaan: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau melanjutkan? Lalu minta lihat metodenya — langkah pelingkupan dan definisi 'selesai' berbasis eval — yang membuat harga tetap aman.",
         },
         {
           q: "Mengapa pod kecil alih-alih tim besar?",
-          a: "Karena biaya koordinasi tumbuh lebih cepat daripada jumlah orang. Dua atau tiga insinyur senior yang memahami seluruh sistem bekerja lebih cepat daripada tim besar yang menghabiskan waktu untuk saling menyelaraskan. Jam tetap itulah yang menjaga pod kecil tetap jujur soal ruang lingkup.",
+          a: "Karena biaya koordinasi tumbuh lebih cepat daripada jumlah orang. Tim senior kecil yang memahami seluruh sistem bekerja lebih cepat daripada tim besar yang menghabiskan waktu untuk saling menyelaraskan. Jam tetap itulah yang menjaga pod kecil tetap jujur soal ruang lingkup.",
         },
         {
-          q: "Bagaimana jika pekerjaannya tidak selesai dalam delapan minggu?",
-          a: "Berarti ruang lingkupnya keliru, dan itu kegagalan penentuan lingkup yang harus diperbaiki di Diagnostic, bukan kejutan yang ditanggung di tengah Build. Jam tetap memaksa percakapan prioritas yang sulit dilakukan di awal, saat masih murah, alih-alih di tenggat, saat sudah mahal.",
+          q: "Bagaimana jika pekerjaannya tidak muat dalam jam tetap?",
+          a: "Berarti ruang lingkupnya keliru, dan itu kegagalan penentuan lingkup yang harus diperbaiki di Blueprint Sprint, bukan kejutan yang ditanggung di tengah peluncuran. Jam tetap memaksa percakapan prioritas yang sulit dilakukan di awal, saat masih murah, alih-alih di tenggat, saat sudah mahal.",
         },
         {
           q: "Bukankah harga tetap cuma berarti kami membayar premi untuk risiko vendor?",
-          a: "Memang begitu jika tak ada metode di baliknya — vendor tanpa metode melebihkan angka untuk menutup variansi yang tak bisa ia kendalikan. Tujuan eval, telemetri, dan infrastruktur yang dimiliki adalah menghapus variansi itu sebelum harga ditetapkan, di Diagnostic. Harga tetap yang dibangun di atas ruang lingkup yang sudah dipetakan dihargai terhadap pekerjaan yang diketahui, bukan dilebihkan terhadap risiko yang tak diketahui.",
+          a: "Memang begitu jika tak ada metode di baliknya — vendor tanpa metode melebihkan angka untuk menutup variansi yang tak bisa ia kendalikan. Tujuan eval, telemetri, dan infrastruktur yang dimiliki adalah menghapus variansi itu sebelum harga ditetapkan, di Blueprint Sprint. Harga tetap yang dibangun di atas ruang lingkup yang sudah dipetakan dihargai terhadap pekerjaan yang diketahui, bukan dilebihkan terhadap risiko yang tak diketahui.",
         },
         {
           q: "Bisakah kami mulai per jam lalu beralih ke harga tetap kemudian?",
-          a: "Diagnostic pada dasarnya adalah jalur itu, dilakukan secara sengaja. Ia misi kecil dua minggu berharga tetap yang memetakan hambatan dan menetapkan kriteria eval — pekerjaan pelingkupan yang akan dilakukan tanpa batas oleh pengaturan per jam yang terbuka. Begitu ia ada, harga Build tetap bisa dihargai dengan jujur. Per jam terbuka yang tak pernah berubah menjadi ruang lingkup terdefinisi adalah pola yang harus dihindari.",
+          a: "Blueprint Sprint pada dasarnya adalah jalur itu, dilakukan secara sengaja. Ia misi kecil dua minggu seharga €300 yang menghasilkan blueprint, roadmap, dan demo yang berfungsi — pekerjaan pelingkupan yang akan dilakukan tanpa batas oleh pengaturan per jam yang terbuka. Begitu ia ada, harga MVP Launch tetap bisa diberikan dengan jujur. Per jam terbuka yang tak pernah berubah menjadi ruang lingkup terdefinisi adalah pola yang harus dihindari.",
         },
         {
           q: "Bagaimana cara membandingkan dua penawaran harga tetap yang berbeda jauh?",
-          a: "Bandingkan ruang lingkupnya, bukan totalnya. Penawaran lebih tinggi dengan ambang eval yang disebut, garansi, dan infrastruktur yang dimiliki bisa berbiaya lebih rendah dalam total kepemilikan daripada penawaran lebih rendah yang menghilangkannya. Tanyakan tiap vendor terhadap apa harganya diukur dan apa yang Anda pegang ketika mereka pergi. Jika salah satu tak bisa menjawab dalam istilah konkret, selisihnya adalah risiko yang akan Anda tanggung, bukan penghematan.",
+          a: "Bandingkan ruang lingkupnya, bukan totalnya. Penawaran lebih tinggi dengan ambang eval yang disebut dan infrastruktur yang dimiliki bisa berbiaya lebih rendah dalam total kepemilikan daripada penawaran lebih rendah yang menghilangkannya. Tanyakan tiap vendor terhadap apa harganya diukur dan apa yang Anda pegang ketika mereka pergi. Jika salah satu tak bisa menjawab dalam istilah konkret, selisihnya adalah risiko yang akan Anda tanggung, bukan penghematan.",
         },
         {
           q: "Model penetapan harga apa yang cocok untuk perbaikan berkelanjutan setelah peluncuran?",
-          a: "Retainer, tetapi hanya dilingkupi terhadap telemetri sehingga dampak tiap iterasi terlihat. Pada empat hingga sembilan ribu euro per bulan dengan minimum enam bulan, ia membeli kapasitas senior berkelanjutan untuk sistem yang sudah Anda miliki. Hindari pengaturan terbuka bertipe 'terus perbaiki saja' tanpa ukuran nilai — itu retainer yang menyimpang ke anti-pola per jam dengan nama berbeda.",
+          a: "Pengaturan bergaya retainer, tetapi hanya dilingkupi terhadap telemetri sehingga dampak tiap iterasi terlihat. Versi PRIONATION adalah fase Development Partner: tiga hingga enam bulan, ditagih bulanan, mencakup dukungan, perbaikan dari masukan, dan fitur baru untuk sistem yang sudah Anda miliki. Hindari pengaturan terbuka bertipe 'terus perbaiki saja' tanpa ukuran nilai — itu retainer yang menyimpang ke anti-pola per jam dengan nama berbeda.",
         },
       ],
     },
@@ -1027,17 +1027,40 @@ export const pagesId: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "Epidom — pemesanan online, POS, dan konektor Claude untuk kafe · PRIONATION",
+      seoTitle: "Cara kami membangun POS yang dipakai 12 kafe dan restoran setiap hari · PRIONATION",
       metaDescription:
-        "Epidom adalah produk milik PRIONATION sendiri: pemesanan online, POS web, stok, staf, dan keuangan untuk kafe dan restoran, dalam empat bahasa, dengan konektor Claude yang menjawab dari data toko itu sendiri.",
+        "Epidom berawal dari satu kafe dan satu spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem POS, stok, dan stafnya setiap hari.",
       badge: "Showcase · 🇫🇷 Prancis · F&B · Produk kami",
       tldr: "Epidom adalah produk milik PRIONATION sendiri, bukan proyek klien: sistem serba ada untuk kafe, restoran, dan toko roti yang dimulai dari halaman pemesanan gratis dan bisa berkembang menjadi POS web, layar dapur, stok, penjadwalan staf, dan laporan keuangan. Tim kami membangunnya dan menjalankannya di produksi — 44 rilis antara pertengahan Oktober dan akhir November 2026 saja — dan sejak November 2026 pemilik usaha bisa menghubungkannya ke Claude miliknya sendiri lalu bertanya tentang penjualan, stok, staf, dan keuangan dengan bahasa sehari-hari.",
-      h1: "Epidom: membangun dan menjalankan produk F&B kami sendiri",
+      h1: "Cara kami membangun POS yang dipakai 12 kafe dan restoran setiap hari",
       intro: [
         "Epidom adalah produk yang dibangun dan dioperasikan PRIONATION untuk dirinya sendiri. Pintu masuknya saat ini adalah halaman pemesanan publik gratis untuk bisnis makanan dan minuman — satu tautan yang menggantikan halaman link-in-bio, menu PDF, dan pemesanan lewat WhatsApp — dan di baliknya ada sistem operasional lengkap: POS web yang tetap bisa berjualan saat offline, layar dapur dan layar pelanggan, stok hingga level resep, jadwal staf dengan absensi, dan laporan keuangan lintas outlet. Epidom sudah live di epidom.fr, pertama untuk Prancis, lalu Indonesia, dan sejak November 2026 juga dalam bahasa Thai.",
-        "Karena Epidom milik kami sendiri, halaman ini bukan profil klien. Halaman ini menunjukkan apa yang dibutuhkan untuk merilis dan mengoperasikan produk produksi dari ujung ke ujung: arsitekturnya, di mana AI berada di dalamnya, pekerjaan kepatuhannya, dan apa yang sengaja ditinggalkan. Tak ada hasil pelanggan yang diklaim di sini; angka pemakaian baru akan dipublikasikan bila sudah bisa diperiksa.",
+        "Karena Epidom milik kami sendiri, halaman ini bukan profil klien. Halaman ini dimulai dengan masalahnya, apa yang kami bangun, dan hasilnya, lalu menunjukkan apa yang dibutuhkan untuk merilis dan mengoperasikan produk produksi dari ujung ke ujung: arsitekturnya, di mana AI berperan, pekerjaan kepatuhan, dan apa yang sengaja tidak dibangun.",
       ],
+      quote: {
+        text: "Saya memulai Epidom dengan satu kafe dan satu spreadsheet yang rusak. Tim Darwin mengubahnya menjadi POS yang dipakai 12 kafe, toko roti, dan restoran setiap hari.",
+        name: "Evan Cao",
+        role: "Pendiri Epidom, Chief Revenue Officer PRIONATION",
+      },
       sections: [
+        {
+          h2: "Masalahnya",
+          body: [
+            "Satu kafe, satu spreadsheet. Pesanan, stok, dan jam kerja staf diketik manual, dan spreadsheet itu terus rusak.",
+          ],
+        },
+        {
+          h2: "Yang kami bangun",
+          body: [
+            "Sistem POS, stok, dan staf yang berjalan di browser pada perangkat apa pun. Sistem ini tetap berfungsi saat offline, dan datanya dicadangkan setiap hari.",
+          ],
+        },
+        {
+          h2: "Hasilnya",
+          body: [
+            "12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari.",
+          ],
+        },
         {
           h2: "Apa itu Epidom",
           body: [
@@ -1118,28 +1141,51 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Di mana angka pemakaiannya?",
-          a: "Belum dipublikasikan. Halaman ini hanya menyatakan apa yang bisa diperiksa di produk dan riwayat rilisnya; angka pemakaian akan ditambahkan begitu bisa diverifikasi.",
+          a: "12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai Epidom setiap hari. Angka penggunaan lainnya akan ditambahkan setelah bisa diverifikasi.",
         },
         {
           q: "Bagaimana build serupa dimulai untuk bisnis saya?",
-          a: "Dengan Diagnostic dua minggu yang memetakan operasi sebelum apa pun dibangun. Grup dengan empat outlet atau lebih, atau bisnis yang membutuhkan sistemnya sendiri, juga bisa memulai dari paket Enterprise Epidom, yang cakupannya disusun bersama tim PRIONATION.",
+          a: "Dengan Blueprint Sprint dua minggu seharga €300: blueprint, roadmap, dan demo yang berfungsi sebelum membangun sesuatu yang lebih besar. Grup dengan empat outlet atau lebih, atau bisnis yang membutuhkan sistemnya sendiri, juga bisa memulai dari paket Enterprise Epidom, yang dirancang bersama tim PRIONATION.",
         },
       ],
     },
 
-    "expeditoo": {
-      navLabel: "Expedion × Expeditop",
-      seoTitle: "Expedion × Expeditop — logistik lelang dan marketplace transportasi · PRIONATION",
+    expeditop: {
+      navLabel: "Expeditop",
+      seoTitle: "Expeditop: dari Airtable dan n8n ke platform sendiri · PRIONATION",
       metaDescription:
-        "Dua produk yang saling terhubung untuk satu grup logistik Prancis: Expedion membaca faktur lelang dengan model vision dan memberi penawaran harga tetap; Expeditop, sebelumnya Expeditoo, adalah marketplace transportasi tempat pengangkut terverifikasi mengirim tawaran.",
+        "Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI. Sekitar 70 pembaruan dirilis antara 23 September dan 26 November 2026.",
       badge: "Showcase · 🇫🇷 Prancis · Logistik",
       tldr: "Satu grup logistik Prancis menjalankan dua merek. Expedion mengirim lot yang dimenangkan di lelang sampai ke pintu pembeli. Expeditop — bernama Expeditoo hingga November 2026 — adalah marketplace transportasi tempat siapa pun bisa memasang permintaan untuk sebuah barang, perabot, atau pindahan rumah lalu pengangkut terverifikasi mengirim tawaran, sekaligus tempat pekerjaan lelang grup yang sudah dibayar diteruskan ketika pengemudi grup sendiri tak bisa mengambilnya. PRIONATION membangun keduanya di atas satu basis data: model LLM berkemampuan vision membaca faktur lelang, layanan penetapan harga bersama membuat penawaran harganya, pekerjaan yang sudah dibayar tetapi belum punya pengemudi setelah 48 jam otomatis dipasang ke marketplace, dan model kedua mengubah permintaan satu kalimat menjadi formulir yang sudah terisi.",
-      h1: "Expedion × Expeditop: satu grup logistik, dua produk, satu sumber kebenaran",
+      h1: "Dari Airtable dan n8n ke platform sendiri, dengan sekitar 70 pembaruan dalam 2 bulan",
       intro: [
         "Expedion dan Expeditop milik grup Prancis yang sama. Expedion adalah sisi lelang: seseorang yang baru saja memenangkan lot di balai lelang mengirim faktur lelangnya (bordereau d'adjudication), mendapat harga pengiriman tetap, membayar online, dan mengikuti pengirimannya. Expeditop adalah sisi terbuka: marketplace web di expeditop.fr tempat siapa pun menjelaskan apa yang perlu dipindahkan, di Prancis maupun di luar negeri, dan pengangkut terverifikasi mengirim harganya. Platform ini bernama Expeditoo hingga 20 November 2026, ketika namanya diganti dan dipindahkan ke domainnya sendiri.",
         "PRIONATION membangun kedua produk — aplikasi Expedion dengan Flutter dan platform Expeditop dengan Next.js — beserta integrasi di antara keduanya. Halaman ini membahas bagaimana keduanya berbagi satu sistem, di mana AI sebenarnya berada di dalamnya, dan apa yang sengaja ditinggalkan. Hasil bisnis akan dipublikasikan begitu klien telah mengukurnya.",
       ],
+      quote: {
+        text: "Kami pindah dari Airtable dan n8n ke platform kami sendiri. Tim Darwin merilis sekitar 70 pembaruan dalam 2 bulan.",
+        name: "Nicolas Rémy",
+        role: "Expeditop",
+      },
       sections: [
+        {
+          h2: "Masalahnya",
+          body: [
+            "Marketplace transportasi di Prancis yang berjalan di atas Airtable dan n8n. Sistemnya berfungsi, tetapi lambat diubah dan sulit dikembangkan.",
+          ],
+        },
+        {
+          h2: "Yang kami bangun",
+          body: [
+            "Platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI.",
+          ],
+        },
+        {
+          h2: "Hasilnya",
+          body: [
+            "Sekitar 70 pembaruan dirilis antara 23 September dan 26 November 2026.",
+          ],
+        },
         {
           h2: "Dua bisnis, satu pengiriman",
           body: [
@@ -1659,7 +1705,7 @@ export const pagesId: LocalePages = {
           h2: "Apa yang tak bisa diperbaiki AI di logistik",
           body: [
             "AI tak memperbaiki proses fisik yang rusak, mitra yang menolak berbagi data, atau operasi yang belum memutuskan apa arti 'benar'. Ia menghapus pajak manual di sekitar proses; ia tak menciptakan proses. Di mana kendalanya fisik atau organisasional, perangkat lunak membuatnya terlihat tetapi tak menyelesaikannya.",
-            "Inilah batas yang jujur: AI di logistik adalah daya ungkit pada operasi yang sehat, bukan pengganti. Diagnostic ada sebagian untuk memberi tahu operator kapan hambatan bukan yang seharusnya disentuh AI.",
+            "Inilah batas yang jujur: AI di logistik adalah daya ungkit pada operasi yang sehat, bukan pengganti. Blueprint Sprint ada sebagian untuk memberi tahu operator kapan hambatan bukan yang seharusnya disentuh AI.",
           ],
         },
         {
@@ -1673,14 +1719,14 @@ export const pagesId: LocalePages = {
           h2: "Mengapa permukaan integrasi adalah biaya sebenarnya di logistik",
           body: [
             "Pola yang dipublikasikan menggambarkan apa yang dibuka AI; bagian yang diremehkan operator adalah berapa biayanya untuk menjangkau sistem-sistem itu sejak awal. Estate logistik mid-market jarang berupa satu tumpukan — ia adalah sistem manajemen transportasi yang dibeli satu dekade lalu, sistem gudang dari vendor berbeda, portal pengangkut yang masing-masing berbicara dialeknya sendiri, paket keuangan, dan lapisan spreadsheet serta email yang diam-diam menyatukan operasi. Memusatkan sumber kebenaran berarti merekonsiliasi semua ini, dan kesulitannya hampir tak pernah modelnya — melainkan konektornya, pemetaan medan demi medan, dan ketidaksepakatan diam antar sistem tentang apa arti sebuah pengiriman, perhentian, atau status sekalipun.",
-            "Inilah sebabnya PRIONATION memperlakukan permukaan integrasi sebagai ruang lingkup, bukan rincian. Selama Diagnostic, hambatan dipetakan terhadap sistem yang benar-benar disentuhnya, karena konektor ke TMS warisan tanpa API yang bersih berperilaku sangat berbeda dari pengangkut modern dengan webhook yang terdokumentasi. Pembingkaian yang jujur adalah bahwa perpipaan data — bukan pemodelan — adalah tempat sebuah build logistik menghabiskan sebagian besar dari delapan minggunya, dan harga yang tak mengatakannya menyembunyikan pekerjaannya. Infrastruktur yang dimiliki paling penting justru di sini: konektor dan model data kanonis adalah aset yang tahan lama, dan keduanya milik klien sehingga integrasi berikutnya tak dimulai dari nol.",
+            "Inilah sebabnya PRIONATION memperlakukan permukaan integrasi sebagai ruang lingkup, bukan rincian. Selama Blueprint Sprint, hambatan dipetakan terhadap sistem yang benar-benar disentuhnya, karena konektor ke TMS warisan tanpa API yang bersih berperilaku sangat berbeda dari pengangkut modern dengan webhook yang terdokumentasi. Pembingkaian yang jujur adalah bahwa perpipaan data — bukan pemodelan — adalah tempat sebuah build logistik menghabiskan sebagian besar waktunya, dan harga yang tak mengatakannya menyembunyikan pekerjaannya. Infrastruktur yang dimiliki paling penting justru di sini: konektor dan model data kanonis adalah aset yang tahan lama, dan keduanya milik klien sehingga integrasi berikutnya tak dimulai dari nol.",
           ],
         },
         {
           h2: "Kualitas data menetapkan plafon sebelum model mana pun",
           body: [
             "Tak ada kecanggihan model yang mengangkat keluaran di atas kualitas data yang memberinya makan, dan data logistik luar biasa kotor: alamat yang tak ter-geocode, berat dan dimensi yang dimasukkan secara manual, status pengangkut yang tertinggal berjam-jam dari realitas fisik, dan nomor referensi yang berarti berbeda di dua sistem. AI yang menalar di atas ini tanpa mengakuinya menghasilkan jawaban yang percaya diri sekaligus salah — mode kegagalan paling berbahaya dalam operasi di mana satu keputusan rute menggerakkan truk sungguhan.",
-            "Disiplin yang menahan ini adalah eval sebelum fitur. Dataset acuan dibangun dari catatan operator sendiri yang berantakan, bukan contoh ideal, sehingga suite eval menilai sistem terhadap data yang benar-benar akan ditemuinya — termasuk yang cacat bentuk, yang hilang, dan yang saling bertentangan. Di mana data sekadar tak bisa menopang keputusan yang andal, desain yang tepat adalah memunculkan ketidakpastian itu kepada manusia alih-alih menebak. Aturan yang dapat dialihkan ini lugas: ukur datanya sebelum menjanjikan hasilnya. Sebuah Diagnostic yang menemukan bahwa catatan yang mendasari tak bisa menopang keputusan yang diinginkan telah menjalankan tugasnya, bahkan ketika jawabannya adalah 'perbaiki dulu penangkapan datanya'.",
+            "Disiplin yang menahan ini adalah eval sebelum fitur. Dataset acuan dibangun dari catatan operator sendiri yang berantakan, bukan contoh ideal, sehingga suite eval menilai sistem terhadap data yang benar-benar akan ditemuinya — termasuk yang cacat bentuk, yang hilang, dan yang saling bertentangan. Di mana data sekadar tak bisa menopang keputusan yang andal, desain yang tepat adalah memunculkan ketidakpastian itu kepada manusia alih-alih menebak. Aturan yang dapat dialihkan ini lugas: ukur datanya sebelum menjanjikan hasilnya. Sebuah Blueprint Sprint yang menemukan bahwa catatan yang mendasari tak bisa menopang keputusan yang diinginkan telah menjalankan tugasnya, bahkan ketika jawabannya adalah 'perbaiki dulu penangkapan datanya'.",
           ],
         },
         {
@@ -1717,11 +1763,11 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Di mana operator logistik harus memulai?",
-          a: "Dengan Diagnostic dua minggu yang mengidentifikasi hambatan mana yang sekaligus paling mahal dan cocok untuk AI — dan, sama pentingnya, mana yang tidak.",
+          a: "Dengan Blueprint Sprint dua minggu yang mengidentifikasi hambatan mana yang sekaligus paling mahal dan cocok untuk AI — dan, sama pentingnya, mana yang tidak.",
         },
         {
           q: "Kami punya selusin sistem yang tak terhubung — apakah itu mendiskualifikasi kami?",
-          a: "Tidak, itu titik awal mid-market yang lazim dan biasanya justru alasan adanya hambatan sama sekali. Itu memang berarti permukaan integrasi adalah ruang lingkup nyata, dipetakan selama Diagnostic, bukan rincian. Konektor dan model data kanonis yang dibangun untuk merekonsiliasi sistem-sistem itu menjadi aset tahan lama milik klien, sehingga tiap integrasi berikutnya dimulai dari fondasi alih-alih dari nol.",
+          a: "Tidak, itu titik awal mid-market yang lazim dan biasanya justru alasan adanya hambatan sama sekali. Itu memang berarti permukaan integrasi adalah ruang lingkup nyata, dipetakan selama Blueprint Sprint, bukan rincian. Konektor dan model data kanonis yang dibangun untuk merekonsiliasi sistem-sistem itu menjadi aset tahan lama milik klien, sehingga tiap integrasi berikutnya dimulai dari fondasi alih-alih dari nol.",
         },
         {
           q: "Haruskah kami mengotomatiskan penanganan pengecualian lebih dulu, karena itu paling menyakitkan?",
@@ -1733,7 +1779,7 @@ export const pagesId: LocalePages = {
         },
         {
           q: "Bagaimana jika data kami terlalu berantakan untuk dipercaya?",
-          a: "Maka suite eval dibangun dari data berantakan itu, bukan contoh ideal, sehingga sistem dinilai terhadap apa yang benar-benar akan ditemuinya. Di mana catatan tak bisa menopang keputusan yang andal, desain yang tepat memunculkan ketidakpastian itu kepada manusia alih-alih menebak. Sebuah Diagnostic yang menyimpulkan 'perbaiki penangkapan data sebelum membangun' telah menjalankan tugasnya — mengukur plafon data sebelum menjanjikan hasilnya.",
+          a: "Maka suite eval dibangun dari data berantakan itu, bukan contoh ideal, sehingga sistem dinilai terhadap apa yang benar-benar akan ditemuinya. Di mana catatan tak bisa menopang keputusan yang andal, desain yang tepat memunculkan ketidakpastian itu kepada manusia alih-alih menebak. Sebuah Blueprint Sprint yang menyimpulkan 'perbaiki penangkapan data sebelum membangun' telah menjalankan tugasnya — mengukur plafon data sebelum menjanjikan hasilnya.",
         },
       ],
     },
@@ -1783,7 +1829,7 @@ export const pagesId: LocalePages = {
           h2: "Lapisan kualifikasi adalah build yang sesungguhnya, bukan responsnya",
           body: [
             "Bagian yang terlihat dari AI lead-gen adalah balasan yang didraf atau rapat yang terjadwal, jadi itulah yang pertama diminta operator. Bagian yang sebenarnya membawa daya ungkit ada di hulu dan tak terlihat: lapisan kualifikasi yang menilai setiap lead masuk terhadap kriteria yang sama, dengan cara yang sama, di setiap giliran kerja. Kualifikasi manusia menyimpang — menurut agen, menurut suasana hati, menurut seberapa sibuk antrean — dan penyimpangan itu adalah alasan diam-diam mengapa throughput tertahan di bawah titik yang seharusnya dicapai penawaran. Lapisan penilaian yang konsisten mengubah filter manual yang tak menentu menjadi filter yang dapat diprediksi.",
-            "Membangunnya dengan baik adalah masalah eval sebelum menjadi masalah model. 'Terkualifikasi' bukanlah definisi universal; itu definisi operasi ini, dan biasanya hanya hidup di kepala seorang agen senior. Pekerjaan dalam Diagnostic adalah mengekstrak definisi itu menjadi dataset acuan berisi lead nyata dari masa lalu — yang berkonversi, yang menyia-nyiakan slot, kasus batas yang diperdebatkan agen berpengalaman — dan menyepakati ambang penilaian sebelum satu prompt pun ditulis. Tanpa itu, sistem mengotomatiskan standar yang sebenarnya tak pernah dituliskan siapa pun, dan ia akan keliru dengan penuh keyakinan justru pada lead yang penting.",
+            "Membangunnya dengan baik adalah masalah eval sebelum menjadi masalah model. 'Terkualifikasi' bukanlah definisi universal; itu definisi operasi ini, dan biasanya hanya hidup di kepala seorang agen senior. Pekerjaan dalam Blueprint Sprint adalah mengekstrak definisi itu menjadi dataset acuan berisi lead nyata dari masa lalu — yang berkonversi, yang menyia-nyiakan slot, kasus batas yang diperdebatkan agen berpengalaman — dan menyepakati ambang penilaian sebelum satu prompt pun ditulis. Tanpa itu, sistem mengotomatiskan standar yang sebenarnya tak pernah dituliskan siapa pun, dan ia akan keliru dengan penuh keyakinan justru pada lead yang penting.",
             "Efek tingkat kedua adalah kualifikasi menjadi dapat diaudit. Begitu setiap lead membawa skor dan alasan di baliknya, seorang manajer penjualan bisa bertanya mengapa sebuah lead diprioritaskan lebih rendah dan mendapatkan jawaban, bukan kedikan bahu. Daya audit itulah yang membuat sisa pipeline aman untuk diotomatiskan — Anda hanya bisa menyerahkan pengarahan dan penjadwalan dengan percaya diri ketika keputusan yang menyuapinya konsisten dan dapat diperiksa.",
           ],
         },
@@ -1791,15 +1837,15 @@ export const pagesId: LocalePages = {
           h2: "Pengurutan: instrumentasikan pipeline sebelum mengotomatiskannya",
           body: [
             "Naluri mendorong untuk mengotomatiskan langkah paling menyakitkan lebih dulu — biasanya tarik-ulur penjadwalan. Urutan yang lebih andal adalah menginstrumentasi sebelum mengotomatiskan: ukur di mana lead benar-benar macet antara kedatangan dan percakapan yang terjadwal, dengan stempel waktu di tiap tahap, sebelum memutuskan apa yang dibangun. Operator rutin keliru tentang hambatan mereka sendiri. Langkah yang terasa menyakitkan tak selalu langkah yang paling banyak kehilangan lead; kerugian sering bersembunyi di celah senyap — antrean yang menua semalaman, aturan pengarahan yang mengirim lead bagus ke meja yang sibuk — yang tak diukur siapa pun karena tak ada yang menghitung waktunya.",
-            "Dengan telemetri itu di tempatnya, build menargetkan tahap dengan kebocoran terukur terbesar, bukan keluhan paling nyaring. Ini disiplin yang sama yang diterapkan metodologi di mana-mana: telemetri sejak hari pertama, agar iterasi pertama mengarah pada bukti alih-alih anekdot. Ini juga membuat jam delapan minggu menjadi realistis — sebuah pod bisa mengirim perbaikan terbatas pada satu tahap dan membuktikan efeknya, alih-alih mencoba membangun ulang pipeline secara penuh yang tak punya garis akhir yang jujur.",
-            "Pengurutan punya manfaat komersial juga. Build pertama yang sempit dan terinstrumentasi adalah persis apa yang dirancang untuk dicakup oleh Diagnostic-lalu-Build berharga tetap. Ia memunculkan apakah kendalanya memang sesuatu yang patut disentuh AI sama sekali — kadang kebocorannya adalah salah konfigurasi CRM atau masalah penawaran, dan hasil jujur dari Diagnostic adalah belum ada build AI yang dibenarkan.",
+            "Dengan telemetri itu di tempatnya, build menargetkan tahap dengan kebocoran terukur terbesar, bukan keluhan paling nyaring. Ini disiplin yang sama yang diterapkan metodologi di mana-mana: telemetri sejak hari pertama, agar iterasi pertama mengarah pada bukti alih-alih anekdot. Ini juga membuat jam tetap menjadi realistis — sebuah pod bisa mengirim perbaikan terbatas pada satu tahap dan membuktikan efeknya, alih-alih mencoba membangun ulang pipeline secara penuh yang tak punya garis akhir yang jujur.",
+            "Pengurutan punya manfaat komersial juga. Build pertama yang sempit dan terinstrumentasi adalah persis apa yang dirancang untuk dicakup oleh Blueprint Sprint yang disusul MVP Launch berharga tetap. Ia memunculkan apakah kendalanya memang sesuatu yang patut disentuh AI sama sekali — kadang kebocorannya adalah salah konfigurasi CRM atau masalah penawaran, dan hasil jujur dari Blueprint Sprint adalah belum ada build AI yang dibenarkan.",
           ],
         },
         {
           h2: "Efek tingkat kedua pada tim dan data",
           body: [
             "Mengotomatiskan kualifikasi dan koordinasi mengubah pada apa tim penjualan menghabiskan harinya, dan pergeseran itu justru intinya — tetapi harus dirancang, bukan diasumsikan. Saat triase manual lenyap, agen tersisa dengan lebih banyak percakapan dan lebih sedikit alasan untuk menghindari yang sulit. Tim yang memperlakukan AI sebagai cara melakukan pekerjaan yang sama lebih cepat melihat keuntungan sederhana; tim yang menata ulang di sekitar kendala baru — lebih banyak waktu menjual, tindak lanjut lebih ketat pada percakapan yang mencapai manusia — melihat gerakan yang sesungguhnya. Teknologi menaikkan kapasitas; model operasi yang memutuskan apakah kapasitas itu dipakai.",
-            "Ada juga roda gila data yang menguat dengan tenang. Setiap lead yang terkualifikasi-dan-berkonversi, setiap rapat terjadwal-tapi-tak-hadir, setiap koreksi manusia atas skor AI menjadi data berlabel yang mengalir kembali ke dataset acuan. Sepanjang sebuah retainer, umpan balik itulah yang menjaga kualifikasi tetap akurat saat bauran lead bergeser — kampanye baru, pasar baru, produk baru semuanya mengubah seperti apa 'bagus' itu. Pembingkaian jujurnya adalah roda gila ini hanya berputar jika telemetri dan penangkapan koreksi dibangun sejak awal; dipasang belakangan, bulan-bulan awal sinyal sekadar hilang.",
+            "Ada juga roda gila data yang menguat dengan tenang. Setiap lead yang terkualifikasi-dan-berkonversi, setiap rapat terjadwal-tapi-tak-hadir, setiap koreksi manusia atas skor AI menjadi data berlabel yang mengalir kembali ke dataset acuan. Sepanjang fase Development Partner, umpan balik itulah yang menjaga kualifikasi tetap akurat saat bauran lead bergeser — kampanye baru, pasar baru, produk baru semuanya mengubah seperti apa 'bagus' itu. Pembingkaian jujurnya adalah roda gila ini hanya berputar jika telemetri dan penangkapan koreksi dibangun sejak awal; dipasang belakangan, bulan-bulan awal sinyal sekadar hilang.",
           ],
         },
         {

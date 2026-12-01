@@ -8,6 +8,20 @@ const nextConfig: NextConfig = {
     // Serve AVIF/WebP automatically to supporting browsers (smaller LCP assets).
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    // Old case-study slug (the brand was renamed Expeditop on 2026-11-20) and
+    // the short /work/* links used on LinkedIn. Permanent (308), with and
+    // without a locale prefix; next-intl adds the locale to the bare ones.
+    const L = ":locale(en|fr|id)";
+    return [
+      { source: `/${L}/showcases/expeditoo`, destination: "/:locale/showcases/expeditop", permanent: true },
+      { source: "/showcases/expeditoo", destination: "/en/showcases/expeditop", permanent: true },
+      { source: `/${L}/work/:slug(epidom|expeditop)`, destination: "/:locale/showcases/:slug", permanent: true },
+      { source: "/work/:slug(epidom|expeditop)", destination: "/en/showcases/:slug", permanent: true },
+      { source: `/${L}/work`, destination: "/:locale/showcases", permanent: true },
+      { source: "/work", destination: "/en/showcases", permanent: true },
+    ];
+  },
   async headers() {
     // Next.js dev mode (Turbopack/webpack HMR, React's dev-mode callstack
     // reconstruction) needs eval() to run at all — confirmed live: without

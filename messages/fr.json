@@ -3,7 +3,9 @@
     "homeTitle": "PRIONATION | Des systèmes de gestion qui remplacent vos tableurs",
     "homeDescription": "Nous construisons le système de gestion, le tableau de bord et l'application que votre équipe utilise chaque jour. Moins d'erreurs humaines, moins de travail manuel. Commencez par un Blueprint Sprint de 2 semaines pour 300 €.",
     "discordTitle": "Rejoignez notre communauté Discord · PRIONATION.io",
-    "discordDescription": "Connectez-vous avec des ingénieurs produits IA, des testeurs QA et des créateurs de contenu. Participez aux lancements, aux défis graphiques et intégrez notre vivier de talents."
+    "discordDescription": "Connectez-vous avec des ingénieurs produits IA, des testeurs QA et des créateurs de contenu. Participez aux lancements, aux défis graphiques et intégrez notre vivier de talents.",
+    "blueprintTitle": "Blueprint Sprint : un plan et une démo fonctionnelle en 2 semaines, pour 300 € · PRIONATION",
+    "blueprintDescription": "Pour les dirigeants d'entreprises de 20 à 200 salariés qui travaillent avec des tableurs et trop d'outils. Semaine 1 : plan et feuille de route. Semaine 2 : une démo fonctionnelle. 300 €, déduits de votre MVP."
   },
   "Glossary": {
     "seoTitle": "Glossaire de l'ingénierie IA · PRIONATION.io",
@@ -13,7 +15,7 @@
     "backToHome": "← Retour à l'accueil",
     "intro": [
       "Le vocabulaire de l'IA de production est bruyant, et ce bruit masque des décisions qui coûtent cher. Ce glossaire définit les termes que PRIONATION emploie pour cadrer et construire un système — en langage clair, du point de vue d'un dirigeant mid-market qui doit le financer.",
-      "Chaque définition est pensée pour être utile avant un Diagnostic : de quoi suivre une conversation de cadrage, challenger un prestataire, et distinguer une fonctionnalité d'un risque."
+      "Chaque définition est pensée pour être utile avant un Blueprint Sprint : de quoi suivre une conversation de cadrage, challenger un prestataire, et distinguer une fonctionnalité d'un risque."
     ],
     "terms": [
       {
@@ -22,7 +24,7 @@
       },
       {
         "term": "Eval (suite d'évaluation)",
-        "def": "Un test reproductible qui note la sortie d'un système IA face à un standard défini : entrées représentatives, comportement attendu et méthode de notation. Écrire la suite avant la construction est ce qui rend un prix fixe et une garantie honnêtes."
+        "def": "Un test reproductible qui note la sortie d'un système IA face à un standard défini : entrées représentatives, comportement attendu et méthode de notation. Écrire la suite avant la construction est ce qui rend un prix fixe honnête."
       },
       {
         "term": "Jeu de données de référence",
@@ -117,13 +119,13 @@
     "gap2Bold": "Nous ne recommandons pas d'infrastructure.",
     "gap2Normal": " Nous la construisons et vous remettons les clés.",
     "gap3Bold": "Nous ne menons pas de missions de cadrage de 6 mois.",
-    "gap3Normal": " Nous réalisons un Diagnostic + Build de 8 semaines, à périmètre fixe et prix fixe, ou nous ne prenons pas le projet.",
+    "gap3Normal": " Nous réalisons un Blueprint Sprint de deux semaines, puis un MVP Launch à prix fixe, ou nous ne prenons pas le projet.",
     "accTitle": "La responsabilité est structurelle",
     "accList": [
       "Les evals avant les fonctionnalités. Toujours.",
       "La télémétrie dès le premier jour. Toujours.",
       "Infrastructure possédée. Toujours.",
-      "Nous ne prenons que les missions où le calcul est rentable — le Diagnostic sert à qualifier le travail, pas à vendre le Build."
+      "Nous ne prenons que les missions où le calcul est rentable — le Blueprint Sprint sert à qualifier le travail, pas à vendre le MVP Launch."
     ],
     "p7": "Toute une génération d'entreprises mid-market s'est brûlé les ailes avec la première vague de « transformation IA ».",
     "p8": "J'échange avec leurs dirigeants chaque semaine.",
@@ -136,7 +138,9 @@
     "ctaButton": "Démarrer la saisie"
   },
   "Marquee": {
-    "heading": "Livré pour ces équipes, avec les outils que nous connectons"
+    "heading": "Livré pour ces équipes, avec les outils que nous connectons",
+    "shipped": "Livré",
+    "works_with": "Compatible avec"
   },
   "Testimonials": {
     "heading": "Ce que disent nos clients"
@@ -160,62 +164,24 @@
     "website_hint": "Utilisé uniquement pour cet aperçu, rien n'est envoyé.",
     "industry_label": "SECTEUR",
     "stage_label": "TAILLE DE L'ÉQUIPE",
-    "bottleneck_label": "GOULOT LE PLUS FRÉQUENT",
+    "bottleneck_label": "VOTRE PLUS GROS PROBLÈME",
     "bottleneck_custom_placeholder": "Ou décrivez le vôtre…",
     "generate": "Voir mon aperçu →",
     "analyzing": "Analyse…",
     "required": "Requis",
     "industries": [
-      "Restauration / Hôtellerie",
-      "Logistique & Chaîne d'approvisionnement",
+      "Logistique",
+      "Commerce de gros",
+      "Services de terrain",
       "Immobilier",
-      "E-commerce & Vente au détail",
-      "Services professionnels",
-      "Industrie / Fabrication",
-      "Santé",
+      "Groupes de restauration",
       "Autre"
     ],
     "bottlenecks": [
-      [
-        "Suivi manuel des commandes & stocks",
-        "Données fragmentées entre les sites",
-        "Flux réservation & opérations lent"
-      ],
-      [
-        "Suivi manuel des expéditions",
-        "Devis & appels d'offres déconnectés",
-        "Aucune visibilité en temps réel"
-      ],
-      [
-        "Réponse lente aux prospects",
-        "Gestion manuelle du pipeline",
-        "Charge de prise de rendez-vous"
-      ],
-      [
-        "Données catalogue désordonnées",
-        "Volume élevé de tickets support",
-        "Prévision de la demande"
-      ],
-      [
-        "Reporting manuel",
-        "Génération de devis & propositions",
-        "Onboarding client"
-      ],
-      [
-        "Planification de production",
-        "Journalisation du contrôle qualité",
-        "Suivi de la maintenance"
-      ],
-      [
-        "Paperasse d'admission patient",
-        "Charge de planification",
-        "Réconciliation des dossiers"
-      ],
-      [
-        "Saisie manuelle répétitive",
-        "Outils internes déconnectés",
-        "Charge de reporting & analytique"
-      ]
+      "Erreurs humaines",
+      "Travail manuel",
+      "Trop d'outils",
+      "Pas de chiffres du jour"
     ],
     "stages": [
       "Moins de 20",
@@ -279,98 +245,34 @@
   },
   "Header": {
     "nav": {
-      "how-we-work": "Comment nous travaillons",
-      "methodology": "Méthodologie",
-      "work": "Projets",
-      "pricing": "Offres",
+      "problem": "Le problème",
+      "better-way": "La solution",
+      "work": "Réalisations",
+      "pricing": "Prix",
       "foundation": "Équipe"
     },
     "cta": "Démarrer pour 300 €"
   },
-  "HowWeWork": {
-    "eyebrow": "01 · COMMENT NOUS TRAVAILLONS",
-    "title": "Une équipe surpasse un recrutement, à chaque fois.",
-    "col_metric": "MÉTRIQUE",
-    "col_inhouse": "RECRUTEMENT INTERNE",
-    "col_pod": "POD PRIONATION",
-    "rows": [
-      {
-        "label": "Délai de valeur",
-        "them": "4 à 6 mois pour recruter et former",
-        "us": "8 semaines en production"
-      },
-      {
-        "label": "Coût (premier livrable)",
-        "them": "120 000–180 000 €/an tout compris",
-        "us": "Prix fixe par projet, défini avant de commencer"
-      },
-      {
-        "label": "Ce que vous obtenez",
-        "them": "Une seule personne",
-        "us": "Un pod, 2–3 ingénieurs produit IA"
-      },
-      {
-        "label": "Risque de périmètre",
-        "them": "Modifications continues illimitées",
-        "us": "Contrat à périmètre fixe dès le Jour 1"
-      },
-      {
-        "label": "Coût de retainer",
-        "them": "≈ un ingénieur/an = 120 000 € +",
-        "us": "Forfait mensuel pour l'équipe complète"
-      },
-      {
-        "label": "Risque",
-        "them": "Mauvais recrutement = 6 mois + 50 000 € perdus",
-        "us": "Partir après le Diagnostic"
-      }
-    ]
-  },
-  "Methodology": {
-    "label": "MÉTHODOLOGIE",
-    "title": "DISCIPLINE D'INGÉNIERIE IA NATIVE.",
-    "link": "Principes d'ingénierie",
-    "principles": [
-      {
-        "title": "Les évaluations avant les fonctionnalités.",
-        "body": "Nous écrivons la suite de tests avant d'écrire le prompt. L'IA de production sans évaluations est une démo qui attend d'échouer."
-      },
-      {
-        "title": "La télémétrie dès le premier jour.",
-        "body": "Les données de production guident l'itération suivante. « Le modèle est incorrect » est infalsifiable sans instrumentation, nous instrumentons donc en premier."
-      },
-      {
-        "title": "Infrastructure maîtrisée.",
-        "body": "Vous détenez les clés : code, hébergement, données, modèles. Notre valeur réside dans la discipline de construction, pas dans le verrouillage d'infrastructure."
-      },
-      {
-        "title": "Équipes agiles, délais fixes.",
-        "body": "Deux à trois ingénieurs, une unité de livraison de huit semaines. Des équipes réduites à délai fixe gardent le périmètre honnête et rendent un prix fixe possible."
-      }
-    ]
-  },
   "SelectedWork": {
-    "label": "TRAVAUX SÉLECTIONNÉS",
-    "title": "TRANSFORMATIONS OPÉRATIONNELLES ÉPROUVÉES.",
-    "link": "Voir les archives",
-    "view_project": "VOIR LE PROJET",
+    "label": "PREUVES",
+    "title": "Construit et en service aujourd'hui",
+    "link": "Toutes les études de cas",
+    "view_project": "LIRE L'ÉTUDE DE CAS",
     "live_demo": "DÉMO EN DIRECT",
-    "view_more": "Voir plus",
-    "view_less": "Voir moins",
     "cases": [
       {
         "name": "EPIDOM",
         "geo": "🇫🇷 FRANCE · EUROPE",
-        "tag": "F&B · NOTRE PRODUIT",
+        "tag": "RESTAURATION · CAISSE",
         "year": "2026",
-        "body": "Notre propre produit, construit et exploité par notre équipe : commande en ligne, caisse web qui continue de fonctionner hors ligne, stock, personnel et finances pour les cafés et restaurants, en quatre langues, avec un connecteur Claude qui répond à partir des données de l'établissement."
+        "body": "12 cafés, boulangeries et restaurants l'utilisent chaque jour. Fonctionne hors ligne. Données sauvegardées chaque jour."
       },
       {
-        "name": "EXPEDION × EXPEDITOP",
+        "name": "EXPEDITOP",
         "geo": "🇫🇷 FRANCE · EUROPE",
-        "tag": "LOGISTIQUE · IA",
+        "tag": "LOGISTIQUE · MARKETPLACE",
         "year": "2026",
-        "body": "Développement de deux produits connectés pour un même groupe logistique : une app acheteurs qui lit les bordereaux d'adjudication avec un modèle de vision et chiffre un prix de livraison fixe, et Expeditop, une marketplace de transport où des transporteurs vérifiés envoient leurs offres — sur une seule base de données."
+        "body": "A quitté Airtable et n8n pour sa propre plateforme. Environ 70 mises à jour en 2 mois."
       },
       {
         "name": "ACTE",
@@ -400,10 +302,38 @@
         "year": "2026",
         "body": "Développement du site bilingue d'une entreprise de nettoyage en Essonne : 224 pages pour la recherche locale, de vrais chantiers avant/après, un formulaire de devis sur une fonction edge et un contrôle de conformité sur le crédit d'impôt."
       }
+    ],
+    "more_label": "Autres réalisations",
+    "cta": "Démarrer pour 300 €",
+    "featured": [
+      {
+        "kicker": "Caisse pour cafés et restaurants",
+        "quote": "J'ai lancé Epidom avec un café et un tableur qui a lâché. L'équipe de Darwin en a fait une caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
+        "by": "Evan Cao, fondateur, Epidom"
+      },
+      {
+        "kicker": "Marketplace de transport en France",
+        "quote": "Nous avons quitté Airtable et n8n pour notre propre plateforme. L'équipe de Darwin a livré environ 70 mises à jour en 2 mois.",
+        "by": "Nicolas Rémy, Expeditop"
+      }
+    ],
+    "stats": [
+      {
+        "value": "20+",
+        "label": "systèmes livrés en 2026"
+      },
+      {
+        "value": "62 %",
+        "label": "des Blueprint Sprints deviennent un MVP"
+      },
+      {
+        "value": "3",
+        "label": "marchés"
+      }
     ]
   },
   "Pricing": {
-    "eyebrow": "04 · DÉROULÉ ET PRIX",
+    "eyebrow": "05 · DÉROULÉ ET PRIX",
     "title": "Commencez petit. Payez quand ça marche.",
     "most_popular": "Commencez ici",
     "plans": [
@@ -455,29 +385,29 @@
     "note": "La plupart des agences facturent 5 000 € et plus rien que pour planifier. Nous commençons à 300 € et finissons par une démo."
   },
   "Foundation": {
-    "label": "LA FONDATION",
-    "title": "PRODUIT DE CLASSE MONDIALE, FABRIQUÉ À BALI.",
+    "label": "QUI CONSTRUIT",
+    "title": "Construit à Bali, mené avec vous sur votre fuseau horaire",
     "powered_by": "Propulsé par LinkedIn",
-    "pod_title": "Le Pod de Livraison",
-    "pod_role": "INGÉNIERIE PRODUIT IA",
-    "pod_desc": "Une unité flexible de 2–3 ingénieurs produit IA. Des experts métier reconvertis en opérateurs IA natifs, livrant une infrastructure prête pour la production de bout en bout.",
+    "pod_title": "L'équipe",
+    "pod_role": "INGÉNIEURS SENIORS · BALI",
+    "pod_desc": "Des ingénieurs seniors à Bali, gérés à distance, qui travaillent avec des clients en France, en Australie et en Asie du Sud-Est.",
     "team": [
       {
-        "pixel": "RÔLE · FONDATEUR / PDG",
+        "pixel": "RÔLE · FONDATEUR",
         "name": "Darwin Prayoga",
-        "role": "Fondateur & PDG",
-        "bio": "Technologue et architecte produit indonésien. Ancien responsable de plusieurs startups à forte croissance en Asie du Sud-Est. Orchestre la transformation PRIONATION, propriétaire de la vision et de la stratégie produit."
+        "role": "Fondateur",
+        "bio": "Dirige chaque projet. A construit Epidom ainsi que le système de réservation et de caisse de Fadedlines Barbershop à Melbourne."
       },
       {
-        "pixel": "RÔLE · DRC",
+        "pixel": "RÔLE · CRO · PARIS",
         "name": "Evan Cao",
-        "role": "Directeur des Revenus",
-        "bio": "Opérateur basé à Paris et fondateur d'Epidom. Expert en expansion sur le marché intermédiaire européen et en partenariats stratégiques. Pont entre la livraison asiatique et la demande européenne."
+        "role": "Chief Revenue Officer, Paris",
+        "bio": "Fondateur d'Epidom. Votre interlocuteur à Paris, en français ou en anglais."
       }
     ]
   },
   "Engage": {
-    "label": "NOUS CONTACTER",
+    "label": "DÉMARRER",
     "title": "NOUS PRENONS 3 NOUVEAUX PROJETS PAR MOIS.",
     "tab_meet": "Rencontrez-nous",
     "tab_diagnostic": "Blueprint Sprint",
@@ -498,50 +428,6 @@
       "diagnostic": "Ouvrir le formulaire"
     },
     "modal_form": "FORMULAIRE",
-    "diagnostic": {
-      "fields_count": "10",
-      "response": "SOUS 24H",
-      "email_label": "EMAIL",
-      "step1_label": "INFORMATIONS ENTREPRISE",
-      "step2_label": "CONTEXTE DU GOULOT",
-      "fields": {
-        "company": "Nom de l'entreprise + site web",
-        "yourName": "Votre nom + rôle",
-        "email": "Email",
-        "basedIn": "Où êtes-vous basé·e ?",
-        "stage": "Stade de l'entreprise",
-        "bottleneck": "Le goulot d'étranglement opérationnel, décrivez en 2–3 phrases",
-        "triedSoFar": "Qu'avez-vous essayé jusqu'à présent ?",
-        "whyNow": "Pourquoi est-ce important maintenant ?",
-        "budget": "Avez-vous un budget pour un Diagnostic de 2 semaines à prix fixe ?",
-        "startWindow": "Fenêtre de démarrage idéale",
-        "source": "Comment avez-vous entendu parler de nous ?"
-      },
-      "placeholders": {
-        "company": "ex. Acme Logistics, acme.fr",
-        "yourName": "ex. Marie Dupont, COO",
-        "email": "marie@acme.fr",
-        "basedIn": "Ville, pays",
-        "stage": "Sélectionner la tranche de revenus",
-        "bottleneck": "Quel processus opérationnel manuel évolue linéairement avec les revenus, où les connaissances sont cloisonnées, ou où le volume fait craquer les coutures. (min. 100 caractères)",
-        "triedSoFar": "Outils internes, SaaS, consultants, ce qui a été essayé et où cela a échoué.",
-        "whyNow": "Objectif de croissance, pression sur les marges, risque de personne clé, intégration à venir.",
-        "source": "Référence, recherche, réseaux sociaux, tout compte."
-      },
-      "optional": "optionnel",
-      "continue": "Continuer",
-      "back": "Retour",
-      "submit": "Ouvrir une conversation",
-      "sending": "Envoi en cours…",
-      "error_email": "Veuillez entrer une adresse email valide.",
-      "error_bottleneck_short": "Un peu plus de contexte, s'il vous plaît, {count}/100 caractères.",
-      "error_bottleneck_empty": "Veuillez décrire le goulot d'étranglement.",
-      "error_whynow_short": "Continuez, {count}/20 caractères minimum.",
-      "error_whynow_empty": "Expliquez pourquoi c'est important maintenant.",
-      "ai_label": "VOUS PRÉFÉREZ EN PARLER D'ABORD ?",
-      "ai_desc": "Réservez un appel de 30 minutes dans l'onglet Rencontrez-nous.",
-      "email_us": "OU ENVOYEZ-NOUS UN EMAIL"
-    },
     "success": {
       "title": "Merci. Nous répondons dans les 24 heures.",
       "desc": "Nous avons bien reçu votre message. Vous recevrez une courte note avec deux ou trois questions, puis un appel de 30 minutes pour voir si un Blueprint Sprint est la bonne prochaine étape.",
@@ -552,24 +438,25 @@
       "stat3_label": "RÉSULTAT",
       "stat3_value": "BLUEPRINT SPRINT ?",
       "reset": "Envoyer un autre message"
-    }
+    },
+    "desc": "Dites-nous ce qui vous ralentit. Nous répondons sous 24 heures, en français ou en anglais."
   },
   "Footer": {
     "title": "Un seul système au lieu de dix tableurs.",
     "description": "PRIONATION construit des systèmes de gestion, des tableaux de bord et des applications pour les entreprises dirigées par leur fondateur en France, en Australie et en Asie du Sud-Est. Commencez par un Blueprint Sprint de 2 semaines pour 300 €.",
     "labels": {
       "product": "PRODUIT",
-      "resources": "RESSOURCES",
+      "resources": "SUR CETTE PAGE",
       "connect": "NOUS CONTACTER",
       "use_cases": "BASE DE CONNAISSANCES",
       "delivered": "LIVRÉ"
     },
     "nav": {
-      "how_we_work": "Comment nous travaillons",
-      "methodology": "Méthodologie",
-      "selected_work": "Travaux sélectionnés",
-      "pricing": "Offres",
-      "foundation": "La fondation",
+      "how_we_work": "Le problème",
+      "methodology": "La solution",
+      "selected_work": "Preuves",
+      "pricing": "Prix",
+      "foundation": "L'équipe",
       "meet_us": "Rencontrez-nous",
       "diagnostic_form": "Démarrer pour 300 €",
       "careers": "Carrières",
@@ -621,14 +508,14 @@
   },
   "Anchor": {
     "seoTitle": "Ingénierie produit IA pour le mid-market · PRIONATION",
-    "metaDescription": "Ce que l'ingénierie produit IA signifie pour les entreprises de 5–50 M€ : périmètre fixe, infrastructure possédée, evals dès le premier jour. Le guide PRIONATION.",
+    "metaDescription": "Ce que l'ingénierie produit IA signifie pour les entreprises de 20 à 200 salariés dirigées par leur propriétaire : périmètre fixe, infrastructure possédée, evals dès le premier jour. Le guide PRIONATION.",
     "badge": "Guide thématique",
     "backToHome": "← Retour à l'accueil",
-    "tldr": "L'ingénierie produit IA consiste à construire une infrastructure IA de production — des logiciels qui tournent au cœur des opérations réelles de l'entreprise — plutôt que des présentations ou des preuves de concept. Pour les entreprises mid-market européennes et américaines (5–50 M€ de chiffre d'affaires), PRIONATION la livre à périmètre fixe, prix fixe et en 8 semaines, et remet à la fin chaque ligne de code, chaque accès et l'ensemble des données. Les missions commencent par un Diagnostic de deux semaines à 5 000 €.",
+    "tldr": "L'ingénierie produit IA consiste à construire une infrastructure IA de production — des logiciels qui tournent au cœur des opérations réelles de l'entreprise — plutôt que des présentations ou des preuves de concept. Pour les entreprises de 20 à 200 salariés dirigées par leur propriétaire, en France, en Australie et en Asie du Sud-Est, PRIONATION la livre à périmètre fixe, prix fixe et horloge fixe — une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ — et remet à la fin chaque ligne de code, chaque accès et l'ensemble des données. Les missions commencent par un Blueprint Sprint de deux semaines à 300 €.",
     "h1": "L'ingénierie produit IA pour les entreprises mid-market",
     "intro": [
       "La plupart des entreprises mid-market n'ont pas besoin d'une présentation stratégique de plus sur l'IA. Elles ont besoin d'un système qui fonctionne, qui supprime un goulot d'étranglement opérationnel précis et qui continue de tourner une fois les consultants partis. C'est ce que livre l'ingénierie produit IA, et c'est une discipline différente du conseil.",
-      "Cette page explique ce que signifie l'ingénierie produit IA pour une entreprise de 5–50 M€, pourquoi ce segment est mal servi, comment PRIONATION construit, et ce que vous possédez réellement à la fin de la mission."
+      "Cette page explique ce que signifie l'ingénierie produit IA pour une entreprise de 20 à 200 salariés dirigée par son propriétaire, pourquoi ce segment est mal servi, comment PRIONATION construit, et ce que vous possédez réellement à la fin de la mission."
     ],
     "sections": [
       {
@@ -643,7 +530,7 @@
         "id": "mid-market-gap",
         "h2": "Le fossé IA du mid-market",
         "body": [
-          "Les entreprises entre 5 et 50 M€ de chiffre d'affaires se trouvent dans un angle mort. Elles sont trop petites pour les pratiques IA grands comptes des grands cabinets, dont les missions démarrent à plusieurs centaines de milliers d'euros et supposent une équipe interne dédiée. Elles sont trop complexes pour les SaaS prêts à l'emploi, qui résolvent les 80 % génériques et laissent intact le goulot d'étranglement opérationnel — les 20 % spécifiques qui coûtent réellement de l'argent.",
+          "Les entreprises de 20 à 200 salariés dirigées par leur propriétaire se trouvent dans un angle mort. Elles sont trop petites pour les pratiques IA grands comptes des grands cabinets, dont les missions démarrent à plusieurs centaines de milliers d'euros et supposent une équipe interne dédiée. Elles sont trop complexes pour les SaaS prêts à l'emploi, qui résolvent les 80 % génériques et laissent intact le goulot d'étranglement opérationnel — les 20 % spécifiques qui coûtent réellement de l'argent.",
           "Résultat : le travail d'IA à plus fort levier pour un opérateur mid-market reste le plus souvent inachevé. PRIONATION existe pour combler ce fossé : une pratique d'ingénierie de niveau grand compte, livrée à un périmètre et un prix qu'une entreprise mid-market peut engager."
         ]
       },
@@ -651,8 +538,8 @@
         "id": "how-we-build",
         "h2": "Comment PRIONATION construit",
         "body": [
-          "Chaque mission repose sur quatre principes : les evals avant les fonctionnalités (la suite de tests est écrite avant le prompt), la télémétrie dès le premier jour (les données de production guident chaque itération), l'infrastructure possédée (le client détient les clés), et des pods réduits à horloge fixe (deux à trois ingénieurs, une unité de livraison de huit semaines). Ensemble, ils sont ce qui rend un prix fixe honnête.",
-          "Le parcours commercial reflète l'ingénierie. Un Diagnostic de deux semaines cartographie le goulot d'étranglement au ROI le plus élevé et définit le périmètre du build. Le Build de huit semaines livre le système de production. Un Retainer optionnel maintient ensuite un pod disponible."
+          "Chaque mission repose sur quatre principes : les evals avant les fonctionnalités (la suite de tests est écrite avant le prompt), la télémétrie dès le premier jour (les données de production guident chaque itération), l'infrastructure possédée (le client détient les clés), et des pods réduits à horloge fixe (une petite équipe senior, une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ). Ensemble, ils sont ce qui rend un prix fixe honnête.",
+          "Le parcours commercial reflète l'ingénierie. Un Blueprint Sprint de deux semaines transforme vos problèmes et vos données en un plan, une feuille de route et une démo fonctionnelle à tester. Le MVP Launch, d'un mois, met le système en place, connecte vos outils et lance la première version. Une phase Development Partner optionnelle couvre ensuite le support, les corrections issues des retours et les nouvelles fonctionnalités."
         ]
       },
       {
@@ -668,23 +555,23 @@
         "h2": "Ce que vous possédez à la fin",
         "body": [
           "Le contrôle plutôt que la dépendance est le principe central. À la remise, le client détient le dépôt GitHub, les accès à l'infrastructure cloud, les comptes des fournisseurs de modèles et l'ensemble des données de télémétrie. PRIONATION construit dans l'environnement du client dès le premier jour : ni migration, ni enfermement propriétaire.",
-          "À la fin d'un retainer, le client continue d'exploiter le système de façon autonome. L'inverse — un prestataire qui détient l'infrastructure et la loue en retour — est précisément le mode d'échec que ce principe vise à empêcher."
+          "À la fin de la phase Development Partner, le client continue d'exploiter le système de façon autonome. L'inverse — un prestataire qui détient l'infrastructure et la loue en retour — est précisément le mode d'échec que ce principe vise à empêcher."
         ]
       },
       {
         "id": "pricing",
         "h2": "Tarifs et délais",
         "body": [
-          "Les missions sont facturées en euros, à périmètre et prix fixes. Le Diagnostic coûte 5 000–7 000 € sur deux semaines. Le Build coûte 25 000–55 000 € sur huit semaines. Le Retainer coûte 4 000–9 000 € par mois, avec un minimum de six mois. Un site Express de trois pages est disponible à partir de 1 500 €.",
-          "Le Diagnostic est le point d'entrée obligatoire. C'est lui qui permet à PRIONATION d'annoncer un prix fixe sur le Build en toute confiance : le périmètre est cartographié et les critères d'evals sont convenus avant que quiconque s'engage sur un chiffre."
+          "Les missions sont facturées en euros. Le Blueprint Sprint coûte 300 € sur deux semaines : la moitié au démarrage, la moitié quand la démo est prête, et les 300 € sont déduits du MVP. Le MVP Launch dure un mois, à un prix fixe annoncé après la démo. La phase Development Partner dure trois à six mois et est facturée au mois.",
+          "Le Blueprint Sprint est le point d'entrée. C'est lui qui permet à PRIONATION d'annoncer un prix fixe sur le MVP Launch en toute confiance : le périmètre est cartographié et la démo est entre vos mains avant que quiconque s'engage sur un chiffre."
         ]
       },
       {
         "id": "is-it-right",
         "h2": "PRIONATION est-il fait pour votre entreprise ?",
         "body": [
-          "PRIONATION convient lorsque vous avez un goulot d'étranglement opérationnel précis et coûteux, une direction prête à s'engager sur un build de huit semaines, et une préférence pour posséder le résultat plutôt que le louer. Ce n'est pas adapté si vous cherchez une mission de recherche ouverte ou de la régie de personnel.",
-          "En cas de doute, le Diagnostic est conçu pour répondre exactement à cette question en deux semaines, à faible coût et sans obligation de poursuivre."
+          "PRIONATION convient lorsque vous avez un goulot d'étranglement opérationnel précis et coûteux, une direction prête à s'engager sur un build à horloge fixe, et une préférence pour posséder le résultat plutôt que le louer. Ce n'est pas adapté si vous cherchez une mission de recherche ouverte ou de la régie de personnel.",
+          "En cas de doute, le Blueprint Sprint est conçu pour répondre exactement à cette question en deux semaines, à faible coût et sans obligation de poursuivre."
         ]
       }
     ],
@@ -699,20 +586,20 @@
         "a": "Le conseil est payé pour un avis et se termine généralement par une présentation et un pilote. L'ingénierie produit IA est payée pour un système de production qui fonctionne, mesuré selon des critères convenus avant le build. PRIONATION est une fondation d'ingénierie produit, pas un cabinet de conseil."
       },
       {
-        "q": "Que comprend le Diagnostic ?",
-        "a": "Une mission à périmètre fixe de deux semaines (5 000–7 000 €) qui cartographie le goulot d'étranglement au ROI le plus élevé, définit le périmètre du build, produit la spécification de la suite d'evals et livre une proposition d'architecture prête pour la production. C'est le point d'entrée obligatoire avant tout Build."
+        "q": "Que comprend le Blueprint Sprint ?",
+        "a": "Une mission de deux semaines pour 300 €. La première semaine produit un plan et une feuille de route à partir de vos problèmes et de vos données ; la deuxième, une démo fonctionnelle à tester. Vous payez la moitié au démarrage et la moitié quand la démo est prête, les 300 € sont déduits du MVP, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez. Il précède tout MVP Launch."
       },
       {
         "q": "Combien cela coûte-t-il ?",
-        "a": "Diagnostic 5 000–7 000 €, Build 25 000–55 000 €, Retainer 4 000–9 000 €/mois (minimum six mois), site Express à partir de 1 500 €. Tout est facturé en euros, à périmètre et prix fixes."
+        "a": "Blueprint Sprint : 300 € pour deux semaines. MVP Launch : un mois, à un prix fixe annoncé après la démo. Development Partner : trois à six mois, facturé au mois. Tout est facturé en euros."
       },
       {
         "q": "À qui appartient le code ?",
         "a": "Au client. À la fin de chaque mission, vous détenez le dépôt, les accès à l'infrastructure, les comptes des fournisseurs de modèles et l'ensemble des données de télémétrie. PRIONATION construit dans votre environnement, donc aucun enfermement propriétaire."
       },
       {
-        "q": "Que se passe-t-il après les huit semaines ?",
-        "a": "Chaque Build inclut une garantie post-lancement de quatre semaines sur les seuils d'evals définis au départ. Ensuite, un Retainer optionnel maintient un pod disponible, ou vous exploitez le système entièrement par vous-même."
+        "q": "Que se passe-t-il après le lancement ?",
+        "a": "Après le MVP Launch, une phase Development Partner optionnelle de trois à six mois couvre le support, les corrections issues des retours et les nouvelles fonctionnalités, ou vous exploitez le système entièrement par vous-même. Dans les deux cas, le code, les comptes et tous les identifiants vous appartiennent."
       }
     ],
     "ctaTitle": "Commencez par un Blueprint Sprint",
@@ -786,7 +673,7 @@
   },
   "Sales": {
     "metaTitle": "Un outil sur mesure à la place de vos fichiers Excel · PRIONATION.io",
-    "metaDescription": "Pour les TPE et PME : un Diagnostic de 2 semaines, puis l'outil sur mesure livré en 8 semaines, à prix fixe. Écrivez à Evan sur WhatsApp.",
+    "metaDescription": "Pour les TPE et PME : un Blueprint Sprint de 2 semaines pour 300 €, avec une démo fonctionnelle, puis votre première version en ligne en 6 semaines environ. Écrivez à Evan sur WhatsApp.",
     "refLabel": "réf.",
     "whatsappMessage": "Bonjour Evan, je viens de votre page PRIONATION. J'aimerais savoir si une partie de notre travail fait à la main peut être automatisée, et à quel prix.",
     "whatsappMessageStory": "Bonjour Evan, j'ai lu l'histoire d'Epidom. Chez nous aussi, beaucoup de choses se font encore à la main. Pouvez-vous me dire ce qui pourrait être automatisé ?",
@@ -803,7 +690,7 @@
     "hero": {
       "eyebrow": "Pour les TPE et PME · Interlocuteur à Paris",
       "title": "Un outil sur mesure à la place de vos fichiers Excel.",
-      "sub": "Commandes, stocks, plannings, devis : on remplace la saisie à la main par un outil conçu pour votre équipe. Diagnostic en 2 semaines, puis outil livré en 8 semaines, à prix fixe.",
+      "sub": "Commandes, stocks, plannings, devis : on remplace la saisie à la main par un outil conçu pour votre équipe. Une démo fonctionnelle en 2 semaines pour 300 €, puis votre première version en ligne en 6 semaines environ.",
       "cta": "Écrire à Evan sur WhatsApp",
       "evanName": "Evan Cao, directeur commercial à Paris",
       "evanLine": "Il vous répond lui-même, sous 24 h. Premier échange gratuit et sans engagement.",
@@ -814,12 +701,12 @@
           "value": "Gratuit"
         },
         {
-          "label": "Diagnostic",
-          "value": "2 semaines"
+          "label": "Blueprint Sprint",
+          "value": "2 semaines · 300 €"
         },
         {
-          "label": "Outil livré",
-          "value": "8 semaines"
+          "label": "Première version en ligne",
+          "value": "~6 semaines"
         }
       ],
       "altLabel": "Pas de WhatsApp ?",
@@ -865,44 +752,44 @@
         {
           "title": "Premier échange",
           "meta": "Gratuit · WhatsApp ou téléphone",
-          "body": "Vous décrivez la tâche qui vous prend du temps. Evan vous dit si elle peut être automatisée, comment, et vous donne une première estimation."
+          "body": "Vous décrivez la tâche qui vous prend du temps. Evan vous dit si elle peut être automatisée, et comment."
         },
         {
-          "title": "Diagnostic",
-          "meta": "2 semaines · prix fixe",
-          "body": "On analyse vos opérations, on repère ce qui vous ralentit le plus et on rédige le cahier des charges. Vous le gardez, même si vous construisez ailleurs."
+          "title": "Blueprint Sprint",
+          "meta": "2 semaines · 300 €",
+          "body": "Semaine 1 : un plan et une feuille de route à partir de vos problèmes et de vos données. Semaine 2 : une démo fonctionnelle à tester. La moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP."
         },
         {
-          "title": "Construction",
-          "meta": "8 semaines · prix fixe",
-          "body": "Une équipe de 2 à 3 ingénieurs construit et déploie l'outil dans votre environnement, avec tests et suivi des performances dès le premier jour. Prix fixe, écrit au contrat avant de commencer."
+          "title": "MVP Launch",
+          "meta": "1 mois · prix fixe",
+          "body": "On installe le système, on connecte vos outils et on lance votre première version. Vous recevez le prix après votre démo, donc sans surprise."
         },
         {
-          "title": "Suivi mensuel (facultatif)",
-          "meta": "Forfait mensuel · 6 mois minimum",
-          "body": "On maintient l'outil et on le fait évoluer avec votre activité, mois après mois."
+          "title": "Development Partner (facultatif)",
+          "meta": "3 à 6 mois · mensuel",
+          "body": "On devient votre équipe technique : support, corrections à partir de vos retours et nouvelles fonctionnalités à mesure que vous grandissez."
         }
       ],
       "guaranteesTitle": "Nos garanties",
       "guarantees": [
         {
           "title": "Vous possédez tout",
-          "body": "Le code développé pour vous, l'hébergement, les données et les comptes des fournisseurs d'IA sont à votre nom. Aucune dépendance envers nous."
+          "body": "Votre code, vos comptes, tous les accès remis. Aucune dépendance envers nous."
         },
         {
-          "title": "Garantie de 4 semaines",
-          "body": "Après la mise en service, si l'outil passe sous les seuils de qualité fixés ensemble au départ, on corrige sans frais."
+          "title": "Une démo avant de vous engager",
+          "body": "Vous testez une démo fonctionnelle en semaine 2, et vous ne payez la seconde moitié que lorsqu'elle est prête."
         },
         {
-          "title": "Périmètre écrit, prix fixe",
-          "body": "Tout est défini dans le contrat avant de commencer. Pas de dépassement surprise."
+          "title": "Un prix fixe après la démo",
+          "body": "Vous recevez le prix de votre première version une fois la démo vue. Pas de dépassement surprise."
         },
         {
-          "title": "Libre après le Diagnostic",
-          "body": "Vous gardez le cahier des charges, même si vous décidez de construire ailleurs."
+          "title": "Libre après le sprint",
+          "body": "Vous gardez le plan, la feuille de route et la démo, même si vous arrêtez."
         }
       ],
-      "cta": "Demander une estimation"
+      "cta": "Démarrer pour 300 €"
     },
     "story": {
       "eyebrow": "Pourquoi PRIONATION existe",
@@ -938,7 +825,7 @@
         },
         {
           "tag": "Client · Logistique · France",
-          "name": "Expedion × Expeditop",
+          "name": "Expeditop",
           "body": "Deux applications connectées pour un même groupe logistique : lecture des bordereaux et devis à prix fixe pour les acheteurs, et une marketplace de transport où des transporteurs vérifiés envoient leurs offres.",
           "alt": "App acheteurs Expedion"
         },
@@ -962,7 +849,7 @@
       "items": [
         {
           "q": "Combien coûte un projet ?",
-          "a": "Chaque projet est chiffré à prix fixe, selon ce que vous voulez automatiser et le périmètre défini ensemble. Le montant est écrit au contrat avant de commencer, et vous pouvez vous arrêter après le Diagnostic en gardant le cahier des charges. Le premier échange est gratuit : décrivez votre besoin à Evan, il vous donne une première estimation."
+          "a": "Tout commence par un Blueprint Sprint de 2 semaines pour 300 € : un plan, une feuille de route et une démo fonctionnelle. Les 300 € sont déduits de votre projet. Après la démo, vous recevez un prix fixe pour votre première version, et vous pouvez vous arrêter là en gardant tout. Le premier échange est gratuit."
         },
         {
           "q": "Que se passe-t-il quand j'écris à Evan ?",
@@ -978,7 +865,7 @@
         },
         {
           "q": "Pourquoi pas simplement recruter un développeur ?",
-          "a": "Un recrutement prend du temps, il faut ensuite former la personne, et une seule personne couvre rarement à la fois le produit, les données et l'IA. Une équipe de 2 à 3 ingénieurs livre en 8 semaines, à prix fixe, avec tests et garantie."
+          "a": "Un recrutement prend du temps, il faut ensuite former la personne, et une seule personne couvre rarement à la fois le produit, les données et l'IA. Avec nous, Darwin dirige le projet et une équipe senior le construit : une démo en 2 semaines, et une première version en ligne en 6 semaines environ."
         },
         {
           "q": "Vous êtes à Bali : comment ça se passe pour une entreprise française ?",
@@ -1042,7 +929,7 @@
       "Accueil du Store Dashboard d’Epidom dans la démo en ligne en lecture seule : actions rapides pour vendre, gérer et analyser (données d’exemple)",
       "Page du connecteur Claude d’Epidom : interroger Claude sur les ventes, le stock, le personnel et les finances, avec des réponses tirées des données de l’établissement (bêta)"
     ],
-    "expeditoo": [
+    "expeditop": [
       "Formulaire de demande Expeditop : décrire sa demande en une phrase, tapée ou dictée, et l’assistant remplit le formulaire (compte de démonstration, noms fictifs)",
       "Offres Expeditop : prix, créneaux et véhicules des transporteurs côte à côte, avec la contre-proposition du client (compte de démonstration, noms fictifs)",
       "Panneau d’administration Expeditop : la liste des chauffeurs et des candidatures pour les opérateurs, sur ordinateur et sur mobile (compte de démonstration, noms fictifs)",
@@ -1064,5 +951,157 @@
       "Curseurs avant/après de GLVitr'Clean : trois vrais chantiers clients, une terrasse carrelée, une toiture de véranda et une terrasse pavée",
       "GLVitr'Clean sur mobile : l'accueil et une comparaison avant/après"
     ]
+  },
+  "BlueprintForm": {
+    "meta_fields": "CHAMPS",
+    "meta_response": "RÉPONSE",
+    "meta_email": "E-MAIL",
+    "response": "SOUS 24H",
+    "labels": {
+      "name": "Votre nom",
+      "contact": "E-mail ou WhatsApp",
+      "company": "Entreprise et taille de l'équipe",
+      "bottleneck": "Qu'est-ce qui vous ralentit ?"
+    },
+    "placeholders": {
+      "name": "ex. Marie Dupont",
+      "email": "marie@acme.fr",
+      "whatsapp": "WhatsApp, ex. +33 6 12 34 56 78",
+      "company": "ex. Acme Logistique",
+      "team_size": "Taille de l'équipe",
+      "bottleneck": "Une phrase suffit. ex. Les commandes sont saisies deux fois, dans Excel et dans WhatsApp."
+    },
+    "team_sizes": [
+      "Moins de 20 personnes",
+      "20 à 50 personnes",
+      "50 à 200 personnes",
+      "Plus de 200 personnes"
+    ],
+    "contact_hint": "L'un des deux suffit.",
+    "errors": {
+      "required": "Merci de remplir ce champ.",
+      "contact": "Ajoutez un e-mail ou un numéro WhatsApp.",
+      "email": "Merci de saisir une adresse e-mail valide.",
+      "whatsapp": "Merci de saisir un numéro valide, avec l'indicatif du pays.",
+      "bottleneck": "Dites-nous-en un peu plus : une phrase suffit.",
+      "api": "Une erreur est survenue. Réessayez, ou écrivez-nous par e-mail."
+    },
+    "submit": "Démarrer pour 300 €",
+    "sending": "Envoi…",
+    "submit_note": "Rien à payer maintenant. Nous répondons sous 24 heures.",
+    "call_label": "VOUS PRÉFÉREZ EN PARLER D'ABORD ?",
+    "call_cta": "Réserver un appel de 30 minutes",
+    "email_us": "OU ÉCRIVEZ-NOUS"
+  },
+  "BlueprintSprint": {
+    "eyebrow": "BLUEPRINT SPRINT · 2 SEMAINES · 300 €",
+    "title": "Un plan et une démo fonctionnelle en 2 semaines, pour 300 €",
+    "who_label": "Pour qui",
+    "who": "Les dirigeants d'entreprises de 20 à 200 salariés qui travaillent avec des tableurs et trop d'outils.",
+    "weeks_label": "Les deux semaines",
+    "weeks": [
+      {
+        "label": "SEMAINE 1",
+        "title": "Plan et feuille de route",
+        "body": "Nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route."
+      },
+      {
+        "label": "SEMAINE 2",
+        "title": "Une démo fonctionnelle",
+        "body": "Nous construisons une démo fonctionnelle que vous pouvez tester."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Prix",
+        "title": "300 €",
+        "body": "La moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez."
+      },
+      {
+        "label": "Ce que vous gardez",
+        "title": "Tout",
+        "body": "Le plan, la feuille de route et la démo, même si vous arrêtez."
+      },
+      {
+        "label": "Et ensuite",
+        "title": "62 % continuent",
+        "body": "62 % des Blueprint Sprints deviennent un MVP Launch. Vous recevez un prix fixe après la démo."
+      },
+      {
+        "label": "Limite",
+        "title": "3 par mois",
+        "body": "Nous prenons 3 nouveaux projets par mois."
+      }
+    ],
+    "form_label": "DÉMARRER",
+    "form_title": "Démarrer mon Blueprint Sprint",
+    "form_desc": "Dites-nous ce qui vous ralentit. Nous répondons sous 24 heures, en français ou en anglais.",
+    "success_title": "Merci. Nous répondons sous 24 heures.",
+    "success_desc": "Nous avons bien reçu votre message. Vous recevrez une courte note avec deux ou trois questions, puis un appel de 30 minutes pour préparer votre Blueprint Sprint.",
+    "success_back": "Retour à l'accueil",
+    "proof_label": "Construit et en service aujourd'hui",
+    "proof": [
+      {
+        "name": "Epidom",
+        "body": "Une caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
+        "cta": "Lire l'étude de cas"
+      },
+      {
+        "name": "Expeditop",
+        "body": "D'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en 2 mois.",
+        "cta": "Lire l'étude de cas"
+      }
+    ]
+  },
+  "Problem": {
+    "label": "CE QUE COÛTE LE PROBLÈME",
+    "title": "Erreurs humaines. Travail manuel répétitif. Trop d'outils.",
+    "body": "Les commandes, le stock et les interventions vivent dans Excel, WhatsApp et cinq autres applications. Votre équipe saisit deux fois les mêmes données. Des choses passent à la trappe. Vous perdez du temps et de l'argent chaque semaine."
+  },
+  "Alternatives": {
+    "label": "CE QUE LES DIRIGEANTS ESSAIENT",
+    "title": "Ce que la plupart des dirigeants essaient d'abord",
+    "items": [
+      {
+        "title": "Recruter plus d'administratifs.",
+        "body": "Les coûts montent. Les erreurs restent."
+      },
+      {
+        "title": "Acheter un logiciel standard.",
+        "body": "Il ne correspond pas à votre façon de travailler, alors l'équipe retourne sur Excel."
+      },
+      {
+        "title": "Faire appel à une grande agence.",
+        "body": "Des mois de réunions, et une facture de 5 000 € et plus rien que pour planifier."
+      }
+    ]
+  },
+  "BetterWay": {
+    "label": "UNE MEILLEURE SOLUTION",
+    "title": "Un seul système, construit autour de votre façon de travailler",
+    "benefits": [
+      {
+        "title": "Moins d'erreurs humaines",
+        "body": "Les données sont saisies une fois et vérifiées automatiquement."
+      },
+      {
+        "title": "Moins de travail manuel",
+        "body": "L'automatisation et l'IA font les tâches répétitives."
+      },
+      {
+        "title": "Sur tous les appareils",
+        "body": "Fonctionne sur téléphone, tablette et ordinateur. Rien à télécharger."
+      },
+      {
+        "title": "Un seul tableau de bord",
+        "body": "Paiements, comptabilité, messages et fichiers au même endroit."
+      }
+    ],
+    "footer": "Votre code, vos comptes, tous les accès remis."
+  },
+  "Resources": {
+    "eyebrow": "09 · RESSOURCES",
+    "title": "La base de connaissances.",
+    "link": "Voir tous les articles"
   }
 }

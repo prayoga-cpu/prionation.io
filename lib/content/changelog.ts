@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.12.3";
+export const CURRENT_VERSION = "3.13.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.13.0",
+    bump: "minor",
+    date: "2026-12-01",
+    title: "Blueprint Sprint page, a four-field form and a homepage built as one story",
+    items: [
+      "New page /blueprint-sprint in English, French and Indonesian: who it is for, the two weeks, the €300 price and how it is paid, what you keep, what happens next, and the form. It is in the sitemap, the footer and llms.txt, and carries its own Service structured data with the €300 price.",
+      "The ten-field, two-step Diagnostic form is replaced by one form with four things to fill in: name, email or WhatsApp (either one is enough), company and team size, and what slows you down (one sentence is enough). The same form is on the homepage and on /blueprint-sprint. It still writes to the existing Notion intake and sales-pipeline columns; WhatsApp is stored with the lead's name and the team size at the start of the answer. The old revenue and budget disqualification rules are removed, so every enquiry is synced, and the confirmation email is sent only when an email was given.",
+      "The homepage now follows one order: hero, a Shipped row and a Works with row (clients and tools are no longer mixed in one marquee), the cost of the problem, what owners try first, a better way, proof, prices, the team, the form, then the FAQ and the knowledge base. The hiring-cost comparison table and the four engineering principles left the homepage; the Methodology pages are unchanged.",
+      "Proof leads with Epidom and Expeditop, each with a quote and one fact, followed by the four other builds, three figures (20+ systems shipped in 2026, 62% of Blueprint Sprints become an MVP, 3 markets) and a Start for €300 button.",
+      "The Epidom and Expeditop case studies open with the problem, what we built and the result, and show the quote. The Expeditop case study moved from /showcases/expeditoo to /showcases/expeditop; the old address and the short /work/epidom and /work/expeditop links redirect permanently.",
+      "The hero preview asks for industry, team size and one of four pains. The team section names Darwin as the lead on every project and Evan as the contact in Paris.",
+      "The /start page and the knowledge base (articles, glossary, pillar page and calculators) now describe the Blueprint Sprint, MVP Launch and Development Partner instead of the Diagnostic, Build and Retainer, without the old prices.",
+    ],
+  },
   {
     version: "3.12.3",
     bump: "patch",

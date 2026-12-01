@@ -77,7 +77,7 @@ const MANIFEST = [
       "Epidom is PRIONATION's own product: online ordering, a web POS, stock, staff and finance for cafés and restaurants, in four languages, with a Claude connector that answers from the store's own data.",
     keywords: ["Epidom", "F&B software", ...extra, "PRIONATION showcase", "France"],
   })),
-  // lib/content/text/en.ts → showcases.expeditoo (Expedion × Expeditop; Expeditoo until 2026-11-20) —
+  // lib/content/text/en.ts → showcases.expeditop (Expedion × Expeditop; Expeditoo until 2026-11-20) —
   // marketplace homepage and app screens, Expedion homepage and app, both on phones
   ...[
     "expeditop-home-2026-11",

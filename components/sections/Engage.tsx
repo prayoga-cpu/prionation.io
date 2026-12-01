@@ -8,7 +8,7 @@ import { Icon } from "../icons";
 import { SectionHead, Btn } from "../ui/Atoms";
 import { MeetUsTab } from "./engage/MeetUsTab";
 import { CareersTab } from "./engage/CareersTab";
-import { DiagnosticTab } from "./engage/DiagnosticForm";
+import { BlueprintForm } from "./engage/BlueprintForm";
 import { slideUp, backdrop, fadeUp, fadeIn } from "@/lib/motion";
 
 type Tab = "Meet Us" | "Diagnostic" | "Careers";
@@ -102,7 +102,8 @@ export function Engage() {
 
   return (
     <section id="engage" className="relative px-page-x pt-[110px] pb-[140px] max-w-max-w mx-auto">
-      <SectionHead n="06" label={t("label")} title={t("title")} />
+      <SectionHead n="07" label={t("label")} title={t("title")} />
+      <p className="text-soft text-[16px] md:text-[18px] leading-[1.6] max-w-[60ch] -mt-6 mb-10">{t("desc")}</p>
 
       <div className="bg-card rounded-[28px] p-[56px_clamp(24px,4vw,56px)] overflow-hidden bg-[radial-gradient(hsla(0,0%,100%,0.04)_1.2px,transparent_0)] bg-[size:22px_22px] bg-[-11px_-11px] pn-ring-wrap">
 
@@ -133,7 +134,7 @@ export function Engage() {
         <div className="hidden lg:block relative z-20">
           <AnimatePresence mode="wait">
             {activeTab === "Meet Us"    && <TabPanel key="meet"       tabKey="meet"><MeetUsTab /></TabPanel>}
-            {activeTab === "Diagnostic" && <TabPanel key="diagnostic" tabKey="diagnostic"><DiagnosticTab setSubmitted={setSubmitted} /></TabPanel>}
+            {activeTab === "Diagnostic" && <TabPanel key="diagnostic" tabKey="diagnostic"><BlueprintForm placement="home" onSubmitted={() => setSubmitted(true)} /></TabPanel>}
             {activeTab === "Careers"    && <TabPanel key="careers"    tabKey="careers"><CareersTab /></TabPanel>}
           </AnimatePresence>
         </div>
@@ -174,7 +175,7 @@ export function Engage() {
                 <div className="flex-1 overflow-y-auto py-6 px-4 pb-20">
                   <AnimatePresence mode="wait">
                     {activeTab === "Meet Us"    && <TabPanel key="modal-meet"       tabKey="modal-meet"><MeetUsTab /></TabPanel>}
-                    {activeTab === "Diagnostic" && <TabPanel key="modal-diagnostic" tabKey="modal-diagnostic"><DiagnosticTab setSubmitted={setSubmitted} /></TabPanel>}
+                    {activeTab === "Diagnostic" && <TabPanel key="modal-diagnostic" tabKey="modal-diagnostic"><BlueprintForm placement="home-sheet" onSubmitted={() => { setIsModalOpen(false); setSubmitted(true); }} /></TabPanel>}
                     {activeTab === "Careers"    && <TabPanel key="modal-careers"    tabKey="modal-careers"><CareersTab /></TabPanel>}
                   </AnimatePresence>
                 </div>

@@ -29,10 +29,10 @@ export function buildVsBuyVerdict(score: number): BuyBuildVerdict {
   return "hybrid";
 }
 
-// Pod-vs-hire: editable defaults sourced from published figures.
+// Pod-vs-hire: editable, illustrative defaults (the visitor types their own).
 export const POD_VS_HIRE_DEFAULTS = {
   hireCost: 150000, // €/yr fully loaded (published range €120–180K / €150–250K)
-  podCost: 40000, // € per Build (published €25–55K)
+  podCost: 40000, // € per build; a placeholder from the retired price list, NOT a current price
   years: 2,
   buildsPerYear: 1,
 } as const;

@@ -27,6 +27,7 @@ function coreEntries(): Entry[] {
   const lastmod = latestPublishedDate();
   return [
     { path: "", changefreq: "weekly", priority: 1.0, lastmod },
+    { path: "/blueprint-sprint", changefreq: "monthly", priority: 0.95, lastmod },
     {
       path: "/ai-product-engineering-for-mid-market-companies",
       changefreq: "monthly",

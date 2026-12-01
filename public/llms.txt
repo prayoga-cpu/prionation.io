@@ -6,6 +6,7 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Core pages
 
+- [Blueprint Sprint](https://www.prionation.io/en/blueprint-sprint): A plan and a working demo in 2 weeks, for €300
 - [Home](https://www.prionation.io/en): The offer, proof, prices, and a live preview of a Blueprint Sprint
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
@@ -23,8 +24,8 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 ## Showcases (case studies)
 
 - [Showcases overview](https://www.prionation.io/en/showcases): Selected client work
-- [Epidom](https://www.prionation.io/en/showcases/epidom): PRIONATION's own product — online ordering, web POS, stock, staff and finance for cafés, with a Claude connector (MCP); France, Indonesia, Thailand
-- [Expedion × Expeditop](https://www.prionation.io/en/showcases/expeditoo): Auction shipping app with LLM invoice reading, plus Expeditop (formerly Expeditoo), the group's transport marketplace, on one database (France)
+- [Epidom](https://www.prionation.io/en/showcases/epidom): PRIONATION's own product. A POS, stock and staff system that 12 cafés, bakeries and restaurants in France and Indonesia use every day
+- [Expeditop](https://www.prionation.io/en/showcases/expeditop): French transport marketplace moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form; about 70 updates in 2 months
 - [The Lead Agent](https://www.prionation.io/en/showcases/the-lead-agent): Real-estate lead-generation AI (Australia)
 - [ACTE](https://www.prionation.io/en/showcases/acte): Time tracking and billing for law firms — beta with per-firm encryption and a pseudonymised AI assistant (France)
 - [Serrurier Paris Express](https://www.prionation.io/en/showcases/serrurier-paris-express): Price-first, bilingual lead site for an independent Paris locksmith (France)

@@ -135,7 +135,7 @@ export function Foundation() {
       className="relative px-page-x py-[110px] max-w-max-w mx-auto"
     >
       <div className="relative">
-        <SectionHead n="05" label={t("label")} title={t("title")} />
+        <SectionHead n="06" label={t("label")} title={t("title")} />
         {/* next/link directly, not next-intl's locale-aware Link — /finance
             sits outside app/[locale] and isn't locale-prefixed; the
             locale-aware Link would incorrectly rewrite this to /en/finance

@@ -18,7 +18,7 @@ export const pagesFr: LocalePages = {
       metaDescription:
         "Pourquoi PRIONATION écrit la suite d'evals avant le prompt — le principe d'ingénierie qui rend honnête l'IA de production à prix fixe.",
       badge: "Méthodologie · 01",
-      tldr: "Les evals avant les fonctionnalités, c'est écrire la suite de tests qui définit « fonctionne » avant de construire l'IA qui doit la réussir. C'est le principe qui rend possibles un prix fixe et une garantie post-lancement : sans mesure convenue du « terminé », ni le client ni le constructeur ne peuvent dire si le système a réussi.",
+      tldr: "Les evals avant les fonctionnalités, c'est écrire la suite de tests qui définit « fonctionne » avant de construire l'IA qui doit la réussir. C'est le principe qui rend possible un prix fixe : sans mesure convenue du « terminé », ni le client ni le constructeur ne peuvent dire si le système a réussi.",
       h1: "Les evals avant les fonctionnalités : la suite de tests avant le prompt",
       intro: [
         "Dans le logiciel classique, les tests vérifient que le code fait ce qu'il doit. En IA, l'équivalent — les evals — fait quelque chose de plus fondamental : il définit ce que « doit » signifie pour un système probabiliste. PRIONATION les écrit en premier, avant de choisir le moindre prompt ou modèle.",
@@ -42,22 +42,22 @@ export const pagesFr: LocalePages = {
         {
           h2: "Comment PRIONATION l'applique",
           body: [
-            "Chaque Build commence par construire un jeu de données de référence à partir d'entrées réelles et représentatives, et par définir la grille de notation de chacune — correspondance exacte lorsque c'est pertinent, notation par modèle lorsque le jugement est nécessaire, avec des seuils explicites. Celles-ci deviennent des contrôles de non-régression automatisés exécutés en CI à chaque changement.",
-            "La suite d'evals est spécifiée pendant le Diagnostic de deux semaines, avant que le Build soit chiffré. C'est délibéré : la suite est le contrat. C'est ce sur quoi le prix fixe est calculé et ce sur quoi la garantie post-lancement de quatre semaines est mesurée.",
+            "Chaque MVP Launch commence par construire un jeu de données de référence à partir d'entrées réelles et représentatives, et par définir la grille de notation de chacune — correspondance exacte lorsque c'est pertinent, notation par modèle lorsque le jugement est nécessaire, avec des seuils explicites. Celles-ci deviennent des contrôles de non-régression automatisés exécutés en CI à chaque changement.",
+            "La définition de « fonctionne » est convenue pendant le Blueprint Sprint de deux semaines, en même temps que le plan, la feuille de route et une démo fonctionnelle à tester, avant que le prix du MVP Launch soit donné. C'est délibéré : cette définition est le contrat, et la suite d'evals est la façon de la mesurer. C'est ce sur quoi le prix fixe est calculé.",
           ],
         },
         {
           h2: "Comment cela se relie aux trois autres principes",
           body: [
             "Les evals alimentent la télémétrie : la même logique de notation qui valide le build s'exécute sur le trafic de production, de sorte que la performance en direct est mesurée à la même aune que le build. Elles dépendent de l'infrastructure possédée, car le jeu de données de référence et le harnais d'evals sont des actifs du client livrés avec le code.",
-            "Et elles rendent les pods réduits possibles. Une petite équipe peut avancer vite précisément parce que la suite d'evals détecte automatiquement les régressions, supprimant le contrôle qualité manuel qui ralentirait sinon un pod de deux à trois personnes.",
+            "Et elles rendent les pods réduits possibles. Une petite équipe peut avancer vite précisément parce que la suite d'evals détecte automatiquement les régressions, supprimant le contrôle qualité manuel qui ralentirait sinon une petite équipe senior.",
           ],
         },
         {
           h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
           body: [
             "Un prix fixe n'est honnête que si le « terminé » est défini avant que le chiffre soit convenu. Les evals sont cette définition. Elles transforment un problème de recherche ouvert en un problème d'ingénierie borné : construire le système qui dépasse le seuil sur la suite convenue.",
-            "C'est pourquoi PRIONATION considère la spécification des evals comme le véritable livrable du Diagnostic. Une fois qu'elle existe, le Build est dérisqué des deux côtés — le périmètre ne peut pas s'étendre en silence, et le résultat ne peut pas être contesté.",
+            "C'est pourquoi PRIONATION convient de la définition du terminé pendant le Blueprint Sprint, avant que le MVP Launch soit chiffré. Une fois qu'elle existe, le MVP Launch est dérisqué des deux côtés — le périmètre ne peut pas s'étendre en silence, et le résultat ne peut pas être contesté.",
           ],
         },
         {
@@ -75,15 +75,15 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Pourquoi écrire les evals avant le prompt ?",
-          a: "Parce que l'eval définit ce que « fonctionne » signifie. L'écrire d'abord rend le succès mesurable et convenu avant le build, ce qui permet un prix fixe et une vraie garantie. Construire d'abord et tester ensuite laisse le « terminé » indéfini.",
+          a: "Parce que l'eval définit ce que « fonctionne » signifie. L'écrire d'abord rend le succès mesurable et convenu avant le build, ce qui permet un prix fixe. Construire d'abord et tester ensuite laisse le « terminé » indéfini.",
         },
         {
           q: "En quoi cela rend-il un prix fixe possible ?",
-          a: "Un prix fixe n'est honnête que si la ligne d'arrivée est définie à l'avance. La suite d'evals est cette ligne d'arrivée : le Build est chiffré et garanti sur sa réussite, donc le périmètre ne peut pas s'étendre en silence.",
+          a: "Un prix fixe n'est honnête que si la ligne d'arrivée est définie à l'avance. La suite d'evals est cette ligne d'arrivée : le MVP Launch est chiffré sur sa réussite, donc le périmètre ne peut pas s'étendre en silence.",
         },
         {
           q: "Les evals ralentissent-elles le build ?",
-          a: "Elles l'accélèrent. Les contrôles d'evals automatisés en CI détectent les régressions instantanément, supprimant les cycles de QA manuels. C'est ce qui permet à un pod de deux à trois personnes d'avancer vite sans rien casser.",
+          a: "Elles l'accélèrent. Les contrôles d'evals automatisés en CI détectent les régressions instantanément, supprimant les cycles de QA manuels. C'est ce qui permet à une petite équipe senior d'avancer vite sans rien casser.",
         },
         {
           q: "À qui appartient la suite d'evals ?",
@@ -106,7 +106,7 @@ export const pagesFr: LocalePages = {
       metaDescription:
         "Comment PRIONATION instrumente l'IA de production dès le premier déploiement — la pratique d'observabilité qui met fin aux débats « le modèle se trompe ».",
       badge: "Méthodologie · 02",
-      tldr: "La télémétrie dès le premier jour, c'est instrumenter un système d'IA pour enregistrer ce qu'il a fait, sur quelle entrée et avec quelle qualité — dès sa toute première requête en production. Cela transforme « le modèle semble bizarre » en preuves, et c'est ainsi que le retainer et chaque itération ultérieure restent ancrés dans le réel plutôt que dans l'opinion.",
+      tldr: "La télémétrie dès le premier jour, c'est instrumenter un système d'IA pour enregistrer ce qu'il a fait, sur quelle entrée et avec quelle qualité — dès sa toute première requête en production. Cela transforme « le modèle semble bizarre » en preuves, et c'est ainsi que la phase Development Partner et chaque itération ultérieure restent ancrées dans le réel plutôt que dans l'opinion.",
       h1: "La télémétrie dès le premier jour : les données de production avant l'opinion",
       intro: [
         "La plupart des systèmes d'IA sont déployés à l'aveugle. Ils produisent des sorties, ces sorties atteignent les utilisateurs, et personne ne peut dire ensuite ce que le système a réellement fait ni pourquoi. PRIONATION instrumente dès la première requête, pour que le système s'explique lui-même.",
@@ -138,14 +138,14 @@ export const pagesFr: LocalePages = {
           h2: "Comment cela se relie aux trois autres principes",
           body: [
             "La télémétrie est la moitié « en exécution » des evals : la suite définit la norme, la télémétrie la mesure en continu sur le trafic réel. Elle réside sur l'infrastructure possédée, de sorte que l'enregistrement opérationnel — souvent l'actif le plus précieux qu'un build produit — appartient au client.",
-            "Elle maintient aussi l'honnêteté des pods réduits dans la durée. Un retainer ne vaut la peine d'être payé que si son effet est visible ; la télémétrie rend l'impact de chaque itération mesurable, de sorte que le travail continu du pod est jugé sur l'évolution de chiffres réels.",
+            "Elle maintient aussi l'honnêteté des pods réduits dans la durée. Un accompagnement continu ne vaut la peine d'être payé que si son effet est visible ; la télémétrie rend l'impact de chaque itération mesurable, de sorte que le travail du Development Partner est jugé sur l'évolution de chiffres réels.",
           ],
         },
         {
           h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
           body: [
-            "Une garantie post-lancement de quatre semaines n'a aucun sens sans télémétrie. Pour honorer « nous corrigeons si cela passe sous les seuils d'evals », il faut pouvoir voir, en production, si c'est le cas. La télémétrie est ce qui fait de la garantie un engagement mesurable plutôt qu'un slogan.",
-            "Elle borne aussi le retainer. Parce que l'impact est observable, le travail continu est cadré sur des signaux réels plutôt que sur un « continuez à l'améliorer » sans fin, qui est exactement le type de variance que des prix fixes et prévisibles requièrent d'éliminer.",
+            "Les corrections après le lancement n'ont aucun sens sans télémétrie. Pour corriger ce qui est passé sous les seuils d'evals, il faut pouvoir voir, en production, si c'est le cas. La télémétrie est ce qui rend l'accompagnement après le lancement mesurable plutôt qu'un slogan.",
+            "Elle borne aussi la phase Development Partner. Parce que l'impact est observable, le travail continu est cadré sur des signaux réels plutôt que sur un « continuez à l'améliorer » sans fin, qui est exactement le type de variance que des prix fixes et prévisibles requièrent d'éliminer.",
           ],
         },
       ],
@@ -167,8 +167,8 @@ export const pagesFr: LocalePages = {
           a: "Dans l'infrastructure du client. Elles font partie de l'infrastructure possédée, de sorte que l'enregistrement opérationnel reste chez le client et continue de fonctionner après la mission.",
         },
         {
-          q: "Comment la télémétrie soutient-elle la garantie et le retainer ?",
-          a: "La garantie promet une correction si la qualité en production passe sous les seuils d'evals convenus ; la télémétrie est ce qui permet de le voir. Pour le retainer, elle rend l'impact de chaque itération mesurable, de sorte que le travail continu est jugé sur des chiffres réels.",
+          q: "Comment la télémétrie soutient-elle le travail après le lancement ?",
+          a: "Après le lancement, la phase Development Partner couvre le support, les corrections issues des retours et les nouvelles fonctionnalités. La télémétrie est ce qui permet de voir quand la qualité en production est passée sous les seuils d'evals convenus, et elle rend l'impact de chaque itération mesurable, de sorte que le travail continu est jugé sur des chiffres réels.",
         },
         {
           q: "Que journalisez-vous réellement dans un système d'IA ?",
@@ -211,7 +211,7 @@ export const pagesFr: LocalePages = {
         {
           h2: "Comment PRIONATION l'applique",
           body: [
-            "Le provisionnement se fait dans les comptes du client dès le premier jour du Build. Le code est commité dans le dépôt du client ; l'infrastructure est définie comme du code afin d'être reproductible et inspectable ; les secrets appartiennent au client dès le départ. Un runbook de remise documente chaque accès, service et procédure opérationnelle.",
+            "Le provisionnement se fait dans les comptes du client dès le premier jour du MVP Launch. Le code est commité dans le dépôt du client ; l'infrastructure est définie comme du code afin d'être reproductible et inspectable ; les secrets appartiennent au client dès le départ. Un runbook de remise documente chaque accès, service et procédure opérationnelle.",
             "Rien d'essentiel ne transite par des services détenus par PRIONATION. Le test est simple et appliqué délibérément : si PRIONATION disparaissait du jour au lendemain, le système continue de tourner et l'équipe du client peut l'exploiter.",
           ],
         },
@@ -219,7 +219,7 @@ export const pagesFr: LocalePages = {
           h2: "Comment cela se relie aux trois autres principes",
           body: [
             "L'infrastructure possédée est l'endroit où les evals et la télémétrie se posent : le jeu de données de référence, le harnais d'evals et la télémétrie de production sont tous des actifs du client, de sorte que les normes et l'enregistrement opérationnel restent chez le client. C'est ce qui rend ces principes durables plutôt qu'empruntés.",
-            "Elle façonne aussi la relation de pod réduit : parce que le client possède tout, le retainer est un vrai choix renouvelé sur la valeur, pas une dépendance dont on ne peut sortir.",
+            "Elle façonne aussi la relation de pod réduit : parce que le client possède tout, poursuivre avec un Development Partner est un vrai choix fait sur la valeur, pas une dépendance dont on ne peut sortir.",
           ],
         },
         {
@@ -245,7 +245,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Pouvons-nous exploiter le système sans PRIONATION ?",
-          a: "Oui — c'est le test de conception explicite. L'infrastructure comme code, un runbook documenté et des accès détenus par le client signifient que votre propre équipe peut l'exploiter, et un retainer optionnel est un choix plutôt qu'une nécessité.",
+          a: "Oui — c'est le test de conception explicite. L'infrastructure comme code, un runbook documenté et des accès détenus par le client signifient que votre propre équipe peut l'exploiter, et poursuivre avec PRIONATION comme Development Partner est un choix plutôt qu'une nécessité.",
         },
         {
           q: "Quel est le lien entre la possession, les données et la conformité ?",
@@ -253,7 +253,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Posséder l'infrastructure signifie-t-il que nous devons la maintenir nous-mêmes ?",
-          a: "Non. La propriété concerne le contrôle et la sortie, pas l'obligation. Vous détenez le code, l'hébergement et les comptes, et vous pouvez les exploiter vous-même, garder PRIONATION en Retainer, ou les confier à une autre équipe — l'essentiel est que le choix reste toujours le vôtre, non verrouillé à un fournisseur.",
+          a: "Non. La propriété concerne le contrôle et la sortie, pas l'obligation. Vous détenez le code, l'hébergement et les comptes, et vous pouvez les exploiter vous-même, garder PRIONATION comme Development Partner, ou les confier à une autre équipe — l'essentiel est que le choix reste toujours le vôtre, non verrouillé à un fournisseur.",
         },
         {
           q: "Qu'est-ce qui empêche que cela devienne notre problème le jour où vous partez ?",
@@ -266,20 +266,20 @@ export const pagesFr: LocalePages = {
       navLabel: "Pods réduits, horloges fixes",
       seoTitle: "Pods réduits, horloges fixes · PRIONATION",
       metaDescription:
-        "Comment un pod de 2–3 ingénieurs et une horloge de 8 semaines rendent possible la livraison d'IA à prix fixe — le lien entre la méthodologie de PRIONATION et son modèle commercial.",
+        "Comment une petite équipe senior et une horloge fixe rendent possible la livraison d'IA à prix fixe — le lien entre la méthodologie de PRIONATION et son modèle commercial.",
       badge: "Méthodologie · 04",
-      tldr: "Pods réduits, horloges fixes signifie une petite équipe senior — deux à trois ingénieurs — qui livre sur une cadence fixe de huit semaines plutôt que sur un calendrier ouvert. C'est l'expression commerciale des trois autres principes : ce n'est que parce que les evals, la télémétrie et l'infrastructure possédée éliminent la variance qu'une horloge fixe et un prix fixe peuvent être promis honnêtement.",
+      tldr: "Pods réduits, horloges fixes signifie une petite équipe senior qui livre sur une horloge fixe — une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ — plutôt que sur un calendrier ouvert. C'est l'expression commerciale des trois autres principes : ce n'est que parce que les evals, la télémétrie et l'infrastructure possédée éliminent la variance qu'une horloge fixe et un prix fixe peuvent être promis honnêtement.",
       h1: "Pods réduits, horloges fixes : comment le prix fixe devient possible",
       intro: [
         "La plupart des missions d'IA sont vendues à l'heure ou au mois parce que le travail paraît imprévisible. PRIONATION vend un périmètre fixe sur une horloge fixe — et la raison pour laquelle elle le peut n'est pas l'optimisme mais la méthode.",
-        "Ce principe est l'endroit où l'ingénierie rencontre le modèle commercial. Il explique pourquoi le Diagnostic est obligatoire et pourquoi une petite équipe est un atout, pas une limite.",
+        "Ce principe est l'endroit où l'ingénierie rencontre le modèle commercial. Il explique pourquoi le Blueprint Sprint vient en premier et pourquoi une petite équipe est un atout, pas une limite.",
       ],
       sections: [
         {
           h2: "Ce que signifie ce principe",
           body: [
-            "Un pod est une petite équipe senior et transversale — typiquement deux à trois ingénieurs — qui possède un build de bout en bout. Une horloge fixe est l'unité de livraison de huit semaines à laquelle le pod s'engage. La combinaison est volontairement contrainte : assez petite pour avancer sans surcoût de coordination, assez bornée dans le temps pour forcer la priorisation.",
-            "La contrainte est l'objectif. Une horloge fixe transforme « que pourrions-nous construire ? » en « quelle est la seule chose la plus précieuse que nous pouvons livrer et durcir en huit semaines ? »",
+            "Un pod est une petite équipe senior et transversale qui possède un build de bout en bout : Darwin dirige chaque projet, et une équipe senior à Bali le construit. Une horloge fixe est le calendrier sur lequel le pod s'engage : une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ. La combinaison est volontairement contrainte : assez petite pour avancer sans surcoût de coordination, assez bornée dans le temps pour forcer la priorisation.",
+            "La contrainte est l'objectif. Une horloge fixe transforme « que pourrions-nous construire ? » en « quelle est la seule chose la plus précieuse que nous pouvons livrer en six semaines environ ? »",
           ],
         },
         {
@@ -292,8 +292,8 @@ export const pagesFr: LocalePages = {
         {
           h2: "Comment PRIONATION l'applique",
           body: [
-            "Les huit semaines ont une forme : environ deux semaines d'architecture et d'échafaudage d'evals, quatre semaines de build face à ces evals, et deux semaines de durcissement et de réglage piloté par la télémétrie. Le pod est assez petit pour que chacun garde tout le système en tête, ce qui maintient une horloge fixe réaliste.",
-            "Surtout, le prix fixe n'est chiffré qu'après le Diagnostic de deux semaines, car c'est alors que le périmètre est cartographié et les critères d'evals fixés. PRIONATION ne chiffre pas un prix de Build fixe sur un problème non cartographié.",
+            "L'horloge a une forme. Le Blueprint Sprint de deux semaines vient en premier : la première semaine produit un plan et une feuille de route à partir de vos problèmes et de vos données, la deuxième une démo fonctionnelle à tester. Le MVP Launch d'un mois suit : le système est mis en place, vos outils sont connectés et la première version est mise en ligne. Le pod est assez petit pour que chacun garde tout le système en tête, ce qui maintient une horloge fixe réaliste.",
+            "Surtout, le prix fixe du MVP Launch n'est donné qu'après la démo, à la fin du Blueprint Sprint de deux semaines, car c'est alors que le périmètre est cartographié. PRIONATION ne chiffre pas un prix fixe de MVP Launch sur un problème non cartographié.",
           ],
         },
         {
@@ -306,7 +306,7 @@ export const pagesFr: LocalePages = {
         {
           h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
           body: [
-            "Prix fixe et horloge fixe sont la même promesse vue commercialement et opérationnellement. La promesse n'est sûre à faire que lorsque la méthodologie absorbe la variance — ce que le Diagnostic vérifie précisément avant qu'un chiffre soit donné.",
+            "Prix fixe et horloge fixe sont la même promesse vue commercialement et opérationnellement. La promesse n'est sûre à faire que lorsque la méthodologie absorbe la variance — ce que le Blueprint Sprint vérifie précisément avant qu'un chiffre soit donné.",
             "C'est pourquoi aucun prix fixe honnête n'existe sans la méthode derrière. Les agences qui chiffrent un prix fixe sur de l'IA sans evals, télémétrie et infrastructure possédée absorbent un risque caché, ou basculent discrètement en régie quand cela mord.",
           ],
         },
@@ -314,15 +314,15 @@ export const pagesFr: LocalePages = {
       faq: [
         {
           q: "Qu'est-ce qu'un pod PRIONATION ?",
-          a: "Une petite équipe senior — typiquement deux à trois ingénieurs — qui possède un build de bout en bout sur une horloge fixe de huit semaines. Petite par conception, pour que l'équipe avance sans surcoût de coordination et garde tout le système en tête.",
+          a: "Une petite équipe senior qui possède un build de bout en bout sur une horloge fixe : Darwin dirige chaque projet, et une équipe senior à Bali le construit. Petite par conception, pour que l'équipe avance sans surcoût de coordination et garde tout le système en tête.",
         },
         {
-          q: "Pourquoi huit semaines ?",
-          a: "Une horloge fixe force la priorisation : elle transforme une question ouverte en « quelle est la seule chose la plus précieuse que nous pouvons livrer et durcir en huit semaines ? » La cadence est d'environ deux semaines d'architecture, quatre de build, deux de durcissement.",
+          q: "Pourquoi une horloge fixe ?",
+          a: "Une horloge fixe force la priorisation : elle transforme une question ouverte en « quelle est la seule chose la plus précieuse que nous pouvons livrer en six semaines environ ? » La cadence est un Blueprint Sprint de deux semaines qui se termine par une démo fonctionnelle, puis un MVP Launch d'un mois qui met la première version en ligne.",
         },
         {
-          q: "Pourquoi le Diagnostic est-il requis avant un prix fixe ?",
-          a: "Parce qu'un prix fixe n'est honnête qu'une fois le périmètre cartographié et les critères d'evals fixés. Le Diagnostic de deux semaines le fait ; PRIONATION ne chiffre pas un prix de Build fixe sur un problème non cartographié.",
+          q: "Pourquoi le Blueprint Sprint vient-il avant un prix fixe ?",
+          a: "Parce qu'un prix fixe n'est honnête qu'une fois le périmètre cartographié. Le Blueprint Sprint de deux semaines le fait, avec un plan, une feuille de route et une démo fonctionnelle ; PRIONATION ne chiffre pas un prix fixe de MVP Launch sur un problème non cartographié.",
         },
         {
           q: "Une petite équipe n'est-elle pas une limite ?",
@@ -347,14 +347,14 @@ export const pagesFr: LocalePages = {
       h1: "IA build vs buy : un cadre de décision pour les opérateurs mid-market",
       intro: [
         "Tout opérateur face à une décision IA pose la même question : construit-on du sur-mesure, achète-t-on un produit SaaS, ou combine-t-on les deux ? La mauvaise réponse coûte cher dans les deux sens — un build sur mesure pour un problème générique gaspille du capital ; un SaaS pour un différenciateur clé plafonne votre potentiel.",
-        "Ce cadre réduit la décision à six variables et à une logique simple pour les pondérer. C'est le raisonnement que PRIONATION applique dans un Diagnostic, rendu explicite.",
+        "Ce cadre réduit la décision à six variables et à une logique simple pour les pondérer. C'est le raisonnement que PRIONATION applique dans un Blueprint Sprint, rendu explicite.",
       ],
       sections: [
         {
           h2: "Comment l'utiliser",
           body: [
             "Évaluez honnêtement votre flux de travail selon les six variables ci-dessous. Le but n'est pas un chiffre précis mais une direction : la plupart des décisions deviennent évidentes une fois les variables nommées. Lorsque deux variables tirent en sens opposés, l'arbitre est presque toujours la spécificité — à quel point le flux est propre à votre façon de concurrencer.",
-            "Traitez le résultat comme le début d'une conversation de cadrage, pas un verdict. Un signal « construire » nécessite encore un Diagnostic pour confirmer que le goulot est réel et le périmètre borné.",
+            "Traitez le résultat comme le début d'une conversation de cadrage, pas un verdict. Un signal « construire » nécessite encore un Blueprint Sprint pour confirmer que le goulot est réel et le périmètre borné.",
           ],
         },
         {
@@ -374,7 +374,7 @@ export const pagesFr: LocalePages = {
         {
           h2: "Que faire du résultat",
           body: [
-            "Un résultat « acheter » signifie que votre prochaine étape est la sélection d'un fournisseur, pas une mission avec PRIONATION. Nous vous le dirons. Un résultat « construire » ou « hybride » signifie que la prochaine étape est un Diagnostic de deux semaines pour cartographier le goulot, confirmer le périmètre et chiffrer un Build fixe.",
+            "Un résultat « acheter » signifie que votre prochaine étape est la sélection d'un fournisseur, pas une mission avec PRIONATION. Nous vous le dirons. Un résultat « construire » ou « hybride » signifie que la prochaine étape est un Blueprint Sprint de deux semaines à 300 € : un plan et une feuille de route la première semaine, une démo fonctionnelle à tester la deuxième et, après la démo, un prix fixe pour le MVP Launch.",
             "Dans tous les cas, le cadre a fait son travail s'il vous a empêché de construire ce que vous auriez dû acheter, ou d'acheter ce que vous auriez dû construire.",
           ],
         },
@@ -397,8 +397,8 @@ export const pagesFr: LocalePages = {
         {
           h2: "Les façons les plus courantes dont les opérateurs détournent ce cadre",
           body: [
-            "Le premier détournement est d'évaluer par aspiration plutôt qu'honnêtement. Les opérateurs marquent la spécificité comme « élevée » parce qu'ils veulent que le flux soit un différenciateur, non parce qu'il l'est. La discipline qu'exige le cadre est la même que celle d'un Diagnostic : décrire le flux tel qu'il tourne réellement aujourd'hui, avec son coût réel et son unicité réelle, et non comme le récit stratégique que vous préféreriez. Un flux que vous souhaiteriez propriétaire reste une commodité si un concurrent pouvait acheter la même capacité demain. L'évaluation par aspiration est la façon dont les entreprises se convainquent de builds que le marché a déjà résolus.",
-            "Le deuxième détournement est d'utiliser le cadre pour décider s'il faut construire tout court, plutôt que quoi construire en premier. Le résultat est une direction pour un seul flux nommé — pas un verdict sur votre stratégie IA. Les opérateurs qui lancent le cadre une fois, obtiennent un signal « build », puis commandent une plateforme tentaculaire ont sauté l'étape même que le cadre existe pour imposer : borner la décision à un seul flux dont vous pouvez réellement énoncer le coût, le volume et la spécificité. Si vous ne pouvez nommer le flux unique que vous évaluez, le cadre n'a rien sur quoi travailler, et le bon prochain pas est un Diagnostic pour trouver le goulot — pas un build.",
+            "Le premier détournement est d'évaluer par aspiration plutôt qu'honnêtement. Les opérateurs marquent la spécificité comme « élevée » parce qu'ils veulent que le flux soit un différenciateur, non parce qu'il l'est. La discipline qu'exige le cadre est la même que celle d'un Blueprint Sprint : décrire le flux tel qu'il tourne réellement aujourd'hui, avec son coût réel et son unicité réelle, et non comme le récit stratégique que vous préféreriez. Un flux que vous souhaiteriez propriétaire reste une commodité si un concurrent pouvait acheter la même capacité demain. L'évaluation par aspiration est la façon dont les entreprises se convainquent de builds que le marché a déjà résolus.",
+            "Le deuxième détournement est d'utiliser le cadre pour décider s'il faut construire tout court, plutôt que quoi construire en premier. Le résultat est une direction pour un seul flux nommé — pas un verdict sur votre stratégie IA. Les opérateurs qui lancent le cadre une fois, obtiennent un signal « build », puis commandent une plateforme tentaculaire ont sauté l'étape même que le cadre existe pour imposer : borner la décision à un seul flux dont vous pouvez réellement énoncer le coût, le volume et la spécificité. Si vous ne pouvez nommer le flux unique que vous évaluez, le cadre n'a rien sur quoi travailler, et le bon prochain pas est un Blueprint Sprint pour trouver le goulot — pas un build.",
             "Le troisième détournement est de traiter le résultat comme permanent. Une décision « buy » prise alors qu'aucun avantage spécifique n'existait est correcte le jour où elle est prise, et peut cesser de l'être à mesure que le flux devient central dans votre façon de concurrencer. Le cadre est un instantané, pas une politique permanente. La limite honnête est qu'il vous indique le bon choix compte tenu du coût, du volume, de la spécificité et de l'horizon d'aujourd'hui — et ne dit rien sur le moment où ces variables changeront assez pour modifier la réponse, sujet de la section qui suit.",
           ],
         },
@@ -430,7 +430,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Quelle est l'étape suivante après ce cadre ?",
-          a: "Si le résultat est construire ou hybride, un Diagnostic de deux semaines cartographie le goulot et chiffre un Build fixe. Si c'est acheter, votre prochaine étape est la sélection d'un fournisseur — et nous le dirons clairement.",
+          a: "Si le résultat est construire ou hybride, un Blueprint Sprint de deux semaines produit un plan, une feuille de route et une démo fonctionnelle, après quoi un prix fixe de MVP Launch est donné. Si c'est acheter, votre prochaine étape est la sélection d'un fournisseur — et nous le dirons clairement.",
         },
         {
           q: "Deux de mes variables pointent vers le build et deux vers l'achat — comment trancher l'égalité ?",
@@ -457,7 +457,7 @@ export const pagesFr: LocalePages = {
       metaDescription:
         "Le coût complet d'un pod IA réduit face à l'embauche d'un ingénieur IA interne — salaire, charges, recrutement, montée en compétence et risque, comparés honnêtement.",
       badge: "Cadre · Pod vs embauche",
-      tldr: "Comparer un pod PRIONATION à une embauche IA interne sur le seul taux journalier est trompeur. La comparaison honnête inclut salaire, charges, recrutement, montée en compétence et risque de mauvaise embauche. Sur un seul build de huit semaines, un pod à prix fixe est presque toujours moins cher et plus rapide ; sur des années, une équipe interne finit par l'emporter. Ce modèle montre où se situe la limite.",
+      tldr: "Comparer un pod PRIONATION à une embauche IA interne sur le seul taux journalier est trompeur. La comparaison honnête inclut salaire, charges, recrutement, montée en compétence et risque de mauvaise embauche. Sur un seul build défini, un pod à prix fixe est presque toujours moins cher et plus rapide ; sur des années, une équipe interne finit par l'emporter. Ce modèle montre où se situe la limite.",
       h1: "Pod vs embauche : le vrai coût de construire de l'IA",
       intro: [
         "L'instinct est de comparer le prix d'un pod au salaire d'un ingénieur et de conclure que l'embauche est moins chère. Cette comparaison ignore l'essentiel du coût réel d'une embauche et tout le risque.",
@@ -481,7 +481,7 @@ export const pagesFr: LocalePages = {
         {
           h2: "Le coût complet d'un pod",
           body: [
-            "Un pod PRIONATION est un prix fixe pour un build défini de huit semaines, avec une petite équipe senior, des evals, de la télémétrie et une garantie de quatre semaines incluses. Pas de recrutement, pas de montée en compétence, pas de risque de qualité d'embauche — la méthodologie et le prix fixe absorbent la variance.",
+            "Un pod PRIONATION est un prix fixe pour un build défini — le MVP Launch d'un mois, chiffré après la démo — avec une petite équipe senior, des evals et de la télémétrie inclus. Pas de recrutement, pas de montée en compétence, pas de risque de qualité d'embauche — la méthodologie et le prix fixe absorbent la variance.",
             "Le compromis est qu'un pod est facturé par mission. Pour un flux continu et ouvert de travail IA, le coût récurrent des pods finit par dépasser celui d'une équipe interne déjà montée en compétence.",
           ],
         },
@@ -497,7 +497,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Prenons trois opérateurs. Le premier a un seul flux bien défini — disons l'automatisation d'un processus back-office riche en documents — et rien de prévu au-delà. Ici le calcul n'en est presque pas un : un pod livre le système, remet une infrastructure possédée, et la relation peut s'arrêter. Embaucher pour un seul build, c'est porter un salaire longtemps après la fin du travail, et c'est pourquoi le pod l'emporte si nettement que le prix par jour n'entre même pas en ligne de compte.",
             "Le deuxième opérateur a une vraie feuille de route — cinq ou six initiatives IA qu'il compte mener sur deux ans. L'instinct est d'embaucher tout de suite, mais la séquence honnête consiste généralement à lancer la première ou les deux premières en pods. Elles font remonter ce que la feuille de route exige réellement, prouvent la valeur à ceux qui tiennent le budget, et produisent un système qui tourne dont l'embauche finale héritera. Embaucher face à une feuille de route prouvée est un bien meilleur pari qu'embaucher face à une feuille de route espérée.",
-            "Le troisième opérateur ne sait pas encore lequel il est — et cette incertitude est elle-même la réponse. S'engager sur une embauche senior permanente pour trancher une question ouverte est la façon la plus chère d'apprendre. Un Diagnostic, puis un seul pod, lèvent l'incertitude pour une fraction d'un salaire annuel en coût complet, et laissent un actif derrière eux quel que soit le sens de la réponse.",
+            "Le troisième opérateur ne sait pas encore lequel il est — et cette incertitude est elle-même la réponse. S'engager sur une embauche senior permanente pour trancher une question ouverte est la façon la plus chère d'apprendre. Un Blueprint Sprint, puis un seul pod, lèvent l'incertitude pour une fraction d'un salaire annuel en coût complet, et laissent un actif derrière eux quel que soit le sens de la réponse.",
           ],
         },
         {
@@ -505,14 +505,14 @@ export const pagesFr: LocalePages = {
           body: [
             "La règle de l'horizon de temps — des pods pour le travail défini, une équipe interne pour une feuille de route permanente — est un bon réglage par défaut, mais trois choses la font fléchir. La première est la capacité à recruter. « L'équipe interne finit par l'emporter » suppose que vous pouvez réellement recruter et fidéliser des ingénieurs IA seniors, ce qui, sur un marché en pénurie, n'a rien d'acquis. Une ligne dans un tableur qui dit « embaucher » ne vaut rien si le poste reste vacant neuf mois ; la comparaison réaliste n'est pas pod contre embauche, mais pod contre l'embauche que vous pouvez réellement faire.",
             "La deuxième est le taux d'utilisation. Une équipe interne ne bat des pods récurrents que si elle reste occupée à du travail IA qui justifie une rémunération senior. Beaucoup de feuilles de route mid-market sont en dents de scie — intenses un trimestre, calmes deux trimestres — et une équipe permanente qui tourne à vide entre les initiatives efface l'avantage de coût que le long horizon était censé livrer. Une modélisation honnête compte les creux, pas seulement les pics.",
-            "La troisième est le coût de l'erreur, que la comparaison au taux journalier omet entièrement. Une mauvaise embauche dans un domaine difficile à évaluer peut coûter une année sans rien livrer, tandis qu'un pod à prix fixe porte un seuil d'eval défini et une garantie. Quand le risque baissier est asymétrique — et dans un recrutement rare et spécialisé, il l'est généralement —, la voie qui paraît la moins chère peut être le pari le plus coûteux.",
+            "La troisième est le coût de l'erreur, que la comparaison au taux journalier omet entièrement. Une mauvaise embauche dans un domaine difficile à évaluer peut coûter une année sans rien livrer, tandis qu'un pod à prix fixe porte un seuil d'eval défini et un prix fixe. Quand le risque baissier est asymétrique — et dans un recrutement rare et spécialisé, il l'est généralement —, la voie qui paraît la moins chère peut être le pari le plus coûteux.",
           ],
         },
         {
           h2: "Comment les opérateurs détournent ce modèle",
           body: [
-            "Le détournement le plus courant consiste à comparer le prix d'un pod de huit semaines à une seule année de salaire de base, et à s'arrêter là. Cela flatte l'embauche sur deux plans : cela ignore le coût complet — charges, avantages, recrutement, montée en compétence, outillage — et cela compare un système fini, garanti et livré à un salarié qui, au premier jour, n'a rien livré. Une comparaison à périmètre égal oppose le coût annuel complet au coût du travail équivalent livré, pas à un chiffre d'affichage.",
-            "Le deuxième détournement consiste à traiter le modèle comme un verdict plutôt que comme un cadre. Il vous dit quelle voie est structurellement favorisée dans votre situation ; il ne produit pas de devis, car un vrai devis dépend de ce qu'est réellement le travail, et cela se cartographie dans un Diagnostic. Les opérateurs qui y entrent des chiffres approximatifs, obtiennent « embaucher » et passent directement à une offre d'emploi ont utilisé le modèle pour justifier une décision plutôt que pour la tester.",
+            "Le détournement le plus courant consiste à comparer le prix fixe d'un pod à une seule année de salaire de base, et à s'arrêter là. Cela flatte l'embauche sur deux plans : cela ignore le coût complet — charges, avantages, recrutement, montée en compétence, outillage — et cela compare un système fini et livré à un salarié qui, au premier jour, n'a rien livré. Une comparaison à périmètre égal oppose le coût annuel complet au coût du travail équivalent livré, pas à un chiffre d'affichage.",
+            "Le deuxième détournement consiste à traiter le modèle comme un verdict plutôt que comme un cadre. Il vous dit quelle voie est structurellement favorisée dans votre situation ; il ne produit pas de devis, car un vrai devis dépend de ce qu'est réellement le travail, et cela se cartographie dans un Blueprint Sprint. Les opérateurs qui y entrent des chiffres approximatifs, obtiennent « embaucher » et passent directement à une offre d'emploi ont utilisé le modèle pour justifier une décision plutôt que pour la tester.",
             "Le troisième est d'oublier l'actif. Un pod ne livre pas seulement un résultat ; il laisse derrière lui des evals, de la télémétrie, de la documentation et une infrastructure possédée. Modélisé purement comme un coût, un pod ressemble à une dépense qui s'arrête à la fin de la mission. Modélisé honnêtement, une partie de ce que vous achetez est un système qui tourne, dont une future embauche interne héritera — ce qui change à la fois la comparaison et l'ordre dans lequel vous devriez prendre les deux décisions.",
           ],
         },
@@ -521,7 +521,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Ce n'est pas une décision que l'on prend une seule fois. Les paramètres bougent. À mesure qu'une organisation mène ses premiers builds, la taille et la certitude de sa feuille de route IA se précisent — une ambition floue devient une liste chiffrée d'initiatives, et l'argument en faveur d'une équipe interne soit se confirme, soit s'évapore discrètement. Le bon moment pour revisiter pod contre embauche, c'est après que les premiers un ou deux builds ont été livrés, pas avant qu'aucun ne le soit, car c'est là que la feuille de route cesse d'être une supposition.",
             "Le marché externe bouge lui aussi. Le talent senior en ingénierie IA a été rare et cher, et l'offre comme les salaires évoluent d'une année sur l'autre ; il en va de même de la maturité de l'outillage sur lequel une petite équipe peut s'appuyer. Une comparaison faite aujourd'hui ne doit pas être tenue pour réglée dans dix-huit mois. La cadence sensée est de laisser les pods prouver la feuille de route, puis de relancer le modèle face aux conditions réelles de recrutement plutôt qu'aux hypothèses de l'an dernier.",
-            "C'est aussi exactement là que le cadre alimente le Diagnostic. Le modèle pose le choix structurel ; le Diagnostic de deux semaines le transforme en quelque chose d'actionnable — il cartographie le goulet d'étranglement précis, fixe les critères d'eval, et produit un périmètre et un prix fixe pour le premier build. Que vous finissiez par embaucher ou par rester aux pods, le Diagnostic est l'étape peu coûteuse et réversible qui lève les inconnues avant toute dépense engageante, sur l'une comme sur l'autre voie.",
+            "C'est aussi exactement là que le cadre alimente le Blueprint Sprint. Le modèle pose le choix structurel ; le Blueprint Sprint de deux semaines le transforme en quelque chose d'actionnable — un plan et une feuille de route construits à partir de vos problèmes et de vos données, une démo fonctionnelle à tester et, après la démo, un prix fixe pour le premier build. Que vous finissiez par embaucher ou par rester aux pods, le Blueprint Sprint est l'étape peu coûteuse et réversible qui lève les inconnues avant toute dépense engageante, sur l'une comme sur l'autre voie : il coûte 300 €, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez.",
           ],
         },
       ],
@@ -544,7 +544,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Le prix du pod inclut-il la maintenance ?",
-          a: "Chaque Build inclut une garantie post-lancement de quatre semaines. La maintenance continue est un retainer optionnel, cadré sur la télémétrie réelle, pas un engagement ouvert.",
+          a: "Le prix fixe du MVP Launch couvre la mise en place du système, la connexion de vos outils et le lancement de la première version. Le support, les corrections issues des retours et les nouvelles fonctionnalités viennent ensuite, dans la phase Development Partner, qui dure de trois à six mois et est facturée mensuellement.",
         },
         {
           q: "Combien de builds avant que l'embauche interne soit rentable ?",
@@ -559,8 +559,8 @@ export const pagesFr: LocalePages = {
           a: "Cela tend plutôt à la faciliter. Au moment d'embaucher, les premiers builds ont prouvé quel travail IA mérite un poste permanent, et le nouvel ingénieur hérite d'evals, de télémétrie, de documentation et d'une infrastructure possédée — un système qui tourne, pas une boîte noire. Vous embauchez aussi face à une feuille de route chiffrée plutôt qu'espérée, ce qui est un bien meilleur pari.",
         },
         {
-          q: "Faut-il garder un retainer plutôt qu'embaucher ?",
-          a: "Un Retainer convient à un travail continu mais borné — de l'itération cadrée sur la télémétrie réelle, à 4 000–9 000 €/mois avec un minimum de six mois — sans le coût fixe d'un salaire senior permanent. C'est un vrai choix plutôt qu'une dépendance, car vous possédez l'infrastructure. Pour une feuille de route permanente à fort volume, une équipe interne finit par l'emporter ; pour une demande en dents de scie ou incertaine, un Retainer convient souvent mieux.",
+          q: "Faut-il garder un Development Partner plutôt qu'embaucher ?",
+          a: "Un Development Partner convient à un travail continu mais borné — support, corrections issues des retours et nouvelles fonctionnalités, sur trois à six mois, avec une facturation mensuelle — sans le coût fixe d'un salaire senior permanent. C'est un vrai choix plutôt qu'une dépendance, car vous possédez le code, les comptes et tous les identifiants. Pour une feuille de route permanente à fort volume, une équipe interne finit par l'emporter ; pour une demande en dents de scie ou incertaine, un Development Partner convient souvent mieux.",
         },
       ],
     },
@@ -569,40 +569,40 @@ export const pagesFr: LocalePages = {
       navLabel: "Liste de préparation au build",
       seoTitle: "Liste de préparation au build de 8 semaines · PRIONATION",
       metaDescription:
-        "Une auto-évaluation sur les données, les parties prenantes, les critères de succès, l'accès à l'infrastructure et l'engagement — êtes-vous prêt pour un build IA de 8 semaines ?",
+        "Une auto-évaluation sur les données, les parties prenantes, les critères de succès, l'accès à l'infrastructure et l'engagement — êtes-vous prêt pour un build IA à prix fixe ?",
       badge: "Cadre · Préparation",
-      tldr: "La plupart des builds IA qui échouent n'étaient pas prêts à démarrer. Cette liste évalue la préparation sur cinq domaines — données, alignement des parties prenantes, critères de succès, accès à l'infrastructure et engagement commercial. Faible sur plus d'un : un Diagnostic d'abord ; fort sur les cinq : vous êtes prêt à construire.",
+      tldr: "La plupart des builds IA qui échouent n'étaient pas prêts à démarrer. Cette liste évalue la préparation sur cinq domaines — données, alignement des parties prenantes, critères de succès, accès à l'infrastructure et engagement commercial. Faible sur plus d'un : un Blueprint Sprint d'abord ; fort sur les cinq : vous êtes prêt à construire.",
       h1: "Êtes-vous prêt pour un build IA de 8 semaines ? Une liste de préparation",
       intro: [
-        "Un build à prix fixe de huit semaines ne fonctionne que si le terrain est préparé. La raison la plus courante d'un dérapage n'est pas l'ingénierie — c'est qu'une des cinq conditions préalables manquait et que personne ne l'a vérifiée.",
-        "Utilisez cette liste avant de vous engager dans un Build. C'est l'évaluation de préparation qu'un Diagnostic réalise, transformée en quelque chose que vous pouvez exécuter vous-même.",
+        "Un build à prix fixe sur une horloge fixe ne fonctionne que si le terrain est préparé. La raison la plus courante d'un dérapage n'est pas l'ingénierie — c'est qu'une des cinq conditions préalables manquait et que personne ne l'a vérifiée.",
+        "Utilisez cette liste avant de vous engager dans un MVP Launch. C'est l'évaluation de préparation qu'un Blueprint Sprint réalise, transformée en quelque chose que vous pouvez exécuter vous-même.",
       ],
       sections: [
         {
           h2: "Comment l'utiliser",
           body: [
             "Évaluez-vous honnêtement sur les cinq domaines ci-dessous. Un « non » n'est pas une disqualification — c'est une chose à corriger avant que l'horloge démarre. L'intérêt de la liste est de faire remonter les lacunes maintenant, quand elles sont peu coûteuses à combler, plutôt qu'en semaine trois d'un build, quand elles coûtent cher.",
-            "Fort sur les cinq : vous êtes prêt à construire. Faible sur un : corrigez-le d'abord. Faible sur deux ou plus : commencez par un Diagnostic, qui existe précisément pour résoudre ces inconnues.",
+            "Fort sur les cinq : vous êtes prêt à construire. Faible sur un : corrigez-le d'abord. Faible sur deux ou plus : commencez par un Blueprint Sprint, qui existe précisément pour résoudre ces inconnues.",
           ],
         },
         {
           h2: "Les cinq domaines",
           body: [
-            "1) Préparation des données — des données représentatives existent-elles, sont-elles accessibles et assez bonnes pour bâtir des evals ? 2) Alignement des parties prenantes — y a-t-il un décideur unique qui possède le résultat, pas un comité ? 3) Critères de succès — pouvez-vous dire ce que « fonctionne » signifie en termes mesurables ? 4) Accès à l'infrastructure — une équipe peut-elle provisionner dans votre environnement sans une chaîne d'approbation de plusieurs mois ? 5) Engagement commercial — le budget et le calendrier de huit semaines sont-ils réellement engagés ?",
+            "1) Préparation des données — des données représentatives existent-elles, sont-elles accessibles et assez bonnes pour bâtir des evals ? 2) Alignement des parties prenantes — y a-t-il un décideur unique qui possède le résultat, pas un comité ? 3) Critères de succès — pouvez-vous dire ce que « fonctionne » signifie en termes mesurables ? 4) Accès à l'infrastructure — une équipe peut-elle provisionner dans votre environnement sans une chaîne d'approbation de plusieurs mois ? 5) Engagement commercial — le budget et le calendrier sont-ils réellement engagés ?",
             "Ces domaines correspondent directement aux quatre principes : données et critères de succès alimentent les evals ; l'accès à l'infrastructure permet l'infrastructure possédée ; l'engagement rend l'horloge fixe réelle.",
           ],
         },
         {
           h2: "Lire votre score",
           body: [
-            "Si vous êtes fort sur les cinq, un Build peut démarrer en confiance et le prix fixe est peu risqué. Si les données ou les critères de succès sont faibles, c'est exactement ce qu'un Diagnostic produit — il cartographie le goulot et écrit la spécification d'evals, transformant un « pas encore » en « prêt ».",
+            "Si vous êtes fort sur les cinq, un MVP Launch peut démarrer en confiance et le prix fixe est peu risqué. Si les données ou les critères de succès sont faibles, c'est exactement ce sur quoi travaille un Blueprint Sprint — son plan est construit à partir de vos problèmes et de vos données —, transformant un « pas encore » en « prêt ».",
             "Si la lacune est l'alignement ou l'engagement, corrigez cela avant de dépenser le moindre euro en ingénierie. Aucune méthodologie ne survit à un build que l'organisation n'a pas réellement engagé.",
           ],
         },
         {
           h2: "Que faire du résultat",
           body: [
-            "Un score fort signifie que votre prochaine étape est un Diagnostic pour verrouiller le périmètre et chiffrer le Build — court, car vous êtes déjà prêt. Un score mitigé signifie que le Diagnostic fait double emploi : il comble les lacunes de préparation et produit le plan de build.",
+            "Un score fort signifie que votre prochaine étape est un Blueprint Sprint pour verrouiller le périmètre et chiffrer le MVP Launch — simple, car vous êtes déjà prêt. Un score mitigé signifie que le Blueprint Sprint fait double emploi : il comble les lacunes de préparation et produit le plan de build.",
             "Dans tous les cas, la liste a fait son travail si elle a déplacé un problème de la semaine trois d'un build à la semaine qui le précède.",
           ],
         },
@@ -610,8 +610,8 @@ export const pagesFr: LocalePages = {
           h2: "Comment les cinq domaines se compensent entre eux",
           body: [
             "La liste se lit comme cinq scores indépendants, mais en pratique ils interagissent, et c'est dans ces interactions que se joue le vrai jugement. La force d'un domaine peut compenser la faiblesse d'un autre — ou la révéler. Un décideur engagé au calendrier dégagé peut remettre vite des données en désordre en état, donc un « non » sur les données accompagné d'un « oui » solide sur l'alignement des parties prenantes est une position récupérable. L'inverse ne l'est pas : des données impeccables derrière un comité sans propriétaire restent en général inutilisées, car personne n'a le pouvoir de décider ce que signifie « assez bon ».",
-            "Les deux domaines qui ne peuvent pas être compensés sont l'alignement des parties prenantes et l'engagement. Ils sont en amont de tout le reste — ce sont eux qui financent le travail qui comble les autres lacunes. Les données, les critères de succès et l'accès à l'infrastructure sont tous des choses qu'un Diagnostic peut résoudre, car ce sont des problèmes d'ingénierie et d'information. L'alignement et l'engagement sont organisationnels, et aucune dose de méthode ne s'y substitue. Si vous pesez un score mitigé, pondérez fortement ces deux-là et traitez les trois techniques comme comblables.",
-            "Il existe aussi un couplage caché entre les données et les critères de succès : on ne peut souvent pas écrire une définition mesurable de « fonctionne » avant d'avoir regardé des données représentatives, et on ne peut pas juger si ses données sont assez bonnes avant de savoir ce qu'on cherche à mesurer. C'est l'œuf et la poule, et c'est exactement pourquoi le Diagnostic traite les deux dans les mêmes deux semaines plutôt que séquentiellement — la spécification d'evals et l'évaluation des données s'écrivent ensemble parce que chacune dépend de l'autre.",
+            "Les deux domaines qui ne peuvent pas être compensés sont l'alignement des parties prenantes et l'engagement. Ils sont en amont de tout le reste — ce sont eux qui financent le travail qui comble les autres lacunes. Les données, les critères de succès et l'accès à l'infrastructure sont tous des choses qu'un Blueprint Sprint peut résoudre, car ce sont des problèmes d'ingénierie et d'information. L'alignement et l'engagement sont organisationnels, et aucune dose de méthode ne s'y substitue. Si vous pesez un score mitigé, pondérez fortement ces deux-là et traitez les trois techniques comme comblables.",
+            "Il existe aussi un couplage caché entre les données et les critères de succès : on ne peut souvent pas écrire une définition mesurable de « fonctionne » avant d'avoir regardé des données représentatives, et on ne peut pas juger si ses données sont assez bonnes avant de savoir ce qu'on cherche à mesurer. C'est l'œuf et la poule, et c'est exactement pourquoi le Blueprint Sprint traite les deux dans les mêmes deux semaines plutôt que séquentiellement — la définition du terminé et l'évaluation des données s'élaborent ensemble parce que chacune dépend de l'autre.",
           ],
         },
         {
@@ -619,7 +619,7 @@ export const pagesFr: LocalePages = {
           body: [
             "La règle — fort sur cinq, on construit ; faible sur deux ou plus, on diagnostique d'abord — tient dans le cas ordinaire, mais quelques situations la cassent, et il vaut la peine de les nommer franchement. La première est le faux « oui » sur les données. Beaucoup d'opérateurs se notent forts parce que les données existent quelque part, pour découvrir en semaine deux qu'elles ne sont pas étiquetées, incohérentes entre systèmes, ou bloquées derrière un export que le juridique met six semaines à approuver. Exister n'est pas la même chose qu'accessible-et-représentatif ; si vous ne pouvez pas mettre un échantillon devant un ingénieur cette semaine, notez-le honnêtement « pas encore ».",
             "La deuxième est le faux « oui » sur les critères de succès. Une cible comme « réduire le temps de traitement » semble mesurable mais n'est pas un eval — c'est un résultat sans définition par entrée de ce qu'est une bonne réponse. Le vrai test est plus étroit : pour une seule entrée représentative, pouvez-vous dire ce que le système devrait produire et comment vous jugeriez s'il l'a fait ? Si vous ne le pouvez pas, vous avez un objectif métier, pas un critère de succès, et la lacune est plus grande que ne le suggère le score.",
-            "Le troisième cas limite est l'inverse : un cinq sur cinq parfait sur un problème trop petit pour nécessiter le moindre Build de huit semaines. La préparation mesure si vous pouvez construire, pas si vous devriez. Une entreprise pleinement prête avec un problème d'une semaine est mieux servie par un travail étroitement cadré que par le paiement d'une horloge dont elle n'a pas besoin — et un Diagnostic honnête le dira plutôt que de pousser le Build.",
+            "Le troisième cas limite est l'inverse : un cinq sur cinq parfait sur un problème trop petit pour nécessiter le moindre MVP Launch. La préparation mesure si vous pouvez construire, pas si vous devriez. Une entreprise pleinement prête avec un problème d'une semaine est mieux servie par un travail étroitement cadré que par le paiement d'une horloge dont elle n'a pas besoin — et un Blueprint Sprint honnête le dira plutôt que de pousser le MVP Launch.",
           ],
         },
         {
@@ -631,11 +631,11 @@ export const pagesFr: LocalePages = {
           ],
         },
         {
-          h2: "Comment le résultat alimente le Diagnostic",
+          h2: "Comment le résultat alimente le Blueprint Sprint",
           body: [
-            "La liste n'est pas un substitut au Diagnostic — c'est l'entrée qui détermine ce que le Diagnostic vous coûte en temps et en attention. Un cinq sur cinq net ne signifie pas que vous sautez le cadrage ; il signifie que le Diagnostic de deux semaines passe son temps à confirmer et verrouiller plutôt qu'à découvrir, et que le devis de Build qui en résulte arrive plus vite et avec une fourchette plus serrée. Un score mitigé signifie que les mêmes deux semaines font double emploi, comblant les conditions préalables ouvertes et produisant le plan de build en une seule passe, ce qui est précisément ce que le Diagnostic est cadré pour absorber.",
-            "Ce qui change entre les deux cas, c'est où va l'effort du Diagnostic, pas le fait que vous en ayez besoin. Avec des données et des critères solides, le Diagnostic se concentre sur l'architecture et les seuils d'evals ; avec des faibles, il passe ses premiers jours sur l'accès aux données et à transformer un objectif métier en une définition scorable du « terminé ». Dans les deux cas, le livrable est le même — un goulot cartographié, une spécification d'evals et un périmètre de Build à prix fixe — mais le score de préparation vous dit à l'avance quelles conversations seront difficiles.",
-            "C'est aussi pourquoi le Diagnostic rend le Build prévisible : au moment où le Diagnostic se termine, les lacunes de préparation qui auraient autrement émergé en cours de build ont déjà été résolues ou nommées. La limite honnête de la liste est qu'elle ne peut pas faire cette résolution elle-même — elle peut seulement vous dire si le Diagnostic sera une courte confirmation ou un travail de fond plus long. Les deux sont des points de départ légitimes ; le seul mauvais geste est de démarrer l'horloge du Build avec les lacunes encore ouvertes.",
+            "La liste n'est pas un substitut au Blueprint Sprint — c'est l'entrée qui détermine ce que le Blueprint Sprint vous coûte en temps et en attention. Un cinq sur cinq net ne signifie pas que vous sautez le cadrage ; il signifie que le Blueprint Sprint de deux semaines passe son temps à confirmer et verrouiller plutôt qu'à découvrir, et que le prix du MVP Launch donné après la démo repose sur une base plus solide. Un score mitigé signifie que les mêmes deux semaines font double emploi, comblant les conditions préalables ouvertes et produisant le plan de build en une seule passe, ce qui est précisément ce que le Blueprint Sprint est cadré pour absorber.",
+            "Ce qui change entre les deux cas, c'est où va l'effort du Blueprint Sprint, pas le fait que vous en ayez besoin. Avec des données et des critères solides, le Blueprint Sprint se concentre sur le plan et la démo ; avec des faibles, il passe ses premiers jours sur l'accès aux données et à transformer un objectif métier en une définition scorable du « terminé ». Dans les deux cas, le livrable est le même — un plan, une feuille de route et une démo fonctionnelle à tester, suivis d'un prix fixe de MVP Launch — mais le score de préparation vous dit à l'avance quelles conversations seront difficiles.",
+            "C'est aussi pourquoi le Blueprint Sprint rend le MVP Launch prévisible : au moment où le Blueprint Sprint se termine, les lacunes de préparation qui auraient autrement émergé en cours de build ont déjà été résolues ou nommées. La limite honnête de la liste est qu'elle ne peut pas faire cette résolution elle-même — elle peut seulement vous dire si le Blueprint Sprint sera une confirmation ou un vrai travail de fond. Les deux sont des points de départ légitimes ; le seul mauvais geste est de démarrer l'horloge du MVP Launch avec les lacunes encore ouvertes.",
           ],
         },
       ],
@@ -646,35 +646,35 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Et si nos données ne sont pas prêtes ?",
-          a: "Alors un Diagnostic d'abord. Construire la suite d'evals nécessite des données représentatives ; si elles manquent ou sont en désordre, le Diagnostic le fait remonter et définit ce qui est nécessaire avant qu'un Build à prix fixe ait du sens.",
+          a: "Alors un Blueprint Sprint d'abord. Construire la suite d'evals nécessite des données représentatives ; si elles manquent ou sont en désordre, le Blueprint Sprint le fait remonter et définit ce qui est nécessaire avant qu'un MVP Launch à prix fixe ait du sens.",
         },
         {
           q: "Faut-il des métriques de succès avant de démarrer ?",
-          a: "Oui — ou un Diagnostic pour les définir. « Fonctionne » doit être mesurable avant un build, car la suite d'evals et le prix fixe s'écrivent dessus. Un succès indéfini est la cause la plus courante de projets IA sans fin.",
+          a: "Oui — ou un Blueprint Sprint pour les définir. « Fonctionne » doit être mesurable avant un build, car la suite d'evals et le prix fixe s'écrivent dessus. Un succès indéfini est la cause la plus courante de projets IA sans fin.",
         },
         {
           q: "Pourquoi l'alignement des parties prenantes compte-t-il autant ?",
-          a: "Parce qu'un build avec un comité et sans propriétaire unique cale sur les décisions. Un décideur unique responsable garde une horloge de huit semaines réaliste ; un build que l'organisation n'a pas vraiment engagé dérapera quelle que soit la méthode.",
+          a: "Parce qu'un build avec un comité et sans propriétaire unique cale sur les décisions. Un décideur unique responsable garde une horloge fixe réaliste ; un build que l'organisation n'a pas vraiment engagé dérapera quelle que soit la méthode.",
         },
         {
           q: "Quelle est l'étape suivante après la liste ?",
-          a: "Un Diagnostic de deux semaines — court si votre score est fort, ou faisant double emploi pour combler les lacunes et produire le plan de build si votre score est mitigé.",
+          a: "Un Blueprint Sprint de deux semaines — une confirmation si votre score est fort, ou faisant double emploi pour combler les lacunes et produire le plan de build si votre score est mitigé.",
         },
         {
-          q: "Pouvons-nous démarrer un Build avec un seul domaine faible, ou tout doit-il être au vert d'abord ?",
-          a: "Un seul domaine faible est généralement comblable sans retarder le Build, surtout s'il s'agit de l'un des trois techniques — données, critères de succès ou accès à l'infrastructure. Comblez-le d'abord s'il est rapide ; sinon le Diagnostic le résout dans le cadre du cadrage. Les domaines sur lesquels vous ne pouvez pas démarrer faible sont l'alignement des parties prenantes et l'engagement, car aucune méthode ne compense une organisation qui n'a pas vraiment décidé de construire.",
+          q: "Pouvons-nous démarrer un MVP Launch avec un seul domaine faible, ou tout doit-il être au vert d'abord ?",
+          a: "Un seul domaine faible est généralement comblable sans retarder le MVP Launch, surtout s'il s'agit de l'un des trois techniques — données, critères de succès ou accès à l'infrastructure. Comblez-le d'abord s'il est rapide ; sinon le Blueprint Sprint le résout dans le cadre du cadrage. Les domaines sur lesquels vous ne pouvez pas démarrer faible sont l'alignement des parties prenantes et l'engagement, car aucune méthode ne compense une organisation qui n'a pas vraiment décidé de construire.",
         },
         {
           q: "Combien de temps la préparation dure-t-elle une fois acquise ?",
           a: "Traitez la préparation comme un état, pas comme un laissez-passer permanent. Elle peut se dégrader quand un propriétaire est réaffecté, qu'un budget est réalloué en milieu de trimestre, ou qu'une source de données est migrée. Un score pris des mois avant le démarrage du travail peut être périmé au moment où l'horloge démarre, alors refaites la liste près de la date de démarrage réelle — une condition préalable qui a discrètement expiré coûte autant qu'une qui n'a jamais été là.",
         },
         {
-          q: "Nous avons un score fort sur les cinq — avons-nous quand même besoin d'un Diagnostic ?",
-          a: "Oui, mais il est plus court et moins risqué. Un score fort ne supprime pas le besoin de cartographier le goulot et d'écrire la spécification d'evals sur laquelle le prix fixe du Build est chiffré ; il signifie que le Diagnostic confirme et verrouille plutôt qu'il ne découvre. Passer directement à un Build à prix fixe sans cette étape signifie que le prix est une supposition, aussi prêt soyez-vous.",
+          q: "Nous avons un score fort sur les cinq — avons-nous quand même besoin d'un Blueprint Sprint ?",
+          a: "Oui, mais il est moins risqué. Un score fort ne supprime pas le besoin du plan et de la démo fonctionnelle sur lesquels repose le prix fixe du MVP Launch ; il signifie que le Blueprint Sprint confirme et verrouille plutôt qu'il ne découvre. Passer directement à un MVP Launch à prix fixe sans cette étape signifie que le prix est une supposition, aussi prêt soyez-vous.",
         },
         {
-          q: "Un score parfait signifie-t-il qu'un Build de huit semaines est le bon choix ?",
-          a: "Pas nécessairement. La liste mesure si vous pouvez construire, pas si vous devriez. Une entreprise pleinement prête avec un problème qui ne demande qu'une semaine de travail est mieux servie par un travail étroitement cadré que par le paiement d'une horloge dont elle n'a pas besoin. La préparation est une condition préalable à un Build, pas un argument en sa faveur — un Diagnostic honnête vous dira si votre problème est plus petit que la mission.",
+          q: "Un score parfait signifie-t-il qu'un MVP Launch est le bon choix ?",
+          a: "Pas nécessairement. La liste mesure si vous pouvez construire, pas si vous devriez. Une entreprise pleinement prête avec un problème qui ne demande qu'une semaine de travail est mieux servie par un travail étroitement cadré que par le paiement d'une horloge dont elle n'a pas besoin. La préparation est une condition préalable à un MVP Launch, pas un argument en sa faveur — un Blueprint Sprint honnête vous dira si votre problème est plus petit que la mission.",
         },
       ],
     },
@@ -685,20 +685,20 @@ export const pagesFr: LocalePages = {
       navLabel: "Coût du conseil en IA",
       seoTitle: "Coût du conseil en IA pour le mid-market · PRIONATION",
       metaDescription:
-        "Ce que coûtent réellement les missions IA pour les entreprises de 5–50 M€ — Diagnostic, Build et Retainer, les trois modèles comparés, et où se cachent les coûts.",
+        "Ce que coûtent réellement les missions IA pour les entreprises dirigées par leur propriétaire — Blueprint Sprint, MVP Launch et Development Partner, les trois modèles comparés, et où se cachent les coûts.",
       badge: "Guide · Tarifs",
-      tldr: "Pour une entreprise mid-market, les missions IA coûtent typiquement 5 000–7 000 € pour un Diagnostic de deux semaines, 25 000–55 000 € pour un Build de huit semaines, et 4 000–9 000 €/mois pour un Retainer. Le chiffre qui compte plus que le prix affiché est le modèle de tarification, car il détermine qui porte le risque quand le travail s'avère plus difficile que prévu.",
+      tldr: "Chez PRIONATION, une mission IA commence par un Blueprint Sprint de deux semaines à 300 € ; le MVP Launch d'un mois est à prix fixe, donné après la démo ; et la phase Development Partner dure de trois à six mois, facturée mensuellement. Le chiffre qui compte plus que le prix affiché est le modèle de tarification, car il détermine qui porte le risque quand le travail s'avère plus difficile que prévu.",
       h1: "Coût du conseil en IA pour les entreprises mid-market",
       intro: [
-        "La réponse honnête à « combien coûte le conseil en IA ? » pour une entreprise de 5–50 M€ est une fourchette — et un avertissement : la fourchette est la partie la moins importante. La façon dont le travail est facturé compte plus que le chiffre, car elle décide qui absorbe la variance inévitable.",
+        "La réponse honnête à « combien coûte le conseil en IA ? » pour une entreprise dirigée par son propriétaire, de 20 à 200 salariés, commence par un petit chiffre fixe — et un avertissement : ce chiffre est la partie la moins importante. La façon dont le travail est facturé compte plus que le chiffre, car elle décide qui absorbe la variance inévitable.",
         "Ce guide donne les vrais chiffres, compare les trois modèles de tarification et nomme les coûts que les prestataires ont tendance à taire au départ.",
       ],
       sections: [
         {
           h2: "Les vrais chiffres",
           body: [
-            "La structure de PRIONATION est fixe et publique : un Diagnostic à 5 000–7 000 € sur deux semaines cartographie le goulot et fixe le périmètre ; un Build à 25 000–55 000 € sur huit semaines livre le système de production ; un Retainer à 4 000–9 000 €/mois maintient un pod disponible ensuite, avec un minimum de six mois. Un site Express de trois pages démarre à 1 500 €.",
-            "Le Diagnostic est cadré pour qualifier le travail, pas pour vendre l'étape suivante à tout prix.",
+            "La structure de PRIONATION est fixe et publique : un Blueprint Sprint à 300 € sur deux semaines produit un plan et une feuille de route à partir de vos problèmes et de vos données la première semaine, et une démo fonctionnelle à tester la deuxième ; un MVP Launch sur un mois, à un prix fixe donné après la démo, met en place le système, connecte vos outils et lance la première version ; une phase Development Partner de trois à six mois, facturée mensuellement, couvre le support, les corrections issues des retours et les nouvelles fonctionnalités.",
+            "Le Blueprint Sprint se paie pour moitié au départ et pour moitié quand la démo est prête. Les 300 € sont déduits du MVP, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez.",
           ],
         },
         {
@@ -718,15 +718,15 @@ export const pagesFr: LocalePages = {
         {
           h2: "Comment budgéter",
           body: [
-            "Budgétez d'abord le Diagnostic — il est petit, et c'est lui qui rend le prix du Build fiable. Traitez tout prestataire qui chiffre un prix de Build fixe sans étape de cadrage comme devinant, ou prévoyant de facturer la différence plus tard.",
-            "Pour le coût total de possession, comptez ce que vous gardez : avec une infrastructure possédée, le Build est un actif que votre équipe peut exploiter, pas un abonnement au système d'autrui.",
+            "Budgétez d'abord le Blueprint Sprint — il est petit, et c'est lui qui rend le prix du MVP Launch fiable. Traitez tout prestataire qui chiffre un prix de build fixe sans étape de cadrage comme devinant, ou prévoyant de facturer la différence plus tard.",
+            "Pour le coût total de possession, comptez ce que vous gardez : avec une infrastructure possédée, le build est un actif que votre équipe peut exploiter, pas un abonnement au système d'autrui.",
           ],
         },
         {
           h2: "Comparer des devis qui ne sont pas comparables",
           body: [
             "Le plus difficile dans une décision d'achat IA est rarement le chiffre affiché — c'est que deux devis pour le « même » projet décrivent des choses différentes. Les 30 000 € d'un prestataire couvrent un prototype fonctionnel ; ceux d'un autre couvrent un système de production avec evals, télémétrie et passation. Aucun ne ment, mais ils ne sont pas comparables, et un tableau côte à côte de tarifs journaliers masque précisément la différence qui compte. La seule façon de comparer honnêtement est de normaliser sur le livrable, pas sur le prix : ce qui tourne en production à la fin, qui le détient, et comment le « terminé » est défini.",
-            "Une méthode pratique consiste à écrire d'abord votre propre définition du terminé — le flux de travail, le critère de succès mesurable, les systèmes à connecter — et à demander à chaque prestataire de chiffrer face à cette seule spécification. Quand le livrable est fixe, les prix deviennent comparables et les écarts deviennent visibles : un devis très en dessous des autres omet généralement l'intégration, les evals ou la propriété, et cette omission est un coût que vous paierez plus tard plutôt qu'une économie. C'est la même discipline que produit un Diagnostic, et c'est pourquoi un devis ancré sur un Diagnostic cadré est plus fiable qu'un devis donné à froid.",
+            "Une méthode pratique consiste à écrire d'abord votre propre définition du terminé — le flux de travail, le critère de succès mesurable, les systèmes à connecter — et à demander à chaque prestataire de chiffrer face à cette seule spécification. Quand le livrable est fixe, les prix deviennent comparables et les écarts deviennent visibles : un devis très en dessous des autres omet généralement l'intégration, les evals ou la propriété, et cette omission est un coût que vous paierez plus tard plutôt qu'une économie. C'est la même discipline qu'applique un Blueprint Sprint, et c'est pourquoi un prix donné après un Blueprint Sprint est plus fiable qu'un prix donné à froid.",
             "La limite honnête est qu'aucune spécification n'élimine tout jugement — une équipe moins chère peut simplement être plus efficace, et une plus chère peut gonfler ses chiffres. Mais un livrable fixe transforme un vague « qui est le moins cher ? » en un précis « qu'achète réellement chaque prix ? », et cette question trouve presque toujours sa réponse une fois les livrables posés côte à côte.",
           ],
         },
@@ -734,31 +734,31 @@ export const pagesFr: LocalePages = {
           h2: "Le coût du devis bon marché",
           body: [
             "Le devis le plus bas est fréquemment la mission la plus chère, car l'écart entre lui et les autres est rarement de la marge — c'est du périmètre discrètement laissé de côté. Un prix qui omet l'échafaudage d'evals livre un système dont personne ne peut prouver le bon fonctionnement ; un prix qui omet la télémétrie livre un système que personne ne peut déboguer ; un prix qui omet l'infrastructure possédée livre une dépendance que vous payez indéfiniment via un frais d'hébergement ou de « plateforme ». Le chiffre bon marché achète le build et reporte le reste en coûts qui surgissent après la signature du contrat, quand votre rapport de force est au plus bas.",
-            "Le motif à surveiller est le prix fixe chiffré sans étape de cadrage. Un prestataire qui nomme un chiffre de Build avant de cartographier vos données, vos points d'intégration et votre définition du « fonctionnel » absorbe soit un risque caché qu'il renégociera plus tard, soit prévoit de basculer en régie dès que le travail s'avère plus dur que ne le suggérait la démo. Les deux voies aboutissent au même endroit : le chiffre annoncé était un argument marketing, pas un engagement, et le vrai coût se découvre en cours de route.",
+            "Le motif à surveiller est le prix fixe chiffré sans étape de cadrage. Un prestataire qui nomme un chiffre de build avant de cartographier vos données, vos points d'intégration et votre définition du « fonctionnel » absorbe soit un risque caché qu'il renégociera plus tard, soit prévoit de basculer en régie dès que le travail s'avère plus dur que ne le suggérait la démo. Les deux voies aboutissent au même endroit : le chiffre annoncé était un argument marketing, pas un engagement, et le vrai coût se découvre en cours de route.",
             "Ce que cela ne peut pas corriger, c'est un acheteur qui optimise pour la ligne la plus basse d'un devis sans regarder ce qu'elle contient. La parade est de chiffrer le coût total de possession, pas le build seul — compter les frais récurrents, le travail à refaire et le coût de sortie — et de traiter un devis suspectement bas comme une question à poser plutôt qu'une économie à empocher.",
           ],
         },
         {
           h2: "Le coût total de possession sur un horizon pluriannuel",
           body: [
-            "Un build est une ligne unique ; la possession est une ligne récurrente, et les deux se comportent très différemment sur trois à cinq ans. Un système loué — hébergé par le prestataire, avec la logique dans une couche propriétaire — a un prix d'entrée bas et un frais mensuel sans fin, plus un coût de sortie qui croît plus vous restez. Un système possédé a un coût de build visible plus élevé, puis un coût de fonctionnement que vous contrôlez : l'usage du fournisseur de modèle, l'hébergement sur vos propres comptes, et la maintenance que vous choisissez, qu'il s'agisse d'un Retainer optionnel ou de votre propre équipe. Sur un horizon pluriannuel, la ligne récurrente domine la comparaison, et l'option louée d'apparence moins chère est fréquemment plus coûteuse dès la deuxième année.",
-            "La variable que la plupart des acheteurs sous-estiment est la sortie. Avec un système loué, partir signifie reconstruire, car rien de portable ne vous suit. Avec une infrastructure possédée — code dans votre dépôt, infrastructure définie comme du code, comptes de modèle et télémétrie à vos noms — le coût de sortie est quasiment nul, et cette liberté vaut de l'argent réel même si vous ne l'utilisez jamais. Dans ce modèle, un Retainer est un choix renouvelé sur la valeur plutôt qu'un frais auquel on ne peut échapper, ce qui garde le coût continu honnête puisqu'il peut toujours être annulé à l'échéance des six mois.",
-            "Modéliser correctement le coût total de possession recadre aussi le chiffre du build lui-même. Un Build à 25 000–55 000 € qui produit un actif que votre équipe peut exploiter n'est pas le même type de dépense que la même somme payée pour accéder à un système que vous ne détenez jamais — le premier apparaît une fois au bilan comme quelque chose que vous possédez, le second se répète à jamais comme quelque chose que vous louez.",
+            "Un build est une ligne unique ; la possession est une ligne récurrente, et les deux se comportent très différemment sur trois à cinq ans. Un système loué — hébergé par le prestataire, avec la logique dans une couche propriétaire — a un prix d'entrée bas et un frais mensuel sans fin, plus un coût de sortie qui croît plus vous restez. Un système possédé a un coût de build visible plus élevé, puis un coût de fonctionnement que vous contrôlez : l'usage du fournisseur de modèle, l'hébergement sur vos propres comptes, et la maintenance que vous choisissez, qu'il s'agisse d'un Development Partner optionnel ou de votre propre équipe. Sur un horizon pluriannuel, la ligne récurrente domine la comparaison, et l'option louée d'apparence moins chère est fréquemment plus coûteuse dès la deuxième année.",
+            "La variable que la plupart des acheteurs sous-estiment est la sortie. Avec un système loué, partir signifie reconstruire, car rien de portable ne vous suit. Avec une infrastructure possédée — code dans votre dépôt, infrastructure définie comme du code, comptes de modèle et télémétrie à vos noms — le coût de sortie est quasiment nul, et cette liberté vaut de l'argent réel même si vous ne l'utilisez jamais. Dans ce modèle, un Development Partner est un choix fait sur la valeur plutôt qu'un frais auquel on ne peut échapper, ce qui garde le coût continu honnête : la phase dure de trois à six mois, est facturée mensuellement, et vous possédez le code, les comptes et tous les identifiants du début à la fin.",
+            "Modéliser correctement le coût total de possession recadre aussi le chiffre du build lui-même. Un build à prix fixe qui produit un actif que votre équipe peut exploiter n'est pas le même type de dépense que la même somme payée pour accéder à un système que vous ne détenez jamais — le premier apparaît une fois au bilan comme quelque chose que vous possédez, le second se répète à jamais comme quelque chose que vous louez.",
           ],
         },
         {
           h2: "Ce qu'il faut demander à un prestataire avant de vous engager",
           body: [
             "Les questions les plus utiles sur le prix ne portent pas du tout sur le chiffre. Demandez qui détient le code, les comptes cloud et les clés de modèle à la fin — si la réponse est « nous l'hébergeons pour vous », le prix affiché est un droit d'entrée à un abonnement, pas le coût d'un actif. Demandez comment le « terminé » est défini et mesuré — s'il n'y a pas de suite d'evals, il n'y a pas de ligne d'arrivée convenue, et tout prix fixe chiffré face à une arrivée indéfinie est une supposition. Demandez ce qui se passe si la qualité de production dérive après le lancement — une vraie garantie nomme un seuil mesurable et une fenêtre ; un vague « nous vous accompagnerons » n'est pas un engagement opposable à qui que ce soit.",
-            "Posez ensuite directement la question des incitations : selon votre modèle, gagnez-vous plus en terminant ou en continuant ? La réponse révèle si l'intérêt du prestataire est aligné avec le vôtre avant qu'une seule ligne ne soit écrite. Associez-la à une demande de voir l'étape de cadrage — un prestataire confiant dans un prix fixe aura un mécanisme, comme un Diagnostic payant, qui cartographie la variance avant de s'engager sur un chiffre, et saura expliquer pourquoi le prix tient plutôt que de vous demander de croire qu'il tiendra.",
-            "Un signal d'alarme à nommer clairement : un prestataire qui résiste à chacune de ces questions, ou qui n'y répond que par des assurances plutôt que par un mécanisme. La propriété, les evals, la garantie et une étape de cadrage ne sont pas des options premium — ce sont la structure qui rend un prix fixe honnête, et leur absence n'est pas une remise mais une facture différée.",
+            "Posez ensuite directement la question des incitations : selon votre modèle, gagnez-vous plus en terminant ou en continuant ? La réponse révèle si l'intérêt du prestataire est aligné avec le vôtre avant qu'une seule ligne ne soit écrite. Associez-la à une demande de voir l'étape de cadrage — un prestataire confiant dans un prix fixe aura un mécanisme, comme un sprint de cadrage payant, qui cartographie la variance avant de s'engager sur un chiffre, et saura expliquer pourquoi le prix tient plutôt que de vous demander de croire qu'il tiendra.",
+            "Un signal d'alarme à nommer clairement : un prestataire qui résiste à chacune de ces questions, ou qui n'y répond que par des assurances plutôt que par un mécanisme. La propriété, les evals et une étape de cadrage ne sont pas des options premium — ce sont la structure qui rend un prix fixe honnête, et leur absence n'est pas une remise mais une facture différée.",
           ],
         },
       ],
       faq: [
         {
           q: "Combien coûte le conseil en IA pour une entreprise mid-market ?",
-          a: "Typiquement 5 000–7 000 € pour un Diagnostic de deux semaines, 25 000–55 000 € pour un Build de huit semaines, et 4 000–9 000 €/mois pour un Retainer. Tout à périmètre fixe, prix fixe, facturé en euros.",
+          a: "Chez PRIONATION : 300 € pour un Blueprint Sprint de deux semaines, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une phase Development Partner de trois à six mois, facturée mensuellement. Chiffré en euros.",
         },
         {
           q: "Pourquoi le modèle de tarification importe-t-il plus que le prix ?",
@@ -769,12 +769,12 @@ export const pagesFr: LocalePages = {
           a: "La montée en compétence (semaines facturées pendant l'apprentissage), l'intégration (travail de connexion cadré vaguement qui s'étend) et l'enfermement (un système que vous ne pouvez exploiter ni quitter). Le périmètre fixe avec infrastructure possédée élimine les trois.",
         },
         {
-          q: "Pourquoi commencer par un Diagnostic ?",
-          a: "Parce qu'il rend le prix du Build fiable. Un prix de Build fixe chiffré sans étape de cadrage est une supposition. Le Diagnostic cartographie le goulot et fixe les critères d'evals sur lesquels le prix repose.",
+          q: "Pourquoi commencer par un Blueprint Sprint ?",
+          a: "Parce qu'il rend le prix du MVP Launch fiable. Un prix de build fixe chiffré sans étape de cadrage est une supposition. Le Blueprint Sprint produit le plan, la feuille de route et la démo fonctionnelle sur lesquels le prix repose.",
         },
         {
-          q: "Que peut-on annuler, et quelle est la garantie ?",
-          a: "Le Diagnostic n'oblige pas à poursuivre vers un Build. Chaque Build inclut une garantie post-lancement de quatre semaines sur les seuils d'evals convenus ; le Retainer a un minimum de six mois et est sinon continu.",
+          q: "Que peut-on annuler, et que garde-t-on ?",
+          a: "Le Blueprint Sprint n'oblige pas à poursuivre vers un MVP Launch : vous gardez le plan, la feuille de route et la démo même si vous arrêtez, et si vous continuez, les 300 € sont déduits du MVP. La phase Development Partner dure de trois à six mois et est facturée mensuellement.",
         },
         {
           q: "Comment comparer équitablement des devis de conseil en IA ?",
@@ -782,11 +782,11 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Pourquoi le devis le moins cher peut-il coûter le plus ?",
-          a: "Parce que l'écart est généralement du périmètre omis, pas de la marge. Un prix bas qui saute l'échafaudage d'evals, la télémétrie ou l'infrastructure possédée reporte ces coûts au-delà de la signature, là où votre rapport de force est au plus bas. Méfiez-vous surtout d'un prix de Build fixe chiffré sans étape de cadrage — soit il cache un risque à renégocier plus tard, soit il prévoit de basculer en régie quand le travail devient dur.",
+          a: "Parce que l'écart est généralement du périmètre omis, pas de la marge. Un prix bas qui saute l'échafaudage d'evals, la télémétrie ou l'infrastructure possédée reporte ces coûts au-delà de la signature, là où votre rapport de force est au plus bas. Méfiez-vous surtout d'un prix de build fixe chiffré sans étape de cadrage — soit il cache un risque à renégocier plus tard, soit il prévoit de basculer en régie quand le travail devient dur.",
         },
         {
           q: "Quel est le coût total de possession d'un système IA sur plusieurs années ?",
-          a: "Sur trois à cinq ans, la ligne récurrente domine. Un système loué a un prix d'entrée bas mais un frais mensuel sans fin et un coût de sortie qui croît. Un système possédé coûte plus cher de façon visible au départ, puis tourne sur des coûts que vous contrôlez — usage des modèles, votre propre hébergement, Retainer optionnel — avec un coût de sortie quasiment nul. La voie de la possession est fréquemment moins chère dès la deuxième année.",
+          a: "Sur trois à cinq ans, la ligne récurrente domine. Un système loué a un prix d'entrée bas mais un frais mensuel sans fin et un coût de sortie qui croît. Un système possédé coûte plus cher de façon visible au départ, puis tourne sur des coûts que vous contrôlez — usage des modèles, votre propre hébergement, un Development Partner optionnel — avec un coût de sortie quasiment nul. La voie de la possession est fréquemment moins chère dès la deuxième année.",
         },
         {
           q: "Que faut-il demander à un prestataire avant de s'engager sur un prix ?",
@@ -825,7 +825,7 @@ export const pagesFr: LocalePages = {
         {
           h2: "Bon périmètre vs mauvais périmètre",
           body: [
-            "Mauvais : « Utiliser l'IA pour améliorer le support client. » Bon : « Rédiger les premières réponses pour les tickets de facturation, notées sur un jeu de référence de 200 tickets, intégrées à notre service d'assistance, sans que les données client ne quittent notre cloud, en production en huit semaines. » Le second est constructible et chiffrable ; le premier est une invitation à facturer à l'heure.",
+            "Mauvais : « Utiliser l'IA pour améliorer le support client. » Bon : « Rédiger les premières réponses pour les tickets de facturation, notées sur un jeu de référence de 200 tickets, intégrées à notre service d'assistance, sans que les données client ne quittent notre cloud, en production en six semaines. » Le second est constructible et chiffrable ; le premier est une invitation à facturer à l'heure.",
             "Le test de toute ligne de périmètre : deux prestataires la chiffreraient-ils pareil ? Sinon, la ligne est trop vague pour s'y engager.",
           ],
         },
@@ -833,14 +833,14 @@ export const pagesFr: LocalePages = {
           h2: "Les erreurs qui tuent les projets",
           body: [
             "Les erreurs de cadrage fatales sont : définir une capacité au lieu d'un flux ; laisser le succès indéfini ; découvrir après signature que les données sont inutilisables ; et traiter l'intégration comme un détail. Chacune transforme une mission fixe en mission ouverte.",
-            "Un Diagnostic existe pour produire exactement ce périmètre — mais vous pouvez en faire une grande part vous-même d'abord, et arriver à la conversation avec les inconnues déjà réduites.",
+            "Un Blueprint Sprint existe pour produire exactement ce périmètre — mais vous pouvez en faire une grande part vous-même d'abord, et arriver à la conversation avec les inconnues déjà réduites.",
           ],
         },
         {
           h2: "Comment le périmètre se relie aux quatre principes",
           body: [
             "Le périmètre n'est pas une formalité d'achat qui précède la vraie ingénierie ; c'est le premier acte d'ingénierie, et chacun de ses six composants alimente directement l'un des quatre principes de la méthodologie. La métrique de succès devient la suite d'evals — les evals avant les fonctionnalités ne fonctionnent que si le périmètre nomme déjà à quoi ressemble le « fonctionnel » en chiffres. L'inventaire des données et les points d'intégration décident où la télémétrie doit être instrumentée, car on ne peut pas enregistrer la qualité sur un chemin que le périmètre n'a jamais tracé. Les contraintes — résidence des données, latence, budget — déterminent la forme de l'infrastructure possédée, puisqu'elles dictent quel cloud, quels comptes de modèle et quel stockage le système doit utiliser.",
-            "Le repère de calendrier est ce qui rend possible une pod légère sur une horloge fixe. Une pod de deux à trois personnes travaillant sur une horloge de huit semaines ne peut s'engager sur une date que si le périmètre a borné ce sur quoi elle s'engage. Pris dans l'autre sens, c'est un test utile de votre propre périmètre : prenez chaque ligne et demandez quel principe elle sert. Si une ligne ne correspond à aucun d'eux — si elle ne définit pas le terminé, ni ne nomme où mesurer, ni ne façonne ce que vous possédez, ni ne rythme l'horloge — c'est probablement de la décoration, et la décoration dans un périmètre est là où le coût s'accumule en silence.",
+            "Le repère de calendrier est ce qui rend possible une pod légère sur une horloge fixe. Une petite pod senior travaillant sur une horloge fixe ne peut s'engager sur une date que si le périmètre a borné ce sur quoi elle s'engage. Pris dans l'autre sens, c'est un test utile de votre propre périmètre : prenez chaque ligne et demandez quel principe elle sert. Si une ligne ne correspond à aucun d'eux — si elle ne définit pas le terminé, ni ne nomme où mesurer, ni ne façonne ce que vous possédez, ni ne rythme l'horloge — c'est probablement de la décoration, et la décoration dans un périmètre est là où le coût s'accumule en silence.",
             "C'est aussi pourquoi la méthodologie d'un prestataire et votre périmètre ne peuvent pas être évalués séparément. Un périmètre écrit pour un prestataire sans discipline d'evals dérivera quand même, car il n'y a rien en aval pour tenir la métrique de succès responsable. Le périmètre le plus solide au monde ne peut pas sauver un modèle de livraison qui profite de la poursuite du travail — et la pod la plus légère et la plus disciplinée ne peut pas sauver un périmètre qui n'a jamais dit ce que terminé signifie.",
           ],
         },
@@ -848,7 +848,7 @@ export const pagesFr: LocalePages = {
           h2: "Les questions à poser à un prestataire avant de signer",
           body: [
             "Un périmètre se teste dans la conversation qui le suit, et les questions qu'un prestataire vous renvoie en disent plus que la proposition qu'il envoie. La première chose à sonder est la métrique de succès : demandez comment il compte transformer votre définition du terminé en quelque chose d'automatisé et de reproductible. Un prestataire sérieux parlera d'un jeu de référence, de grilles de notation et de seuils ; un plus faible vous rassurera en disant qu'il « le saura quand il le verra », ce qui est précisément l'ouverture indéfinie que le bon périmètre existe pour empêcher. Demandez aussi ce qu'il refuserait de chiffrer tant qu'il n'a pas vu vos données — un prestataire qui chiffre n'importe quel périmètre sans rien voir gonfle lourdement ou prévoit de facturer la différence plus tard.",
-            "La deuxième série de questions porte sur la variance et sur ce qui se passe quand le build s'avère plus difficile que prévu. Demandez directement : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Demandez ce que produit l'étape de cadrage, si le prix est fixé par rapport à elle, et sur quoi la garantie est mesurée. Les réponses honnêtes ici sont précises — un prix fixe chiffré seulement après un Diagnostic, une garantie mesurée par rapport aux seuils d'evals convenus, un énoncé clair de ce qui est hors périmètre. Le flou dans les réponses est l'annonce d'un flou dans la facture.",
+            "La deuxième série de questions porte sur la variance et sur ce qui se passe quand le build s'avère plus difficile que prévu. Demandez directement : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Demandez ce que produit l'étape de cadrage, si le prix est fixé par rapport à elle, et comment le « terminé » est mesuré. Les réponses honnêtes ici sont précises — un prix fixe chiffré seulement après une étape de cadrage, une définition du terminé mesurée par rapport à des seuils d'evals convenus, un énoncé clair de ce qui est hors périmètre. Le flou dans les réponses est l'annonce d'un flou dans la facture.",
             "Enfin, demandez ce que vous détiendrez quand la mission se termine. Où vivra le code, quel compte cloud l'exécute, qui possède les clés de modèle et le magasin de télémétrie. Les réponses distinguent un bâtisseur d'un propriétaire bailleur — et la distinction compte le plus précisément quand la relation se passe bien, car c'est là qu'un acheteur est le moins enclin à vérifier. Cadrez la sortie avant de cadrer le build ; il est bien moins coûteux de négocier la propriété à l'entrée que d'en découvrir l'absence à la sortie.",
           ],
         },
@@ -857,15 +857,15 @@ export const pagesFr: LocalePages = {
           body: [
             "Les six composants ne sont pas d'égale urgence, et tenter de tous les perfectionner en parallèle est en soi une erreur de cadrage. Il existe un ordre qui dérisque le travail le plus vite. Réglez d'abord l'inventaire des données, car c'est le composant le plus susceptible d'être erroné d'une façon qui invalide tout l'aval — une cible de flux et une métrique de succès bâties sur des données qui s'avèrent incomplètes, inaccessibles ou juridiquement grevées sont des réponses sophistiquées à la mauvaise question. Confirmez que les données existent, que vous pouvez les utiliser légalement et qu'elles sont représentatives de la production avant d'investir un effort ailleurs.",
             "Les données confirmées, fixez la cible de flux et la métrique de succès ensemble, car elles se contraignent mutuellement : la métrique n'a de sens que face à une opération précise, et l'opération ne vaut la peine d'être changée que si son succès peut être mesuré. Cartographiez ensuite les points d'intégration, là où se cache d'ordinaire le plus gros coût non budgété — le travail ingrat de se connecter à des systèmes qui ne se comportent en rien comme leur documentation. Les contraintes et le repère de calendrier viennent en dernier non parce qu'ils comptent le moins, mais parce qu'ils sont les plus faciles à énoncer une fois la substance réglée ; une date et une règle de résidence sont rapides à écrire et rapides à vérifier.",
-            "La limite honnête de faire cela vous-même est le travail sur les données et l'intégration. Vous pouvez écrire une cible de flux solide, une métrique de succès testable et un ensemble clair de contraintes sans prestataire dans la pièce. Ce que vous ne pouvez généralement pas résoudre seul, c'est de savoir si les données soutiendront vraiment la métrique et si les intégrations sont aussi propres qu'elles en ont l'air — et c'est exactement cette incertitude que le Diagnostic de deux semaines est conçu pour réduire avant que le Build soit chiffré.",
+            "La limite honnête de faire cela vous-même est le travail sur les données et l'intégration. Vous pouvez écrire une cible de flux solide, une métrique de succès testable et un ensemble clair de contraintes sans prestataire dans la pièce. Ce que vous ne pouvez généralement pas résoudre seul, c'est de savoir si les données soutiendront vraiment la métrique et si les intégrations sont aussi propres qu'elles en ont l'air — et c'est exactement cette incertitude que le Blueprint Sprint de deux semaines est conçu pour lever avant que le prix du MVP Launch soit donné.",
           ],
         },
         {
           h2: "Idées reçues courantes sur le cadrage",
           body: [
             "L'idée reçue la plus tenace est qu'un périmètre détaillé ralentit un projet — que fixer tout avant le build est une charge bureaucratique qui retarde le travail intéressant. C'est l'inverse pour l'IA en particulier, car l'incertitude qu'un périmètre flou laisse irrésolue ne disparaît pas ; elle est simplement reportée à un moment où il est bien plus coûteux de l'affronter. Une métrique de succès laissée vague à la signature devient un litige à la livraison. Une intégration supposée au cadrage devient quinze jours de travail imprévu au build. Le détail n'est pas le coût ; c'est ce qui empêche le coût.",
-            "Une deuxième idée reçue est qu'un périmètre plus long est un meilleur périmètre. La longueur n'est pas le signal — la testabilité l'est. Une page de lignes constructibles et chiffrables vaut mieux que dix pages d'aspirations, et bourrer un périmètre de capacités dont le projet n'a pas besoin est un moyen sûr de gonfler à la fois le devis et la surface de risque. La discipline est soustractive : un bon périmètre est autant un relevé de ce qui est explicitement hors champ que de ce qui est dedans. Nommer les exclusions clairement est ce qui maintient honnête une horloge de huit semaines.",
-            "La troisième idée reçue est qu'un périmètre est figé une fois signé. En pratique, le périmètre est une contrainte vivante que la télémétrie et les evals maintiennent honnête — la métrique de succès convenue au départ est l'étalon auquel les données de production sont ensuite mesurées, et une régression en dessous est une affaire de garantie plutôt qu'une renégociation. Ce qui ne doit pas bouger, c'est la définition du terminé ; ce qui peut s'apprendre, c'est comment la réalité se compare à elle. Traiter le périmètre comme un document ponctuel plutôt que comme un engagement mesuré, c'est ainsi que des missions bien parties dérivent quand même dans leur seconde moitié.",
+            "Une deuxième idée reçue est qu'un périmètre plus long est un meilleur périmètre. La longueur n'est pas le signal — la testabilité l'est. Une page de lignes constructibles et chiffrables vaut mieux que dix pages d'aspirations, et bourrer un périmètre de capacités dont le projet n'a pas besoin est un moyen sûr de gonfler à la fois le devis et la surface de risque. La discipline est soustractive : un bon périmètre est autant un relevé de ce qui est explicitement hors champ que de ce qui est dedans. Nommer les exclusions clairement est ce qui maintient honnête une horloge fixe.",
+            "La troisième idée reçue est qu'un périmètre est figé une fois signé. En pratique, le périmètre est une contrainte vivante que la télémétrie et les evals maintiennent honnête — la métrique de succès convenue au départ est l'étalon auquel les données de production sont ensuite mesurées, et une régression en dessous se mesure à ce même étalon plutôt que de rouvrir le périmètre. Ce qui ne doit pas bouger, c'est la définition du terminé ; ce qui peut s'apprendre, c'est comment la réalité se compare à elle. Traiter le périmètre comme un document ponctuel plutôt que comme un engagement mesuré, c'est ainsi que des missions bien parties dérivent quand même dans leur seconde moitié.",
           ],
         },
       ],
@@ -887,12 +887,12 @@ export const pagesFr: LocalePages = {
           a: "La métrique de succès du périmètre devient la suite d'evals. Un périmètre sans critère de succès mesurable ne peut produire d'evals, d'où des projets ouverts et contestés.",
         },
         {
-          q: "Le Diagnostic peut-il faire le cadrage pour nous ?",
-          a: "Oui — produire ce périmètre est exactement ce que livre le Diagnostic de deux semaines. Faire le travail préparatoire vous-même d'abord rend le Diagnostic plus rapide et le Build qui en résulte moins cher.",
+          q: "Le Blueprint Sprint peut-il faire le cadrage pour nous ?",
+          a: "Oui — produire ce périmètre est exactement ce que livre le Blueprint Sprint de deux semaines, sous la forme d'un plan et d'une feuille de route, avec une démo fonctionnelle pour les mettre à l'épreuve. Faire le travail préparatoire vous-même d'abord permet au Blueprint Sprint d'aller plus loin en deux semaines.",
         },
         {
           q: "Qui doit écrire le périmètre — nous ou le prestataire ?",
-          a: "Les deux, dans l'ordre. Vous pouvez écrire la cible de flux, la métrique de succès et les contraintes avant qu'aucun prestataire ne soit impliqué, ce qui affûte toute conversation qui suit. Ce que vous ne pouvez généralement pas finir seul, c'est de confirmer que les données soutiennent la métrique et que les intégrations sont propres — c'est ce que le Diagnostic de deux semaines réduit avant qu'un Build soit chiffré. Arriver avec les inconnues déjà réduites rend le Diagnostic plus rapide et le Build moins cher.",
+          a: "Les deux, dans l'ordre. Vous pouvez écrire la cible de flux, la métrique de succès et les contraintes avant qu'aucun prestataire ne soit impliqué, ce qui affûte toute conversation qui suit. Ce que vous ne pouvez généralement pas finir seul, c'est de confirmer que les données soutiennent la métrique et que les intégrations sont propres — c'est ce que le Blueprint Sprint de deux semaines lève avant qu'un prix de MVP Launch soit donné. Arriver avec les inconnues déjà réduites permet au Blueprint Sprint d'aller plus loin en deux semaines.",
         },
         {
           q: "À quel point un périmètre IA doit-il être détaillé avant de parler à un prestataire ?",
@@ -900,11 +900,11 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Quels signaux d'alerte de périmètre doivent nous faire renoncer à un prestataire ?",
-          a: "Trois. Un prix de Build fixe chiffré sans étape de cadrage est une devinette ou un plan pour facturer la différence plus tard. Un critère de succès que le prestataire décrit comme « on le saura quand on le verra » n'a aucun eval derrière et dérivera. Et un système qui vit dans le cloud, le dépôt ou les comptes de modèle du prestataire est un verrouillage par conception. Chaque signal d'alerte transforme une mission définie en mission ouverte.",
+          a: "Trois. Un prix de build fixe chiffré sans étape de cadrage est une devinette ou un plan pour facturer la différence plus tard. Un critère de succès que le prestataire décrit comme « on le saura quand on le verra » n'a aucun eval derrière et dérivera. Et un système qui vit dans le cloud, le dépôt ou les comptes de modèle du prestataire est un verrouillage par conception. Chaque signal d'alerte transforme une mission définie en mission ouverte.",
         },
         {
-          q: "Le périmètre peut-il changer après le démarrage du Build ?",
-          a: "La définition du terminé ne le devrait pas. C'est la seule chose dont le prix fixe, la garantie et la suite d'evals dépendent tous — la déplacer en plein Build et la mission devient ouverte. Ce qui peut changer, c'est votre compréhension de la façon dont la réalité se compare à cette définition, révélée par la télémétrie. Une régression en dessous des seuils convenus est une affaire de garantie, pas une renégociation. Un véritable périmètre nouveau est un travail nouveau, chiffré séparément, non absorbé en silence dans l'horloge d'origine.",
+          q: "Le périmètre peut-il changer après le démarrage du MVP Launch ?",
+          a: "La définition du terminé ne le devrait pas. C'est la seule chose dont le prix fixe et la suite d'evals dépendent tous deux — la déplacer en plein lancement et la mission devient ouverte. Ce qui peut changer, c'est votre compréhension de la façon dont la réalité se compare à cette définition, révélée par la télémétrie. Une régression en dessous des seuils convenus se mesure à cette même définition ; ce n'est pas une raison de la renégocier. Un véritable périmètre nouveau est un travail nouveau, chiffré séparément, non absorbé en silence dans l'horloge d'origine.",
         },
       ],
     },
@@ -940,13 +940,13 @@ export const pagesFr: LocalePages = {
           h2: "Pourquoi le prix fixe en IA est différent",
           body: [
             "Le prix fixe est le modèle le plus aligné avec l'acheteur — mais c'est aussi celui que la plupart des prestataires ne peuvent honnêtement offrir en IA, car le travail IA comporte une variance qu'un prix fixe doit absorber. Offert sans méthode, un prix fixe est soit lourdement gonflé, soit discrètement abandonné dès que le travail devient difficile.",
-            "C'est pourquoi PRIONATION couple le prix fixe aux evals, à la télémétrie et à l'infrastructure possédée. La méthodologie élimine la variance qui rendrait sinon un prix fixe imprudent — et le Diagnostic obligatoire est là où cette variance est mesurée avant qu'un chiffre soit donné.",
+            "C'est pourquoi PRIONATION couple le prix fixe aux evals, à la télémétrie et à l'infrastructure possédée. La méthodologie élimine la variance qui rendrait sinon un prix fixe imprudent — et le Blueprint Sprint est là où cette variance est mesurée avant qu'un chiffre soit donné.",
           ],
         },
         {
           h2: "Comment choisir",
           body: [
-            "Préférez le périmètre fixe pour un build défini, et exigez de voir la méthode qui le rend sûr — une étape de cadrage, une définition du terminé basée sur les evals, et une garantie. Utilisez un retainer pour un travail réellement continu, cadré sur la télémétrie. Méfiez-vous de l'horaire pour tout ce qui peut être défini, et d'un prix fixe offert sans aucune étape de cadrage.",
+            "Préférez le périmètre fixe pour un build défini, et exigez de voir la méthode qui le rend sûr — une étape de cadrage et une définition du terminé basée sur les evals. Utilisez un retainer pour un travail réellement continu, cadré sur la télémétrie. Méfiez-vous de l'horaire pour tout ce qui peut être défini, et d'un prix fixe offert sans aucune étape de cadrage.",
             "Le bon modèle est celui sous lequel le prestataire ne gagne que lorsque vous gagnez.",
           ],
         },
@@ -954,8 +954,8 @@ export const pagesFr: LocalePages = {
           h2: "Lire la clause de demande de changement",
           body: [
             "Le modèle de tarification affiché sur la page de garde n'est pas là où vit la vraie incitation — elle vit dans la façon dont le changement est géré une fois le travail lancé. Un contrat horaire n'a pas de clause de demande de changement parce que tout est un changement : chaque nouvelle idée ajoute simplement des heures. Un contrat à périmètre fixe doit définir ce qui se passe quand le brief évolue, et c'est dans cette définition qu'un prestataire honnête se sépare d'un prestataire opportuniste. La clause à lire est celle qui dit ce qui est dans le périmètre, ce qui en est explicitement exclu, et comment une demande hors périmètre est chiffrée.",
-            "Un prestataire qui a une méthode écrit un périmètre serré précisément parce qu'il compte l'atteindre ; le périmètre est son engagement, pas un piège pour vous. Un prestataire qui n'en a pas écrit un périmètre lâche pour que presque tout puisse être facturé en supplément. Le signe révélateur est la précision : un vrai accord à périmètre fixe nomme les seuils d'evals sur lesquels le build est chiffré, si bien qu'un changement est tout ce qui déplace ces seuils — et non tout ce que le prestataire préférerait facturer à part. PRIONATION fixe cette ligne dans le Diagnostic, avant que le Build soit chiffré, et c'est pourquoi le périmètre peut être serré sans être conflictuel.",
-            "La limite honnête est que de vrais changements arrivent bel et bien, et un prix fixe ne peut prétendre le contraire. Ce qu'il peut faire, c'est rendre la frontière lisible : quand une nouvelle exigence apparaît en plein Build, elle est chiffrée comme son propre lot de travail délimité, contre un eval révisé, et non absorbée en silence ni débattue à l'échéance. C'est la différence entre un prix fixe qui tient et un prix fixe qui devient discrètement de la régie dès la première fois que le brief change.",
+            "Un prestataire qui a une méthode écrit un périmètre serré précisément parce qu'il compte l'atteindre ; le périmètre est son engagement, pas un piège pour vous. Un prestataire qui n'en a pas écrit un périmètre lâche pour que presque tout puisse être facturé en supplément. Le signe révélateur est la précision : un vrai accord à périmètre fixe nomme les seuils d'evals sur lesquels le build est chiffré, si bien qu'un changement est tout ce qui déplace ces seuils — et non tout ce que le prestataire préférerait facturer à part. PRIONATION fixe cette ligne dans le Blueprint Sprint, avant que le prix du MVP Launch soit donné, et c'est pourquoi le périmètre peut être serré sans être conflictuel.",
+            "La limite honnête est que de vrais changements arrivent bel et bien, et un prix fixe ne peut prétendre le contraire. Ce qu'il peut faire, c'est rendre la frontière lisible : quand une nouvelle exigence apparaît en plein build, elle est chiffrée comme son propre lot de travail délimité, contre un eval révisé, et non absorbée en silence ni débattue à l'échéance. C'est la différence entre un prix fixe qui tient et un prix fixe qui devient discrètement de la régie dès la première fois que le brief change.",
           ],
         },
         {
@@ -970,8 +970,8 @@ export const pagesFr: LocalePages = {
           h2: "Le coût total de possession au-delà de la facture",
           body: [
             "Le prix affiché est la plus petite part de ce qu'une mission IA vous coûte. Les coûts plus importants arrivent ensuite : les factures d'usage du fournisseur de modèle, l'hébergement, le temps d'ingénierie pour maintenir le système à jour à mesure que les modèles et les dépendances évoluent, et — le plus coûteux — le coût de changer de prestataire si la relation se gâte. Un taux horaire bon marché qui produit un système que vous ne pouvez ni exploiter ni quitter n'est pas bon marché ; c'est une facture différée sans plafond. Un prix fixe qui vous remet un système que votre propre équipe peut faire tourner est l'inverse : un coût connu maintenant en échange d'un coût maîtrisable plus tard.",
-            "C'est là que l'infrastructure possédée change le calcul. Quand le code, l'hébergement, les données et les comptes de modèle se trouvent dans votre environnement dès le premier jour, le coût post-mission est un coût que vous contrôlez et pouvez mettre en concurrence — vous pouvez le faire tourner en interne, garder PRIONATION sur un Retainer, ou passer à une autre équipe. Quand l'un de ces éléments reste chez le prestataire, le coût post-mission est ce qu'il décide de facturer, parce que partir signifie reconstruire. Le modèle de tarification sur la proposition ne vous dit presque rien là-dessus ; les conditions de propriété vous disent tout.",
-            "Pesez le Retainer dans le même cadre. À quatre à neuf mille euros par mois sur un minimum de six mois, c'est un véritable engagement, et il doit se mesurer à la télémétrie qui montre ce que chaque itération a changé — et non s'acheter comme une assurance contre un système dont on ne vous a jamais remis les clés. Un Retainer adossé à une infrastructure possédée est un choix que vous renouvelez sur la valeur. Un Retainer adossé à un système que vous ne pouvez pas faire tourner n'est que du verrouillage avec une facture mensuelle.",
+            "C'est là que l'infrastructure possédée change le calcul. Quand le code, l'hébergement, les données et les comptes de modèle se trouvent dans votre environnement dès le premier jour, le coût post-mission est un coût que vous contrôlez et pouvez mettre en concurrence — vous pouvez le faire tourner en interne, garder PRIONATION comme Development Partner, ou passer à une autre équipe. Quand l'un de ces éléments reste chez le prestataire, le coût post-mission est ce qu'il décide de facturer, parce que partir signifie reconstruire. Le modèle de tarification sur la proposition ne vous dit presque rien là-dessus ; les conditions de propriété vous disent tout.",
+            "Pesez l'accompagnement continu dans le même cadre. La phase Development Partner de PRIONATION dure de trois à six mois et est facturée mensuellement ; c'est un véritable engagement, et il doit se mesurer à la télémétrie qui montre ce que chaque itération a changé — et non s'acheter comme une assurance contre un système dont on ne vous a jamais remis les clés. Un accompagnement continu adossé à une infrastructure possédée est un choix que vous faites sur la valeur. Un accompagnement continu adossé à un système que vous ne pouvez pas faire tourner n'est que du verrouillage avec une facture mensuelle.",
           ],
         },
       ],
@@ -986,7 +986,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Comment un prix fixe peut-il être honnête pour un travail IA imprévisible ?",
-          a: "Seulement si une méthodologie élimine d'abord l'imprévisibilité. Les evals définissent le terminé, la télémétrie rend l'itération mesurable, l'infrastructure possédée prévient les surprises d'intégration, et un Diagnostic mesure la variance avant que le prix soit fixé.",
+          a: "Seulement si une méthodologie élimine d'abord l'imprévisibilité. Les evals définissent le terminé, la télémétrie rend l'itération mesurable, l'infrastructure possédée prévient les surprises d'intégration, et un Blueprint Sprint cartographie le périmètre avant que le prix soit fixé.",
         },
         {
           q: "À quoi sert la tarification par jalons ?",
@@ -994,31 +994,31 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Que dois-je demander à un prestataire sur les prix ?",
-          a: "Une question : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Puis demandez à voir la méthode — étape de cadrage, définition du terminé basée sur les evals, et garantie — qui rend un prix fixe sûr.",
+          a: "Une question : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Puis demandez à voir la méthode — une étape de cadrage et une définition du terminé basée sur les evals — qui rend un prix fixe sûr.",
         },
         {
           q: "Pourquoi un petit pod plutôt qu'une grande équipe ?",
-          a: "Parce que le coût de coordination croît plus vite que les effectifs. Deux ou trois ingénieurs seniors qui ont tout le système en tête livrent plus vite qu'une équipe plus large qui passe son temps à se synchroniser. L'horloge fixe est ce qui garde le petit pod honnête sur le périmètre.",
+          a: "Parce que le coût de coordination croît plus vite que les effectifs. Une petite équipe senior qui a tout le système en tête livre plus vite qu'une équipe plus large qui passe son temps à se synchroniser. L'horloge fixe est ce qui garde le petit pod honnête sur le périmètre.",
         },
         {
-          q: "Que se passe-t-il si le travail ne tient pas en huit semaines ?",
-          a: "Alors le périmètre était mauvais, et c'est un échec de cadrage à corriger dans le Diagnostic, pas une surprise à absorber en plein Build. L'horloge fixe force les arbitrages difficiles en amont, là où ils sont peu coûteux, plutôt qu'à l'échéance, où ils ne le sont pas.",
+          q: "Que se passe-t-il si le travail ne tient pas dans l'horloge fixe ?",
+          a: "Alors le périmètre était mauvais, et c'est un échec de cadrage à corriger dans le Blueprint Sprint, pas une surprise à absorber en plein lancement. L'horloge fixe force les arbitrages difficiles en amont, là où ils sont peu coûteux, plutôt qu'à l'échéance, où ils ne le sont pas.",
         },
         {
           q: "Un prix fixe ne revient-il pas simplement à payer une prime pour le risque du prestataire ?",
-          a: "Oui, s'il n'y a aucune méthode derrière — un prestataire sans méthode gonfle le chiffre pour couvrir une variance qu'il ne maîtrise pas. Tout l'intérêt des evals, de la télémétrie et de l'infrastructure possédée est d'éliminer cette variance avant que le prix soit fixé, dans le Diagnostic. Un prix fixe bâti sur un périmètre cartographié est chiffré contre un travail connu, pas gonflé contre un risque inconnu.",
+          a: "Oui, s'il n'y a aucune méthode derrière — un prestataire sans méthode gonfle le chiffre pour couvrir une variance qu'il ne maîtrise pas. Tout l'intérêt des evals, de la télémétrie et de l'infrastructure possédée est d'éliminer cette variance avant que le prix soit fixé, dans le Blueprint Sprint. Un prix fixe bâti sur un périmètre cartographié est chiffré contre un travail connu, pas gonflé contre un risque inconnu.",
         },
         {
           q: "Peut-on commencer à l'heure puis passer au prix fixe ensuite ?",
-          a: "Le Diagnostic est en réalité ce chemin, fait de manière délibérée. C'est une petite mission de deux semaines à prix fixe qui cartographie le goulot d'étranglement et fixe les critères d'evals — le travail de cadrage qu'un arrangement horaire ouvert ferait sans limite. Une fois qu'il existe, un prix de Build fixe peut être chiffré honnêtement. L'horaire ouvert qui ne se convertit jamais en un périmètre défini est le schéma à éviter.",
+          a: "Le Blueprint Sprint est en réalité ce chemin, fait de manière délibérée. C'est une petite mission de deux semaines à 300 € qui produit un plan, une feuille de route et une démo fonctionnelle — le travail de cadrage qu'un arrangement horaire ouvert ferait sans limite. Une fois qu'il existe, un prix fixe de MVP Launch peut être donné honnêtement. L'horaire ouvert qui ne se convertit jamais en un périmètre défini est le schéma à éviter.",
         },
         {
           q: "Comment comparer deux devis à prix fixe très différents ?",
-          a: "Comparez les périmètres, pas les totaux. Un devis plus élevé avec des seuils d'evals nommés, une garantie et une infrastructure possédée peut coûter moins en coût total de possession qu'un devis plus bas qui les omet. Demandez à chaque prestataire contre quoi son prix est mesuré et ce que vous gardez quand il part. Si l'un ne sait pas répondre en termes concrets, l'écart est un risque que vous absorberiez, pas une économie.",
+          a: "Comparez les périmètres, pas les totaux. Un devis plus élevé avec des seuils d'evals nommés et une infrastructure possédée peut coûter moins en coût total de possession qu'un devis plus bas qui les omet. Demandez à chaque prestataire contre quoi son prix est mesuré et ce que vous gardez quand il part. Si l'un ne sait pas répondre en termes concrets, l'écart est un risque que vous absorberiez, pas une économie.",
         },
         {
           q: "Quel modèle de tarification convient à l'amélioration continue après lancement ?",
-          a: "Un Retainer, mais uniquement cadré sur la télémétrie pour que l'impact de chaque itération soit visible. À quatre à neuf mille euros par mois sur un minimum de six mois, il achète une capacité senior continue pour un système que vous possédez déjà. Évitez un arrangement ouvert du type « continuez à l'améliorer » sans aucune mesure de valeur — c'est le retainer qui dérive vers l'anti-schéma horaire sous un autre nom.",
+          a: "Un arrangement de type retainer, mais uniquement cadré sur la télémétrie pour que l'impact de chaque itération soit visible. La version de PRIONATION est la phase Development Partner : trois à six mois, facturés mensuellement, couvrant le support, les corrections issues des retours et les nouvelles fonctionnalités pour un système que vous possédez déjà. Évitez un arrangement ouvert du type « continuez à l'améliorer » sans aucune mesure de valeur — c'est le retainer qui dérive vers l'anti-schéma horaire sous un autre nom.",
         },
       ],
     },
@@ -1027,17 +1027,40 @@ export const pagesFr: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "Epidom — commande en ligne, caisse et connecteur Claude pour les cafés · PRIONATION",
+      seoTitle: "Comment nous avons construit une caisse que 12 cafés et restaurants utilisent chaque jour · PRIONATION",
       metaDescription:
-        "Epidom est le produit maison de PRIONATION : commande en ligne, caisse web, stock, personnel et finances pour les cafés et restaurants, en quatre langues, avec un connecteur Claude qui répond à partir des données de l'établissement.",
+        "Epidom a commencé avec un café et un tableur qui plantait sans cesse. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent chaque jour sa caisse et son système de stock et de personnel.",
       badge: "Réalisation · 🇫🇷 France · F&B · Notre produit",
       tldr: "Epidom est le produit maison de PRIONATION, pas une mission client : un système tout-en-un pour les cafés, restaurants et boulangeries, qui commence par une page de commande gratuite et s'étend à une caisse web, un écran cuisine, la gestion du stock, les plannings du personnel et des rapports financiers. Notre équipe le développe et l'exploite en production — 44 versions publiées rien qu'entre mi-octobre et fin novembre 2026 — et depuis novembre 2026, un propriétaire peut le connecter à son propre Claude et l'interroger en langage courant sur les ventes, le stock, le personnel et les finances.",
-      h1: "Epidom : construire et exploiter notre propre produit F&B",
+      h1: "Comment nous avons construit une caisse que 12 cafés et restaurants utilisent chaque jour",
       intro: [
         "Epidom est le produit que PRIONATION développe et exploite pour son propre compte. Son point d'entrée aujourd'hui est une page de commande publique et gratuite pour les commerces de restauration — un seul lien qui remplace une page « link in bio », un menu en PDF et les commandes par WhatsApp — et derrière elle se trouve un système de gestion complet : une caisse web qui continue de vendre hors ligne, des écrans cuisine et client, un stock suivi jusqu'à la recette, des plannings du personnel avec pointage, et des rapports financiers sur l'ensemble des points de vente. Il est en ligne sur epidom.fr, d'abord pour la France, puis pour l'Indonésie, et depuis novembre 2026 en thaï également.",
-        "Comme Epidom nous appartient, cette page n'est pas un profil client. Elle montre ce qu'implique le fait de livrer et d'exploiter un produit en production de bout en bout : l'architecture, la place qu'y occupe l'IA, le travail de conformité, et ce qui a été délibérément laissé de côté. Aucun résultat client n'est revendiqué ici ; les chiffres d'utilisation ne seront publiés que lorsqu'ils pourront être vérifiés.",
+        "Comme Epidom est à nous, cette page n'est pas un portrait de client. Elle commence par le problème, ce que nous avons construit et le résultat, puis montre ce qu'il faut pour livrer et exploiter un produit en production de bout en bout : l'architecture, la place de l'IA, le travail de conformité et ce qui a été volontairement laissé de côté.",
       ],
+      quote: {
+        text: "J'ai lancé Epidom avec un café et un tableur qui a lâché. L'équipe de Darwin en a fait une caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
+        name: "Evan Cao",
+        role: "Fondateur d'Epidom, Chief Revenue Officer de PRIONATION",
+      },
       sections: [
+        {
+          h2: "Le problème",
+          body: [
+            "Un café, un tableur. Les commandes, le stock et les heures du personnel étaient saisis à la main, et le tableur plantait sans cesse.",
+          ],
+        },
+        {
+          h2: "Ce que nous avons construit",
+          body: [
+            "Une caisse et un système de stock et de personnel qui fonctionnent dans le navigateur, sur n'importe quel appareil. Il fonctionne hors ligne, et les données sont sauvegardées chaque jour.",
+          ],
+        },
+        {
+          h2: "Le résultat",
+          body: [
+            "12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour.",
+          ],
+        },
         {
           h2: "Ce qu'est Epidom",
           body: [
@@ -1118,28 +1141,51 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Où sont les chiffres d'utilisation ?",
-          a: "Pas encore publiés. Cette page n'indique que ce qui peut être vérifié dans le produit et dans son historique de versions ; les chiffres d'utilisation seront ajoutés dès qu'ils pourront être vérifiés.",
+          a: "12 cafés, boulangeries et restaurants en France et en Indonésie utilisent Epidom chaque jour. Les autres chiffres d'usage seront ajoutés dès qu'ils pourront être vérifiés.",
         },
         {
           q: "Comment démarrerait un build similaire pour mon entreprise ?",
-          a: "Par un Diagnostic de deux semaines qui cartographie l'activité avant que quoi que ce soit ne soit construit. Un groupe de quatre points de vente ou plus, ou une entreprise qui a besoin de son propre système, peut aussi partir de l'offre Enterprise d'Epidom, cadrée avec l'équipe PRIONATION.",
+          a: "Par un Blueprint Sprint de deux semaines pour 300 € : un plan, une feuille de route et une démo fonctionnelle avant de construire quoi que ce soit de plus grand. Un groupe de quatre établissements ou plus, ou une entreprise qui a besoin de son propre système, peut aussi partir de l'offre Enterprise d'Epidom, cadrée avec l'équipe PRIONATION.",
         },
       ],
     },
 
-    "expeditoo": {
-      navLabel: "Expedion × Expeditop",
-      seoTitle: "Expedion × Expeditop — logistique des enchères et marketplace de transport · PRIONATION",
+    expeditop: {
+      navLabel: "Expeditop",
+      seoTitle: "Expeditop : d'Airtable et n8n à sa propre plateforme · PRIONATION",
       metaDescription:
-        "Deux produits connectés pour un même groupe logistique français : Expedion lit le bordereau d'adjudication avec un modèle de vision et propose un prix fixe ; Expeditop, anciennement Expeditoo, est une marketplace de transport où des transporteurs vérifiés envoient leurs offres.",
+        "Expeditop, une marketplace de transport française, a quitté Airtable et n8n pour sa propre plateforme, avec les paiements Stripe et un formulaire de demande assisté par IA. Environ 70 mises à jour livrées entre le 23 septembre et le 26 novembre 2026.",
       badge: "Réalisation · 🇫🇷 France · Logistique",
       tldr: "Un groupe logistique français exploite deux marques. Expedion livre jusqu'à la porte de l'acheteur les lots remportés aux enchères. Expeditop — qui s'appelait Expeditoo jusqu'en novembre 2026 — est une marketplace de transport où chacun peut publier un objet, un meuble ou un déménagement et où des transporteurs vérifiés envoient leurs offres ; c'est aussi là que partent les missions d'enchères payées du groupe quand ses propres chauffeurs ne peuvent pas les prendre. PRIONATION a construit les deux sur une seule base de données : un modèle de vision LLM lit le bordereau d'adjudication, un service de tarification partagé en établit le devis, une mission payée toujours sans chauffeur au bout de 48 heures est publiée automatiquement sur la marketplace, et un second modèle transforme une demande d'une phrase en formulaire rempli.",
-      h1: "Expedion × Expeditop : un groupe logistique, deux produits, une seule source de vérité",
+      h1: "D'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en 2 mois",
       intro: [
         "Expedion et Expeditop appartiennent au même groupe français. Expedion, c'est le côté enchères : une personne qui vient de remporter un lot dans une maison de ventes envoie son bordereau d'adjudication, obtient un prix de livraison fixe, paie en ligne et suit la livraison. Expeditop, c'est le côté ouvert : une marketplace web, sur expeditop.fr, où chacun décrit ce qu'il faut transporter, en France ou à l'étranger, et où des transporteurs vérifiés proposent leur prix. Elle s'appelait Expeditoo jusqu'au 20 novembre 2026, date à laquelle elle a été renommée et a migré vers son propre nom de domaine.",
         "PRIONATION a construit les deux produits — l'application Expedion en Flutter et la plateforme Expeditop en Next.js — ainsi que l'intégration entre les deux. Cette page explique comment ils partagent un même système, où se trouve réellement l'IA, et ce qui a été délibérément laissé de côté. Les résultats commerciaux seront publiés une fois que le client les aura mesurés.",
       ],
+      quote: {
+        text: "Nous avons quitté Airtable et n8n pour notre propre plateforme. L'équipe de Darwin a livré environ 70 mises à jour en 2 mois.",
+        name: "Nicolas Rémy",
+        role: "Expeditop",
+      },
       sections: [
+        {
+          h2: "Le problème",
+          body: [
+            "Une marketplace de transport française qui tournait sur Airtable et n8n. Cela fonctionnait, mais c'était lent à faire évoluer et difficile à faire grandir.",
+          ],
+        },
+        {
+          h2: "Ce que nous avons construit",
+          body: [
+            "Sa propre plateforme, avec les paiements Stripe et un formulaire de demande assisté par IA.",
+          ],
+        },
+        {
+          h2: "Le résultat",
+          body: [
+            "Environ 70 mises à jour livrées entre le 23 septembre et le 26 novembre 2026.",
+          ],
+        },
         {
           h2: "Deux métiers, une seule expédition",
           body: [
@@ -1661,7 +1707,7 @@ export const pagesFr: LocalePages = {
           h2: "Ce que l'IA ne peut pas corriger en logistique",
           body: [
             "L'IA ne corrige pas un processus physique cassé, une contrepartie qui refuse de partager ses données, ou une opération qui n'a pas décidé ce que « correct » signifie. Elle supprime la taxe manuelle autour d'un processus ; elle n'invente pas le processus. Là où la contrainte est physique ou organisationnelle, le logiciel la rend visible mais ne la résout pas.",
-            "C'est la limite honnête : l'IA en logistique est un levier sur une opération saine, pas un substitut. Le Diagnostic existe en partie pour dire aux opérateurs quand le goulot n'est pas de ceux que l'IA devrait toucher.",
+            "C'est la limite honnête : l'IA en logistique est un levier sur une opération saine, pas un substitut. Le Blueprint Sprint existe en partie pour dire aux opérateurs quand le goulot n'est pas de ceux que l'IA devrait toucher.",
           ],
         },
         {
@@ -1675,14 +1721,14 @@ export const pagesFr: LocalePages = {
           h2: "Pourquoi la surface d'intégration est le vrai coût en logistique",
           body: [
             "Les schémas publiés décrivent ce que l'IA brise ; ce que les opérateurs sous-estiment, c'est ce qu'il en coûte d'abord pour atteindre ces systèmes. Un parc logistique mid-market est rarement une seule pile — c'est un système de gestion des transports acheté il y a dix ans, un système d'entrepôt d'un autre éditeur, des portails transporteurs qui parlent chacun leur dialecte, un progiciel financier, et une couche de tableurs et d'e-mails qui tient discrètement l'opération ensemble. Centraliser la source de vérité, c'est réconcilier tout cela, et la difficulté n'est presque jamais le modèle — ce sont les connecteurs, le mapping champ par champ, et les désaccords silencieux entre systèmes sur ce que veulent même dire une expédition, un arrêt ou un statut.",
-            "C'est pourquoi PRIONATION traite la surface d'intégration comme du périmètre, pas du détail. Pendant le Diagnostic, le goulot est cartographié face aux systèmes qu'il touche réellement, car un connecteur vers un TMS hérité sans API propre se comporte très différemment d'un transporteur moderne doté d'un webhook documenté. Le cadrage honnête est que la plomberie de données — pas la modélisation — est là où un build logistique passe l'essentiel de ses huit semaines, et un prix qui ne le dit pas masque le travail. L'infrastructure possédée compte le plus précisément ici : les connecteurs et le modèle de données canonique sont l'actif durable, et ils appartiennent au client pour que la prochaine intégration ne reparte pas de zéro.",
+            "C'est pourquoi PRIONATION traite la surface d'intégration comme du périmètre, pas du détail. Pendant le Blueprint Sprint, le goulot est cartographié face aux systèmes qu'il touche réellement, car un connecteur vers un TMS hérité sans API propre se comporte très différemment d'un transporteur moderne doté d'un webhook documenté. Le cadrage honnête est que la plomberie de données — pas la modélisation — est là où un build logistique passe l'essentiel de son temps, et un prix qui ne le dit pas masque le travail. L'infrastructure possédée compte le plus précisément ici : les connecteurs et le modèle de données canonique sont l'actif durable, et ils appartiennent au client pour que la prochaine intégration ne reparte pas de zéro.",
           ],
         },
         {
           h2: "La qualité des données fixe le plafond avant tout modèle",
           body: [
             "Aucune sophistication du modèle ne hisse une sortie au-dessus de la qualité des données qui l'alimentent, et les données logistiques sont anormalement sales : des adresses qui ne se géocodent pas, des poids et dimensions saisis à la main, des statuts transporteurs qui retardent de plusieurs heures sur la réalité physique, et des numéros de référence qui signifient des choses différentes dans deux systèmes. Une IA qui raisonne là-dessus sans le reconnaître produit des réponses assurées et fausses — le mode d'échec le plus dangereux dans une opération où une décision de routage fait bouger un vrai camion.",
-            "La discipline qui contient cela, ce sont les evals avant les fonctionnalités. Le jeu de données de référence est construit à partir des enregistrements réels et désordonnés de l'opérateur, pas d'exemples idéalisés, de sorte que la suite d'evals note le système face aux données qu'il rencontrera vraiment — y compris le malformé, le manquant et le contradictoire. Là où les données ne peuvent simplement pas étayer une décision fiable, le bon design est de faire remonter cette incertitude à un humain plutôt que de deviner. La règle transférable est sans détour : mesurer les données avant de promettre le résultat. Un Diagnostic qui découvre que les enregistrements sous-jacents ne peuvent pas étayer la décision souhaitée a fait son travail, même quand la réponse est « corrigez d'abord la saisie des données ».",
+            "La discipline qui contient cela, ce sont les evals avant les fonctionnalités. Le jeu de données de référence est construit à partir des enregistrements réels et désordonnés de l'opérateur, pas d'exemples idéalisés, de sorte que la suite d'evals note le système face aux données qu'il rencontrera vraiment — y compris le malformé, le manquant et le contradictoire. Là où les données ne peuvent simplement pas étayer une décision fiable, le bon design est de faire remonter cette incertitude à un humain plutôt que de deviner. La règle transférable est sans détour : mesurer les données avant de promettre le résultat. Un Blueprint Sprint qui découvre que les enregistrements sous-jacents ne peuvent pas étayer la décision souhaitée a fait son travail, même quand la réponse est « corrigez d'abord la saisie des données ».",
           ],
         },
         {
@@ -1719,11 +1765,11 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Par où un opérateur logistique doit-il commencer ?",
-          a: "Par un Diagnostic de deux semaines qui identifie quel goulot est à la fois le plus coûteux et adapté à l'IA — et, tout aussi important, lesquels ne le sont pas.",
+          a: "Par un Blueprint Sprint de deux semaines qui identifie quel goulot est à la fois le plus coûteux et adapté à l'IA — et, tout aussi important, lesquels ne le sont pas.",
         },
         {
           q: "Nous avons une douzaine de systèmes déconnectés — cela nous exclut-il ?",
-          a: "Non, c'est le point de départ typique en mid-market et généralement la raison même de l'existence d'un goulot. Cela signifie en revanche que la surface d'intégration est un vrai périmètre, cartographié pendant le Diagnostic, pas un détail. Les connecteurs et le modèle de données canonique construits pour réconcilier ces systèmes deviennent un actif durable, propriété du client, de sorte que chaque intégration ultérieure part de la fondation plutôt que de zéro.",
+          a: "Non, c'est le point de départ typique en mid-market et généralement la raison même de l'existence d'un goulot. Cela signifie en revanche que la surface d'intégration est un vrai périmètre, cartographié pendant le Blueprint Sprint, pas un détail. Les connecteurs et le modèle de données canonique construits pour réconcilier ces systèmes deviennent un actif durable, propriété du client, de sorte que chaque intégration ultérieure part de la fondation plutôt que de zéro.",
         },
         {
           q: "Faut-il automatiser d'abord le traitement des exceptions, puisqu'il fait le plus mal ?",
@@ -1735,7 +1781,7 @@ export const pagesFr: LocalePages = {
         },
         {
           q: "Et si nos données sont trop désordonnées pour être fiables ?",
-          a: "Alors la suite d'evals est construite à partir de ces données désordonnées, pas d'exemples idéalisés, de sorte que le système est noté face à ce qu'il rencontrera vraiment. Là où les enregistrements ne peuvent pas étayer une décision fiable, le bon design fait remonter l'incertitude à un humain plutôt que de deviner. Un Diagnostic qui conclut « corrigez la saisie des données avant de construire » a fait son travail — mesurer le plafond des données avant de promettre le résultat.",
+          a: "Alors la suite d'evals est construite à partir de ces données désordonnées, pas d'exemples idéalisés, de sorte que le système est noté face à ce qu'il rencontrera vraiment. Là où les enregistrements ne peuvent pas étayer une décision fiable, le bon design fait remonter l'incertitude à un humain plutôt que de deviner. Un Blueprint Sprint qui conclut « corrigez la saisie des données avant de construire » a fait son travail — mesurer le plafond des données avant de promettre le résultat.",
         },
       ],
     },
@@ -1785,7 +1831,7 @@ export const pagesFr: LocalePages = {
           h2: "La couche de qualification est le vrai build, pas les réponses",
           body: [
             "La partie visible de l'IA de lead-gen, c'est la réponse rédigée ou le rendez-vous pris ; c'est donc ce que les opérateurs demandent en premier. La partie qui porte réellement le levier est en amont et invisible : une couche de qualification qui note chaque lead entrant selon les mêmes critères, de la même manière, à chaque service. La qualification humaine dérive — selon l'agent, l'humeur, l'encombrement de la file — et cette dérive est la raison discrète pour laquelle le débit plafonne en deçà de ce que l'offre permettrait. Une couche de notation constante transforme un filtre manuel erratique en filtre prévisible.",
-            "Bien la construire est un problème d'evals avant d'être un problème de modèle. « Qualifié » n'est pas une définition universelle ; c'est la définition de cette opération, et elle ne vit généralement que dans la tête d'un agent senior. Le travail dans un Diagnostic consiste à extraire cette définition pour en faire un jeu de données de référence de vrais leads passés — ceux qui ont converti, ceux qui ont gâché un créneau, les cas limites dont les agents expérimentés débattent — et à convenir des seuils de notation avant qu'aucun prompt ne soit écrit. Sans cela, le système automatise une norme que personne n'a vraiment couchée sur le papier, et il se trompera avec assurance sur exactement les leads qui comptent.",
+            "Bien la construire est un problème d'evals avant d'être un problème de modèle. « Qualifié » n'est pas une définition universelle ; c'est la définition de cette opération, et elle ne vit généralement que dans la tête d'un agent senior. Le travail dans un Blueprint Sprint consiste à extraire cette définition pour en faire un jeu de données de référence de vrais leads passés — ceux qui ont converti, ceux qui ont gâché un créneau, les cas limites dont les agents expérimentés débattent — et à convenir des seuils de notation avant qu'aucun prompt ne soit écrit. Sans cela, le système automatise une norme que personne n'a vraiment couchée sur le papier, et il se trompera avec assurance sur exactement les leads qui comptent.",
             "L'effet de second ordre est que la qualification devient auditable. Dès lors que chaque lead porte une note et le raisonnement qui la sous-tend, un responsable commercial peut demander pourquoi un lead a été déprioritisé et obtenir une réponse, plutôt qu'un haussement d'épaules. Cette auditabilité est ce qui rend le reste du pipeline sûr à automatiser — on ne peut déléguer le routage et la prise de rendez-vous avec confiance que lorsque la décision qui les alimente est constante et inspectable.",
           ],
         },
@@ -1793,15 +1839,15 @@ export const pagesFr: LocalePages = {
           h2: "Séquencement : instrumentez le pipeline avant de l'automatiser",
           body: [
             "L'instinct pousse à automatiser d'abord l'étape la plus pénible — généralement les allers-retours de la prise de rendez-vous. L'ordre le plus fiable est d'instrumenter avant d'automatiser : mesurez où les leads stagnent réellement entre l'arrivée et une conversation prise, avec des horodatages à chaque étape, avant de décider quoi construire. Les opérateurs se trompent régulièrement sur leur propre goulot. L'étape qui semble pénible n'est pas toujours celle qui perd le plus de leads ; la perte se cache souvent dans un trou silencieux — une file qui vieillit pendant la nuit, une règle de routage qui envoie de bons leads vers un bureau surchargé — que personne ne mesure parce que personne ne le chronomètre.",
-            "Avec cette télémétrie en place, le build vise l'étape avec la plus grande fuite mesurable, pas la plainte la plus bruyante. C'est la même discipline que la méthodologie applique partout : la télémétrie dès le premier jour, pour que la première itération vise des preuves plutôt qu'une anecdote. Cela rend aussi l'horloge de huit semaines réaliste — un pod peut livrer une amélioration bornée sur une étape et en prouver l'effet, au lieu de tenter une refonte complète du pipeline qui n'a aucune ligne d'arrivée honnête.",
-            "Le séquencement a aussi un bénéfice commercial. Un premier build étroit et instrumenté est exactement ce qu'un Diagnostic-puis-Build à prix fixe est conçu pour cadrer. Il fait apparaître si la contrainte en est même une que l'IA devrait toucher — parfois la fuite est une mauvaise configuration du CRM ou un problème d'offre, et la conclusion honnête du Diagnostic est qu'aucun build d'IA n'est encore justifié.",
+            "Avec cette télémétrie en place, le build vise l'étape avec la plus grande fuite mesurable, pas la plainte la plus bruyante. C'est la même discipline que la méthodologie applique partout : la télémétrie dès le premier jour, pour que la première itération vise des preuves plutôt qu'une anecdote. Cela rend aussi l'horloge fixe réaliste — un pod peut livrer une amélioration bornée sur une étape et en prouver l'effet, au lieu de tenter une refonte complète du pipeline qui n'a aucune ligne d'arrivée honnête.",
+            "Le séquencement a aussi un bénéfice commercial. Un premier build étroit et instrumenté est exactement ce qu'un Blueprint Sprint suivi d'un MVP Launch à prix fixe est conçu pour cadrer. Il fait apparaître si la contrainte en est même une que l'IA devrait toucher — parfois la fuite est une mauvaise configuration du CRM ou un problème d'offre, et la conclusion honnête du Blueprint Sprint est qu'aucun build d'IA n'est encore justifié.",
           ],
         },
         {
           h2: "Effets de second ordre sur l'équipe et les données",
           body: [
             "Automatiser la qualification et la coordination change ce à quoi l'équipe commerciale consacre sa journée, et ce basculement est justement le but — mais il doit être conçu, pas présumé. Lorsque le tri manuel disparaît, il reste aux agents plus de conversations et moins d'excuses pour éviter les plus difficiles. Les équipes qui voient l'IA comme un moyen de faire le même travail plus vite obtiennent des gains modestes ; celles qui se réorganisent autour de la nouvelle contrainte — plus de temps de vente, un suivi plus serré sur les conversations qui atteignent un humain — voient le vrai mouvement. La technologie relève la capacité ; le modèle opérationnel décide si cette capacité est utilisée.",
-            "Il y a aussi un volant de données qui se renforce en silence. Chaque lead qualifié-et-converti, chaque rendez-vous pris-mais-non-honoré, chaque correction humaine de la note de l'IA devient une donnée étiquetée qui réalimente le jeu de données de référence. Sur la durée d'un retainer, c'est ce retour qui maintient la qualification précise à mesure que le mix de leads évolue — une nouvelle campagne, un nouveau marché, un nouveau produit changent tous ce que « bon » signifie. Le cadrage honnête est que ce volant ne tourne que si la télémétrie et la capture des corrections ont été intégrées dès le départ ; greffées plus tard, les premiers mois de signal sont tout simplement perdus.",
+            "Il y a aussi un volant de données qui se renforce en silence. Chaque lead qualifié-et-converti, chaque rendez-vous pris-mais-non-honoré, chaque correction humaine de la note de l'IA devient une donnée étiquetée qui réalimente le jeu de données de référence. Sur la durée d'une phase Development Partner, c'est ce retour qui maintient la qualification précise à mesure que le mix de leads évolue — une nouvelle campagne, un nouveau marché, un nouveau produit changent tous ce que « bon » signifie. Le cadrage honnête est que ce volant ne tourne que si la télémétrie et la capture des corrections ont été intégrées dès le départ ; greffées plus tard, les premiers mois de signal sont tout simplement perdus.",
           ],
         },
         {

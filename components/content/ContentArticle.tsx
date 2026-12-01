@@ -102,6 +102,7 @@ export function ContentArticle({
   sections,
   faq,
   widget,
+  quote,
 }: {
   section: PageSection;
   slug: string;
@@ -117,6 +118,8 @@ export function ContentArticle({
   faq: Faq[];
   // Optional interactive tool (framework pages); rendered after the intro.
   widget?: ReactNode;
+  // Optional attributed quote (showcases); rendered after the intro.
+  quote?: { text: string; name: string; role: string };
 }) {
   const t = useTranslations(`Pages.${section}.${slug}`);
   const common = useTranslations("Pages.common");
@@ -264,6 +267,17 @@ export function ContentArticle({
                 <p key={i} className="text-soft text-[16px] leading-[1.8]">{renderWithLinks(p, interlinks, linkUsed)}</p>
               ))}
             </div>
+
+            {quote && (
+              <figure className="mb-14 border-l-2 border-accent pl-6 py-1">
+                <blockquote className="text-white text-[18px] md:text-[20px] leading-[1.6] font-medium">
+                  “{quote.text}”
+                </blockquote>
+                <figcaption className="mt-4 text-[13px] text-muted">
+                  <span className="text-soft font-semibold">{quote.name}</span> · {quote.role}
+                </figcaption>
+              </figure>
+            )}
 
             {/* Optional interactive widget (framework pages) */}
             {widget && <div className="mb-14">{widget}</div>}

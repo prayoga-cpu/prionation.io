@@ -11,6 +11,8 @@ export type PageContent = {
   intro: string[];
   sections: { h2: string; body: string[] }[];
   faq: { q: string; a: string }[];
+  // Optional attributed quote (showcases only). Real, confirmed quotes only.
+  quote?: { text: string; name: string; role: string };
 };
 
 export type SectionContent = Record<string, PageContent>;

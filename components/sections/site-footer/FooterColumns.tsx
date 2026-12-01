@@ -63,10 +63,8 @@ function EngageLink({
   );
 }
 
-// Brand names that title-casing the slug gets wrong. The "expeditoo" slug is
-// kept for its URL, but the brand is Expeditop since 2026-11-20.
+// Brand names that title-casing the slug gets wrong.
 const LINK_LABELS: Record<string, string> = {
-  expeditoo: "Expedion × Expeditop",
   acte: "ACTE",
   "glvitr-clean": "GLVitr'Clean",
 };
@@ -101,9 +99,9 @@ export function FooterColumns() {
         </h4>
         <ul className="list-none p-0 m-0 flex flex-col gap-2">
           <li>
-            <SectionLink isHome={isHome} id="pricing">
+            <Link href="/blueprint-sprint" className={LINK_CLS}>
               Blueprint Sprint
-            </SectionLink>
+            </Link>
           </li>
           <li>
             <SectionLink isHome={isHome} id="pricing">
@@ -126,12 +124,12 @@ export function FooterColumns() {
         </h4>
         <ul className="list-none p-0 m-0 flex flex-col gap-2">
           <li>
-            <SectionLink isHome={isHome} id="how-we-work">
+            <SectionLink isHome={isHome} id="problem">
               {t("nav.how_we_work")}
             </SectionLink>
           </li>
           <li>
-            <SectionLink isHome={isHome} id="methodology">
+            <SectionLink isHome={isHome} id="better-way">
               {t("nav.methodology")}
             </SectionLink>
           </li>
@@ -261,7 +259,7 @@ export function FooterColumns() {
               </li>
               <li>
                 <SectionLink isHome={isHome} id="selected-work">
-                  Expedion × Expeditop
+                  Expeditop
                 </SectionLink>
               </li>
               <li>

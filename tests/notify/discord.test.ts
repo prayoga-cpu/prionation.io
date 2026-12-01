@@ -13,13 +13,9 @@ const intake = {
   company: "Acme Corp",
   yourName: "Jane Founder",
   email: "jane@acme.com",
-  basedIn: "Lisbon, Portugal",
-  stage: "€5–50M" as const,
+  whatsapp: "+351 912 345 678",
+  teamSize: "20–50" as const,
   bottleneck: "x".repeat(120),
-  triedSoFar: "hired two agencies",
-  whyNow: "board pressure to ship this quarter",
-  budget: "Yes" as const,
-  startWindow: "Within 30 days" as const,
   source: "LinkedIn",
   turnstileToken: "t",
 };
@@ -58,7 +54,7 @@ const waitlist = {
 
 // Full submission details that should now be mirrored into the Discord message.
 const DETAILS = [
-  intake.company, intake.yourName, intake.email, intake.bottleneck, intake.whyNow, intake.budget,
+  intake.company, intake.yourName, intake.email, intake.bottleneck, intake.whatsapp, intake.teamSize,
   booking.fullName, booking.email, booking.whatsapp, booking.selectedDate, booking.timezone,
   career.fullName, career.email, career.position, career.linkedin, career.cvUrl,
   waitlist.email, waitlist.sourceFeature,

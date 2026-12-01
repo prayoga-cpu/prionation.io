@@ -19,18 +19,28 @@ function referralSourceText(p: IntakePayload): string {
   return [human, machine].filter(Boolean).join(' · ');
 }
 
+export function intakeLeadName(p: IntakePayload): string {
+  return p.whatsapp ? `${p.yourName} · WhatsApp ${p.whatsapp}` : p.yourName;
+}
+
+// Every way we have to reach the lead, for notifications and the pipeline.
+export function intakeContact(p: IntakePayload): string {
+  return [p.yourName, p.email, p.whatsapp && `WhatsApp ${p.whatsapp}`].filter(Boolean).join(' · ');
+}
+
 export function intakeToNotionProperties(p: IntakePayload) {
+  // The 4-field Blueprint Sprint form writes into the EXISTING PN_Intake columns
+  // only (no new Notion column, so the live sync can never break on a missing
+  // property). WhatsApp rides in "Lead Name" and the team size leads the
+  // "Bottleneck" text; the old qualification columns (Location, Revenue Stage,
+  // Why Now, Budget Confirmed, Start Window) are simply left empty.
   return {
     'Company': { title: [{ text: { content: p.company } }] },
-    'Lead Name': { rich_text: [{ text: { content: p.yourName } }] },
-    'Email': { email: p.email },
-    'Location': { rich_text: [{ text: { content: p.basedIn } }] },
-    'Revenue Stage': { select: { name: p.stage } },
-    'Bottleneck': { rich_text: [{ text: { content: p.bottleneck } }] },
-    'Tried So Far': { rich_text: [{ text: { content: p.triedSoFar ?? '' } }] },
-    'Why Now': { rich_text: [{ text: { content: p.whyNow } }] },
-    'Budget Confirmed': { select: { name: p.budget } },
-    'Start Window': { select: { name: p.startWindow } },
+    'Lead Name': { rich_text: [{ text: { content: intakeLeadName(p) } }] },
+    ...(p.email ? { 'Email': { email: p.email } } : {}),
+    'Bottleneck': {
+      rich_text: [{ text: { content: `[Team size: ${p.teamSize}] ${p.bottleneck}` } }],
+    },
     'Referral Source': { rich_text: [{ text: { content: referralSourceText(p) } }] },
     'Sync Status': { select: { name: 'Pending' } },
   };

@@ -4,7 +4,7 @@ export const en: WidgetText = {
   buildVsBuy: {
     title: "Build vs buy: score your workflow",
     intro:
-      "Answer six questions about the workflow you are weighing. The tool turns them into a direction — build, buy, or hybrid — using the same logic a Diagnostic applies. Treat the result as the start of a scoping conversation, not a verdict.",
+      "Answer six questions about the workflow you are weighing. The tool turns them into a direction — build, buy, or hybrid — using the same logic a Blueprint Sprint applies. Treat the result as the start of a scoping conversation, not a verdict.",
     questions: [
       {
         label:
@@ -42,26 +42,26 @@ export const en: WidgetText = {
     verdicts: {
       build: {
         title: "Build",
-        body: "The signals point to a custom build: the workflow is specific, costly or high-volume, or constrained by data that cannot leave your environment, and you will rely on it for years. The next step is a two-week Diagnostic to map the bottleneck and price a fixed Build.",
+        body: "The signals point to a custom build: the workflow is specific, costly or high-volume, or constrained by data that cannot leave your environment, and you will rely on it for years. The next step is a two-week Blueprint Sprint: a blueprint, a roadmap and a working demo, then a fixed price for the MVP Launch.",
       },
       hybrid: {
         title: "Hybrid",
-        body: "The core looks generic but the last mile is yours. Buy the commodity layer and build only the thin differentiating layer on top — where most mid-market AI wins actually live. A Diagnostic can confirm exactly where that line falls.",
+        body: "The core looks generic but the last mile is yours. Buy the commodity layer and build only the thin differentiating layer on top — where most mid-market AI wins actually live. A Blueprint Sprint can confirm exactly where that line falls.",
       },
       buy: {
         title: "Buy",
         body: "This workflow is generic and well-served by mature SaaS — you should not build commodity infrastructure. Your next step is vendor selection, not an engagement. If that changes as you grow, the build case is easy to revisit.",
       },
     },
-    cta: "Map it in a Diagnostic",
+    cta: "Map it in a Blueprint Sprint",
   },
   podVsHire: {
     title: "Pod vs hire: estimate the real cost",
     intro:
-      "Compare a fixed-price pod to an in-house AI hire over your time horizon. The defaults come from figures published on this site; every input is editable, and the output is an estimate to frame the decision — not a quote.",
+      "Compare a fixed-price pod to an in-house AI hire over your time horizon. The defaults are only illustrative starting points; every input is editable, and the output is an estimate to frame the decision — not a quote.",
     fields: {
       hireCost: "Fully loaded cost of one senior AI hire (€/year)",
-      podCost: "Fixed price per Build (€)",
+      podCost: "Fixed price per build (€)",
       years: "Time horizon (years)",
       buildsPerYear: "Builds you expect per year",
     },
@@ -75,34 +75,34 @@ export const en: WidgetText = {
       "Over this horizon the two are roughly even — the deciding factor becomes risk, speed, and how permanent the roadmap is.",
     note: "The common path is sequential: ship the first builds with pods to prove value, then hire against a proven roadmap — inheriting a running system, not a black box. A hire also carries a 3–6 month ramp and recruitment cost this estimate does not add.",
     disclaimer:
-      "Estimate only, based on your inputs and public pricing. Not a quote. A hire is one engineer; a pod is a senior team with evals, telemetry, and a four-week warranty.",
-    cta: "Get a fixed Build price",
+      "Estimate only, based on your inputs. Not a quote. A hire is one engineer; a pod is a senior team with evals and telemetry.",
+    cta: "Get a fixed MVP Launch price",
   },
   readiness: {
-    title: "Are you ready for an 8-week build?",
+    title: "Are you ready for a fixed-price build?",
     intro:
-      "Rate yourself across the five preconditions an eight-week fixed-price build depends on. A gap is not a disqualification — it is a thing to close before the clock starts, which is exactly what a Diagnostic does.",
+      "Rate yourself across the five preconditions a fixed-price build on a fixed clock depends on. A gap is not a disqualification — it is a thing to close before the clock starts, which is exactly what a Blueprint Sprint does.",
     areas: [
       "Representative data exists, is accessible, and is good enough to build evals from",
       "One accountable decision-maker owns the outcome — not a committee",
       "You can state what 'working' means in measurable terms",
       "A team can provision in your environment without a months-long approval chain",
-      "The budget and the eight-week calendar are genuinely committed",
+      "The budget and the calendar are genuinely committed",
     ],
     scale: ["No", "Partly", "Yes"],
     resultLabel: "Your readiness",
     verdicts: {
       ready: {
         title: "Build-ready",
-        body: "You are strong across the preconditions, so a Build can start with confidence and the fixed price is low-risk. The Diagnostic becomes a short confirmation rather than groundwork.",
+        body: "You are strong across the preconditions, so an MVP Launch can start with confidence and the fixed price is low-risk. The Blueprint Sprint becomes a confirmation rather than groundwork.",
       },
       partial: {
         title: "Almost there — close the gaps",
-        body: "Most of the foundation is in place. Firm up the areas below first; a Diagnostic can do that work and produce the build plan in the same step.",
+        body: "Most of the foundation is in place. Firm up the areas below first; a Blueprint Sprint can do that work and produce the build plan in the same step.",
       },
       diagnostic: {
-        title: "Start with a Diagnostic",
-        body: "Enough preconditions are open that starting a Build now would be risky. A two-week Diagnostic exists precisely to resolve these unknowns and turn a 'not yet' into a 'ready'.",
+        title: "Start with a Blueprint Sprint",
+        body: "Enough preconditions are open that starting an MVP Launch now would be risky. A two-week Blueprint Sprint exists precisely to resolve these unknowns and turn a 'not yet' into a 'ready'.",
       },
     },
     weakLabel: "Areas to firm up first",

@@ -47,7 +47,7 @@ export function Faq() {
         </p>
       </div>
 
-      <SectionHead n="07" label={t("label")} title={t("title")} />
+      <SectionHead n="08" label={t("label")} title={t("title")} />
 
       <div className="flex flex-col gap-3 max-w-[860px]">
         {items.map((it, i) => (

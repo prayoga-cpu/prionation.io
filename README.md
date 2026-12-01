@@ -1,4 +1,4 @@
-# PRIONATION.io — v.3.12.3
+# PRIONATION.io — v.3.13.0
 
 **Operations systems that replace spreadsheets · Start with a 2-week Blueprint Sprint for €300.**
 
@@ -12,11 +12,11 @@ The official marketing site and intake engine for PRIONATION.io — built to the
 
 ### Features
 
-- **AI Consultation diagnostic (beta)** — interactive in-hero diagnostic with two paths (guided intake / chat-with-AI), a streaming Claude-terminal processing preview (live token + elapsed counters), proof-stats, and a 3D Saturn-ring accent on the "AI" headline word. A prototype illustrating the flow (launching August 2026); completing a diagnostic auto-opens the AI Consultation waitlist. All ROI/metric figures shown are clearly-labelled projections — no fabricated data.
-- **Form integration backend** — 4 fully wired forms (Diagnostic, Booking, Career, Waitlist) with Notion DB writes, Resend email notifications, rate limiting, Turnstile bot protection, and honeypot spam detection
+- **Hero preview** — interactive in-hero preview with two paths (guided intake / quick chat) and a streaming terminal-style result. It is an illustrative example of what a Blueprint Sprint maps; nothing is sent.
+- **Form integration backend** — 4 fully wired forms (Blueprint Sprint enquiry, Booking, Career, Waitlist) with Notion DB writes, Resend email notifications, rate limiting, Turnstile bot protection, and honeypot spam detection
 - **Framer Motion animation system** — staggered hero reveals, infinite mobile native-scroll carousels, spring-based modal transitions, number-scramble stat counters, tab crossfade, and mobile drawer animations
-- **Full i18n (EN / FR / ID)** — every string in every component is locale-driven via `next-intl` (incl. the AI Consultation diagnostic flow); the Saturn ring tracks the localized AI/IA token
-- **Diagnostic intake engine** — 2-step multi-field form with Zod validation, disqualification logic, Sales Pipeline auto-sync, and confirmation emails
+- **Full i18n (EN / FR / ID)** — every string in every component is locale-driven via `next-intl`
+- **Blueprint Sprint enquiry form** — 4 fields (name, email or WhatsApp, company and team size, what slows you down) with Zod validation, Sales Pipeline auto-sync, and a confirmation email when an email is given. Used on the homepage and on `/blueprint-sprint`
 - **Dynamic booking system** — Calendar picker with timezone detection, WhatsApp field, and Notion booking record
 - **Career portal** — Supabase Storage CV upload (PDF, 5 MB limit) + Notion write + confirmation email
 - **Waitlist modal** — AI Consultation email capture, auto-opened after the in-hero diagnostic preview; Notion dedup and instant confirmation
@@ -53,7 +53,7 @@ The official marketing site and intake engine for PRIONATION.io — built to the
 │   ├── [locale]/              # Locale-aware App Router layout
 │   └── api/
 │       ├── forms/
-│       │   ├── intake/        # Diagnostic form → PN_Intake + PN_Sales_Pipeline
+│       │   ├── intake/        # Blueprint Sprint enquiry → PN_Intake + PN_Sales_Pipeline
 │       │   ├── booking/       # Meeting booking → PN_Bookings
 │       │   ├── career/        # Job application → PN_Careers
 │       │   └── waitlist/      # Feature waitlist → PN_Waitlist
@@ -61,7 +61,7 @@ The official marketing site and intake engine for PRIONATION.io — built to the
 ├── components/
 │   ├── sections/              # Hero, HowWeWork, Methodology, SelectedWork,
 │   │                          #   Pricing, Foundation, Engage, SiteFooter
-│   ├── sections/engage/       # MeetUsTab, CareersTab, DiagnosticForm sub-components
+│   ├── sections/engage/       # MeetUsTab, CareersTab, BlueprintForm sub-components
 │   ├── sections/site-footer/  # FooterColumns sub-component
 │   ├── ui/                    # Button, Typography, SectionHead, Atoms (barrel export),
 │   │                          #   ScrollProgress, Typewriter
@@ -69,7 +69,6 @@ The official marketing site and intake engine for PRIONATION.io — built to the
 ├── lib/
 │   ├── forms/
 │   │   ├── schemas.ts         # Zod schemas for all 4 forms
-│   │   └── disqualification.ts # Intake disqualification logic
 │   ├── notion/
 │   │   ├── client.ts          # Notion SDK client
 │   │   ├── databases.ts       # DB ID constants from env
@@ -198,7 +197,7 @@ Each of the 5 databases must be individually connected to the "Prionation Websit
 
 | Form       | Endpoint                   | Notion DB                     | Emails sent                     |
 | ---------- | -------------------------- | ----------------------------- | ------------------------------- |
-| Diagnostic | `POST /api/forms/intake`   | PN_Intake + PN_Sales_Pipeline | Team notify + submitter confirm |
+| Blueprint  | `POST /api/forms/intake`   | PN_Intake + PN_Sales_Pipeline | Team notify + submitter confirm |
 | Booking    | `POST /api/forms/booking`  | PN_Bookings                   | Team notify + submitter confirm |
 | Career     | `POST /api/forms/career`   | PN_Careers                    | Team notify + submitter confirm |
 | Waitlist   | `POST /api/forms/waitlist` | PN_Waitlist                   | Team notify + submitter confirm |

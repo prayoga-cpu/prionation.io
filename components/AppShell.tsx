@@ -12,8 +12,9 @@ import { fadeUp } from "@/lib/motion";
 /* Below-the-fold sections are still server-rendered (SSR HTML kept → SEO intact,
    zero layout shift), but their client JS is code-split out of the initial
    bundle so it no longer blocks the hero's hydration on mobile. */
-const HowWeWork = dynamic(() => import("./sections/HowWeWork").then((m) => m.HowWeWork));
-const Methodology = dynamic(() => import("./sections/Methodology").then((m) => m.Methodology));
+const Problem = dynamic(() => import("./sections/OwnerStory").then((m) => m.Problem));
+const Alternatives = dynamic(() => import("./sections/OwnerStory").then((m) => m.Alternatives));
+const BetterWay = dynamic(() => import("./sections/OwnerStory").then((m) => m.BetterWay));
 const SelectedWork = dynamic(() => import("./sections/SelectedWork").then((m) => m.SelectedWork));
 const Pricing = dynamic(() => import("./sections/Pricing").then((m) => m.Pricing));
 const Foundation = dynamic(() => import("./sections/Foundation").then((m) => m.Foundation));
@@ -77,11 +78,17 @@ export default function AppShell() {
         {/* Hero has its own internal stagger, no FadeSection wrapper */}
         <Hero />
         <LogoMarquee />
+        {/* The funnel, top to bottom: this is for me → my problem is serious →
+            my approach will not work → a better way exists → this will work for
+            me (proof, prices, team) → act now → doubts and resources. */}
         <FadeSection>
-          <HowWeWork />
+          <Problem />
         </FadeSection>
         <FadeSection>
-          <Methodology />
+          <Alternatives />
+        </FadeSection>
+        <FadeSection>
+          <BetterWay />
         </FadeSection>
         <FadeSection>
           <SelectedWork />
@@ -96,10 +103,10 @@ export default function AppShell() {
           <Engage />
         </FadeSection>
         <FadeSection>
-          <ContentHighlight />
+          <Faq />
         </FadeSection>
         <FadeSection>
-          <Faq />
+          <ContentHighlight />
         </FadeSection>
       </main>
       <SiteFooter />

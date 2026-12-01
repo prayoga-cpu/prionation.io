@@ -361,7 +361,8 @@ export function Hero() {
   const shimmerLines = t.raw("title_shimmer_lines") as string[];
   const ctaNote = t.raw("cta_note") as string[];
   const industries = t.raw("industries") as string[];
-  const bottlenecks = t.raw("bottlenecks") as string[][];
+  // the four pains, the same for every industry
+  const bottlenecks = t.raw("bottlenecks") as string[];
   const stages = t.raw("stages") as string[];
 
   const [path, setPath] = useState<Path>("intake");
@@ -521,7 +522,7 @@ export function Hero() {
 
   // ── derived view data ──
   const industryLabel = industries[industryIdx] || industries[industries.length - 1];
-  const bnList = bottlenecks[industryIdx] || bottlenecks[bottlenecks.length - 1];
+  const bnList = bottlenecks;
   const effBn = custom.trim() || bottleneck || t("bottleneck_fallback");
   const firstUser = chat.find((m) => m.role === "user")?.text || t("chat_fallback");
   const chatGenerating = phase === "loading" || aiThinking;

@@ -45,8 +45,8 @@ const CLIENT_LOGOS = [
 ];
 const OWN_LOGOS = [{ name: "Epidom", src: "/logos/epidom.svg", h: "h-[26px]" }];
 
-// Index-aligned with messages/*.json → Sales.work.cases ("expeditoo" = Expedion × Expeditop).
-const CASE_SLUGS = ["epidom", "serrurier-paris-express", "glvitr-clean", "expeditoo", "acte", "the-lead-agent"];
+// Index-aligned with messages/*.json → Sales.work.cases ("expeditop" = Expedion × Expeditop).
+const CASE_SLUGS = ["epidom", "serrurier-paris-express", "glvitr-clean", "expeditop", "acte", "the-lead-agent"];
 
 // ─── Shared class strings ──────────────────────────────────────────────────
 
