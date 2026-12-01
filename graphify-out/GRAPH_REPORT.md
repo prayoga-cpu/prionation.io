@@ -1,7 +1,7 @@
 # Graph Report - prionation.io  (2026-12-01)
 
 ## Corpus Check
-- 223 files · ~516,744 words
+- 223 files · ~516,815 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6426c0ac`
+- Built from commit: `010938e5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -231,7 +231,7 @@ Nodes (3): pad(), run(), THRESHOLDS
 
 ### Community 27 - "Founders & Foundation"
 Cohesion: 0.17
-Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.13.0, Project structure (+3 more)
+Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.13.1, Project structure (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.07
@@ -338,7 +338,7 @@ Cohesion: 0.29
 Nodes (4): PageMeta, ALL_SECTIONS, SCHEMA_HUE, SECTION_META
 
 ## Knowledge Gaps
-- **363 isolated node(s):** `GROUND TRUTH (verified — do not re-derive)`, `HARD RULES`, `PHASE A — INSTRUMENT (one-time, build-gated commits to main; do in this order)`, `PHASE B — MEASURE & REPORT (recurring, e.g. weekly)`, `DELIVERY / GUARDRAILS` (+358 more)
+- **363 isolated node(s):** `Features`, `Tech stack`, `Project structure`, `Environment variables`, `Analytics & consent` (+358 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -346,16 +346,16 @@ Nodes (4): PageMeta, ALL_SECTIONS, SCHEMA_HUE, SECTION_META
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `T` connect `Community 46` to `Community 34`, `Community 35`, `Community 6`, `Community 12`, `Community 14`, `Community 15`, `Community 49`, `Community 18`, `Community 51`, `Community 17`, `Hero Section & Animations`, `Community 54`, `Community 23`, `Community 53`, `Community 58`?**
-  _High betweenness centrality (0.089) - this node is a cross-community bridge._
+  _High betweenness centrality (0.098) - this node is a cross-community bridge._
 - **Why does `PillLogo()` connect `Community 43` to `Community 56`, `Community 35`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
+  _High betweenness centrality (0.058) - this node is a cross-community bridge._
 - **Why does `getFinanceSession()` connect `Community 33` to `Community 56`, `Community 43`, `Community 52`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `T` (e.g. with `generateMetadata()` and `BlueprintSprintPage()`) actually correct?**
   _`T` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 4 inferred relationships involving `getPublishedPages()` (e.g. with `generateStaticParams()` and `generateStaticParams()`) actually correct?**
   _`getPublishedPages()` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `GROUND TRUTH (verified — do not re-derive)`, `HARD RULES`, `PHASE A — INSTRUMENT (one-time, build-gated commits to main; do in this order)` to the rest of the system?**
+- **What connects `Features`, `Tech stack`, `Project structure` to the rest of the system?**
   _363 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Package Dependencies & Scripts` be split into smaller, more focused modules?**
   _Cohesion score 0.045454545454545456 - nodes in this community are weakly interconnected._
