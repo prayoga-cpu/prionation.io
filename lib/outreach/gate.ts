@@ -100,13 +100,17 @@ export function isPrivateIp(ip: string): boolean {
   return v6 === "::" || v6 === "::1" || /^f[cd]/.test(v6) || /^fe[89ab]/.test(v6) || v6.startsWith("ff");
 }
 
+const safeChar = (n: number) => (n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : " ");
+
 export function htmlToText(html: string): string {
   return html
     .replace(/<(script|style|svg|noscript|template)[\s\S]*?<\/\1>/gi, " ")
     .replace(/<\/(p|h[1-6]|li|div|section|tr|br)>/gi, "\n")
     .replace(/<[^>]+>/g, " ")
-    .replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/&#x27;|&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"')
-    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#64;|&commat;/g, "@")
+    .replace(/&#x([0-9a-f]+);/gi, (_, h: string) => safeChar(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d: string) => safeChar(Number(d)))
+    .replace(/&(rsquo|lsquo|apos);/g, "'").replace(/&(rdquo|ldquo|quot);/g, '"').replace(/&(ndash|mdash);/g, "-")
+    .replace(/&nbsp;/g, " ").replace(/&commat;/g, "@").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&")
     .replace(/[ \t]+/g, " ").replace(/\n\s*\n+/g, "\n").trim();
 }
 

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.20.0";
+export const CURRENT_VERSION = "3.20.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,15 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.20.1",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: the scraping gate reads curly quotes and symbols correctly",
+    items: [
+      "The scraping gate wrongly refused a lead whose source page wrote an apostrophe as an HTML code (for example \"you&#8217;re\"), so a word-for-word quote did not match. It now decodes these codes before comparing.",
+    ],
+  },
   {
     version: "3.20.0",
     bump: "minor",
