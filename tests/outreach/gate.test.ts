@@ -27,8 +27,8 @@ describe("helpers", () => {
   });
   it("significantTokens ignores generic words", () => expect(significantTokens("Le Café du Port")).toEqual(["port"]));
   it("isPrivateIp blocks internal ranges", () => {
-    for (const ip of ["127.0.0.1", "10.0.0.5", "192.168.1.1", "172.16.0.1", "169.254.169.254", "::1", "fd00::1", "::ffff:10.0.0.1"]) expect(isPrivateIp(ip)).toBe(true);
-    for (const ip of ["8.8.8.8", "93.184.216.34"]) expect(isPrivateIp(ip)).toBe(false);
+    for (const ip of ["127.0.0.1", "10.0.0.5", "192.168.1.1", "172.16.0.1", "169.254.169.254", "::1", "fd00::1", "::ffff:10.0.0.1", "192.0.0.8", "192.0.2.10"]) expect(isPrivateIp(ip)).toBe(true);
+    for (const ip of ["8.8.8.8", "93.184.216.34", "192.0.78.139", "192.0.66.2"]) expect(isPrivateIp(ip)).toBe(false);
   });
   it("htmlToText decodes numeric entities, so a curly apostrophe matches a quote", () => {
     expect(htmlToText("<p>we&#8217;re here &amp; ready &#x2014; call</p>")).toBe("we\u2019re here & ready \u2014 call");
