@@ -148,6 +148,10 @@ export type LeadView = "active" | "archived" | "all";
 export const inView = (leads: readonly Lead[], view: LeadView = "active"): Lead[] =>
   leads.filter((l) => (view === "all" ? true : view === "archived" ? l.archived : !l.archived));
 
+/** Newest first by the day the lead was added; ties and rows without a date fall back to name. */
+export const newestFirst = (a: Lead, b: Lead): number =>
+  (b.addedAt || "").localeCompare(a.addedAt || "") || a.name.localeCompare(b.name);
+
 // ─── today and metrics ─────────────────────────────────────────────────────
 
 export function dueFollowUps(leads: readonly Lead[], on: string = today()): Lead[] {

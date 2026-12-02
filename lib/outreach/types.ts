@@ -60,6 +60,8 @@ export type Lead = {
   doNotContact: boolean;
   /** Hidden from the lists, today and metrics; kept in Notion and restorable. Deleted leads go to the Notion trash instead. */
   archived: boolean;
+  /** When the row was created in Notion (ISO timestamp, from the page itself, so it cannot be edited by hand). */
+  addedAt: string;
   outcome: string;
   owner: string;
   notes: string;
@@ -68,7 +70,7 @@ export type Lead = {
   notionUrl: string;
 };
 
-export type LeadInput = Partial<Omit<Lead, "id" | "notionUrl">>;
+export type LeadInput = Partial<Omit<Lead, "id" | "notionUrl" | "addedAt">>;
 
 export type Touch = {
   id: string;

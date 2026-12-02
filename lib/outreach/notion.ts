@@ -159,6 +159,7 @@ function toLead(page: PageObjectResponse): Lead {
     optedIn: read.check(p, "Opted in"),
     doNotContact: read.check(p, "Do not contact"),
     archived: read.check(p, "Archived"),
+    addedAt: page.created_time,
     outcome: read.select(p, "Outcome"),
     owner: read.select(p, "Owner"),
     notes: read.text(p, "Notes"),

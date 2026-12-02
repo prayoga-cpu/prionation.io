@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.0";
+export const CURRENT_VERSION = "3.22.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.1",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: Leads table shows the date added and lists the newest first",
+    items: [
+      "The Leads table has a new \"Added\" column with the day each lead was created, taken from the record itself.",
+      "The table is now sorted newest first by default, so leads Claude just found are at the top.",
+    ],
+  },
   {
     version: "3.22.0",
     bump: "minor",

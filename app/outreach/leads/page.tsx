@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads } from "@/lib/outreach/notion";
-import { inView } from "@/lib/outreach/logic";
+import { inView, newestFirst } from "@/lib/outreach/logic";
 import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction, bulkLeadsAction } from "../actions";
 import { BulkForm } from "../components/BulkForm";
@@ -33,11 +33,11 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
     .filter((l) => !sp.via || (sp.via === "Claude" ? isFromClaude(l.addedVia) : l.addedVia === sp.via))
     .filter((l) => !sp.outcome || (l.outcome || "Not contacted") === sp.outcome)
     .filter((l) => !q || `${l.name} ${l.company} ${l.email}`.toLowerCase().includes(q))
-    .sort((a, b) => (a.nextFollowUp || "9999").localeCompare(b.nextFollowUp || "9999") || a.name.localeCompare(b.name));
+    .sort(newestFirst);
 
   return (
     <Shell role={user.role}>
-      <PageTitle title={archivedView ? "Archived leads" : "Leads"} sub={`${leads.length} of ${all.length} shown. ${archivedView ? "Archived leads are hidden everywhere else. Restore them, or delete them for good." : "Website enquiries arrive here by themselves."}`} />
+      <PageTitle title={archivedView ? "Archived leads" : "Leads"} sub={`${leads.length} of ${all.length} shown, newest first. ${archivedView ? "Archived leads are hidden everywhere else. Restore them, or delete them for good." : "Website enquiries arrive here by themselves."}`} />
       <nav aria-label="Lead list" className="mb-4 flex flex-wrap gap-2">
         {[["Active", activeCount, "/outreach/leads", !archivedView], ["Archived", archivedCount, "/outreach/leads?show=archived", archivedView]].map(([label, n, href, on]) => (
           <Link key={String(label)} href={String(href)} aria-current={on ? "page" : undefined} className={`${btnGhostCls} ${on ? "!border-accent !text-white" : ""}`}>{label} · {n}</Link>
@@ -71,7 +71,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
         <div className={tableWrapCls}>
           <table className={stackCls}>
             <thead><tr className="border-b border-line">
-              <th className={thCls}>Lead</th><th className={thCls}>Client</th><th className={thCls}>Aud.</th><th className={thCls}>Market</th><th className={thCls}>Added via</th>
+              <th className={thCls}>Lead</th><th className={thCls}>Added</th><th className={thCls}>Client</th><th className={thCls}>Aud.</th><th className={thCls}>Market</th><th className={thCls}>Added via</th>
               <th className={thCls}>Channel</th><th className={thCls}>Step</th><th className={thCls}>Next follow-up</th><th className={thCls}>Outcome</th>
             </tr></thead>
             <tbody>
@@ -88,6 +88,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
                       </div>
                     </div>
                   </td>
+                  <td data-label="Added" className={`${tdCls} whitespace-nowrap`}>{l.addedAt ? <time dateTime={l.addedAt}>{l.addedAt.slice(0, 10)}</time> : "–"}</td>
                   <td data-label="Client" className={tdCls}>{l.client}</td>
                   <td data-desktop data-label="Audience" className={tdCls}>{l.audience}</td>
                   <td data-label="Market" className={tdCls}>{l.market || "–"}</td>

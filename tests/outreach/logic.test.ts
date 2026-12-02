@@ -9,7 +9,7 @@ const lead = (over: Partial<Lead> = {}): Lead => ({
   id: "l1", name: "Ana Example", role: "Owner", company: "Sample Co", client: "PRIONATION", audience: "G",
   market: "France", platform: "LinkedIn", addedVia: "", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
   channel: "LinkedIn", lastTemplate: "", step: "", firstTouch: "", nextFollowUp: "", replied: false,
-  optedIn: false, doNotContact: false, archived: false, outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
+  optedIn: false, doNotContact: false, archived: false, addedAt: "2026-12-01T09:00:00.000Z", outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
   followupIds: "", notionUrl: "", ...over,
 });
 
@@ -141,7 +141,7 @@ describe("today and metrics", () => {
   });
 });
 
-import { inView } from "@/lib/outreach/logic";
+import { inView, newestFirst } from "@/lib/outreach/logic";
 describe("inView", () => {
   const a = lead({ id: "a" });
   const b = lead({ id: "b", archived: true });
@@ -149,5 +149,14 @@ describe("inView", () => {
     expect(inView([a, b]).map((l) => l.id)).toEqual(["a"]);
     expect(inView([a, b], "archived").map((l) => l.id)).toEqual(["b"]);
     expect(inView([a, b], "all")).toHaveLength(2);
+  });
+});
+
+describe("newestFirst", () => {
+  it("puts the latest added lead first, then falls back to name", () => {
+    const old = lead({ id: "old", name: "Zed", addedAt: "2026-11-01T10:00:00.000Z" });
+    const fresh = lead({ id: "fresh", name: "Yan", addedAt: "2026-12-02T08:00:00.000Z" });
+    const same = lead({ id: "same", name: "Abe", addedAt: "2026-12-02T08:00:00.000Z" });
+    expect([old, fresh, same].sort(newestFirst).map((l) => l.id)).toEqual(["same", "fresh", "old"]);
   });
 });
