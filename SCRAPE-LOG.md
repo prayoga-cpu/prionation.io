@@ -6,17 +6,17 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 167 |
+| 1. Submitted, in the dashboard | 185 |
 | 2. Scraped and valid, not submitted yet | 0 |
-| 3. Scraped but refused by the gate (need a fix) | 18 |
+| 3. Scraped but refused by the gate (need a fix) | 20 |
 
 Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). The gate still reads every source page and checks the quote, the company name and the contact. Leads it has no time to check within about 45 seconds come back as not processed and are sent again.
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 167
+## 1. Submitted (in the dashboard): 185
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -276,7 +276,59 @@ Each one passed the dry run and then the real submit on 2026-12-02 (67 in the fi
 | Infinity Logistics | https://www.infinity.com.my/ | 2 Dec |
 
 
-Notes on this list:
+## 1c. Submitted in the third pass (fifth scrape round): 18
+
+Found, dry-run and submitted on 2026-12-02: 24 sent to the dry run, 18 accepted and added, 6 refused (see section 3).
+
+### PRIONATION · transport · France, fifth round (2)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Transports Dumont | https://www.transports-dumont.fr/contactez-nous/ | 2 Dec |
+| Veynat | https://www.veynat.com/fr/nous-contacter/ | 2 Dec |
+
+### PRIONATION · logistics · South-East Asia, fifth round (S04) (3)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Kim Soon Lee | https://kimsoonlee.com/ | 2 Dec |
+| Pancaran Group | https://pancaran-group.co.id/ | 2 Dec |
+| Puninar Logistics | https://puninar.com/contact | 2 Dec |
+
+### Epidom · café and restaurant groups · Singapore and Malaysia, fifth round (S10) (5)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| PS.Cafe | https://www.pscafe.com/ | 2 Dec |
+| Tadcaster Hospitality | https://tadcaster.com.sg/ | 2 Dec |
+| 1-Group | https://www.1-group.sg/ | 2 Dec |
+| VCR | https://vcr.my/contact/ | 2 Dec |
+| Serai Group | https://seraigroup.com.my/ | 2 Dec |
+
+### PRIONATION · larger hospitality groups · Australia, fifth round (S14) (2)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Feros Group | https://www.ferosgroup.com.au/ | 2 Dec |
+| Momento Hospitality | https://momentohospitality.com.au/ | 2 Dec |
+
+### Epidom · restaurant investors, fifth round (S44) (3)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Kitchen Fund | https://kitchenfund.com/ | 2 Dec |
+| Savory Fund | https://savoryfund.com/ | 2 Dec |
+| White Rabbit Projects | https://whiterabbitprojects.com/about | 2 Dec |
+
+### Epidom · single cafés and a roaster, fifth round (3)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Gordi (Jakarta, café and roastery) | https://www.gordi.id/ | 2 Dec |
+| KB Coffee Roasters (Paris, café) | https://kbcoffeeroasters.com/ | 2 Dec |
+| The Beans on Fire (Paris, shared roastery, filed as partner) | https://thebeansonfire.com/ | 2 Dec |
+
+Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
 - Ghanem Group is headquartered in Brisbane with venues in Melbourne. Applejack, Fink Group and The Boathouse Group are Sydney groups.
@@ -285,9 +337,10 @@ Notes on this list:
 - Stagger Lee's went in with a phone only: the email printed on its site has a typo in the domain.
 - Single cafés: the Bali ones mix Canggu (6) with Seminyak and the Bukit (5), and a few are restaurants more than cafés (Sea Circus, Ginger Moon, Penny Lane, Corner House). Bleu Olive is in Paris 7e and Le Peloton in the 4e, not the 11e.
 - The 14 Bali cafés of the fourth round come from two guide pages (The Honeycombers, updated April and September 2026), not from the cafés' own sites. They have a WhatsApp or phone number only, no email and no website link.
+- Fifth round: Puninar Logistics and Pancaran Group are well above 200 staff, and PS.Cafe and 1-Group run many venues. Check size before writing. Kitchen Fund and Savory Fund are US funds; White Rabbit Projects is a UK hospitality incubator. Feros Group went in with a reservations address, the only one on its page.
 - Jet Couriers went in with a phone only (the email on its page uses a .us address that looked wrong).
 
-## 3. Scraped but refused by the gate: 18
+## 3. Scraped but refused by the gate: 20
 
 | Lead | Why it was refused | Fix |
 |---|---|---|
@@ -302,15 +355,17 @@ Notes on this list:
 | Three Pound Group (Perth) | No usable sentence on the page | Add by hand |
 | Odd Culture Group (Sydney) | Only a single venue's email on the page | Add by hand |
 | Groupe Bocuse (Lyon) | Only a reservations line on the page | Add by hand |
-| Pedretti (FR) | The server could not load the site | Retry another day |
+| Pedretti (FR) | The server could not load the site, twice | Add by hand |
 | Transports Brun (FR) | Quote not found by the server | Pick another sentence |
 | Mesguen (FR) | No usable sentence on the contact page | Use the home page |
 | Ismaya Group (Jakarta) | Page answers 403 to the server | Add by hand |
 | Made's Warung (Bali) | Contact page answers 404 to the server | Use the home page |
-| Poh Tiong Choon Logistics (Singapore) | Site answered 500 to the server | Retry another day |
+| Poh Tiong Choon Logistics (Singapore) | Site answered 500 to the server, twice | Add by hand |
 | Hup Soon Cheong (Singapore) | Contact page only says "HSC", not the full name | Use the home page |
+| Siba Surya (Indonesia) | Page answers 403 to the server | Add by hand |
+| Seagrass Boutique Hospitality Group (Australia) | Page answers 403 to the server | Add by hand |
 
-Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
+Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Goldbell (vehicle leasing), Tiong Nam, Tasco, Kiat Ananda and Cipta Krida Bahari (1,000+ staff), Groupe Brangeon (2,000+ staff), Chasen (only a shareholder address), Transports Lecamus (heating firm), Transports Martin (crane hire), The Mulberry Group (carpentry), Melitas, Experienced Capital, Imbiba, Piper and TriSpan (no restaurant focus shown), Finns and Zouk (no head-office contact), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
 
 Could not be read at all (sites block automated reads): most Melbourne and Sydney specialty roasters on Shopify (Industry Beans, Seven Seeds, Market Lane, Code Black, Padre, Axil, Dukes, Proud Mary, ONA, Single O), and the Bali roasters Expat Roasters, Revolver and Bali Beans. These need a hand search.
 
@@ -322,27 +377,27 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 |---|---|---|---|---|---|
 | S06 + S07 | PRIONATION, freight / 3PL / wholesale, Australia | 20 | 39 | 0 (done, 19 over) | Stop here for now |
 | S02 (web version) | PRIONATION, haulage and logistics, UK / Ireland | 15 | 18 | 0 (done) | |
-| S03 (web version) | PRIONATION, transport and wholesale, France | 15 | 10 | 5 | French company sites; many hide the email behind a form, so expect phone-only leads |
-| S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 3 | 7 | Company sites |
+| S03 (web version) | PRIONATION, transport and wholesale, France | 15 | 12 | 3 | French company sites; many hide the email behind a form, so expect phone-only leads |
+| S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 6 | 4 | Company sites; most firms with a readable site are larger than the target |
 | S12 | Epidom, restaurant groups, Australia | 10 | 11 | 0 (done) | |
 | S13 | Epidom, restaurant groups, France | 10 | 10 | 0 (done) | |
-| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 4 | 6 | Group websites; Bali groups still at zero |
+| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 9 | 1 | Group websites; Bali groups still at zero |
 | S36 | Epidom, roasters, Australia | 5 | 11 | 0 (done) | |
-| S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Two French roasters also found as extras |
+| S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Three French roasters also found as extras |
 | S38 | Epidom, roasteries, Bali | 5 | 1 | 4 | By hand: the sites block automated reads |
-| S44 | Epidom, food investors | list of 15 | 7 | 8 | Fund websites; check each fund's stage before writing |
-| S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 3 | 7 | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
-| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 43 (Bali 25, Melbourne 10, Paris 7, Jakarta 1) | 12 (Jakarta 9, Paris 3); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
+| S44 | Epidom, food investors | list of 15 | 10 | 5 | Fund websites; check each fund's stage before writing |
+| S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 5 | 5 | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
+| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 45 (Bali 25, Melbourne 10, Paris 8, Jakarta 2) | 10 (Jakarta 8, Paris 2); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43).
 
 What is left, in order of how reachable it is by scraping:
-1. France transport (5), South-East Asian logistics (7) and café groups (6).
-2. Larger restaurant groups (7).
-3. Food investors (8). Alternative-protein and farming funds were left out: they do not invest in restaurant software.
-4. By hand only: Jakarta cafés (9), Paris cafés (3), Bali roasteries (4).
+1. France transport (3), South-East Asian logistics (4) and café groups (1).
+2. Larger restaurant groups (5).
+3. Food investors (5). Alternative-protein and farming funds were left out: they do not invest in restaurant software.
+4. By hand only: Jakarta cafés (8), Paris cafés (2), Bali roasteries (4). The fifth round tried 19 Jakarta café sites, 13 Paris café sites and 7 Bali roaster sites: 3 gave a usable contact.
 
-That is 49 leads still to find. With the caps gone, new valid leads can be submitted the day they are found.
+That is 32 leads still to find. With the caps gone, new valid leads can be submitted the day they are found.
 
 ## Submit record
 
@@ -350,3 +405,4 @@ That is 49 leads still to find. With the caps gone, new valid leads can be submi
 |---|---|---|---|
 | 2026-12-02 | 30 | 30 | First pass. The old daily limit of 30 was reached |
 | 2026-12-02 | 137 | 137 | Second pass, after v3.22.3 removed the caps. Sent in 14 calls of up to 10. None refused, none left unprocessed |
+| 2026-12-02 | 18 | 18 | Third pass: fifth scrape round (107 sites tried, plus 21 hits left from the round before). 24 dry-run, 6 refused there |
