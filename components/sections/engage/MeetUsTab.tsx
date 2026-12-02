@@ -4,7 +4,9 @@ import { useState, useMemo, useEffect, useRef } from "react";
 import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { Icon } from "../../icons";
 import { Btn } from "../../ui/Atoms";
-import { formatEmail, formatPhone, formatDialCode } from "@/lib/forms/format";
+import { formatEmail } from "@/lib/forms/format";
+import { PhoneField, usePhoneCountry } from "../../ui/PhoneField";
+import { EMPTY_PHONE, isPlausible, nationalDigits, type PhoneValue } from "@/lib/forms/phone";
 import { trackEvent } from "@/lib/analytics/events";
 import { getAttribution } from "@/lib/analytics/attribution";
 
@@ -40,9 +42,9 @@ export function MeetUsTab() {
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
-    countryCode: "+62",
-    whatsapp: "",
   });
+  const [phone, setPhone] = useState<PhoneValue>(EMPTY_PHONE);
+  const phoneCountry = usePhoneCountry(phone);
   const [errors, setErrors] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
@@ -165,7 +167,7 @@ export function MeetUsTab() {
 
     if (!formData.fullName.trim()) errs.fullName = true;
     if (!formData.email || !emailRegex.test(formData.email)) errs.email = true;
-    if (!formData.whatsapp.trim()) errs.whatsapp = true;
+    if (!isPlausible(phoneCountry.dial, phone.national)) errs.whatsapp = true;
 
     setErrors(errs);
     return Object.keys(errs).length === 0;
@@ -177,8 +179,8 @@ export function MeetUsTab() {
     setApiError("");
     setLoading(true);
     try {
-      // Strip non-digits from WhatsApp
-      const whatsappDigits = formData.whatsapp.replace(/\D/g, "");
+      // Digits only, without the calling code or a leading trunk 0.
+      const whatsappDigits = nationalDigits(phoneCountry.dial, phone.national);
       const attribution = getAttribution();
 
       const res = await fetch("/api/forms/booking", {
@@ -188,7 +190,7 @@ export function MeetUsTab() {
           type: "booking",
           fullName: formData.fullName,
           email: formData.email,
-          countryCode: formData.countryCode,
+          countryCode: `+${phoneCountry.dial}`,
           whatsapp: whatsappDigits,
           // slotStart is what gets booked; the date/time strings are display
           // copies that the server re-derives from it.
@@ -281,9 +283,8 @@ export function MeetUsTab() {
             setFormData({
               fullName: "",
               email: "",
-              countryCode: "+62",
-              whatsapp: "",
             });
+            setPhone(EMPTY_PHONE);
             setErrors({});
             setApiError("");
           }}
@@ -531,37 +532,18 @@ export function MeetUsTab() {
                 <label className="block font-pixel text-[10px] tracking-[0.14em] text-soft mb-2 uppercase">
                   WhatsApp Number
                 </label>
-                <div className="flex items-end gap-3">
-                  <div className="relative">
-                    <input
-                      type="tel"
-                      aria-label="Country code"
-                      value={formData.countryCode}
-                      onChange={(e) =>
-                        setFormData({
-                          ...formData,
-                          countryCode: formatDialCode(e.target.value),
-                        })
-                      }
-                      className="w-16 bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b border-line-soft outline-none focus:border-accent transition-colors text-center"
-                    />
-                  </div>
-                  <input
-                    type="tel"
-                    aria-label="WhatsApp number"
-                    value={formData.whatsapp}
-                    onChange={(e) => {
-                      setFormData({ ...formData, whatsapp: formatPhone(e.target.value) });
-                      if (errors.whatsapp)
-                        setErrors({ ...errors, whatsapp: false });
-                    }}
-                    placeholder="812 3456 7890"
-                    className={`flex-1 bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none focus:border-accent transition-colors ${errors.whatsapp ? "border-accent" : "border-line-soft"}`}
-                  />
-                </div>
+                <PhoneField
+                  value={phone}
+                  onChange={(next) => {
+                    setPhone(next);
+                    if (errors.whatsapp) setErrors({ ...errors, whatsapp: false });
+                  }}
+                  invalid={!!errors.whatsapp}
+                  ariaLabel="WhatsApp number"
+                />
                 {errors.whatsapp && (
                   <div className="mt-2 font-pixel text-[9px] tracking-[0.14em] text-accent uppercase">
-                    Please enter your WhatsApp number.
+                    Please enter a valid WhatsApp number.
                   </div>
                 )}
               </div>

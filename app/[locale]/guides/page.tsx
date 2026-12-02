@@ -17,7 +17,7 @@ export async function generateMetadata({
   return {
     title: { absolute: "Guides · PRIONATION.io" },
     description:
-      "Plain answers for owners replacing spreadsheets with their own system: what it costs, how to scope it on one page, and fixed price vs. hourly.",
+      "Plain answers for owners replacing spreadsheets with their own system: what it costs, how to scope it on one page, custom vs. no-code vs. off-the-shelf, and fixed price vs. hourly.",
     alternates: {
       canonical: `${SITE_URL}/${locale}/guides`,
       languages: {

@@ -993,12 +993,13 @@
       "name": "Nama Anda",
       "contact": "Email atau WhatsApp",
       "company": "Perusahaan dan ukuran tim",
-      "bottleneck": "Apa yang memperlambat Anda?"
+      "bottleneck": "Apa yang memperlambat Anda?",
+      "whatsapp": "Nomor WhatsApp"
     },
     "placeholders": {
       "name": "mis. Sari Wijaya",
       "email": "sari@perusahaan.co.id",
-      "whatsapp": "WhatsApp, mis. +62 812 3456 789",
+      "whatsapp": "WhatsApp, mis. {example}",
       "company": "mis. Acme Logistik",
       "team_size": "Ukuran tim",
       "bottleneck": "Satu kalimat sudah cukup. mis. Pesanan diketik dua kali, di Excel dan di WhatsApp."
@@ -1014,7 +1015,7 @@
       "required": "Mohon isi kolom ini.",
       "contact": "Tambahkan email atau nomor WhatsApp.",
       "email": "Mohon masukkan alamat email yang valid.",
-      "whatsapp": "Mohon masukkan nomor yang valid, dengan kode negara.",
+      "whatsapp": "Mohon masukkan nomor telepon yang valid.",
       "bottleneck": "Ceritakan sedikit lagi: satu kalimat sudah cukup.",
       "api": "Terjadi kesalahan. Silakan coba lagi, atau kirim email kepada kami."
     },
@@ -1135,5 +1136,11 @@
     "eyebrow": "09 · SUMBER DAYA",
     "title": "Basis pengetahuan.",
     "link": "Jelajahi semua artikel"
+  },
+  "PhoneField": {
+    "country": "Kode negara: {country}, +{code}",
+    "search": "Cari negara atau kode",
+    "list": "Negara",
+    "empty": "Negara tidak ditemukan"
   }
 }

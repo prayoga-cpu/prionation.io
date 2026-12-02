@@ -358,12 +358,12 @@ export const pagesFr: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Le coût d'un système sur mesure",
-      seoTitle: "Combien coûte un système de gestion sur mesure · PRIONATION",
+      seoTitle: "Combien coûte un logiciel métier sur mesure · PRIONATION",
       metaDescription:
         "Ce qui fait le prix d'un système qui remplace vos tableurs, ce que vous payez après le lancement, et comment obtenir un prix fixe avant de vous engager. Dès 300 €.",
       badge: "Guide · Coût",
-      tldr: "Il n'existe pas de prix unique et honnête pour un système de gestion sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
-      h1: "Combien coûte un système de gestion sur mesure",
+      tldr: "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
+      h1: "Combien coûte un logiciel métier sur mesure",
       intro: [
         "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
         "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager.",
@@ -421,7 +421,7 @@ export const pagesFr: LocalePages = {
       ],
       faq: [
         {
-          q: "Combien coûte un système de gestion sur mesure ?",
+          q: "Combien coûte un logiciel métier sur mesure ?",
           a: "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo.",
         },
         {
@@ -449,12 +449,12 @@ export const pagesFr: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Cadrer votre système",
-      seoTitle: "Comment cadrer un système qui remplace vos tableurs · PRIONATION",
+      seoTitle: "Comment cadrer le logiciel métier qui remplace vos fichiers Excel · PRIONATION",
       metaDescription:
         "Une page que tout dirigeant peut écrire avant de parler à un développeur : processus, personnes, données, outils, règles et date. Avec un exemple clair et un flou.",
       badge: "Guide · Cadrage",
       tldr: "Avant de parler à un développeur, écrivez une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Aucune connaissance technique n'est nécessaire. Une page claire vous donne un démarrage plus rapide, un prix que vous pouvez comparer et une première version que votre équipe utilisera.",
-      h1: "Comment cadrer un système qui remplace vos tableurs",
+      h1: "Comment cadrer le logiciel métier qui remplace vos fichiers Excel",
       intro: [
         "La plupart des logiciels sur mesure qui déçoivent n'ont jamais été décrits clairement. Le dirigeant a demandé « une application pour gérer l'activité », le développeur a imaginé autre chose, et les deux l'ont découvert à la livraison.",
         "Vous pouvez l'éviter avec une seule page, écrite avec vos propres mots, avant le premier appel. Ce guide montre ce qu'il faut mettre sur cette page et ce qu'il faut laisser de côté.",
@@ -640,6 +640,104 @@ export const pagesFr: LocalePages = {
         {
           q: "Comment PRIONATION facture-t-il ?",
           a: "Un Blueprint Sprint de deux semaines à prix fixe, 300 €, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une étape Development Partner facultative, facturée au mois pendant trois à six mois.",
+        },
+      ],
+    },
+
+    "custom-system-vs-no-code-vs-off-the-shelf": {
+      navLabel: "Sur mesure, no-code ou standard",
+      seoTitle: "Logiciel métier sur mesure, no-code ou logiciel standard · PRIONATION",
+      metaDescription:
+        "Quand un tableur ou un outil no-code reste le bon choix, les signes qu'il ne suffit plus, et quand un logiciel standard ou votre propre système convient mieux.",
+      badge: "Guide · Choisir",
+      tldr: "Restez sur un tableur ou un outil no-code tant que votre processus change encore et que peu de personnes l'utilisent. Achetez un logiciel standard quand votre processus est le même que partout ailleurs. Faites construire votre propre système quand votre façon de travailler est ce qui vous distingue et que votre équipe contourne sans cesse les outils. La plupart des entreprises finissent avec un mélange : un système à elles pour le cœur du métier, relié à des outils standard pour le reste.",
+      h1: "Logiciel métier sur mesure, outil no-code ou logiciel standard : lequel convient à votre entreprise",
+      intro: [
+        "Les dirigeants qui ont dépassé Excel entendent en général trois réponses. Tout passer sur un outil no-code comme Airtable ou Notion. Acheter un logiciel fait pour leur secteur. Ou faire construire un logiciel métier sur mesure. Chaque réponse est bonne pour certaines entreprises et mauvaise pour d'autres.",
+        "Nous construisons des systèmes sur mesure, et nous travaillons aussi chaque semaine avec Airtable, Notion et Google Sheets. Ce guide dit clairement quand chaque option convient, y compris quand vous ne devriez pas faire appel à quelqu'un comme nous.",
+      ],
+      sections: [
+        {
+          h2: "Les trois options en mots simples",
+          body: [
+            "Un outil no-code est un tableur plus intelligent. Vous créez vos tables, vos formulaires et vos automatisations sans développeur. C'est rapide à démarrer et facile à modifier.",
+            "Un logiciel standard est un produit fini, fait pour une tâche courante : comptabilité, paie, caisse de restaurant, agenda de réservation. C'est vous qui adaptez votre façon de travailler au logiciel.",
+            "Un système sur mesure est construit autour de la façon dont votre entreprise travaille déjà. Il coûte plus cher au départ, et c'est le seul des trois où les écrans, les règles et les données sont décidés par vous.",
+          ],
+        },
+        {
+          h2: "Quand un tableur ou un outil no-code reste le bon choix",
+          body: [
+            "Restez où vous êtes si votre processus change encore chaque mois. Un tableur est l'endroit le moins cher pour découvrir comment le travail doit se faire, et construire un système autour d'un processus qui n'est pas stabilisé, c'est de l'argent perdu.",
+            "Restez-y si peu de personnes l'utilisent et qu'elles travaillent côte à côte. La plupart des problèmes de tableur viennent du nombre de mains et du nombre de copies, et une petite équipe peut éviter les deux.",
+            "Un outil no-code est une bonne étape suivante quand le tableur est devenu plusieurs feuilles liées et que vous voulez des formulaires, des vues et des automatisations simples sans payer un développement.",
+          ],
+        },
+        {
+          h2: "Les signes qu'il ne suffit plus",
+          body: [
+            "La même donnée est saisie à deux endroits, et les deux ne correspondent pas toujours.",
+            "Une automatisation a cessé de fonctionner et personne ne l'a remarqué pendant des jours, parce qu'elle a échoué sans prévenir.",
+            "Une seule personne comprend comment la base est construite, et tout le monde a peur d'y toucher.",
+            "Votre équipe sur le terrain en a besoin sur un téléphone, et les écrans ont été faits pour un bureau.",
+            "Vous avez besoin que chacun voie des choses différentes, et l'outil partage tout ou rien.",
+            "La facture augmente à chaque personne ajoutée, alors que la plupart n'ont qu'une case à cocher.",
+          ],
+        },
+        {
+          h2: "Quand un logiciel standard convient",
+          body: [
+            "Achetez un logiciel standard quand la tâche est la même dans toutes les entreprises comme la vôtre. La comptabilité, la paie et la messagerie sont les cas évidents. Des milliers d'entreprises ont déjà payé pour ces fonctions, et vous ne les construirez pas mieux.",
+            "Testez-le sur une vraie semaine de travail avant de vous engager. Si votre équipe peut faire chaque étape dans le logiciel, gardez-le. Si elle exporte vers Excel pour finir le travail, le logiciel ne convient pas, et vous finirez par payer les deux.",
+          ],
+        },
+        {
+          h2: "Quand votre propre système vaut son prix",
+          body: [
+            "Faites construire quand votre façon de prendre les commandes, de planifier les interventions ou de fixer les prix est la raison pour laquelle vos clients vous choisissent, et qu'aucun logiciel standard ne la suit.",
+            "Faites construire quand plusieurs outils détiennent chacun une partie du travail et que votre équipe fait le lien entre eux, en recopiant de l'un à l'autre toute la journée.",
+            "L'un de nos clients, la place de marché française du transport Expeditop, est passé d'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en deux mois. Le no-code était la bonne façon de démarrer, et il a montré ce dont l'entreprise avait besoin avant que quoi que ce soit ne soit construit.",
+          ],
+        },
+        {
+          h2: "Vous n'avez pas à choisir une seule option",
+          body: [
+            "Le meilleur résultat est en général un mélange. Gardez l'outil de comptabilité, le service de paiement et la messagerie que votre équipe connaît déjà. Faites construire un système pour le cœur du métier, et reliez-le au reste pour que la donnée soit saisie une seule fois.",
+            "Cela permet aussi de garder une première version réduite. Un système qui gère un seul processus du début à la fin et envoie ses chiffres aux outils que vous avez déjà peut être en service bien plus tôt qu'un système qui essaie de tout remplacer.",
+          ],
+        },
+        {
+          h2: "Comment décider en deux semaines",
+          body: [
+            "Si vous ne savez pas de quel côté vous êtes, un Blueprint Sprint y répond. La première semaine, nous cartographions vos problèmes, vos données et vos outils et nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester.",
+            "Il coûte 300 €, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez. Parfois, le résultat honnête de la première semaine est qu'un logiciel standard ferait l'affaire, et nous vous le dirons.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Faut-il passer d'Excel à Airtable ou à un logiciel métier sur mesure ?",
+          a: "Passez à un outil no-code comme Airtable si votre processus change encore et qu'une petite équipe l'utilise. Choisissez un logiciel sur mesure quand la même donnée est saisie deux fois, que des automatisations échouent sans que personne le remarque, ou que l'équipe sur le terrain ne peut pas l'utiliser sur un téléphone.",
+        },
+        {
+          q: "Quand un logiciel standard est-il le meilleur choix ?",
+          a: "Quand la tâche est la même dans toutes les entreprises comme la vôtre, par exemple la comptabilité ou la paie. Testez le logiciel sur une vraie semaine de travail. Si l'équipe peut finir chaque étape sans revenir à Excel, il convient.",
+        },
+        {
+          q: "Quels sont les signes qu'un outil no-code ne suffit plus ?",
+          a: "Des données saisies à deux endroits, des automatisations qui cassent en silence, une seule personne qui comprend comment tout est construit, des écrans inutilisables sur un téléphone, aucun moyen de montrer des choses différentes à chacun, et une facture qui augmente avec chaque utilisateur.",
+        },
+        {
+          q: "Faut-il remplacer tous nos outils si nous faisons construire un système sur mesure ?",
+          a: "Non. Une bonne première version garde les outils qui fonctionnent, comme votre outil de comptabilité et votre service de paiement, et s'y connecte. Elle remplace seulement le processus où votre équipe recopie des données à la main.",
+        },
+        {
+          q: "PRIONATION peut-il travailler avec les outils no-code que nous avons déjà ?",
+          a: "Oui. Nous travaillons avec Google Sheets, Airtable, Notion, Stripe, Slack et WhatsApp. Un nouveau système peut les lire, leur envoyer des données, ou les remplacer étape par étape.",
+        },
+        {
+          q: "Comment savoir quelle option nous convient ?",
+          a: "Un Blueprint Sprint de deux semaines, pour 300 €, cartographie vos problèmes, vos données et vos outils et se termine par une démo fonctionnelle. Vous gardez le plan, la feuille de route et la démo, et si un logiciel standard ferait l'affaire, nous vous le disons.",
         },
       ],
     },

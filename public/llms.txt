@@ -36,6 +36,7 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Guides overview](https://www.prionation.io/en/guides): Plain answers for owners replacing spreadsheets
 - [What a custom operations system costs](https://www.prionation.io/en/guides/custom-operations-system-cost): What decides the price, what you keep paying after launch, and how to get a fixed price before you commit
 - [How to scope a system that replaces your spreadsheets](https://www.prionation.io/en/guides/scope-system-to-replace-spreadsheets): A one-page brief any owner can write: the job, the people, the data, the tools, the rules and the date
+- [Custom system, no-code tool or off-the-shelf app](https://www.prionation.io/en/guides/custom-system-vs-no-code-vs-off-the-shelf): When a spreadsheet or a no-code tool is still right, the signs you have outgrown it, and when your own system is worth it
 - [Fixed price vs hourly for custom software](https://www.prionation.io/en/guides/fixed-price-vs-hourly-custom-software): Who carries the risk when work takes longer, and what makes a fixed price one you can trust
 
 ## Intelligence (research)

@@ -643,6 +643,104 @@ export const pagesEn: LocalePages = {
         },
       ],
     },
+
+    "custom-system-vs-no-code-vs-off-the-shelf": {
+      navLabel: "Custom, no-code or off-the-shelf",
+      seoTitle: "Custom system, no-code tool or off-the-shelf app · PRIONATION",
+      metaDescription:
+        "When a spreadsheet or a no-code tool is still the right choice, the signs you have outgrown it, and when a ready-made app or your own system fits better.",
+      badge: "Guide · Choosing",
+      tldr: "Stay on a spreadsheet or a no-code tool while your process is still changing and few people use it. Buy an off-the-shelf app when your process is the same as everyone else's. Build your own system when the way you work is what makes your business different and your team keeps working around the tools. Most businesses end up with a mix: one system of their own for the core job, connected to ready-made tools for the rest.",
+      h1: "Custom system, no-code tool or off-the-shelf app: which one fits your business",
+      intro: [
+        "Owners who have outgrown Excel usually hear three answers. Move everything to a no-code tool such as Airtable or Notion. Buy an app made for your industry. Or have a system built for you. Each answer is right for some businesses and wrong for others.",
+        "We build custom systems, and we also work with Airtable, Notion and Google Sheets every week. This guide says plainly when each option fits, including when you should not hire someone like us.",
+      ],
+      sections: [
+        {
+          h2: "The three options in plain words",
+          body: [
+            "A no-code tool is a smarter spreadsheet. You build your own tables, forms and automations without a developer. It is quick to start and easy to change.",
+            "An off-the-shelf app is a finished product made for a common job: accounting, payroll, a restaurant till, a booking calendar. You adapt your way of working to the app.",
+            "A custom system is built around how your business already works. It costs more at the start, and it is the only one of the three where the screens, the rules and the data are decided by you.",
+          ],
+        },
+        {
+          h2: "When a spreadsheet or a no-code tool is still the right choice",
+          body: [
+            "Stay where you are if your process is still changing every month. A spreadsheet is the cheapest place to find out how the job should work, and building a system around a process that is not settled wastes money.",
+            "Stay if only a few people use it and they sit near each other. Most spreadsheet problems come from many hands and many copies, and a small team can avoid both.",
+            "A no-code tool is a good next step when the spreadsheet has become several linked sheets and you want forms, views and simple automations without paying for a build.",
+          ],
+        },
+        {
+          h2: "Signs you have outgrown it",
+          body: [
+            "The same data is typed in two places, and the two do not always match.",
+            "An automation stopped working and nobody noticed for days, because it failed without telling anyone.",
+            "Only one person understands how the base is wired, and everyone is afraid to change it.",
+            "Your team in the field needs it on a phone, and the screens were made for a desk.",
+            "You need different people to see different things, and the tool shares either everything or nothing.",
+            "The bill grows with every person you add, while most of them only need to tick a box.",
+          ],
+        },
+        {
+          h2: "When an off-the-shelf app fits",
+          body: [
+            "Buy a ready-made app when the job is the same in every business like yours. Accounting, payroll and email are the clear cases. Thousands of companies have paid for those features already, and you will not build them better.",
+            "Test it on one real week of work before you commit. If your team can do every step inside the app, keep it. If they export to Excel to finish the job, the app does not fit, and you will end up paying for both.",
+          ],
+        },
+        {
+          h2: "When your own system is worth it",
+          body: [
+            "Build when the way you take orders, plan jobs or price work is what makes customers choose you, and no ready-made app follows it.",
+            "Build when several tools each hold a part of the job and your team is the glue between them, copying from one to the other all day.",
+            "One of our clients, the French transport marketplace Expeditop, went from Airtable and n8n to its own platform, with about 70 updates in two months. The no-code setup was the right way to start, and it showed what the business needed before anything was built.",
+          ],
+        },
+        {
+          h2: "You do not have to choose only one",
+          body: [
+            "The best result is usually a mix. Keep the accounting tool, the payment service and the messaging app your team already knows. Build one system for the core job, and connect it to the rest so data is typed once.",
+            "This also keeps the first version small. A system that handles one job from start to finish and sends its numbers to the tools you already have can be live much sooner than one that tries to replace everything.",
+          ],
+        },
+        {
+          h2: "How to decide in two weeks",
+          body: [
+            "If you are not sure which side of the line you are on, a Blueprint Sprint answers it. In week one we map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click.",
+            "It costs €300, and you keep the blueprint, the roadmap and the demo even if you stop. Sometimes the honest result of week one is that a ready-made app would do the job, and we will tell you so.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Should we move from Excel to Airtable or to a custom system?",
+          a: "Move to a no-code tool such as Airtable if your process is still changing and a small team uses it. Choose a custom system when the same data is typed twice, automations fail without anyone noticing, or the team in the field cannot use it on a phone.",
+        },
+        {
+          q: "When is an off-the-shelf app the better choice?",
+          a: "When the job is the same in every business like yours, such as accounting or payroll. Test the app on one real week of work. If the team can finish every step inside it without going back to Excel, it fits.",
+        },
+        {
+          q: "What are the signs that we have outgrown a no-code tool?",
+          a: "Data typed in two places, automations that break quietly, one person who alone understands how it is wired, screens that do not work on a phone, no way to show different things to different people, and a bill that grows with every user.",
+        },
+        {
+          q: "Do we have to replace all our tools if we build a custom system?",
+          a: "No. A good first version keeps the tools that work, such as your accounting tool and your payment service, and connects to them. It replaces only the job where your team is copying data by hand.",
+        },
+        {
+          q: "Can PRIONATION work with the no-code tools we already have?",
+          a: "Yes. We work with Google Sheets, Airtable, Notion, Stripe, Slack and WhatsApp. A new system can read from them, send data to them, or replace them step by step.",
+        },
+        {
+          q: "How do we find out which option fits us?",
+          a: "A two-week Blueprint Sprint for €300 maps your problems, data and tools and ends with a working demo. You keep the blueprint, the roadmap and the demo, and if a ready-made app would do the job, we say so.",
+        },
+      ],
+    },
   },
 
   showcases: {

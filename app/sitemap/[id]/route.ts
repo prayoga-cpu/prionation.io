@@ -35,6 +35,13 @@ function coreEntries(): Entry[] {
       lastmod,
     },
     { path: "/ai-product-engineering-for-mid-market-companies/glossary", changefreq: "monthly", priority: 0.7, lastmod },
+    // Section index pages: each lists and links every page of its section.
+    ...SITEMAP_SECTIONS.map((s) => ({
+      path: `/${s}`,
+      changefreq: "monthly" as const,
+      priority: 0.6,
+      lastmod,
+    })),
   ];
 }
 

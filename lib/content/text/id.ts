@@ -643,6 +643,104 @@ export const pagesId: LocalePages = {
         },
       ],
     },
+
+    "custom-system-vs-no-code-vs-off-the-shelf": {
+      navLabel: "Custom, no-code, atau siap pakai",
+      seoTitle: "Sistem custom, tool no-code, atau aplikasi siap pakai · PRIONATION",
+      metaDescription:
+        "Kapan spreadsheet atau tool no-code masih pilihan yang tepat, tanda bahwa Anda sudah butuh lebih, dan kapan aplikasi siap pakai atau sistem sendiri lebih cocok.",
+      badge: "Panduan · Memilih",
+      tldr: "Tetap pakai spreadsheet atau tool no-code selama proses Anda masih sering berubah dan hanya sedikit orang yang memakainya. Beli aplikasi siap pakai jika proses Anda sama dengan bisnis lain. Bangun sistem sendiri jika cara kerja Anda adalah hal yang membedakan bisnis Anda dan tim terus mengakali tool yang ada. Kebanyakan bisnis akhirnya memakai campuran: satu sistem sendiri untuk pekerjaan inti, terhubung dengan tool siap pakai untuk sisanya.",
+      h1: "Sistem custom, tool no-code, atau aplikasi siap pakai: mana yang cocok untuk bisnis Anda",
+      intro: [
+        "Pemilik bisnis yang sudah kewalahan dengan Excel biasanya mendengar tiga jawaban. Pindahkan semuanya ke tool no-code seperti Airtable atau Notion. Beli aplikasi yang dibuat untuk industri Anda. Atau minta dibuatkan sistem sendiri. Setiap jawaban benar untuk sebagian bisnis dan salah untuk yang lain.",
+        "Kami membangun sistem custom, dan setiap minggu kami juga bekerja dengan Airtable, Notion, dan Google Sheets. Panduan ini menjelaskan dengan terus terang kapan setiap pilihan cocok, termasuk kapan Anda tidak perlu menyewa tim seperti kami.",
+      ],
+      sections: [
+        {
+          h2: "Tiga pilihan dalam bahasa sederhana",
+          body: [
+            "Tool no-code adalah spreadsheet yang lebih pintar. Anda membuat tabel, formulir, dan otomatisasi sendiri tanpa developer. Cepat dimulai dan mudah diubah.",
+            "Aplikasi siap pakai adalah produk jadi untuk pekerjaan yang umum: akuntansi, penggajian, kasir restoran, kalender booking. Anda yang menyesuaikan cara kerja dengan aplikasinya.",
+            "Sistem custom dibangun mengikuti cara kerja bisnis Anda yang sudah ada. Biaya awalnya lebih besar, dan hanya di sini layar, aturan, dan datanya ditentukan oleh Anda.",
+          ],
+        },
+        {
+          h2: "Kapan spreadsheet atau tool no-code masih pilihan yang tepat",
+          body: [
+            "Tetap di tempat Anda sekarang jika proses Anda masih berubah setiap bulan. Spreadsheet adalah tempat paling murah untuk menemukan cara kerja yang pas, dan membangun sistem untuk proses yang belum stabil hanya membuang uang.",
+            "Tetap di sana jika hanya beberapa orang yang memakainya dan mereka bekerja berdekatan. Sebagian besar masalah spreadsheet datang dari terlalu banyak tangan dan terlalu banyak salinan, dan tim kecil bisa menghindari keduanya.",
+            "Tool no-code adalah langkah berikutnya yang baik ketika spreadsheet sudah menjadi beberapa sheet yang saling terhubung dan Anda ingin formulir, tampilan, dan otomatisasi sederhana tanpa membayar pembangunan sistem.",
+          ],
+        },
+        {
+          h2: "Tanda bahwa Anda sudah butuh lebih",
+          body: [
+            "Data yang sama diketik di dua tempat, dan keduanya tidak selalu cocok.",
+            "Sebuah otomatisasi berhenti bekerja dan tidak ada yang sadar selama berhari-hari, karena gagal tanpa pemberitahuan.",
+            "Hanya satu orang yang paham bagaimana semuanya dirangkai, dan semua orang takut mengubahnya.",
+            "Tim di lapangan membutuhkannya di ponsel, sedangkan layarnya dibuat untuk meja kantor.",
+            "Anda perlu orang yang berbeda melihat hal yang berbeda, sedangkan tool-nya membagikan semuanya atau tidak sama sekali.",
+            "Tagihan naik setiap kali Anda menambah orang, padahal kebanyakan dari mereka hanya perlu mencentang satu kotak.",
+          ],
+        },
+        {
+          h2: "Kapan aplikasi siap pakai cocok",
+          body: [
+            "Beli aplikasi siap pakai jika pekerjaannya sama di setiap bisnis seperti milik Anda. Akuntansi, penggajian, dan email adalah contoh yang jelas. Ribuan perusahaan sudah membayar untuk fitur itu, dan Anda tidak akan membuatnya lebih baik.",
+            "Uji dengan satu minggu kerja yang nyata sebelum berkomitmen. Jika tim bisa mengerjakan setiap langkah di dalam aplikasi, pertahankan. Jika mereka mengekspor ke Excel untuk menyelesaikan pekerjaan, aplikasinya tidak cocok, dan Anda akan membayar keduanya.",
+          ],
+        },
+        {
+          h2: "Kapan sistem sendiri sepadan dengan biayanya",
+          body: [
+            "Bangun sistem sendiri jika cara Anda menerima pesanan, mengatur pekerjaan, atau menentukan harga adalah alasan pelanggan memilih Anda, dan tidak ada aplikasi siap pakai yang mengikutinya.",
+            "Bangun jika beberapa tool masing-masing memegang sebagian pekerjaan dan tim Anda menjadi penghubungnya, menyalin dari satu ke yang lain sepanjang hari.",
+            "Salah satu klien kami, marketplace transportasi Prancis Expeditop, beralih dari Airtable dan n8n ke platform miliknya sendiri, dengan sekitar 70 pembaruan dalam dua bulan. No-code adalah cara yang tepat untuk memulai, dan dari situ terlihat apa yang dibutuhkan bisnisnya sebelum apa pun dibangun.",
+          ],
+        },
+        {
+          h2: "Anda tidak harus memilih satu saja",
+          body: [
+            "Hasil terbaik biasanya campuran. Pertahankan tool akuntansi, layanan pembayaran, dan aplikasi pesan yang sudah dikenal tim Anda. Bangun satu sistem untuk pekerjaan inti, lalu hubungkan dengan yang lain supaya data cukup diketik sekali.",
+            "Cara ini juga menjaga versi pertama tetap kecil. Sistem yang menangani satu pekerjaan dari awal sampai akhir dan mengirim angkanya ke tool yang sudah Anda punya bisa tayang jauh lebih cepat daripada sistem yang mencoba mengganti semuanya.",
+          ],
+        },
+        {
+          h2: "Cara memutuskan dalam dua minggu",
+          body: [
+            "Jika Anda belum yakin berada di sisi mana, Blueprint Sprint bisa menjawabnya. Di minggu pertama kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua kami membangun demo yang berfungsi dan bisa Anda coba.",
+            "Biayanya €300, dan blueprint, roadmap, serta demo tetap menjadi milik Anda meskipun Anda berhenti. Kadang hasil jujur dari minggu pertama adalah aplikasi siap pakai sudah cukup, dan kami akan mengatakannya.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Sebaiknya pindah dari Excel ke Airtable atau ke sistem custom?",
+          a: "Pindah ke tool no-code seperti Airtable jika proses Anda masih berubah dan dipakai tim kecil. Pilih sistem custom jika data yang sama diketik dua kali, otomatisasi gagal tanpa ada yang sadar, atau tim di lapangan tidak bisa memakainya di ponsel.",
+        },
+        {
+          q: "Kapan aplikasi siap pakai menjadi pilihan yang lebih baik?",
+          a: "Ketika pekerjaannya sama di setiap bisnis seperti milik Anda, misalnya akuntansi atau penggajian. Uji aplikasinya dengan satu minggu kerja yang nyata. Jika tim bisa menyelesaikan setiap langkah tanpa kembali ke Excel, aplikasinya cocok.",
+        },
+        {
+          q: "Apa tanda bahwa tool no-code sudah tidak cukup?",
+          a: "Data diketik di dua tempat, otomatisasi rusak diam-diam, hanya satu orang yang paham cara semuanya dirangkai, layar yang tidak nyaman di ponsel, tidak bisa menampilkan hal berbeda untuk orang berbeda, dan tagihan yang naik setiap menambah pengguna.",
+        },
+        {
+          q: "Apakah semua tool harus diganti jika kami membangun sistem custom?",
+          a: "Tidak. Versi pertama yang baik mempertahankan tool yang sudah berjalan, seperti tool akuntansi dan layanan pembayaran Anda, lalu terhubung dengannya. Yang diganti hanya pekerjaan di mana tim Anda menyalin data dengan tangan.",
+        },
+        {
+          q: "Apakah PRIONATION bisa bekerja dengan tool no-code yang sudah kami pakai?",
+          a: "Ya. Kami bekerja dengan Google Sheets, Airtable, Notion, Stripe, Slack, dan WhatsApp. Sistem baru bisa membaca dari tool itu, mengirim data ke sana, atau menggantinya selangkah demi selangkah.",
+        },
+        {
+          q: "Bagaimana cara mengetahui pilihan mana yang cocok untuk kami?",
+          a: "Blueprint Sprint selama dua minggu seharga €300 memetakan masalah, data, dan tool Anda dan berakhir dengan demo yang berfungsi. Blueprint, roadmap, dan demo tetap milik Anda, dan jika aplikasi siap pakai sudah cukup, kami akan mengatakannya.",
+        },
+      ],
+    },
   },
 
   showcases: {

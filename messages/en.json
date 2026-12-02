@@ -993,12 +993,13 @@
       "name": "Your name",
       "contact": "Email or WhatsApp",
       "company": "Company and team size",
-      "bottleneck": "What slows you down?"
+      "bottleneck": "What slows you down?",
+      "whatsapp": "WhatsApp number"
     },
     "placeholders": {
       "name": "e.g. Marie Dupont",
       "email": "marie@acme.fr",
-      "whatsapp": "WhatsApp, e.g. +33 6 12 34 56 78",
+      "whatsapp": "WhatsApp, e.g. {example}",
       "company": "e.g. Acme Logistics",
       "team_size": "Team size",
       "bottleneck": "One sentence is enough. e.g. Orders are typed twice, in Excel and in WhatsApp."
@@ -1014,7 +1015,7 @@
       "required": "Please fill this in.",
       "contact": "Add an email or a WhatsApp number.",
       "email": "Please enter a valid email address.",
-      "whatsapp": "Please enter a valid phone number, with the country code.",
+      "whatsapp": "Please enter a valid phone number.",
       "bottleneck": "Tell us a little more: one sentence is enough.",
       "api": "Something went wrong. Please try again, or email us."
     },
@@ -1135,5 +1136,11 @@
     "eyebrow": "09 · RESOURCES",
     "title": "The knowledge base.",
     "link": "Explore all articles"
+  },
+  "PhoneField": {
+    "country": "Country code: {country}, +{code}",
+    "search": "Search a country or code",
+    "list": "Countries",
+    "empty": "No country found"
   }
 }

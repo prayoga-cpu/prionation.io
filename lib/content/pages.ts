@@ -431,6 +431,32 @@ export const pages: PageMeta[] = [
       "/showcases/acte",
     ],
   },
+  // Added 2026-12-02: the comparison owners make before they call anyone.
+  {
+    slug: "custom-system-vs-no-code-vs-off-the-shelf",
+    section: "guides",
+    status: "published",
+    seoTitle: "Custom system, no-code tool or off-the-shelf app · PRIONATION",
+    metaDescription:
+      "When a spreadsheet or a no-code tool is still the right choice, the signs you have outgrown it, and when a ready-made app or your own system fits better.",
+    ogTitle: "Custom system, no-code tool or off-the-shelf app · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: [
+      "custom software vs no-code vs off-the-shelf",
+      "outgrown Airtable or Excel",
+      "when to build custom business software",
+    ],
+    interlinkTo: [
+      "/guides/custom-operations-system-cost",
+      "/guides/scope-system-to-replace-spreadsheets",
+      "/showcases/expeditop",
+    ],
+  },
 
   // ── INTELLIGENCE ──────────────────────────────────────────────────────────
   {

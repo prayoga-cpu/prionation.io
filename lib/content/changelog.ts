@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.14.1";
+export const CURRENT_VERSION = "3.16.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,28 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.16.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Phone number field with a country picker",
+    items: [
+      "The WhatsApp number in the Blueprint Sprint form and in the Meet Us booking form now has a country picker with the flag and calling code. It starts on the country your device suggests and you can search the list by name or code, in English, French or Indonesian.",
+      "Pasting a number that already carries its code, such as +62 812… or 0033 6…, selects the right country and keeps only the rest of the number.",
+      "The picker works with the keyboard and with screen readers, and the number is checked for a plausible length before the form is sent.",
+    ],
+  },
+  {
+    version: "3.15.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "New guide: custom system, no-code tool or off-the-shelf app",
+    items: [
+      "New guide in English, French and Indonesian for owners deciding between staying on a spreadsheet or a no-code tool, buying a ready-made app, and having their own system built. It says when each one fits, including when not to hire us.",
+      "The French guides now use the words French buyers and agency directories use for this work, 'logiciel métier sur mesure', in their titles and first answers.",
+      "The four section index pages (showcases, frameworks, guides, intelligence) are now listed in the sitemap.",
+    ],
+  },
   {
     version: "3.14.1",
     bump: "patch",

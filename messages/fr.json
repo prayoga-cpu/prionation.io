@@ -993,12 +993,13 @@
       "name": "Votre nom",
       "contact": "E-mail ou WhatsApp",
       "company": "Entreprise et taille de l'équipe",
-      "bottleneck": "Qu'est-ce qui vous ralentit ?"
+      "bottleneck": "Qu'est-ce qui vous ralentit ?",
+      "whatsapp": "Numéro WhatsApp"
     },
     "placeholders": {
       "name": "ex. Marie Dupont",
       "email": "marie@acme.fr",
-      "whatsapp": "WhatsApp, ex. +33 6 12 34 56 78",
+      "whatsapp": "WhatsApp, ex. {example}",
       "company": "ex. Acme Logistique",
       "team_size": "Taille de l'équipe",
       "bottleneck": "Une phrase suffit. ex. Les commandes sont saisies deux fois, dans Excel et dans WhatsApp."
@@ -1014,7 +1015,7 @@
       "required": "Merci de remplir ce champ.",
       "contact": "Ajoutez un e-mail ou un numéro WhatsApp.",
       "email": "Merci de saisir une adresse e-mail valide.",
-      "whatsapp": "Merci de saisir un numéro valide, avec l'indicatif du pays.",
+      "whatsapp": "Merci de saisir un numéro de téléphone valide.",
       "bottleneck": "Dites-nous-en un peu plus : une phrase suffit.",
       "api": "Une erreur est survenue. Réessayez, ou écrivez-nous par e-mail."
     },
@@ -1135,5 +1136,11 @@
     "eyebrow": "09 · RESSOURCES",
     "title": "La base de connaissances.",
     "link": "Voir tous les articles"
+  },
+  "PhoneField": {
+    "country": "Indicatif du pays : {country}, +{code}",
+    "search": "Chercher un pays ou un indicatif",
+    "list": "Pays",
+    "empty": "Aucun pays trouvé"
   }
 }

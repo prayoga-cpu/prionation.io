@@ -5,7 +5,9 @@ import { useLocale, useTranslations } from "next-intl";
 import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { Icon } from "../../icons";
 import { Btn } from "../../ui/Atoms";
+import { PhoneField, usePhoneCountry } from "../../ui/PhoneField";
 import { formatEmail } from "@/lib/forms/format";
+import { EMPTY_PHONE, isPlausible, toInternational, type PhoneValue } from "@/lib/forms/phone";
 import { trackEvent } from "@/lib/analytics/events";
 import { getAttribution } from "@/lib/analytics/attribution";
 import { TEAM_SIZES } from "@/lib/forms/schemas";
@@ -29,7 +31,6 @@ const EMPTY_FORM: FormState = {
 };
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const PHONE_RE = /^\+?[0-9 ().-]{6,24}$/;
 const BOTTLENECK_MIN = 10;
 
 const INPUT_CLS =
@@ -69,6 +70,12 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
   const [turnstileToken, setTurnstileToken] = useState(!securityEnabled || isDev ? "dev-bypass" : "");
   const turnstileRef = useRef<TurnstileInstance>(null);
 
+  // The WhatsApp number lives beside the form: its country and what was typed
+  // after the calling code. `form.whatsapp` stays "" and is not used.
+  const [phone, setPhone] = useState<PhoneValue>(EMPTY_PHONE);
+  const phoneCountry = usePhoneCountry(phone);
+  const whatsappValue = () => toInternational(phoneCountry.dial, phone.national);
+
   const u = (k: FieldKey, v: string) => {
     setForm((f) => ({ ...f, [k]: v }));
     setErrors((e) => ({ ...e, [k]: false, ...(k === "email" || k === "whatsapp" ? { contact: false } : {}) }));
@@ -82,10 +89,10 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
     if (!form.teamSize) errs.teamSize = true;
     if (form.bottleneck.trim().length < BOTTLENECK_MIN) errs.bottleneck = true;
     const email = form.email.trim();
-    const whatsapp = form.whatsapp.trim();
-    if (!email && !whatsapp) errs.contact = true;
+    const typedPhone = phone.national.trim() !== "";
+    if (!email && !typedPhone) errs.contact = true;
     if (email && !EMAIL_RE.test(email)) errs.email = true;
-    if (whatsapp && (!PHONE_RE.test(whatsapp) || whatsapp.replace(/\D/g, "").length < 6)) errs.whatsapp = true;
+    if (typedPhone && !isPlausible(phoneCountry.dial, phone.national)) errs.whatsapp = true;
     setErrors(errs);
     return Object.keys(errs).length === 0;
   };
@@ -108,7 +115,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
           type: "intake",
           yourName: form.yourName.trim(),
           email: form.email.trim(),
-          whatsapp: form.whatsapp.trim(),
+          whatsapp: whatsappValue(),
           company: form.company.trim(),
           teamSize: form.teamSize,
           bottleneck: form.bottleneck.trim(),
@@ -130,7 +137,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
         trackEvent("intake_submit", {
           teamSize: form.teamSize,
           placement,
-          contact: form.email.trim() ? (form.whatsapp.trim() ? "both" : "email") : "whatsapp",
+          contact: form.email.trim() ? (whatsappValue() ? "both" : "email") : "whatsapp",
           channel: attribution.channel ?? "unknown",
         });
         (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.("track", "Lead", {
@@ -184,11 +191,16 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
               aria-invalid={!!(errors.email || errors.contact)}
               className={`${INPUT_CLS} ${border(errors.email || errors.contact)}`}
             />
-            <input
-              type="tel" autoComplete="tel" value={form.whatsapp} aria-label={t("placeholders.whatsapp")}
-              onChange={(e) => u("whatsapp", e.target.value.replace(/[^\d\s+().-]/g, ""))} placeholder={t("placeholders.whatsapp")}
-              aria-invalid={!!(errors.whatsapp || errors.contact)}
-              className={`${INPUT_CLS} ${border(errors.whatsapp || errors.contact)}`}
+            <PhoneField
+              value={phone}
+              onChange={(next) => {
+                setPhone(next);
+                setErrors((e) => ({ ...e, whatsapp: false, contact: false }));
+                if (apiError) setApiError(false);
+              }}
+              invalid={!!(errors.whatsapp || errors.contact)}
+              ariaLabel={t("labels.whatsapp")}
+              placeholder={(example) => t("placeholders.whatsapp", { example })}
             />
           </div>
           {errors.contact ? <FError>{t("errors.contact")}</FError>
