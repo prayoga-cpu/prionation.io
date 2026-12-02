@@ -922,7 +922,39 @@
     "more": "En savoir plus",
     "manage": "Gérer les cookies"
   },
+  "Lab": {
+    "label": "LAB",
+    "title": "Des outils créés pour nous. Gratuits pour vous.",
+    "intro": "En plus des projets clients, nous créons et exploitons nos propres logiciels. Ce sont nos produits, et tout le monde peut les utiliser.",
+    "dock_label": "Nos propres applications",
+    "open": "Ouvrir l'application",
+    "story": "COMMENT NOUS L'AVONS CONSTRUIT",
+    "try": "Essayer ici",
+    "try_hint": "La vraie application, dans cette page. Sans compte.",
+    "live_hint": "C'est l'application en direct. Ce que vous saisissez est enregistré dans votre navigateur.",
+    "close": "Revenir aux captures",
+    "frame_title": "{name}, en direct",
+    "bridge": "Envie d'un outil comme celui-ci, conçu pour votre entreprise ?",
+    "bridge_cta": "Démarrer pour 300 €",
+    "apps": {
+      "clipbored": {
+        "tag": "NOTRE PRODUIT · GRATUIT",
+        "tagline": "presse-papiers et tâches dans une seule application",
+        "body": "Gardez au même endroit ce que vous copiez et ce que vous devez faire. Le presse-papiers a un historique que vous pouvez rechercher, épingler et étiqueter. La liste de tâches comprend « Call Evan tomorrow 4pm ».",
+        "image_alt": "Clipbored sur ordinateur : le presse-papiers à gauche et la liste de tâches à droite (données d'exemple)",
+        "facts": [
+          "Fonctionne hors ligne, sans compte",
+          "S'installe sur téléphone et ordinateur",
+          "5 langues, 25 thèmes"
+        ]
+      }
+    }
+  },
   "ShowcaseImages": {
+    "clipbored": [
+      "Vue d'ensemble de Clipbored : historique du presse-papiers, tâches saisies en langage courant, palette de commandes et usage hors ligne (données d'exemple)",
+      "Douze des 25 thèmes de Clipbored sur téléphone, de la console rétro aux cartes en relief (données d'exemple)"
+    ],
     "epidom": [
       "Commande en ligne Epidom sur mobile : la page de commande du café de démonstration, puis son menu avec photos et prix (données d’exemple)",
       "Le POS web d’Epidom : l’écran de caisse avec le menu des pâtisseries, une commande de trois articles et la file de commandes (café de démonstration, données d’exemple)",

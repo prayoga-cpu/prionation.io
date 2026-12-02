@@ -101,6 +101,15 @@ export const SHOWCASE_IMAGES: Record<string, ShowcaseImages> = {
     "/work/glvitrclean-before-after.png",
     "/work/glvitrclean-mobile.png",
   ],
+  // Our own app (see lib/content/lab.ts), not client work. The desktop frame is
+  // Clipbored's own store screenshot; the other two are its marketing images
+  // (the themes one cropped to its two rows of phones). All three are generated
+  // from the real app with sample data by its Playwright image run (2026-12-01).
+  clipbored: [
+    "/work/clipbored-desktop-2026-12.png",
+    "/work/clipbored-features-2026-12.png",
+    "/work/clipbored-themes-2026-12.png",
+  ],
 };
 
 export const pages: PageMeta[] = [
@@ -350,6 +359,28 @@ export const pages: PageMeta[] = [
       "tax credit claim compliance website",
     ],
     interlinkTo: [ANCHOR_PATH, "/showcases/serrurier-paris-express"],
+  },
+  // PRIONATION's own product (homepage Lab dock), not a client case study.
+  {
+    slug: "clipbored",
+    section: "showcases",
+    status: "published",
+    seoTitle: "Clipbored — free clipboard and to-do app, built in-house · PRIONATION",
+    metaDescription:
+      "Clipbored is PRIONATION's own free app: a clipboard with history and a to-do list in one place. It works offline and without an account, in 5 languages. Try it on this page.",
+    ogTitle: "Clipbored — our own clipboard and to-do app · PRIONATION.io",
+    audience: "mixed",
+    schema: "Article",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
+    sitemapPriority: 0.8,
+    changeFreq: "monthly",
+    tier1Keywords: [
+      "clipboard manager with to-do list",
+      "offline-first installable web app",
+      "local-first PWA with cloud sync",
+    ],
+    interlinkTo: [ANCHOR_PATH, "/methodology/owned-infrastructure", "/showcases/epidom"],
   },
 
   // ── FRAMEWORKS ────────────────────────────────────────────────────────────

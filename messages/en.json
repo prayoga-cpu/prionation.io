@@ -922,7 +922,39 @@
     "more": "Learn more",
     "manage": "Cookie settings"
   },
+  "Lab": {
+    "label": "LAB",
+    "title": "Tools we built for ourselves. Free for you.",
+    "intro": "Besides client work, we build and run software of our own. These are our products, and anyone can use them.",
+    "dock_label": "Our own apps",
+    "open": "Open the app",
+    "story": "HOW WE BUILT IT",
+    "try": "Try it right here",
+    "try_hint": "The real app, running in this page. No account needed.",
+    "live_hint": "This is the live app. What you type is saved in your browser.",
+    "close": "Back to screenshots",
+    "frame_title": "{name}, running live",
+    "bridge": "Want a tool like this built around your business?",
+    "bridge_cta": "Start for €300",
+    "apps": {
+      "clipbored": {
+        "tag": "OUR OWN PRODUCT · FREE",
+        "tagline": "clipboard and to-do in one app",
+        "body": "Keep what you copy and what you need to do in one place. The clipboard has a history you can search, pin and tag. The to-do list understands “Call Evan tomorrow 4pm”.",
+        "image_alt": "Clipbored on a computer: the clipboard on the left and the to-do list on the right (sample data)",
+        "facts": [
+          "Works offline, no account needed",
+          "Installs on phone and computer",
+          "5 languages, 25 themes"
+        ]
+      }
+    }
+  },
   "ShowcaseImages": {
+    "clipbored": [
+      "Clipbored overview: clipboard history, tasks typed in plain words, the command palette and offline use (sample data)",
+      "Twelve of Clipbored's 25 themes on phones, from retro handheld to raised cards (sample data)"
+    ],
     "epidom": [
       "Epidom online ordering on phones: the demo café's ordering page, then its menu with photos and prices (sample data)",
       "Epidom web POS: the cashier screen with the pastry menu, a three-item order and the order queue (demo café, sample data)",

@@ -1671,6 +1671,92 @@ export const pagesId: LocalePages = {
         },
       ],
     },
+    // PRIONATION's own product (homepage Lab dock), not a client case study.
+    clipbored: {
+      navLabel: "Clipbored",
+      seoTitle: "Clipbored — aplikasi clipboard dan to-do gratis buatan kami · PRIONATION",
+      metaDescription: "Clipbored adalah aplikasi gratis milik PRIONATION: clipboard dengan riwayat dan daftar tugas di satu tempat. Bekerja offline, tanpa akun, dalam 5 bahasa. Coba langsung di halaman ini.",
+      badge: "Showcase · Produk kami sendiri · Gratis",
+      tldr: "Clipbored adalah aplikasi web gratis yang dibuat dan dijalankan oleh PRIONATION. Ini produk kami sendiri, bukan proyek klien. Aplikasi ini menyimpan apa yang Anda salin dan apa yang perlu Anda kerjakan di satu tempat: clipboard dengan riwayat yang bisa dicari, dan daftar tugas yang mengerti “Call Evan tomorrow 4pm”. Aplikasi ini bekerja offline dan tanpa akun, bisa dipasang di ponsel atau komputer, dan tersedia dalam 5 bahasa dan 25 tema. Sinkronisasi cloud antarperangkat adalah opsi berbayar.",
+      h1: "Clipbored: aplikasi clipboard dan to-do milik kami sendiri, gratis dipakai",
+      intro: [
+        "Clipbored adalah produk yang kami miliki dan jalankan sendiri, aktif di clip.prionation.io. Tidak ada klien yang memesannya. Versi pertamanya rilis pada Juni 2025, dan kami membangunnya ulang pada November dan Desember 2026 agar cukup andal untuk dipakai setiap hari.",
+        "Halaman ini menjelaskan apa yang dilakukannya, bagaimana aplikasi ini dibangun, dan mengapa studio yang membuat perangkat lunak untuk bisnis lain tetap memelihara produk sendiri. Gambar di bawah berasal dari aplikasi yang sebenarnya. Di komputer, Anda juga bisa menjalankannya langsung di sini, tanpa meninggalkan halaman ini.",
+      ],
+      sections: [
+        {
+          h2: "Apa yang dilakukannya",
+          body: [
+            "Clipbored punya dua bagian. Clipboard menyimpan apa pun yang Anda tempel atau ketik, dengan riwayat yang bisa dicari, disematkan dan diberi tag. Tautan, warna, alamat email dan gambar dikenali, sehingga Anda bisa menyaring menurut jenisnya. Daftar tugas punya prioritas, tenggat dan arsip.",
+            "Tugas bisa diketik dengan bahasa sehari-hari: “Call Evan tomorrow 4pm p1” menjadi tugas untuk besok pukul 16.00 dengan prioritas tertinggi. Satu pintasan, Ctrl atau ⌘ K, membuka palet yang menjalankan perintah apa pun, mencari salinan, atau menyimpan tugas baru. Di layar lebar kedua bagian tampil berdampingan; di ponsel keduanya menjadi dua tab yang mudah dijangkau ibu jari.",
+          ],
+        },
+        {
+          h2: "Data Anda tetap di perangkat Anda",
+          body: [
+            "Clipbored bersifat local-first. Semuanya disimpan di perangkat, di penyimpanan browser, sehingga aplikasi bekerja tanpa akun dan tanpa koneksi. Sebuah service worker menjaga aplikasinya tetap tersedia saat offline, dan aplikasi ini bisa dipasang di ponsel atau komputer seperti aplikasi lain.",
+            "Clipboard sering dilewati teks sensitif. Karena itu riwayat punya pengaturan masa simpan 24 jam, 7 hari atau 30 hari, dan aturan opsional yang melewati kata sandi dan kunci. Sematan dan tag tidak pernah disinkronkan; keduanya tetap di perangkat.",
+          ],
+        },
+        {
+          h2: "Sinkronisasi yang tahan koneksi buruk",
+          body: [
+            "Sinkronisasi cloud antarperangkat adalah satu-satunya opsi berbayar. Saat aktif, setiap perubahan diantrekan di perangkat dan dikirim ketika koneksi memungkinkan, dengan percobaan ulang dan batas waktu. Perubahan yang dibuat saat offline jadi dikirim belakangan, bukan hilang.",
+            "Di server, setiap baris hanya bisa dibaca pemiliknya, dan pengguna tidak bisa memberi dirinya sendiri status premium. Pembayaran untuk saat ini manual: formulir permintaan, instruksi pembayaran dari tim kami, unggah bukti bayar, lalu persetujuan.",
+          ],
+        },
+        {
+          h2: "Pengingat, bahkan saat aplikasi ditutup",
+          body: [
+            "Pengguna yang sudah masuk dan mengaktifkan pengingat menerima notifikasi push 15 menit sebelum tenggat, bahkan saat aplikasi ditutup. Sebuah tugas terjadwal memeriksa pengingat yang jatuh tempo setiap menit, dan setiap pengingat diklaim satu kali agar hanya terkirim satu kali.",
+            "Di iPhone, push hanya sampai ke aplikasi yang sudah dipasang (Tambahkan ke Layar Utama, iOS 16.4 atau lebih baru). Tanpa masuk ke akun, pengingat tetap muncul selama aplikasi terbuka.",
+          ],
+        },
+        {
+          h2: "5 bahasa dan 25 tema",
+          body: [
+            "Aplikasi ini tersedia dalam bahasa Inggris, Prancis, Spanyol, Indonesia dan Mandarin. Ada 25 tema: ruang kerja yang bersih, konsol retro dengan huruf piksel, kartu timbul yang miring mengikuti penunjuk, dan lima tema dengan maskot piksel kecil yang mengikuti klik Anda.",
+            "Maskot tidak pernah menghalangi klik dan bisa disembunyikan. Kemiringan kartu dan gerakan maskot dimatikan bagi orang yang meminta perangkatnya mengurangi gerakan.",
+          ],
+        },
+        {
+          h2: "Bagaimana kami tahu aplikasi ini bekerja",
+          body: [
+            "Unit test mencakup bagian yang mudah salah secara halus: pengurai tugas berbahasa sehari-hari, jenis salinan, penyimpanan, sinkronisasi dan push. Migrasi database punya tesnya sendiri di Postgres sekali pakai. Tes end-to-end menjalankan build produksi di Chrome desktop, profil ponsel Android dan profil iPhone, termasuk pemeriksaan aksesibilitas otomatis, dan sebuah smoke test bisa dijalankan terhadap situs yang sudah tayang.",
+            "Tangkapan layar aplikasi dan gambar di halaman ini dibuat dari aplikasi yang sebenarnya oleh perangkat tes yang sama, dengan data contoh. Gambar itu menunjukkan tampilan aplikasi karena memang itulah aplikasinya.",
+          ],
+        },
+        {
+          h2: "Mengapa studio memelihara produknya sendiri",
+          body: [
+            "Pekerjaan klien selesai saat serah terima. Produk kami sendiri tidak: kami hidup dengan setiap keputusannya, dari penyimpanan offline sampai alur pembayaran, dan laporan bug datang kepada kami.",
+            "Pola di Clipbored adalah pola yang dibutuhkan banyak alat bisnis kecil: aplikasi web yang bisa dipasang, penyimpanan yang bekerja tanpa sinyal, notifikasi push, dan sinkronisasi yang tahan koneksi buruk. Jika bisnis Anda butuh alat seperti itu, Blueprint Sprint adalah tempat kami merancangnya.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah Clipbored gratis?",
+          a: "Ya. Clipboard, riwayatnya, daftar tugas, tema dan pemakaian offline semuanya gratis. Satu-satunya opsi berbayar adalah sinkronisasi cloud antarperangkat.",
+        },
+        {
+          q: "Apakah saya perlu akun?",
+          a: "Tidak. Clipbored bekerja tanpa akun. Masuk ke akun hanya diperlukan untuk sinkronisasi cloud, dan untuk pengingat push yang tiba saat aplikasi ditutup.",
+        },
+        {
+          q: "Di mana data saya disimpan?",
+          a: "Di perangkat Anda, di penyimpanan browser. Jika Anda mengaktifkan sinkronisasi cloud, teks clipboard, riwayat dan tugas Anda juga disimpan di server kami agar sampai ke perangkat Anda yang lain.",
+        },
+        {
+          q: "Apakah Clipbored proyek klien?",
+          a: "Bukan. PRIONATION yang merancang, membangun dan menjalankannya. Clipbored ditampilkan di sini sebagai produk kami sendiri, terpisah dari pekerjaan klien.",
+        },
+        {
+          q: "Bisakah PRIONATION membuat aplikasi seperti ini untuk bisnis saya?",
+          a: "Bisa. Aplikasi web yang bisa dipasang, bekerja offline, mengirim notifikasi dan tersinkron antarperangkat adalah jenis alat yang kami buat. Langkah pertamanya adalah Blueprint Sprint.",
+        },
+      ],
+    },
   },
 
   intelligence: {

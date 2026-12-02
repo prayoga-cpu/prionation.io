@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.13.3";
+export const CURRENT_VERSION = "3.14.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.14.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Lab: our own app, Clipbored, with a live try-it stage",
+    items: [
+      "New Lab section on the homepage, after the FAQ: a dock of our own apps, kept apart from client work. It opens with Clipbored, our free clipboard and to-do app.",
+      "On tablets and computers, one button swaps the screenshots for the real app running inside the page. Nothing from the app loads until the visitor asks for it, and phones get a link to the app instead.",
+      "New showcase page for Clipbored in English, French and Indonesian, written from its repository: what it does, how its data, sync and reminders work, and how it is tested. The page carries the same live stage and a WebApplication entry in its structured data.",
+      "The section ends on a line that leads back to the Blueprint Sprint form, and Clipbored is listed in the footer, the showcase index and llms.txt.",
+    ],
+  },
   {
     version: "3.13.3",
     bump: "patch",

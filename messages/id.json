@@ -922,7 +922,39 @@
     "more": "Selengkapnya",
     "manage": "Pengaturan cookie"
   },
+  "Lab": {
+    "label": "LAB",
+    "title": "Alat yang kami buat untuk kami sendiri. Gratis untuk Anda.",
+    "intro": "Selain proyek klien, kami membuat dan menjalankan perangkat lunak kami sendiri. Ini produk kami, dan siapa pun boleh memakainya.",
+    "dock_label": "Aplikasi kami sendiri",
+    "open": "Buka aplikasi",
+    "story": "CARA KAMI MEMBUATNYA",
+    "try": "Coba di sini",
+    "try_hint": "Aplikasi asli, berjalan di halaman ini. Tanpa akun.",
+    "live_hint": "Ini aplikasi yang sebenarnya. Yang Anda ketik disimpan di browser Anda.",
+    "close": "Kembali ke tangkapan layar",
+    "frame_title": "{name}, berjalan langsung",
+    "bridge": "Ingin alat seperti ini dibuat khusus untuk bisnis Anda?",
+    "bridge_cta": "Mulai dengan €300",
+    "apps": {
+      "clipbored": {
+        "tag": "PRODUK KAMI SENDIRI · GRATIS",
+        "tagline": "clipboard dan daftar tugas dalam satu aplikasi",
+        "body": "Simpan apa yang Anda salin dan apa yang perlu Anda kerjakan di satu tempat. Clipboard punya riwayat yang bisa dicari, disematkan dan diberi tag. Daftar tugas mengerti “Call Evan tomorrow 4pm”.",
+        "image_alt": "Clipbored di komputer: clipboard di kiri dan daftar tugas di kanan (data contoh)",
+        "facts": [
+          "Bekerja offline, tanpa akun",
+          "Bisa dipasang di ponsel dan komputer",
+          "5 bahasa, 25 tema"
+        ]
+      }
+    }
+  },
   "ShowcaseImages": {
+    "clipbored": [
+      "Ringkasan Clipbored: riwayat clipboard, tugas yang diketik dengan bahasa sehari-hari, palet perintah dan pemakaian offline (data contoh)",
+      "Dua belas dari 25 tema Clipbored di ponsel, dari konsol retro sampai kartu timbul (data contoh)"
+    ],
     "epidom": [
       "Pemesanan online Epidom di ponsel: halaman pemesanan kafe demo, lalu menunya dengan foto dan harga (data contoh)",
       "POS web Epidom: layar kasir dengan menu pastry, pesanan berisi tiga item, dan antrean pesanan (kafe demo, data contoh)",

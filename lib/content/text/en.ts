@@ -1670,6 +1670,92 @@ export const pagesEn: LocalePages = {
         },
       ],
     },
+    // PRIONATION's own product (homepage Lab dock), not a client case study.
+    clipbored: {
+      navLabel: "Clipbored",
+      seoTitle: "Clipbored — free clipboard and to-do app, built in-house · PRIONATION",
+      metaDescription: "Clipbored is PRIONATION's own free app: a clipboard with history and a to-do list in one place. It works offline and without an account, in 5 languages. Try it on this page.",
+      badge: "Showcase · Our own product · Free",
+      tldr: "Clipbored is a free web app made and run by PRIONATION. It is our own product, not a client project. It keeps what you copy and what you need to do in one place: a clipboard with a searchable history, and a to-do list that understands “Call Evan tomorrow 4pm”. It works offline and without an account, installs on a phone or a computer, and comes in 5 languages and 25 themes. Cloud sync between devices is the paid option.",
+      h1: "Clipbored: our own clipboard and to-do app, free to use",
+      intro: [
+        "Clipbored is a product we own and run ourselves, live at clip.prionation.io. Nobody commissioned it. The first version shipped in June 2025, and we rebuilt it in November and December 2026 so that it is dependable enough to use every day.",
+        "This page covers what it does, how it is built, and why a studio that builds software for other businesses keeps a product of its own. The pictures below come from the real app. On a computer you can also run it right here, without leaving this page.",
+      ],
+      sections: [
+        {
+          h2: "What it does",
+          body: [
+            "Clipbored has two parts. The clipboard holds whatever you paste or type, with a history you can search, pin and tag. Links, colours, email addresses and images are recognised, so you can filter by type. The to-do list has priorities, deadlines and an archive.",
+            "Tasks can be typed in plain words: “Call Evan tomorrow 4pm p1” becomes a task due tomorrow at 4 pm with top priority. One shortcut, Ctrl or ⌘ K, opens a palette that runs any command, finds a clip or saves a new task. On a wide screen the two parts sit side by side; on a phone they are two tabs within thumb reach.",
+          ],
+        },
+        {
+          h2: "Your data stays on your device",
+          body: [
+            "Clipbored is local-first. Everything is saved on the device, in the browser's own storage, so the app works without an account and without a connection. A service worker keeps the app itself available offline, and it can be installed on a phone or a computer like any other app.",
+            "A clipboard sees sensitive text. History therefore has a retention setting of 24 hours, 7 days or 30 days, and an optional rule that skips passwords and keys. Pins and tags are never synced; they stay on the device.",
+          ],
+        },
+        {
+          h2: "Sync that tolerates a bad connection",
+          body: [
+            "Cloud sync between devices is the one paid option. When it is on, each change is queued on the device and sent when the connection allows, with retries and timeouts, so a change made offline is sent later instead of being dropped.",
+            "On the server, each row can be read only by its owner, and users cannot grant themselves premium. Payment is manual for now: a request form, payment instructions from our team, a receipt upload and an approval.",
+          ],
+        },
+        {
+          h2: "Reminders, even with the app closed",
+          body: [
+            "Signed-in users who turn reminders on get a push notification 15 minutes before a deadline, even when the app is closed. A scheduled job looks for due reminders every minute, and each reminder is claimed once so that it is sent once.",
+            "On an iPhone, push only reaches the installed app (Add to Home Screen, iOS 16.4 or later). Without signing in, reminders still appear while the app is open.",
+          ],
+        },
+        {
+          h2: "5 languages and 25 themes",
+          body: [
+            "The app is available in English, French, Spanish, Indonesian and Chinese. It has 25 themes: clean workspaces, retro handhelds with pixel type, raised cards that tilt under the pointer, and five with a small pixel mascot that follows your clicks.",
+            "The mascots never block a click and can be hidden. The card tilt and the mascots' movement are switched off for people who ask their device to reduce motion.",
+          ],
+        },
+        {
+          h2: "How we know it works",
+          body: [
+            "Unit tests cover the parts that are easy to get subtly wrong: the plain-words task parser, clip types, storage, sync and push. The database migrations have their own tests on a throwaway Postgres. End-to-end tests run a production build on desktop Chrome, an Android phone profile and an iPhone profile, including automated accessibility checks, and a smoke test can be run against the live site.",
+            "The app's store screenshots and the images on this page are generated from the real app by the same test tooling, with sample data. They show what the app looks like because they are the app.",
+          ],
+        },
+        {
+          h2: "Why a studio keeps its own product",
+          body: [
+            "Client work ends at handover. A product of our own does not: we live with every decision, from offline storage to the payment flow, and the bug reports come to us.",
+            "The patterns in Clipbored are the ones many small-business tools need: an installable web app, storage that works without signal, push notifications, and sync that tolerates a bad connection. If your business needs a tool like that, a Blueprint Sprint is where we scope it.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Is Clipbored free?",
+          a: "Yes. The clipboard, its history, the to-do list, the themes and offline use are free. The one paid option is cloud sync between devices.",
+        },
+        {
+          q: "Do I need an account?",
+          a: "No. Clipbored works without an account. Signing in is only needed for cloud sync, and for push reminders that arrive while the app is closed.",
+        },
+        {
+          q: "Where is my data stored?",
+          a: "On your device, in the browser's storage. If you turn cloud sync on, your clipboard text, history and to-dos are also stored on our server so that they reach your other devices.",
+        },
+        {
+          q: "Is Clipbored a client project?",
+          a: "No. PRIONATION designed it, built it and runs it. It is shown here as our own product, separate from client work.",
+        },
+        {
+          q: "Can PRIONATION build an app like this for my business?",
+          a: "Yes. Installable web apps that work offline, send notifications and sync between devices are the kind of tool we build. The first step is a Blueprint Sprint.",
+        },
+      ],
+    },
   },
 
   intelligence: {

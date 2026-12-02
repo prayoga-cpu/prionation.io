@@ -20,6 +20,7 @@ const Pricing = dynamic(() => import("./sections/Pricing").then((m) => m.Pricing
 const Foundation = dynamic(() => import("./sections/Foundation").then((m) => m.Foundation));
 const Engage = dynamic(() => import("./sections/Engage").then((m) => m.Engage));
 const Faq = dynamic(() => import("./sections/Faq").then((m) => m.Faq));
+const Lab = dynamic(() => import("./sections/Lab").then((m) => m.Lab));
 const ContentHighlight = dynamic(() => import("./sections/ContentHighlight").then((m) => m.ContentHighlight));
 const SiteFooter = dynamic(() => import("./sections/SiteFooter").then((m) => m.SiteFooter));
 
@@ -104,6 +105,11 @@ export default function AppShell() {
         </FadeSection>
         <FadeSection>
           <Faq />
+        </FadeSection>
+        {/* Our own apps. Below the funnel on purpose: it is extra proof, and
+            its last line sends the visitor back up to Engage. */}
+        <FadeSection>
+          <Lab />
         </FadeSection>
         <FadeSection>
           <ContentHighlight />

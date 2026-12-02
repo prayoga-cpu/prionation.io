@@ -1672,6 +1672,92 @@ export const pagesFr: LocalePages = {
         },
       ],
     },
+    // PRIONATION's own product (homepage Lab dock), not a client case study.
+    clipbored: {
+      navLabel: "Clipbored",
+      seoTitle: "Clipbored — presse-papiers et tâches, application gratuite maison · PRIONATION",
+      metaDescription: "Clipbored est l'application gratuite de PRIONATION : un presse-papiers avec historique et une liste de tâches au même endroit. Hors ligne, sans compte, en 5 langues. Essayez-la sur cette page.",
+      badge: "Showcase · Notre propre produit · Gratuit",
+      tldr: "Clipbored est une application web gratuite, créée et exploitée par PRIONATION. C'est notre propre produit, pas un projet client. Elle garde au même endroit ce que vous copiez et ce que vous devez faire : un presse-papiers avec un historique consultable, et une liste de tâches qui comprend « Call Evan tomorrow 4pm ». Elle fonctionne hors ligne et sans compte, s'installe sur un téléphone ou un ordinateur, et existe en 5 langues et 25 thèmes. La synchronisation cloud entre appareils est l'option payante.",
+      h1: "Clipbored : notre propre application de presse-papiers et de tâches, gratuite",
+      intro: [
+        "Clipbored est un produit que nous possédons et exploitons nous-mêmes, en ligne sur clip.prionation.io. Personne ne nous l'a commandé. La première version est sortie en juin 2025, et nous l'avons reconstruite en novembre et décembre 2026 pour qu'elle soit assez fiable pour un usage quotidien.",
+        "Cette page explique ce qu'elle fait, comment elle est construite, et pourquoi un studio qui développe des logiciels pour d'autres entreprises garde un produit à lui. Les images ci-dessous viennent de la vraie application. Sur un ordinateur, vous pouvez aussi l'utiliser ici même, sans quitter cette page.",
+      ],
+      sections: [
+        {
+          h2: "Ce qu'elle fait",
+          body: [
+            "Clipbored a deux parties. Le presse-papiers garde tout ce que vous collez ou saisissez, avec un historique que vous pouvez rechercher, épingler et étiqueter. Les liens, les couleurs, les adresses e-mail et les images sont reconnus, ce qui permet de filtrer par type. La liste de tâches a des priorités, des échéances et une archive.",
+            "Les tâches se saisissent en langage courant : « Call Evan tomorrow 4pm p1 » devient une tâche pour demain à 16 h, en priorité haute. Un seul raccourci, Ctrl ou ⌘ K, ouvre une palette qui lance n'importe quelle commande, retrouve un élément copié ou enregistre une nouvelle tâche. Sur un grand écran, les deux parties sont côte à côte ; sur un téléphone, ce sont deux onglets à portée de pouce.",
+          ],
+        },
+        {
+          h2: "Vos données restent sur votre appareil",
+          body: [
+            "Clipbored est local-first. Tout est enregistré sur l'appareil, dans le stockage du navigateur, donc l'application fonctionne sans compte et sans connexion. Un service worker garde l'application elle-même disponible hors ligne, et elle s'installe sur un téléphone ou un ordinateur comme n'importe quelle application.",
+            "Un presse-papiers voit passer du texte sensible. L'historique a donc un réglage de conservation de 24 heures, 7 jours ou 30 jours, et une règle optionnelle qui ignore les mots de passe et les clés. Les épingles et les étiquettes ne sont jamais synchronisées ; elles restent sur l'appareil.",
+          ],
+        },
+        {
+          h2: "Une synchronisation qui tolère une mauvaise connexion",
+          body: [
+            "La synchronisation cloud entre appareils est la seule option payante. Quand elle est activée, chaque modification est mise en file d'attente sur l'appareil et envoyée dès que la connexion le permet, avec des nouvelles tentatives et des délais d'expiration. Une modification faite hors ligne est donc envoyée plus tard au lieu d'être perdue.",
+            "Côté serveur, chaque ligne n'est lisible que par son propriétaire, et un utilisateur ne peut pas s'attribuer lui-même le premium. Le paiement est manuel pour l'instant : un formulaire de demande, les instructions de paiement envoyées par notre équipe, l'envoi d'un reçu et une validation.",
+          ],
+        },
+        {
+          h2: "Des rappels, même application fermée",
+          body: [
+            "Les utilisateurs connectés qui activent les rappels reçoivent une notification push 15 minutes avant une échéance, même quand l'application est fermée. Une tâche planifiée cherche les rappels à envoyer chaque minute, et chaque rappel est réservé une seule fois pour n'être envoyé qu'une fois.",
+            "Sur iPhone, les notifications push n'arrivent que dans l'application installée (Sur l'écran d'accueil, iOS 16.4 ou plus récent). Sans connexion à un compte, les rappels s'affichent quand même tant que l'application est ouverte.",
+          ],
+        },
+        {
+          h2: "5 langues et 25 thèmes",
+          body: [
+            "L'application existe en anglais, français, espagnol, indonésien et chinois. Elle a 25 thèmes : des espaces de travail sobres, des consoles rétro en police pixel, des cartes en relief qui s'inclinent sous le pointeur, et cinq thèmes avec une petite mascotte en pixels qui suit vos clics.",
+            "Les mascottes ne bloquent jamais un clic et peuvent être masquées. L'inclinaison des cartes et le mouvement des mascottes sont désactivés pour les personnes qui demandent à leur appareil de réduire les animations.",
+          ],
+        },
+        {
+          h2: "Comment nous savons qu'elle fonctionne",
+          body: [
+            "Des tests unitaires couvrent les parties faciles à rater subtilement : l'analyse des tâches en langage courant, les types d'éléments copiés, le stockage, la synchronisation et les notifications. Les migrations de base de données ont leurs propres tests sur un Postgres jetable. Des tests de bout en bout exécutent une version de production sur Chrome pour ordinateur, un profil de téléphone Android et un profil d'iPhone, avec des contrôles d'accessibilité automatisés, et un test de vérification peut être lancé sur le site en ligne.",
+            "Les captures de l'application et les images de cette page sont générées à partir de la vraie application par ces mêmes outils de test, avec des données d'exemple. Elles montrent l'application telle qu'elle est, parce que c'est elle.",
+          ],
+        },
+        {
+          h2: "Pourquoi un studio garde son propre produit",
+          body: [
+            "Un projet client se termine à la livraison. Un produit à nous, non : nous vivons avec chaque décision, du stockage hors ligne au parcours de paiement, et les rapports de bugs nous reviennent.",
+            "Les choix techniques de Clipbored sont ceux dont beaucoup d'outils de petites entreprises ont besoin : une application web installable, un stockage qui fonctionne sans réseau, des notifications push et une synchronisation qui tolère une mauvaise connexion. Si votre entreprise a besoin d'un outil de ce genre, c'est dans un Blueprint Sprint que nous le cadrons.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Clipbored est-il gratuit ?",
+          a: "Oui. Le presse-papiers, son historique, la liste de tâches, les thèmes et l'usage hors ligne sont gratuits. La seule option payante est la synchronisation cloud entre appareils.",
+        },
+        {
+          q: "Faut-il un compte ?",
+          a: "Non. Clipbored fonctionne sans compte. La connexion n'est nécessaire que pour la synchronisation cloud, et pour les rappels push qui arrivent quand l'application est fermée.",
+        },
+        {
+          q: "Où sont stockées mes données ?",
+          a: "Sur votre appareil, dans le stockage du navigateur. Si vous activez la synchronisation cloud, le texte de votre presse-papiers, l'historique et vos tâches sont aussi stockés sur notre serveur pour arriver sur vos autres appareils.",
+        },
+        {
+          q: "Clipbored est-il un projet client ?",
+          a: "Non. PRIONATION l'a conçu, construit et l'exploite. Il est présenté ici comme notre propre produit, à part des projets clients.",
+        },
+        {
+          q: "PRIONATION peut-il créer une application comme celle-ci pour mon entreprise ?",
+          a: "Oui. Les applications web installables qui fonctionnent hors ligne, envoient des notifications et se synchronisent entre appareils font partie de ce que nous construisons. La première étape est un Blueprint Sprint.",
+        },
+      ],
+    },
   },
 
   intelligence: {
