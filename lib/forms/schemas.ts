@@ -40,6 +40,16 @@ export const intakeSchema = z.object({
   landingPath: z.string().max(300).optional(),
   landingLocale: z.string().max(20).optional(),
   channel: z.string().max(40).optional(),
+  // Language of the page the form was sent from: picks the follow-up emails.
+  locale: z.enum(['en', 'fr', 'id']).optional(),
+  // Meta Conversions API (lib/analytics/meta-capi.ts). The browser sends these
+  // only when advertising measurement is allowed for this visitor; without
+  // adConsent the server reports nothing to Meta.
+  adConsent: z.boolean().optional(),
+  metaEventId: z.string().max(64).optional(),
+  fbp: z.string().max(200).optional(),
+  fbc: z.string().max(300).optional(),
+  pageUrl: z.string().url().max(500).optional(),
   turnstileToken,
   honeypot,
 }).refine((p) => p.email !== '' || p.whatsapp !== '', {

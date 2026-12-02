@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { useShowConsentBanner, setConsent, type Consent } from "@/lib/analytics/consent";
+import { CLARITY_ENABLED } from "@/components/Clarity";
 
 // GDPR/CNIL cookie-consent banner. Shows ONLY in consent-required regions
 // (EEA/UK/CH + French overseas, via the pn_eu geo cookie) and only until the
@@ -23,9 +24,11 @@ export default function ConsentBanner() {
   const choose = (v: Consent) => {
     // A refusal after an earlier acceptance (via "Gérer les cookies") can't
     // unload scripts already running in this page view, so reload without them.
-    const w = window as unknown as { fbq?: unknown; gtag?: unknown };
-    const loaded = Boolean(w.fbq || w.gtag);
+    const w = window as unknown as { fbq?: unknown; gtag?: unknown; clarity?: (...a: unknown[]) => void };
+    const loaded = Boolean(w.fbq || w.gtag || w.clarity);
     setConsent(v);
+    // Clarity deletes its cookies and stops when consent is withdrawn.
+    if (v === "denied") w.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
     if (v === "denied" && loaded) window.location.reload();
   };
 
@@ -40,7 +43,7 @@ export default function ConsentBanner() {
       className="fixed left-2 right-2 bottom-[calc(8px+env(safe-area-inset-bottom,0px))] md:left-auto md:right-4 md:bottom-4 md:max-w-[400px] z-[300] bg-card border border-line-soft rounded-2xl px-3.5 py-3 md:p-5 shadow-[0_16px_40px_rgba(0,0,0,0.5)] flex items-center md:flex-col md:items-stretch gap-3"
     >
       <p className="flex-1 min-w-0 m-0 text-soft text-[12.5px] md:text-[13px] leading-[1.4] md:leading-[1.6] font-sans">
-        {t("body")}{" "}
+        {t(CLARITY_ENABLED ? "body_clarity" : "body")}{" "}
         <Link href="/privacy" className="text-white underline underline-offset-2">
           {t("more")}
         </Link>

@@ -35,6 +35,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         blocks: [
           { p: "We use Google Analytics 4 to measure how the site is used, and the Meta Pixel to measure and improve our Facebook and Instagram ads. Both set cookies. We also use Vercel Analytics and our own first-party counters, which set no cookies (see below)." },
           { p: "If you visit from the EEA (including France's overseas departments), the UK, or Switzerland, neither Google Analytics nor the Meta Pixel loads until you accept via the banner, and nothing is sent to Google or Meta if you refuse. Elsewhere they are enabled by default. You can change your choice at any time with the \"Cookie settings\" link at the bottom of every page." },
+          { p: "We may also use Microsoft Clarity, which records how pages are used (clicks, scrolling, anonymised session replays, with what you type into forms masked) so we can fix what is confusing. It follows the same rule: in the regions above it loads only after you accept. Where advertising measurement is allowed, an enquiry you send may also be reported to Meta from our server, with your email address and phone number hashed (SHA-256) before they leave us, so that Meta counts the enquiry once." },
           { p: "Cookies and local storage we use:" },
           {
             list: [
@@ -56,6 +57,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "Information you give us",
         blocks: [
           { p: "When you submit the diagnostic, meeting, careers, or waitlist forms, we collect what you enter — such as your name, email, company, location, role, and the details you describe (and, for careers, your CV). We use this only to respond to you and manage the resulting conversation." },
+          { p: "After a Blueprint Sprint request sent with an email address, we may send up to three follow-up emails about that request over the following days. Each one has a link that stops the rest at once, and you can also simply reply and ask us to stop." },
           { p: "If you message us on WhatsApp, our sales contact (Evan Cao) receives your phone number, your WhatsApp profile name and your messages through WhatsApp (Meta); we use them only to reply to you." },
         ],
       },
@@ -66,13 +68,13 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
           {
             list: [
               "Notion — stores form submissions and our sales pipeline.",
-              "Resend — sends confirmation and notification emails.",
+              "Resend — sends confirmation, follow-up and notification emails.",
               "Cal.com — schedules the meetings you book with us (your name, email, time zone and chosen slot are sent to it, and it emails you the calendar invitation).",
               "Supabase — stores CV files uploaded with career applications.",
               "Cloudflare Turnstile and Upstash — anti-bot protection and rate limiting (may process your IP address); Upstash also stores the anonymous counters described above.",
               "WhatsApp (Meta) — when you choose to message us on WhatsApp.",
               "Vercel — hosts the site and provides cookieless analytics.",
-              "Google and Meta — analytics and measurement, as described above.",
+              "Google, Meta and Microsoft — analytics and measurement, as described above.",
             ],
           },
           { p: "Some of these providers are based outside your country, including in the United States; they handle data under their own standard safeguards. Our team, based in Indonesia, may access inquiry data in order to respond to you. We do not sell your personal data." },
@@ -117,6 +119,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         blocks: [
           { p: "Nous utilisons Google Analytics 4 pour mesurer l'audience du site, et le pixel Meta pour mesurer et améliorer nos publicités Facebook et Instagram. Tous deux déposent des cookies. Nous utilisons aussi Vercel Analytics et nos propres compteurs internes, qui ne déposent aucun cookie (voir ci-dessous)." },
           { p: "Si vous nous consultez depuis l'EEE (départements et régions d'outre-mer compris), le Royaume-Uni ou la Suisse, ni Google Analytics ni le pixel Meta ne se chargent tant que vous n'avez pas accepté via la bannière, et rien n'est envoyé à Google ou à Meta si vous refusez. Ailleurs, ils sont activés par défaut. Vous pouvez modifier votre choix à tout moment avec le lien « Gérer les cookies » en bas de chaque page." },
+          { p: "Nous pouvons aussi utiliser Microsoft Clarity, qui enregistre la façon dont les pages sont utilisées (clics, défilement, rediffusions de session anonymisées, la saisie dans les formulaires étant masquée) afin de corriger ce qui prête à confusion. La même règle s'applique : dans les régions ci-dessus, il ne se charge qu'après votre accord. Lorsque la mesure publicitaire est autorisée, une demande que vous envoyez peut aussi être signalée à Meta depuis notre serveur, votre adresse e-mail et votre numéro de téléphone étant hachés (SHA-256) avant de quitter nos systèmes, afin que Meta ne compte la demande qu'une fois." },
           { p: "Cookies et stockage local que nous utilisons :" },
           {
             list: [
@@ -138,6 +141,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "Informations que vous nous fournissez",
         blocks: [
           { p: "Lorsque vous soumettez les formulaires de diagnostic, de rendez-vous, de candidature ou de liste d'attente, nous collectons ce que vous saisissez — comme votre nom, votre e-mail, votre entreprise, votre localisation, votre fonction et les détails que vous décrivez (et, pour les candidatures, votre CV). Nous les utilisons uniquement pour vous répondre et gérer l'échange qui en découle." },
+          { p: "Après une demande de Blueprint Sprint envoyée avec une adresse e-mail, nous pouvons vous adresser jusqu'à trois e-mails de suivi au sujet de cette demande dans les jours qui suivent. Chacun contient un lien qui arrête aussitôt les suivants, et vous pouvez aussi simplement répondre pour nous demander d'arrêter." },
           { p: "Si vous nous écrivez sur WhatsApp, notre interlocuteur commercial (Evan Cao) reçoit votre numéro, votre nom de profil WhatsApp et vos messages via WhatsApp (Meta) ; nous les utilisons uniquement pour vous répondre." },
         ],
       },
@@ -148,13 +152,13 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
           {
             list: [
               "Notion — stocke les soumissions de formulaires et notre pipeline commercial.",
-              "Resend — envoie les e-mails de confirmation et de notification.",
+              "Resend — envoie les e-mails de confirmation, de suivi et de notification.",
               "Cal.com — planifie les rendez-vous que vous réservez avec nous (votre nom, e-mail, fuseau horaire et créneau choisi lui sont transmis, et il vous envoie l'invitation de calendrier).",
               "Supabase — stocke les fichiers de CV envoyés avec les candidatures.",
               "Cloudflare Turnstile et Upstash — protection anti-robots et limitation de débit (peuvent traiter votre adresse IP) ; Upstash conserve aussi les compteurs anonymes décrits ci-dessus.",
               "WhatsApp (Meta) — lorsque vous choisissez de nous écrire sur WhatsApp.",
               "Vercel — héberge le site et fournit une analyse d'audience sans cookies.",
-              "Google et Meta — analyse et mesure d'audience, comme décrit ci-dessus.",
+              "Google, Meta et Microsoft — analyse et mesure d'audience, comme décrit ci-dessus.",
             ],
           },
           { p: "Certains de ces prestataires sont situés hors de votre pays, notamment aux États-Unis ; ils traitent les données selon leurs propres garanties standard. Notre équipe, basée en Indonésie, peut accéder aux données de demande pour vous répondre. Nous ne vendons pas vos données personnelles." },
@@ -199,6 +203,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         blocks: [
           { p: "Kami menggunakan Google Analytics 4 untuk mengukur penggunaan situs, dan Meta Pixel untuk mengukur serta meningkatkan iklan Facebook dan Instagram kami. Keduanya menyetel cookie. Kami juga menggunakan Vercel Analytics dan penghitung internal kami sendiri, yang tidak menyetel cookie (lihat di bawah)." },
           { p: "Jika Anda mengunjungi dari EEA (termasuk wilayah seberang laut Prancis), Inggris (UK), atau Swiss, Google Analytics dan Meta Pixel tidak dimuat sampai Anda menyetujui melalui banner, dan tidak ada data yang dikirim ke Google atau Meta jika Anda menolak. Di wilayah lain, keduanya aktif secara default. Anda dapat mengubah pilihan kapan saja melalui tautan \"Pengaturan cookie\" di bagian bawah setiap halaman." },
+          { p: "Kami juga dapat menggunakan Microsoft Clarity, yang merekam cara halaman digunakan (klik, guliran, tayangan ulang sesi yang dianonimkan, dengan isian formulir disamarkan) agar kami dapat memperbaiki bagian yang membingungkan. Aturan yang sama berlaku: di wilayah di atas, Clarity hanya dimuat setelah Anda menyetujui. Jika pengukuran iklan diizinkan, permintaan yang Anda kirim juga dapat dilaporkan ke Meta dari server kami, dengan alamat email dan nomor telepon yang di-hash (SHA-256) sebelum dikirim, agar Meta menghitung permintaan itu satu kali." },
           { p: "Cookie dan penyimpanan lokal yang kami gunakan:" },
           {
             list: [
@@ -220,6 +225,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "Informasi yang Anda berikan",
         blocks: [
           { p: "Saat Anda mengirimkan formulir diagnostik, pertemuan, karier, atau daftar tunggu, kami mengumpulkan apa yang Anda masukkan — seperti nama, email, perusahaan, lokasi, peran, dan detail yang Anda uraikan (dan, untuk karier, CV Anda). Kami menggunakannya hanya untuk menanggapi Anda dan mengelola percakapan yang dihasilkan." },
+          { p: "Setelah permintaan Blueprint Sprint yang dikirim dengan alamat email, kami dapat mengirim hingga tiga email lanjutan tentang permintaan itu dalam beberapa hari berikutnya. Setiap email memiliki tautan yang langsung menghentikan email berikutnya, dan Anda juga cukup membalas untuk meminta kami berhenti." },
           { p: "Jika Anda mengirim pesan WhatsApp kepada kami, kontak penjualan kami (Evan Cao) menerima nomor Anda, nama profil WhatsApp Anda, dan pesan Anda melalui WhatsApp (Meta); kami menggunakannya hanya untuk membalas Anda." },
         ],
       },
@@ -230,13 +236,13 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
           {
             list: [
               "Notion — menyimpan kiriman formulir dan pipeline penjualan kami.",
-              "Resend — mengirim email konfirmasi dan notifikasi.",
+              "Resend — mengirim email konfirmasi, lanjutan, dan notifikasi.",
               "Cal.com — menjadwalkan pertemuan yang Anda pesan bersama kami (nama, email, zona waktu, dan slot yang dipilih dikirim ke Cal.com, yang juga mengirim undangan kalender kepada Anda).",
               "Supabase — menyimpan berkas CV yang diunggah pada lamaran karier.",
               "Cloudflare Turnstile dan Upstash — perlindungan anti-bot dan pembatasan laju (dapat memproses alamat IP Anda); Upstash juga menyimpan penghitung anonim yang dijelaskan di atas.",
               "WhatsApp (Meta) — saat Anda memilih untuk mengirim pesan WhatsApp kepada kami.",
               "Vercel — menghosting situs dan menyediakan analitik tanpa cookie.",
-              "Google dan Meta — analitik dan pengukuran, seperti dijelaskan di atas.",
+              "Google, Meta, dan Microsoft — analitik dan pengukuran, seperti dijelaskan di atas.",
             ],
           },
           { p: "Sebagian penyedia ini berada di luar negara Anda, termasuk di Amerika Serikat; mereka menangani data berdasarkan perlindungan standar mereka sendiri. Tim kami yang berbasis di Indonesia dapat mengakses data permintaan untuk menanggapi Anda. Kami tidak menjual data pribadi Anda." },

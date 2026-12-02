@@ -917,6 +917,7 @@
   "Consent": {
     "label": "Persetujuan cookie",
     "body": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan) dan piksel Meta (pengukuran iklan Facebook dan Instagram kami).",
+    "body_clarity": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan), Microsoft Clarity (cara halaman digunakan) dan piksel Meta (pengukuran iklan Facebook dan Instagram kami).",
     "decline": "Tolak",
     "accept": "Terima",
     "more": "Selengkapnya",
@@ -1022,6 +1023,7 @@
     "submit": "Mulai dengan €300",
     "sending": "Mengirim…",
     "submit_note": "Belum ada yang perlu dibayar. Kami membalas dalam 24 jam.",
+    "followup_note": "Kami mungkin mengirim hingga tiga email singkat tentang permintaan Anda dalam beberapa hari ke depan. Setiap email memiliki tautan untuk menghentikannya.",
     "call_label": "LEBIH SUKA BICARA DULU?",
     "call_cta": "Pesan panggilan 30 menit",
     "email_us": "ATAU EMAIL KAMI"

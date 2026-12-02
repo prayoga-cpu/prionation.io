@@ -917,6 +917,7 @@
   "Consent": {
     "label": "Cookie consent",
     "body": "With your consent, we use Google Analytics (visit statistics) and the Meta pixel (measuring our Facebook and Instagram ads).",
+    "body_clarity": "With your consent, we use Google Analytics (visit statistics), Microsoft Clarity (how pages are used) and the Meta pixel (measuring our Facebook and Instagram ads).",
     "decline": "Decline",
     "accept": "Accept",
     "more": "Learn more",
@@ -1022,6 +1023,7 @@
     "submit": "Start for €300",
     "sending": "Sending…",
     "submit_note": "Nothing to pay now. We reply within 24 hours.",
+    "followup_note": "We may send you up to three short emails about your request over the next days. Each one has a link to stop them.",
     "call_label": "PREFER TO TALK FIRST?",
     "call_cta": "Book a 30-minute call",
     "email_us": "OR EMAIL US"

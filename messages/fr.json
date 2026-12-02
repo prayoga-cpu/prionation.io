@@ -917,6 +917,7 @@
   "Consent": {
     "label": "Consentement aux cookies",
     "body": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite) et le pixel Meta (mesure de nos publicités Facebook et Instagram).",
+    "body_clarity": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite), Microsoft Clarity (utilisation des pages) et le pixel Meta (mesure de nos publicités Facebook et Instagram).",
     "decline": "Refuser",
     "accept": "Accepter",
     "more": "En savoir plus",
@@ -1022,6 +1023,7 @@
     "submit": "Démarrer pour 300 €",
     "sending": "Envoi…",
     "submit_note": "Rien à payer maintenant. Nous répondons sous 24 heures.",
+    "followup_note": "Nous pourrons vous envoyer jusqu'à trois courts e-mails au sujet de votre demande dans les jours qui suivent. Chacun contient un lien pour les arrêter.",
     "call_label": "VOUS PRÉFÉREZ EN PARLER D'ABORD ?",
     "call_cta": "Réserver un appel de 30 minutes",
     "email_us": "OU ÉCRIVEZ-NOUS"

@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from "next/server";
+import { after, NextRequest, NextResponse } from "next/server";
 import { intakeSchema } from "@/lib/forms/schemas";
 import { intakeToNotionProperties } from "@/lib/notion/mappers";
 import { notion } from "@/lib/notion/client";
@@ -11,6 +11,9 @@ import {
 } from "@/lib/notify/templates";
 import { sendIntakeToDiscord } from "@/lib/notify/discord";
 import { syncIntakeToSalesPipeline } from "@/lib/notion/sync";
+import { scheduleFollowups } from "@/lib/notify/followup";
+import { sendMetaLead } from "@/lib/analytics/meta-capi";
+import { SITE_URL } from "@/lib/seo/site";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -76,16 +79,46 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    // 7. Notify team + confirm to submitter (fire-and-forget)
-    sendIntakeNotification(parsed.data).catch((e) =>
-      console.error("[intake] Notification failed", e),
-    );
-    sendIntakeConfirmation(parsed.data).catch((e) =>
-      console.error("[intake] Confirmation failed", e),
-    );
-    sendIntakeToDiscord(parsed.data).catch((e) =>
-      console.error("[intake] Discord notification failed", e),
-    );
+    // 7. Notify the team, confirm to the submitter, schedule the follow-up
+    // emails and report the lead to Meta. Inside after(): the response goes out
+    // at once, and Vercel keeps the function alive until these finish (promises
+    // left un-awaited get frozen with the instance; see the booking route).
+    const p = parsed.data;
+    const userAgent = req.headers.get("user-agent") ?? undefined;
+    after(async () => {
+      const sends: Record<string, Promise<unknown>> = {
+        notification: sendIntakeNotification(p),
+        confirmation: sendIntakeConfirmation(p),
+        discord: sendIntakeToDiscord(p),
+        followups: scheduleFollowups(
+          { name: p.yourName, company: p.company, email: p.email },
+          p.locale ?? p.landingLocale,
+        ),
+      };
+      // Only when the visitor allowed advertising measurement in the browser.
+      if (p.adConsent && p.metaEventId) {
+        sends.meta = sendMetaLead({
+          eventId: p.metaEventId,
+          sourceUrl: p.pageUrl ?? SITE_URL,
+          email: p.email || undefined,
+          phone: p.whatsapp || undefined,
+          ip: ip === "unknown" ? undefined : ip,
+          userAgent,
+          fbp: p.fbp,
+          fbc: p.fbc,
+        });
+      }
+      for (const [name, pending] of Object.entries(sends)) {
+        try {
+          const res = await pending;
+          if (res && typeof res === "object" && "error" in res && res.error) {
+            console.error(`[intake] ${name} failed`, res.error);
+          }
+        } catch (e) {
+          console.error(`[intake] ${name} failed`, e);
+        }
+      }
+    });
 
     return NextResponse.json({ success: true });
   } catch (error) {

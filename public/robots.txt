@@ -32,4 +32,15 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Claude's search index and on-demand fetches, and Perplexity's on-demand
+# fetches: already allowed by "*", named so the intent is explicit.
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
 Sitemap: https://www.prionation.io/sitemap.xml

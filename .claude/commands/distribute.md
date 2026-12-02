@@ -5,12 +5,12 @@ argument-hint: "[optional: page slug | 'post' to enable Stage B]"
 
 # DISTRIBUTION REPURPOSER — prionation.io
 
-GOAL: get the existing content in front of mid-market AI buyers where they actually are (LinkedIn first, Discord second) — distribution is higher ROI than more pages at this stage. Draft-first: generate the post, email it, post nothing until approved.
+GOAL: get the existing content in front of owners of 20 to 200 person businesses that still run on spreadsheets, where they actually are (LinkedIn first, Discord second) — distribution is higher ROI than more pages at this stage. Draft-first: generate the post, email it, post nothing until approved.
 
 ## GROUND TRUTH
-- Brand: production AI product engineering for EU/US mid-market (€5–50M). Audience: CTO/COO/CEO. Voice: senior engineering judgment, plain, specific, no hype.
+- Brand (since 2026-12-01): we build custom operations systems that replace spreadsheets and scattered tools, for owner-led businesses with 20 to 200 staff in France, Australia and Southeast Asia. Entry offer: the Blueprint Sprint (2 weeks, €300, a blueprint, a roadmap and a working demo). €300 is the ONLY price that may appear in a post. Audience: the owner or operations lead, not a CTO. Voice: plain words, specific, no hype, no AI jargon ("AI is how, not what").
 - Channels connected via Composio: **linkedin** (CREATE post + read engagement) and **discord/discordbot** (post to the owned community; the repo also has `DISCORD_WEBHOOK_URL`). Gmail connected (sends from prayoga-connected account).
-- Content lives in lib/content/text/{en,fr,id}.ts + lib/content/pages.ts (15 published pages across methodology/showcases/frameworks/guides/intelligence) + the anchor pillar + glossary. GA4 + attribution capture are live, so UTM-tagged links are measurable (channel rides into GA4 + the intake form's Notion attribution).
+- Content lives in lib/content/text/{en,fr,id}.ts + lib/content/pages.ts (showcases, guides, frameworks, intelligence; the methodology section was retired on 2026-12-02). The four owner guides under /guides and the showcases match the current positioning; the frameworks, intelligence articles, AI pillar and glossary still carry the older "AI for mid-market" angle, so do not repurpose those until they are rewritten. GA4 + attribution capture are live, so UTM-tagged links are measurable (channel rides into GA4 + the intake form's Notion attribution).
 - HARD RULE — NO FABRICATED DATA: posts must NOT invent stats, client names, or results. Repurpose the page's REAL argument/POV. When unsure, omit. Favor opinion/insight framing (asserts no external facts).
 
 ## STAGE (current = A)
@@ -18,7 +18,7 @@ GOAL: get the existing content in front of mid-market AI buyers where they actua
 - **Stage B (only when you say "post"):** actually publish via Composio (LinkedIn CREATE post; Discord message/webhook) — one channel at a time, still ≤1 piece per run, with the UTM links. Never auto-enable.
 
 ## PIPELINE (one run = ONE page repurposed)
-- **P0 Pick a page** — rotate through published pages (track posted slugs in `.distribute/state.json`); prefer /intelligence + /guides + showcases with a strong POV; skip pages posted in the last 30 days. Use the /en canonical.
+- **P0 Pick a page** — rotate through published pages (track posted slugs in `.distribute/state.json`); prefer /guides and /showcases (current positioning); skip pages posted in the last 30 days. Use the /en canonical.
 - **P1 Build UTM links** — `https://www.prionation.io/en/<section>/<slug>?utm_source=linkedin&utm_medium=social&utm_campaign=repurpose` (and `utm_source=discord` for the Discord variant). These feed GA4 channel + intake attribution.
 - **P2 Draft** —
   - **LinkedIn:** a native-first post (hook line → 2–4 short insight paragraphs from the page's real argument → 1 takeaway → soft CTA). Put the link in the FIRST COMMENT, not the body (LinkedIn down-ranks external links). Offer TWO voice variants: founder-first-person and company-voice. ≤1300 chars.

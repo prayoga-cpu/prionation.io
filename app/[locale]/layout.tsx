@@ -7,6 +7,7 @@ import { routing } from "@/i18n/routing";
 import { Analytics } from "@vercel/analytics/react";
 import { Suspense } from "react";
 import MetaPixel from "@/components/MetaPixel";
+import Clarity from "@/components/Clarity";
 import GA4 from "@/components/GA4";
 import ConsentBanner from "@/components/ConsentBanner";
 import { MotionProvider } from "@/components/MotionProvider";
@@ -96,6 +97,8 @@ export async function generateMetadata({
         id: `${SITE_URL}/id`,
         "x-default": `${SITE_URL}/en`,
       },
+      // Lets feed readers and syndication tools discover the RSS feed.
+      types: { "application/rss+xml": `${SITE_URL}/${locale}/feed.xml` },
     },
     openGraph: {
       title,
@@ -176,6 +179,7 @@ export default async function RootLayout({
         <Suspense fallback={null}>
           <MetaPixel />
         </Suspense>
+        <Clarity />
         <Suspense fallback={null}>
           <GA4 />
         </Suspense>

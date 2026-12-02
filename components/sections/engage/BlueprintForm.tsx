@@ -10,6 +10,7 @@ import { formatEmail } from "@/lib/forms/format";
 import { EMPTY_PHONE, isPlausible, toInternational, type PhoneValue } from "@/lib/forms/phone";
 import { trackEvent } from "@/lib/analytics/events";
 import { getAttribution } from "@/lib/analytics/attribution";
+import { trackingAllowed } from "@/lib/analytics/consent";
 import { TEAM_SIZES } from "@/lib/forms/schemas";
 import { CONTACT_EMAIL } from "@/lib/seo/site";
 
@@ -57,6 +58,10 @@ function FError({ children }: { children: React.ReactNode }) {
  * size, and what slows the team down. Used in the homepage Engage section and on
  * /blueprint-sprint; `placement` tags the analytics event with where it was sent.
  */
+// Mirrors the server switch in lib/notify/followup.ts: when the follow-up
+// emails are on, the form says so before the visitor sends it.
+const FOLLOWUPS_ON = process.env.NEXT_PUBLIC_FOLLOWUP_EMAILS === "on";
+
 export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => void; placement: string }) {
   const t = useTranslations("BlueprintForm");
   const locale = useLocale();
@@ -107,6 +112,13 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
     setLoading(true);
     setApiError(false);
     const attribution = getAttribution();
+    // Advertising measurement (Meta): the same id goes to the pixel and, through
+    // our server, to Meta's Conversions API, so Meta counts the lead once. Sent
+    // only where measurement is allowed (outside consent regions, or accepted).
+    const adConsent = trackingAllowed();
+    const metaEventId = adConsent ? crypto.randomUUID() : undefined;
+    const cookie = (name: string) =>
+      document.cookie.split("; ").find((c) => c.startsWith(`${name}=`))?.slice(name.length + 1);
     try {
       const res = await fetch("/api/forms/intake", {
         method: "POST",
@@ -121,6 +133,10 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
           bottleneck: form.bottleneck.trim(),
           ...attribution,
           landingLocale: attribution.landingLocale ?? locale,
+          locale,
+          ...(adConsent
+            ? { adConsent, metaEventId, fbp: cookie("_fbp"), fbc: cookie("_fbc"), pageUrl: window.location.href.split("#")[0].slice(0, 500) }
+            : {}),
           turnstileToken,
           honeypot,
         }),
@@ -140,10 +156,12 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
           contact: form.email.trim() ? (whatsappValue() ? "both" : "email") : "whatsapp",
           channel: attribution.channel ?? "unknown",
         });
-        (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.("track", "Lead", {
-          content_name: "Blueprint Sprint enquiry",
-          content_category: form.teamSize,
-        });
+        (window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.(
+          "track",
+          "Lead",
+          { content_name: "Blueprint Sprint enquiry", content_category: form.teamSize },
+          metaEventId ? { eventID: metaEventId } : undefined,
+        );
       } catch (e) {
         console.warn("[intake] analytics event failed", e);
       }
@@ -270,6 +288,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
         </Btn>
         <span className="text-[12px] text-muted">{t("submit_note")}</span>
       </div>
+      {FOLLOWUPS_ON && <p className="mt-3 text-[12px] leading-[1.5] text-muted">{t("followup_note")}</p>}
       {apiError && <FError>{t("errors.api")}</FError>}
 
       <div className="mt-14 pt-8 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-6 relative z-20">

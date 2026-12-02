@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.16.0";
+export const CURRENT_VERSION = "3.17.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.17.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "RSS feed, follow-up emails and measurement groundwork",
+    items: [
+      "New RSS feed of the guides, case studies and articles in each language (/en/feed.xml, /fr/feed.xml, /id/feed.xml), so feed readers and syndication tools pick up new pages.",
+      "A Blueprint Sprint request can now be followed by up to three short emails over nine days: how to prepare for the first call, how the sprint works, and a last note. Each has a link that stops the rest at once. The series stays off until we switch it on, and the form says so when it is on.",
+      "Groundwork for two optional tools, both inactive until configured and both under the cookie banner's rules: Microsoft Clarity (how pages are used) and a server-side copy of the lead event for Meta ads, with the email and phone number hashed.",
+      "Search engines that use IndexNow are now told only about the pages that changed, not the whole site on every release, and three more AI search crawlers are named in robots.txt.",
+      "The privacy policy describes the follow-up emails and the two optional tools.",
+    ],
+  },
   {
     version: "3.16.0",
     bump: "minor",

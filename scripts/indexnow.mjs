@@ -1,11 +1,19 @@
 #!/usr/bin/env node
 // IndexNow submitter — pings IndexNow (Bing, Yandex, and others; Bing feeds
 // ChatGPT/Copilot) so new/updated pages get re-crawled in minutes instead of
-// weeks. Reads the live sitemap and submits every URL, or just the URLs you pass.
+// weeks. Reads the live sitemap and submits the pages that changed recently,
+// or just the URLs you pass. IndexNow asks for changed URLs only, not the whole
+// site on every deploy (https://www.indexnow.org/faq).
 //
 // Usage:
-//   npm run indexnow                              # submit every URL in the sitemap
+//   npm run indexnow                    # pages whose sitemap <lastmod> is in the last 2 days
+//   npm run indexnow -- --days 7        # same, wider window
+//   npm run indexnow -- --all           # every URL in the sitemap (first launch, big migrations)
 //   npm run indexnow -- https://www.prionation.io/en  https://www.prionation.io/en/pricing
+//
+// A page counts as changed when its <lastmod> moved. The sitemap takes that
+// date from the content manifest (lib/content/pages.ts), so a page edited
+// without touching its date is not resubmitted: pass its URL by hand.
 //
 // Requires the key file to be live at:
 //   https://www.prionation.io/34f3ca2fd693436391b39a0e6448df86.txt
@@ -19,36 +27,62 @@ const ENDPOINT = "https://api.indexnow.org/indexnow";
 
 const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
 
+// Each <url> block of a child sitemap as { loc, lastmod } (lastmod may be "").
+const entries = (xml) =>
+  [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => ({
+    loc: (m[1].match(/<loc>([^<]+)<\/loc>/)?.[1] ?? "").trim(),
+    lastmod: (m[1].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1] ?? "").trim(),
+  }));
+
 async function fetchText(url) {
   const res = await fetch(url, { headers: { "User-Agent": "prionation-indexnow/1.0" } });
   if (!res.ok) throw new Error(`${res.status} ${res.statusText} for ${url}`);
   return res.text();
 }
 
-// Walk the sitemap index → child sitemaps → page URLs.
+// Walk the sitemap index → child sitemaps → page entries.
 async function collectFromSitemap() {
   const index = await fetchText(`${SITE_URL}/sitemap.xml`);
   const children = locs(index);
   const isIndex = children.some((u) => /\/sitemap\/\d+\.xml$/.test(u) || u.endsWith("sitemap.xml"));
-  if (!isIndex) return [...new Set(children)];
+  if (!isIndex) return entries(index);
   const pages = [];
   for (const child of children) {
     try {
-      pages.push(...locs(await fetchText(child)));
+      pages.push(...entries(await fetchText(child)));
     } catch (e) {
       console.warn(`  ! skipped ${child}: ${e.message}`);
     }
   }
-  return [...new Set(pages)];
+  return pages.filter((p) => p.loc);
+}
+
+// Keep the entries whose <lastmod> date is within the last `days` days (UTC).
+export function changedSince(pages, days, now = new Date()) {
+  const cutoff = new Date(now.getTime() - days * 86_400_000).toISOString().slice(0, 10);
+  return pages.filter((p) => p.lastmod && p.lastmod.slice(0, 10) >= cutoff);
 }
 
 async function main() {
-  const argUrls = process.argv.slice(2).filter((a) => a.startsWith("http"));
-  const urlList = argUrls.length ? argUrls : await collectFromSitemap();
+  const args = process.argv.slice(2);
+  const argUrls = args.filter((a) => a.startsWith("http"));
+  const all = args.includes("--all");
+  const daysArg = Number(args[args.indexOf("--days") + 1]);
+  const days = args.includes("--days") && daysArg > 0 ? daysArg : 2;
 
+  let urlList = argUrls;
   if (!urlList.length) {
-    console.error("✗ No URLs to submit.");
-    process.exit(1);
+    const pages = await collectFromSitemap();
+    if (!pages.length) {
+      console.error("✗ The sitemap returned no URLs.");
+      process.exit(1);
+    }
+    const picked = all ? pages : changedSince(pages, days);
+    urlList = [...new Set(picked.map((p) => p.loc))];
+    if (!urlList.length) {
+      console.log(`No page changed in the last ${days} day(s) (${pages.length} in the sitemap). Nothing to submit.`);
+      return;
+    }
   }
 
   console.log(`Submitting ${urlList.length} URL(s) to IndexNow…`);
@@ -70,7 +104,8 @@ async function main() {
   }
 }
 
-main().catch((err) => {
+// Run only when called as a script, so tests can import changedSince.
+if (import.meta.url === `file://${process.argv[1]}`) main().catch((err) => {
   console.error(`\n✗ ${err.message}\n`);
   process.exit(1);
 });
