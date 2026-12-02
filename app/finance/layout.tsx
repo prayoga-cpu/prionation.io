@@ -28,6 +28,15 @@ export const metadata: Metadata = {
   title: "Finance · PRIONATION.io",
   description: "Internal finance dashboard.",
   robots: { index: false, follow: false, nocache: true },
+  // The brand mark with a padlock: internal pages are told apart from the public site in a tab.
+  icons: {
+    icon: [
+      { url: "/internal/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/internal/favicon-64x64.png", sizes: "64x64", type: "image/png" },
+    ],
+    shortcut: "/internal/favicon-32x32.png",
+    apple: "/internal/apple-touch-icon.png",
+  },
 };
 
 export const viewport: Viewport = {

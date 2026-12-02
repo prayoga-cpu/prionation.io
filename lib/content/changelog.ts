@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.20.1";
+export const CURRENT_VERSION = "3.20.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,15 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.20.2",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Internal pages get their own tab icon",
+    items: [
+      "The Finance and Outreach pages had no tab icon. They now show the PRIONATION mark with a padlock, so an internal tab is easy to tell apart from the public site.",
+    ],
+  },
   {
     version: "3.20.1",
     bump: "patch",
