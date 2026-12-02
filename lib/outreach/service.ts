@@ -5,7 +5,7 @@ import { resend, FROM, REPLY_TO } from "@/lib/notify/resend";
 import { cancelFollowups } from "@/lib/notify/followup";
 import { afterSend, sendOptions, today } from "./logic";
 import {
-  createLead, createTouch, findLeadByEmail, getLead, listTemplates, updateLead,
+  createLead, createTouch, findLeadByEmail, getLead, listTemplates, trashLead, updateLead,
 } from "./notion";
 import type { Candidate } from "./gate";
 import { VIA_SCRAPE, type Lead, type LeadInput, type Owner, type Touch } from "./types";
@@ -123,6 +123,31 @@ export async function sendByResend(args: { leadId: string; subject: string; body
   });
   if (error) throw new OutreachError(`Resend refused the email: ${error.message}`);
   return logSend({ leadId: lead.id, templateCode: args.templateCode, body: `Subject: ${subject}\n\n${body}`, via: "Resend", channel: "Email", by: args.by });
+}
+
+/** Archives or restores leads. Archiving also cancels their scheduled emails and clears the next follow-up. Returns how many changed. */
+export async function archiveLeads(ids: readonly string[], archived: boolean): Promise<number> {
+  let done = 0;
+  for (const id of ids) {
+    const lead = await getLead(id);
+    if (!lead || lead.archived === archived) continue;
+    if (archived && lead.followupIds) await cancelFollowups(lead.followupIds.split(",").filter(Boolean));
+    await updateLead(id, archived ? { archived: true, nextFollowUp: "", followupIds: "" } : { archived: false });
+    done++;
+  }
+  return done;
+}
+
+/** Deletes leads by moving them to the Notion trash (30 days to restore there). Scheduled emails are cancelled first. */
+export async function deleteLeads(ids: readonly string[]): Promise<number> {
+  let done = 0;
+  for (const id of ids) {
+    const lead = await getLead(id);
+    if (!lead) continue;
+    if (lead.followupIds) await cancelFollowups(lead.followupIds.split(",").filter(Boolean));
+    if (await trashLead(id)) done++;
+  }
+  return done;
 }
 
 /** Stops everything for a lead: no more messages, scheduled emails cancelled. */

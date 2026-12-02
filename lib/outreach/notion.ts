@@ -1,6 +1,8 @@
 import "server-only";
 import type { PageObjectResponse } from "@notionhq/client";
 import { notion } from "@/lib/notion/client";
+import { inView } from "./logic";
+import type { LeadView } from "./logic";
 import type { Activity, ActivityInput, Lead, LeadInput, Post, PostInput, SavedSearch, Template, Touch } from "./types";
 
 // The five Outreach databases in Notion (PRIONATION HQ → 01 — Sales →
@@ -123,6 +125,7 @@ const LEAD_COLUMNS: { [K in keyof LeadInput]-?: [string, keyof typeof write] } =
   replied: ["Replied", "check"],
   optedIn: ["Opted in", "check"],
   doNotContact: ["Do not contact", "check"],
+  archived: ["Archived", "check"],
   outcome: ["Outcome", "select"],
   owner: ["Owner", "select"],
   notes: ["Notes", "text"],
@@ -155,6 +158,7 @@ function toLead(page: PageObjectResponse): Lead {
     replied: read.check(p, "Replied"),
     optedIn: read.check(p, "Opted in"),
     doNotContact: read.check(p, "Do not contact"),
+    archived: read.check(p, "Archived"),
     outcome: read.select(p, "Outcome"),
     owner: read.select(p, "Owner"),
     notes: read.text(p, "Notes"),
@@ -176,8 +180,16 @@ function leadProps(input: LeadInput): NotionProps {
   return out;
 }
 
-export async function listLeads(): Promise<Lead[]> {
-  return (await queryAll(DS.leads)).map(toLead);
+/** Active leads by default; pass "archived" or "all" where archived ones matter (the Leads page, duplicate checks). */
+export async function listLeads(view: LeadView = "active"): Promise<Lead[]> {
+  return inView((await queryAll(DS.leads)).map(toLead), view);
+}
+
+/** Moves a lead to the Notion trash (restorable there for 30 days). The dashboard and Claude no longer see it. */
+export async function trashLead(id: string): Promise<boolean> {
+  if (!(await getPage(id, DS.leads))) return false;
+  await notion.pages.update({ page_id: id, in_trash: true });
+  return true;
 }
 
 export async function getLead(id: string): Promise<Lead | null> {

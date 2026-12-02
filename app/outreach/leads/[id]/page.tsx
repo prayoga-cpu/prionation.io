@@ -14,12 +14,12 @@ import { telHref, whatsappHref } from "@/lib/outreach/contact";
 
 export const dynamic = "force-dynamic";
 
-function Command({ id, command, label, danger }: { id: string; command: string; label: string; danger?: boolean }) {
+function Command({ id, command, label, danger, confirm }: { id: string; command: string; label: string; danger?: boolean; confirm?: string }) {
   return (
     <form action={leadCommandAction}>
       <input type="hidden" name="id" value={id} />
       <input type="hidden" name="command" value={command} />
-      <SubmitButton className={`${btnGhostCls} ${danger ? "hover:!border-[#ff8f8f]/50 hover:!text-[#ff8f8f]" : ""}`} pending="One moment…">{label}</SubmitButton>
+      <SubmitButton className={`${btnGhostCls} ${danger ? "hover:!border-[#ff8f8f]/50 hover:!text-[#ff8f8f]" : ""}`} pending="One moment…" confirm={confirm}>{label}</SubmitButton>
     </form>
   );
 }
@@ -48,6 +48,7 @@ export default async function LeadPage({
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <h1 className="font-sans font-extrabold text-[24px] sm:text-[26px] tracking-[-0.02em] break-words">{lead.name}</h1>
           {lead.doNotContact ? <Badge tone="bad">Do not contact</Badge> : <Badge tone={outcomeTone(lead.outcome)}>{lead.outcome || "Not contacted"}</Badge>}
+          {lead.archived && <Badge tone="warn">Archived</Badge>}
           {lead.replied && <Badge tone="accent">Replied</Badge>}
           {lead.optedIn && <Badge tone="good">Opted in</Badge>}
         </div>
@@ -133,6 +134,10 @@ export default async function LeadPage({
               {lead.doNotContact
                 ? <Command id={lead.id} command="undnc" label="Allow contact again" />
                 : <Command id={lead.id} command="dnc" label="Do not contact" danger />}
+              {lead.archived
+                ? <Command id={lead.id} command="restore" label="Restore" />
+                : <Command id={lead.id} command="archive" label="Archive" />}
+              <Command id={lead.id} command="delete" label="Delete" danger confirm="Delete this lead? It moves to the Notion trash and stays there for 30 days." />
             </div>
           </Card>
 

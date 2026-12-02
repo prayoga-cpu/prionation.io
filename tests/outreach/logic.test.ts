@@ -9,7 +9,7 @@ const lead = (over: Partial<Lead> = {}): Lead => ({
   id: "l1", name: "Ana Example", role: "Owner", company: "Sample Co", client: "PRIONATION", audience: "G",
   market: "France", platform: "LinkedIn", addedVia: "", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
   channel: "LinkedIn", lastTemplate: "", step: "", firstTouch: "", nextFollowUp: "", replied: false,
-  optedIn: false, doNotContact: false, outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
+  optedIn: false, doNotContact: false, archived: false, outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
   followupIds: "", notionUrl: "", ...over,
 });
 
@@ -138,5 +138,16 @@ describe("today and metrics", () => {
     expect(addDays("2026-12-30", 3)).toBe("2027-01-02");
     expect(sentThisWeek([t("2026-11-29"), t("2026-11-30"), t("2026-12-01", "Reply"), t("2026-12-02", "Sent", "Email")], "2026-12-02"))
       .toEqual({ LinkedIn: 1, Email: 1 });
+  });
+});
+
+import { inView } from "@/lib/outreach/logic";
+describe("inView", () => {
+  const a = lead({ id: "a" });
+  const b = lead({ id: "b", archived: true });
+  it("shows active leads by default and archived ones on request", () => {
+    expect(inView([a, b]).map((l) => l.id)).toEqual(["a"]);
+    expect(inView([a, b], "archived").map((l) => l.id)).toEqual(["b"]);
+    expect(inView([a, b], "all")).toHaveLength(2);
   });
 });

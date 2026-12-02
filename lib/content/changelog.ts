@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.21.0";
+export const CURRENT_VERSION = "3.22.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Outreach: archive, restore and delete leads from the table",
+    items: [
+      "Every lead in the Leads table now has a checkbox, with a \"Select all\" above the table. Ticking leads opens a bar to archive them or delete them.",
+      "Archived leads disappear from Today, Metrics, Claude and the scraping gate's counts, but are kept: an Archived tab on the Leads page lists them and lets you restore them. A business that was archived cannot be added again as a new scraped lead.",
+      "Delete moves the leads to the Notion trash, where they stay restorable for 30 days, and asks first. Scheduled emails for these leads are cancelled when they are archived or deleted.",
+      "The same Archive, Restore and Delete buttons are on each lead's own page.",
+      "The imported leads that could not be validated against any source were archived.",
+    ],
+  },
   {
     version: "3.21.0",
     bump: "minor",

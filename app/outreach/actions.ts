@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { revokeGrant } from "@/lib/outreach/oauth";
 import { requireInternal } from "@/lib/outreach/session";
 import {
-  OutreachError, addLead, cancelLeadFollowups, logReply, logSend, markDoNotContact, pushToPipeline, sendByResend,
+  OutreachError, addLead, archiveLeads, cancelLeadFollowups, deleteLeads, logReply, logSend, markDoNotContact, pushToPipeline, sendByResend,
 } from "@/lib/outreach/service";
 import { createPost, updateLead, updatePost, updateTemplate } from "@/lib/outreach/notion";
 import { splitSubject, today } from "@/lib/outreach/logic";
@@ -36,7 +36,7 @@ async function run(back: string, work: () => Promise<string | void>): Promise<ne
     if (!(e instanceof OutreachError)) console.error("[outreach] action failed", e);
   }
   revalidatePath("/outreach", "layout");
-  const q = message ? `?${failed ? "error" : "msg"}=${encodeURIComponent(message)}` : "";
+  const q = message ? `${back.includes("?") ? "&" : "?"}${failed ? "error" : "msg"}=${encodeURIComponent(message)}` : "";
   redirect(`${back}${q}`);
 }
 
@@ -100,11 +100,30 @@ export async function leadCommandAction(f: FormData) {
   const user = await requireInternal();
   const id = str(f, "id");
   const command = str(f, "command");
-  await run(`/outreach/leads/${id}`, async () => {
+  await run(command === "delete" ? "/outreach/leads" : `/outreach/leads/${id}`, async () => {
+    if (command === "archive") { await archiveLeads([id], true); return "Lead archived. Find it under Leads → Archived."; }
+    if (command === "restore") { await archiveLeads([id], false); return "Lead restored."; }
+    if (command === "delete") { await deleteLeads([id]); return "Lead deleted. It stays in the Notion trash for 30 days."; }
     if (command === "dnc") { await markDoNotContact(id); return "Marked do not contact."; }
     if (command === "undnc") { await updateLead(id, { doNotContact: false }); return "Contact allowed again."; }
     if (command === "pipeline") { await pushToPipeline(id, user.owner); return "Added to the Sales Pipeline."; }
     if (command === "cancel-followups") { await cancelLeadFollowups(id); return "Scheduled follow-up emails cancelled."; }
+    throw new OutreachError("Unknown command.");
+  });
+}
+
+/** The select-and-act bar on the Leads table: archive, restore or delete the ticked leads. */
+export async function bulkLeadsAction(f: FormData) {
+  await requireInternal();
+  const ids = [...new Set(f.getAll("id").map(String).filter((v) => v.length >= 10 && v.length <= 60))].slice(0, 100);
+  const command = str(f, "command");
+  const back = str(f, "view") === "archived" ? "/outreach/leads?show=archived" : "/outreach/leads";
+  await run(back, async () => {
+    if (ids.length === 0) throw new OutreachError("Tick at least one lead first.");
+    const n = (count: number, verb: string) => `${count} lead${count === 1 ? "" : "s"} ${verb}.`;
+    if (command === "archive") return n(await archiveLeads(ids, true), "archived");
+    if (command === "restore") return n(await archiveLeads(ids, false), "restored");
+    if (command === "delete") return `${n(await deleteLeads(ids), "deleted")} They stay in the Notion trash for 30 days.`;
     throw new OutreachError("Unknown command.");
   });
 }

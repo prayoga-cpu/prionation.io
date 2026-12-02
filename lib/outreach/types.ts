@@ -58,6 +58,8 @@ export type Lead = {
   replied: boolean;
   optedIn: boolean;
   doNotContact: boolean;
+  /** Hidden from the lists, today and metrics; kept in Notion and restorable. Deleted leads go to the Notion trash instead. */
+  archived: boolean;
   outcome: string;
   owner: string;
   notes: string;

@@ -188,7 +188,8 @@ export function registerOutreachTools(server: McpServer) {
       })).min(1).max(MAX_BATCH),
     }), annotations: { ...WRITE, openWorldHint: true },
   }, ({ candidates, dryRun }, ctx) => runLogged("submit_scraped_leads", ctx as Ctx, async () => {
-    const leads = await listLeads();
+    // Archived leads count too: a business that was archived must not come back as new.
+    const leads = await listLeads("all");
     const verdicts = await runGate(candidates as Candidate[], { leads });
 
     if (dryRun) {

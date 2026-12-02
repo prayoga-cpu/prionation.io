@@ -1,16 +1,18 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads } from "@/lib/outreach/notion";
+import { inView } from "@/lib/outreach/logic";
 import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
-import { addLeadAction } from "../actions";
+import { addLeadAction, bulkLeadsAction } from "../actions";
+import { BulkForm } from "../components/BulkForm";
 import { Shell } from "../components/Shell";
 import { LeadFields } from "../components/LeadFields";
-import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
+import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, checkCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
 import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
-type Search = { via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
+type Search = { show?: string; via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
 
 // The line under the name: role and company, without repeating the name when the lead is a business.
 const sub = (l: { name: string; role: string; company: string }) =>
@@ -20,7 +22,11 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
   const user = await requireInternal("/outreach/leads");
   const sp = await searchParams;
   const q = (sp.q ?? "").toLowerCase();
-  const all = await listLeads();
+  const archivedView = sp.show === "archived";
+  const everything = await listLeads("all");
+  const activeCount = inView(everything, "active").length;
+  const archivedCount = inView(everything, "archived").length;
+  const all = inView(everything, archivedView ? "archived" : "active");
   const leads = all
     .filter((l) => !sp.client || l.client === sp.client)
     .filter((l) => !sp.audience || l.audience === sp.audience)
@@ -31,19 +37,25 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
 
   return (
     <Shell role={user.role}>
-      <PageTitle title="Leads" sub={`${leads.length} of ${all.length} shown. Website enquiries arrive here by themselves.`} />
+      <PageTitle title={archivedView ? "Archived leads" : "Leads"} sub={`${leads.length} of ${all.length} shown. ${archivedView ? "Archived leads are hidden everywhere else. Restore them, or delete them for good." : "Website enquiries arrive here by themselves."}`} />
+      <nav aria-label="Lead list" className="mb-4 flex flex-wrap gap-2">
+        {[["Active", activeCount, "/outreach/leads", !archivedView], ["Archived", archivedCount, "/outreach/leads?show=archived", archivedView]].map(([label, n, href, on]) => (
+          <Link key={String(label)} href={String(href)} aria-current={on ? "page" : undefined} className={`${btnGhostCls} ${on ? "!border-accent !text-white" : ""}`}>{label} · {n}</Link>
+        ))}
+      </nav>
       <Notice text={sp.msg} />
       <Notice text={sp.error} tone="bad" />
 
-      <details className="mb-6 rounded-2xl border border-line bg-card">
+      {!archivedView && <details className="mb-6 rounded-2xl border border-line bg-card">
         <summary className="flex min-h-[52px] cursor-pointer items-center px-5 font-sans font-semibold text-[14px]">+ Add a lead</summary>
         <form action={addLeadAction} className="px-5 pb-5">
           <LeadFields />
           <SubmitButton className={`${btnCls} mt-5 w-full sm:w-auto`} pending="Adding…">Add lead</SubmitButton>
         </form>
-      </details>
+      </details>}
 
       <form method="get" className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-[2fr_1fr_1fr_1fr_1fr_auto]">
+        {archivedView && <input type="hidden" name="show" value="archived" />}
         <input name="q" type="search" defaultValue={sp.q} placeholder="Search name, company or email" className={`${inputCls} col-span-2 md:col-span-1`} />
         <Select name="client" options={CLIENTS} defaultValue={sp.client} blank="All clients" />
         <Select name="audience" options={AUDIENCES} defaultValue={sp.audience} blank="All audiences" />
@@ -55,6 +67,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
       {leads.length === 0 ? (
         <p className="text-muted text-[14px] py-8">No lead matches. Add one above, or ask Claude to add the ones you found.</p>
       ) : (
+        <BulkForm action={bulkLeadsAction} view={archivedView ? "archived" : "active"} total={leads.length}>
         <div className={tableWrapCls}>
           <table className={stackCls}>
             <thead><tr className="border-b border-line">
@@ -65,8 +78,15 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
               {leads.map((l) => (
                 <tr key={l.id} className="border-b border-line last:border-0 hover:bg-white/[0.02]">
                   <td data-primary className={tdCls}>
-                    <Link href={`/outreach/leads/${l.id}`} className="inline-block py-2.5 sm:py-1 text-white font-medium hover:text-accent">{l.name}</Link>
-                    {sub(l) && <span className="block text-muted">{sub(l)}</span>}
+                    <div className="flex items-start gap-3">
+                      <label className="-ml-1 flex h-11 w-9 shrink-0 cursor-pointer items-center justify-center sm:h-8" aria-label={`Select ${l.name}`}>
+                        <input type="checkbox" name="id" value={l.id} className={checkCls} />
+                      </label>
+                      <div className="min-w-0">
+                        <Link href={`/outreach/leads/${l.id}`} className="inline-block py-2.5 sm:py-1 text-white font-medium hover:text-accent">{l.name}</Link>
+                        {sub(l) && <span className="block text-muted">{sub(l)}</span>}
+                      </div>
+                    </div>
                   </td>
                   <td data-label="Client" className={tdCls}>{l.client}</td>
                   <td data-desktop data-label="Audience" className={tdCls}>{l.audience}</td>
@@ -83,6 +103,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
             </tbody>
           </table>
         </div>
+        </BulkForm>
       )}
     </Shell>
   );

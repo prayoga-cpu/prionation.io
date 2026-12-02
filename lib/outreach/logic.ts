@@ -140,6 +140,14 @@ export function sendOptions(lead: Pick<Lead, "email" | "replied" | "optedIn" | "
   ];
 }
 
+// ─── archived leads ────────────────────────────────────────────────────────
+
+export type LeadView = "active" | "archived" | "all";
+
+/** The leads of one view. Everything outside the Leads page sees "active" only. */
+export const inView = (leads: readonly Lead[], view: LeadView = "active"): Lead[] =>
+  leads.filter((l) => (view === "all" ? true : view === "archived" ? l.archived : !l.archived));
+
 // ─── today and metrics ─────────────────────────────────────────────────────
 
 export function dueFollowUps(leads: readonly Lead[], on: string = today()): Lead[] {
