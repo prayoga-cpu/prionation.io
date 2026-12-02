@@ -1,3 +1,4 @@
+import { LocalTime } from "@/components/internal/LocalTime";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -148,7 +149,7 @@ export default async function FinanceTermsPage() {
       <Section n={9} title="Acknowledgment">
         <p className="mb-4">
           {mine
-            ? `You last acknowledged v${mine.termsVersion} on ${new Date(mine.acknowledgedAt).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" })}.`
+            ? <>You last acknowledged v{mine.termsVersion} on <LocalTime value={mine.acknowledgedAt} format="short" />.</>
             : "You haven't acknowledged the current terms yet."}
         </p>
         <AcknowledgeButton alreadyAcknowledged={alreadyAcknowledged} />

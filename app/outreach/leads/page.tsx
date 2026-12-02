@@ -6,6 +6,7 @@ import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/out
 import { addLeadAction, bulkLeadsAction } from "../actions";
 import { BulkForm } from "../components/BulkForm";
 import { Shell } from "../components/Shell";
+import { LocalTime } from "@/components/internal/LocalTime";
 import { LeadFields } from "../components/LeadFields";
 import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, checkCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
 import { SubmitButton } from "../components/SubmitButton";
@@ -89,7 +90,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
                       </div>
                     </div>
                   </td>
-                  <td data-label="Added" className={`${tdCls} whitespace-nowrap`}>{l.addedAt ? <time dateTime={l.addedAt}>{l.addedAt.slice(0, 10)}</time> : "–"}</td>
+                  <td data-label="Added" className={`${tdCls} whitespace-nowrap`}><LocalTime value={l.addedAt} /></td>
                   <td data-label="Client" className={tdCls}>{l.client}</td>
                   <td data-desktop data-label="Audience" className={tdCls}>{l.audience}</td>
                   <td data-label="Market" className={tdCls}>{l.market || "–"}</td>

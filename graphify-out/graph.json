@@ -270,7 +270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "glossary_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page.tsx"
     },
     {
@@ -280,7 +280,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "glossary_page_og_locale",
-      "community": 54,
+      "community": 44,
       "norm_label": "og_locale"
     },
     {
@@ -290,7 +290,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "glossary_page_generatemetadata",
-      "community": 54,
+      "community": 44,
       "norm_label": "generatemetadata()"
     },
     {
@@ -300,7 +300,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "glossary_page_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page()"
     },
     {
@@ -310,7 +310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "manifesto_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page.tsx"
     },
     {
@@ -320,7 +320,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "manifesto_page_og_locale",
-      "community": 54,
+      "community": 44,
       "norm_label": "og_locale"
     },
     {
@@ -330,7 +330,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "manifesto_page_generatemetadata",
-      "community": 54,
+      "community": 44,
       "norm_label": "generatemetadata()"
     },
     {
@@ -340,7 +340,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "manifesto_page_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page()"
     },
     {
@@ -350,7 +350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "ai_product_engineering_for_mid_market_companies_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page.tsx"
     },
     {
@@ -360,7 +360,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "ai_product_engineering_for_mid_market_companies_page_og_locale",
-      "community": 14,
+      "community": 54,
       "norm_label": "og_locale"
     },
     {
@@ -370,7 +370,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "ai_product_engineering_for_mid_market_companies_page_generatemetadata",
-      "community": 54,
+      "community": 44,
       "norm_label": "generatemetadata()"
     },
     {
@@ -380,7 +380,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "ai_product_engineering_for_mid_market_companies_page_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page()"
     },
     {
@@ -390,7 +390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "blueprint_sprint_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page.tsx"
     },
     {
@@ -400,7 +400,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "blueprint_sprint_page_og_locale",
-      "community": 54,
+      "community": 44,
       "norm_label": "og_locale"
     },
     {
@@ -410,7 +410,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "blueprint_sprint_page_generatemetadata",
-      "community": 54,
+      "community": 44,
       "norm_label": "generatemetadata()"
     },
     {
@@ -420,7 +420,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "blueprint_sprint_page_page",
-      "community": 54,
+      "community": 44,
       "norm_label": "page()"
     },
     {
@@ -550,7 +550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "feed_xml_route",
-      "community": 70,
+      "community": 64,
       "norm_label": "route.ts"
     },
     {
@@ -560,7 +560,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "feed_xml_route_generatestaticparams",
-      "community": 70,
+      "community": 64,
       "norm_label": "generatestaticparams()"
     },
     {
@@ -570,7 +570,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "feed_xml_route_esc",
-      "community": 70,
+      "community": 64,
       "norm_label": "esc()"
     },
     {
@@ -580,7 +580,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "feed_xml_route_description",
-      "community": 70,
+      "community": 64,
       "norm_label": "description"
     },
     {
@@ -590,7 +590,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "feed_xml_route_rfc822",
-      "community": 70,
+      "community": 64,
       "norm_label": "rfc822()"
     },
     {
@@ -600,7 +600,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "feed_xml_route_get",
-      "community": 70,
+      "community": 64,
       "norm_label": "get()"
     },
     {
@@ -630,7 +630,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_locale_frameworks_slug_page_tsx_slug_page_generatestaticparams",
-      "community": 57,
+      "community": 12,
       "norm_label": "generatestaticparams()"
     },
     {
@@ -660,7 +660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frameworks_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page.tsx"
     },
     {
@@ -670,7 +670,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "frameworks_page_section",
-      "community": 14,
+      "community": 54,
       "norm_label": "section"
     },
     {
@@ -680,7 +680,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "frameworks_page_generatemetadata",
-      "community": 14,
+      "community": 54,
       "norm_label": "generatemetadata()"
     },
     {
@@ -690,7 +690,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "frameworks_page_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page()"
     },
     {
@@ -720,7 +720,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_locale_guides_slug_page_tsx_slug_page_generatestaticparams",
-      "community": 57,
+      "community": 12,
       "norm_label": "generatestaticparams()"
     },
     {
@@ -750,7 +750,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "guides_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page.tsx"
     },
     {
@@ -760,7 +760,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "guides_page_section",
-      "community": 14,
+      "community": 54,
       "norm_label": "section"
     },
     {
@@ -770,7 +770,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "guides_page_generatemetadata",
-      "community": 14,
+      "community": 54,
       "norm_label": "generatemetadata()"
     },
     {
@@ -780,7 +780,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "guides_page_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page()"
     },
     {
@@ -810,7 +810,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_locale_intelligence_slug_page_tsx_slug_page_generatestaticparams",
-      "community": 57,
+      "community": 12,
       "norm_label": "generatestaticparams()"
     },
     {
@@ -840,7 +840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "intelligence_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page.tsx"
     },
     {
@@ -850,7 +850,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "intelligence_page_section",
-      "community": 14,
+      "community": 54,
       "norm_label": "section"
     },
     {
@@ -860,7 +860,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "intelligence_page_generatemetadata",
-      "community": 14,
+      "community": 54,
       "norm_label": "generatemetadata()"
     },
     {
@@ -870,7 +870,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "intelligence_page_page",
-      "community": 57,
+      "community": 54,
       "norm_label": "page()"
     },
     {
@@ -1140,7 +1140,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_locale_showcases_slug_page_tsx_slug_page_generatestaticparams",
-      "community": 57,
+      "community": 12,
       "norm_label": "generatestaticparams()"
     },
     {
@@ -1170,7 +1170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "showcases_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page.tsx"
     },
     {
@@ -1180,7 +1180,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "showcases_page_section",
-      "community": 14,
+      "community": 54,
       "norm_label": "section"
     },
     {
@@ -1190,7 +1190,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "showcases_page_generatemetadata",
-      "community": 14,
+      "community": 54,
       "norm_label": "generatemetadata()"
     },
     {
@@ -1200,7 +1200,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "showcases_page_page",
-      "community": 14,
+      "community": 54,
       "norm_label": "page()"
     },
     {
@@ -1810,7 +1810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "resend_route",
-      "community": 62,
+      "community": 4,
       "norm_label": "route.ts"
     },
     {
@@ -1820,7 +1820,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "resend_route_post",
-      "community": 62,
+      "community": 4,
       "norm_label": "post()"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_charttooltip",
-      "community": 44,
+      "community": 57,
       "norm_label": "charttooltip.tsx"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "components_charttooltip_props",
-      "community": 44,
+      "community": 57,
       "norm_label": "props"
     },
     {
@@ -1900,7 +1900,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "components_charttooltip_charttooltip",
-      "community": 44,
+      "community": 57,
       "norm_label": "charttooltip()"
     },
     {
@@ -1910,7 +1910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_currencycontext",
-      "community": 71,
+      "community": 63,
       "norm_label": "currencycontext.tsx"
     },
     {
@@ -1920,7 +1920,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "components_currencycontext_currencycontextvalue",
-      "community": 71,
+      "community": 63,
       "norm_label": "currencycontextvalue"
     },
     {
@@ -1930,7 +1930,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "components_currencycontext_currencycontext",
-      "community": 71,
+      "community": 63,
       "norm_label": "currencycontext"
     },
     {
@@ -1940,7 +1940,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "components_currencycontext_currencyprovider",
-      "community": 71,
+      "community": 63,
       "norm_label": "currencyprovider()"
     },
     {
@@ -1960,7 +1960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_currencytoggle",
-      "community": 71,
+      "community": 59,
       "norm_label": "currencytoggle.tsx"
     },
     {
@@ -1970,7 +1970,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "components_currencytoggle_options",
-      "community": 71,
+      "community": 59,
       "norm_label": "options"
     },
     {
@@ -1997,7 +1997,7 @@
       "label": "ROLE_LABEL",
       "file_type": "code",
       "source_file": "app/finance/components/DashboardHeader.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "components_dashboardheader_role_label",
       "community": 59,
@@ -2007,7 +2007,7 @@
       "label": "MoreIcon()",
       "file_type": "code",
       "source_file": "app/finance/components/DashboardHeader.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "components_dashboardheader_moreicon",
       "community": 59,
@@ -2017,7 +2017,7 @@
       "label": "DashboardHeader()",
       "file_type": "code",
       "source_file": "app/finance/components/DashboardHeader.tsx",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "components_dashboardheader_dashboardheader",
       "community": 59,
@@ -2100,7 +2100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_incomebyproject",
-      "community": 44,
+      "community": 57,
       "norm_label": "incomebyproject.tsx"
     },
     {
@@ -2110,7 +2110,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "components_incomebyproject_byproject",
-      "community": 44,
+      "community": 57,
       "norm_label": "byproject"
     },
     {
@@ -2120,7 +2120,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "components_incomebyproject_bycategory",
-      "community": 44,
+      "community": 57,
       "norm_label": "bycategory"
     },
     {
@@ -2130,7 +2130,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "components_incomebyproject_bymonth",
-      "community": 44,
+      "community": 57,
       "norm_label": "bymonth"
     },
     {
@@ -2140,7 +2140,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "components_incomebyproject_truncatetick",
-      "community": 44,
+      "community": 57,
       "norm_label": "truncatetick()"
     },
     {
@@ -2150,7 +2150,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "components_incomebyproject_barpanel",
-      "community": 44,
+      "community": 57,
       "norm_label": "barpanel()"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "components_incomebyproject_incomebyproject",
-      "community": 44,
+      "community": 57,
       "norm_label": "incomebyproject()"
     },
     {
@@ -2280,7 +2280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_pilllogo",
-      "community": 59,
+      "community": 43,
       "norm_label": "pilllogo.tsx"
     },
     {
@@ -2290,7 +2290,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "components_pilllogo_pilllogo",
-      "community": 59,
+      "community": 43,
       "norm_label": "pilllogo()"
     },
     {
@@ -2300,7 +2300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_pipelinebystage",
-      "community": 44,
+      "community": 75,
       "norm_label": "pipelinebystage.tsx"
     },
     {
@@ -2310,7 +2310,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "components_pipelinebystage_stages",
-      "community": 44,
+      "community": 75,
       "norm_label": "stages"
     },
     {
@@ -2320,7 +2320,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "components_pipelinebystage_stagetooltip",
-      "community": 44,
+      "community": 75,
       "norm_label": "stagetooltip()"
     },
     {
@@ -2330,7 +2330,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "components_pipelinebystage_pipelinebystage",
-      "community": 44,
+      "community": 75,
       "norm_label": "pipelinebystage()"
     },
     {
@@ -2717,7 +2717,7 @@
       "label": "metadata",
       "file_type": "code",
       "source_file": "app/finance/terms/page.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "terms_page_metadata",
       "community": 33,
@@ -2727,7 +2727,7 @@
       "label": "Section()",
       "file_type": "code",
       "source_file": "app/finance/terms/page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "terms_page_section",
       "community": 33,
@@ -2737,7 +2737,7 @@
       "label": "FinanceTermsPage()",
       "file_type": "code",
       "source_file": "app/finance/terms/page.tsx",
-      "source_location": "L28",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "terms_page_financetermspage",
       "community": 33,
@@ -2897,7 +2897,7 @@
       "label": "ASKS",
       "file_type": "code",
       "source_file": "app/outreach/claude/page.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "claude_page_asks",
       "community": 51,
@@ -2907,7 +2907,7 @@
       "label": "ClaudePage()",
       "file_type": "code",
       "source_file": "app/outreach/claude/page.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "claude_page_claudepage",
       "community": 51,
@@ -2920,37 +2920,37 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_activitylog",
-      "community": 58,
+      "community": 61,
       "norm_label": "activitylog.tsx"
     },
     {
       "label": "RESULTS",
       "file_type": "code",
       "source_file": "app/outreach/components/ActivityLog.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "_origin": "ast",
       "id": "components_activitylog_results",
-      "community": 58,
+      "community": 61,
       "norm_label": "results"
     },
     {
       "label": "TONE",
       "file_type": "code",
       "source_file": "app/outreach/components/ActivityLog.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "components_activitylog_tone",
-      "community": 58,
+      "community": 61,
       "norm_label": "tone"
     },
     {
       "label": "ActivityLog()",
       "file_type": "code",
       "source_file": "app/outreach/components/ActivityLog.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "components_activitylog_activitylog",
-      "community": 58,
+      "community": 61,
       "norm_label": "activitylog()"
     },
     {
@@ -2960,7 +2960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_bulkform",
-      "community": 51,
+      "community": 61,
       "norm_label": "bulkform.tsx"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "components_bulkform_bulkform",
-      "community": 58,
+      "community": 61,
       "norm_label": "bulkform()"
     },
     {
@@ -3160,7 +3160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_submitbutton",
-      "community": 51,
+      "community": 61,
       "norm_label": "submitbutton.tsx"
     },
     {
@@ -3170,7 +3170,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "components_submitbutton_submitbutton",
-      "community": 51,
+      "community": 61,
       "norm_label": "submitbutton()"
     },
     {
@@ -3210,7 +3210,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "components_ui_field",
-      "community": 61,
+      "community": 51,
       "norm_label": "field()"
     },
     {
@@ -3220,7 +3220,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "components_ui_select",
-      "community": 58,
+      "community": 61,
       "norm_label": "select()"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "components_ui_badge",
-      "community": 58,
+      "community": 51,
       "norm_label": "badge()"
     },
     {
@@ -3280,7 +3280,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "components_ui_pct",
-      "community": 68,
+      "community": 51,
       "norm_label": "pct()"
     },
     {
@@ -3420,37 +3420,37 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "leads_page",
-      "community": 58,
+      "community": 61,
       "norm_label": "page.tsx"
     },
     {
       "label": "Search",
       "file_type": "code",
       "source_file": "app/outreach/leads/page.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "leads_page_search",
-      "community": 58,
+      "community": 61,
       "norm_label": "search"
     },
     {
       "label": "sub()",
       "file_type": "code",
       "source_file": "app/outreach/leads/page.tsx",
-      "source_location": "L18",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "leads_page_sub",
-      "community": 58,
+      "community": 61,
       "norm_label": "sub()"
     },
     {
       "label": "LeadsPage()",
       "file_type": "code",
       "source_file": "app/outreach/leads/page.tsx",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "leads_page_leadspage",
-      "community": 58,
+      "community": 55,
       "norm_label": "leadspage()"
     },
     {
@@ -3460,7 +3460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "metrics_page",
-      "community": 68,
+      "community": 51,
       "norm_label": "page.tsx"
     },
     {
@@ -3470,7 +3470,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "metrics_page_table",
-      "community": 68,
+      "community": 51,
       "norm_label": "table()"
     },
     {
@@ -3480,7 +3480,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "metrics_page_metricspage",
-      "community": 68,
+      "community": 55,
       "norm_label": "metricspage()"
     },
     {
@@ -3500,7 +3500,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "outreach_page_outreachtoday",
-      "community": 74,
+      "community": 55,
       "norm_label": "outreachtoday()"
     },
     {
@@ -3540,7 +3540,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "posts_page_postspage",
-      "community": 61,
+      "community": 74,
       "norm_label": "postspage()"
     },
     {
@@ -3840,7 +3840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_clarity",
-      "community": 18,
+      "community": 85,
       "norm_label": "clarity.tsx"
     },
     {
@@ -3850,7 +3850,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "components_clarity_clarity_enabled",
-      "community": 18,
+      "community": 85,
       "norm_label": "clarity_enabled"
     },
     {
@@ -3860,7 +3860,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "components_clarity_clarity",
-      "community": 18,
+      "community": 85,
       "norm_label": "clarity()"
     },
     {
@@ -3910,7 +3910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_ga4",
-      "community": 18,
+      "community": 85,
       "norm_label": "ga4.tsx"
     },
     {
@@ -3920,7 +3920,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "components_ga4_ga4",
-      "community": 18,
+      "community": 85,
       "norm_label": "ga4()"
     },
     {
@@ -4070,7 +4070,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage",
-      "community": 65,
+      "community": 54,
       "norm_label": "blueprintsprintpage.tsx"
     },
     {
@@ -4080,7 +4080,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage_week",
-      "community": 65,
+      "community": 54,
       "norm_label": "week"
     },
     {
@@ -4090,7 +4090,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage_fact",
-      "community": 65,
+      "community": 54,
       "norm_label": "fact"
     },
     {
@@ -4100,7 +4100,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage_proof",
-      "community": 65,
+      "community": 54,
       "norm_label": "proof"
     },
     {
@@ -4110,7 +4110,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage_proof_slugs",
-      "community": 65,
+      "community": 54,
       "norm_label": "proof_slugs"
     },
     {
@@ -4120,7 +4120,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "blueprint_blueprintsprintpage_blueprintsprintpage",
-      "community": 54,
+      "community": 44,
       "norm_label": "blueprintsprintpage()"
     },
     {
@@ -4230,7 +4230,7 @@
       "source_location": "L197",
       "_origin": "ast",
       "id": "content_anchorpage_anchorpage",
-      "community": 46,
+      "community": 44,
       "norm_label": "anchorpage()"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "content_articlesidebar",
-      "community": 57,
+      "community": 34,
       "norm_label": "articlesidebar.tsx"
     },
     {
@@ -4250,7 +4250,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "content_articlesidebar_section_label",
-      "community": 57,
+      "community": 34,
       "norm_label": "section_label"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "content_articlesidebar_sections",
-      "community": 57,
+      "community": 34,
       "norm_label": "sections"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "content_articlesidebar_articlesidebar",
-      "community": 57,
+      "community": 34,
       "norm_label": "articlesidebar()"
     },
     {
@@ -4370,7 +4370,7 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "content_contentarticle_contentarticle",
-      "community": 12,
+      "community": 44,
       "norm_label": "contentarticle()"
     },
     {
@@ -4380,7 +4380,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "content_contentheader",
-      "community": 12,
+      "community": 54,
       "norm_label": "contentheader.tsx"
     },
     {
@@ -4390,7 +4390,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "content_contentheader_contentheader",
-      "community": 12,
+      "community": 54,
       "norm_label": "contentheader()"
     },
     {
@@ -4480,7 +4480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "content_glossarypage",
-      "community": 54,
+      "community": 44,
       "norm_label": "glossarypage.tsx"
     },
     {
@@ -4490,7 +4490,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "content_glossarypage_term",
-      "community": 54,
+      "community": 44,
       "norm_label": "term"
     },
     {
@@ -4500,7 +4500,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "content_glossarypage_slugify",
-      "community": 54,
+      "community": 44,
       "norm_label": "slugify()"
     },
     {
@@ -4510,7 +4510,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "content_glossarypage_glossarypage",
-      "community": 54,
+      "community": 44,
       "norm_label": "glossarypage()"
     },
     {
@@ -4520,7 +4520,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "content_manifestopage",
-      "community": 54,
+      "community": 44,
       "norm_label": "manifestopage.tsx"
     },
     {
@@ -4530,7 +4530,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "content_manifestopage_manifestopage",
-      "community": 54,
+      "community": 44,
       "norm_label": "manifestopage()"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "content_sectionindex",
-      "community": 14,
+      "community": 54,
       "norm_label": "sectionindex.tsx"
     },
     {
@@ -4550,7 +4550,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "content_sectionindex_schema_hue",
-      "community": 14,
+      "community": 54,
       "norm_label": "schema_hue"
     },
     {
@@ -4560,7 +4560,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "content_sectionindex_section_meta",
-      "community": 14,
+      "community": 54,
       "norm_label": "section_meta"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "content_sectionindex_all_sections",
-      "community": 14,
+      "community": 54,
       "norm_label": "all_sections"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "content_sectionindex_featuredcard",
-      "community": 14,
+      "community": 54,
       "norm_label": "featuredcard()"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "content_sectionindex_postcard",
-      "community": 14,
+      "community": 54,
       "norm_label": "postcard()"
     },
     {
@@ -4600,7 +4600,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "content_sectionindex_sectionindex",
-      "community": 14,
+      "community": 54,
       "norm_label": "sectionindex()"
     },
     {
@@ -4814,6 +4814,76 @@
       "norm_label": "areaswitch()"
     },
     {
+      "label": "LocalTime.tsx",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "internal_localtime",
+      "community": 14,
+      "norm_label": "localtime.tsx"
+    },
+    {
+      "label": "listeners",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "internal_localtime_listeners",
+      "community": 14,
+      "norm_label": "listeners"
+    },
+    {
+      "label": "subscribe()",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "internal_localtime_subscribe",
+      "community": 14,
+      "norm_label": "subscribe()"
+    },
+    {
+      "label": "snapshot()",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "internal_localtime_snapshot",
+      "community": 14,
+      "norm_label": "snapshot()"
+    },
+    {
+      "label": "serverSnapshot()",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "internal_localtime_serversnapshot",
+      "community": 14,
+      "norm_label": "serversnapshot()"
+    },
+    {
+      "label": "Tip",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "internal_localtime_tip",
+      "community": 14,
+      "norm_label": "tip"
+    },
+    {
+      "label": "LocalTime()",
+      "file_type": "code",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "internal_localtime_localtime",
+      "community": 14,
+      "norm_label": "localtime()"
+    },
+    {
       "label": "ContactLinks.tsx",
       "file_type": "code",
       "source_file": "components/sales/ContactLinks.tsx",
@@ -4850,7 +4920,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "sales_contactlinks_callbackbutton",
-      "community": 72,
+      "community": 18,
       "norm_label": "callbackbutton()"
     },
     {
@@ -5070,7 +5140,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sales_stickycta",
-      "community": 72,
+      "community": 18,
       "norm_label": "stickycta.tsx"
     },
     {
@@ -5080,7 +5150,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "sales_stickycta_stickycta",
-      "community": 72,
+      "community": 18,
       "norm_label": "stickycta()"
     },
     {
@@ -5610,7 +5680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sections_ownerstory",
-      "community": 54,
+      "community": 65,
       "norm_label": "ownerstory.tsx"
     },
     {
@@ -5620,7 +5690,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "sections_ownerstory_item",
-      "community": 54,
+      "community": 65,
       "norm_label": "item"
     },
     {
@@ -5630,7 +5700,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "sections_ownerstory_problem",
-      "community": 54,
+      "community": 65,
       "norm_label": "problem()"
     },
     {
@@ -5640,7 +5710,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "sections_ownerstory_alternatives",
-      "community": 54,
+      "community": 65,
       "norm_label": "alternatives()"
     },
     {
@@ -5650,7 +5720,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "sections_ownerstory_betterway",
-      "community": 54,
+      "community": 65,
       "norm_label": "betterway()"
     },
     {
@@ -5660,7 +5730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sections_pricing",
-      "community": 80,
+      "community": 65,
       "norm_label": "pricing.tsx"
     },
     {
@@ -5670,7 +5740,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "sections_pricing_plandata",
-      "community": 80,
+      "community": 65,
       "norm_label": "plandata"
     },
     {
@@ -5680,7 +5750,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "sections_pricing_scrollto",
-      "community": 80,
+      "community": 65,
       "norm_label": "scrollto()"
     },
     {
@@ -5690,7 +5760,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "sections_pricing_pricing",
-      "community": 80,
+      "community": 65,
       "norm_label": "pricing()"
     },
     {
@@ -5700,7 +5770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sections_selectedwork",
-      "community": 15,
+      "community": 80,
       "norm_label": "selectedwork.tsx"
     },
     {
@@ -5710,7 +5780,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "sections_selectedwork_casedata",
-      "community": 15,
+      "community": 80,
       "norm_label": "casedata"
     },
     {
@@ -5720,7 +5790,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "sections_selectedwork_case_slugs",
-      "community": 15,
+      "community": 80,
       "norm_label": "case_slugs"
     },
     {
@@ -5730,7 +5800,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "sections_selectedwork_featureddata",
-      "community": 15,
+      "community": 80,
       "norm_label": "featureddata"
     },
     {
@@ -5740,7 +5810,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "sections_selectedwork_stat",
-      "community": 15,
+      "community": 80,
       "norm_label": "stat"
     },
     {
@@ -5750,7 +5820,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "sections_selectedwork_case_demos",
-      "community": 15,
+      "community": 80,
       "norm_label": "case_demos"
     },
     {
@@ -5760,7 +5830,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "sections_selectedwork_casetile",
-      "community": 15,
+      "community": 80,
       "norm_label": "casetile()"
     },
     {
@@ -5770,7 +5840,7 @@
       "source_location": "L91",
       "_origin": "ast",
       "id": "sections_selectedwork_mobilecarousel",
-      "community": 15,
+      "community": 80,
       "norm_label": "mobilecarousel()"
     },
     {
@@ -5780,7 +5850,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "sections_selectedwork_featuredcase",
-      "community": 15,
+      "community": 80,
       "norm_label": "featuredcase()"
     },
     {
@@ -5790,7 +5860,7 @@
       "source_location": "L167",
       "_origin": "ast",
       "id": "sections_selectedwork_selectedwork",
-      "community": 15,
+      "community": 80,
       "norm_label": "selectedwork()"
     },
     {
@@ -5800,7 +5870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "sections_sitefooter",
-      "community": 14,
+      "community": 62,
       "norm_label": "sitefooter.tsx"
     },
     {
@@ -5810,7 +5880,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "sections_sitefooter_chevsvg",
-      "community": 14,
+      "community": 62,
       "norm_label": "chevsvg()"
     },
     {
@@ -5820,7 +5890,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "sections_sitefooter_sitefooter",
-      "community": 14,
+      "community": 54,
       "norm_label": "sitefooter()"
     },
     {
@@ -5940,7 +6010,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "engage_blueprintform_blueprintform",
-      "community": 65,
+      "community": 3,
       "norm_label": "blueprintform()"
     },
     {
@@ -6090,7 +6160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "site_footer_footercolumns",
-      "community": 57,
+      "community": 62,
       "norm_label": "footercolumns.tsx"
     },
     {
@@ -6100,7 +6170,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "site_footer_footercolumns_sectionlink",
-      "community": 57,
+      "community": 62,
       "norm_label": "sectionlink()"
     },
     {
@@ -6110,7 +6180,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "site_footer_footercolumns_engagelink",
-      "community": 57,
+      "community": 62,
       "norm_label": "engagelink()"
     },
     {
@@ -6120,7 +6190,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "site_footer_footercolumns_link_labels",
-      "community": 57,
+      "community": 62,
       "norm_label": "link_labels"
     },
     {
@@ -6130,7 +6200,7 @@
       "source_location": "L72",
       "_origin": "ast",
       "id": "site_footer_footercolumns_publishedlinks",
-      "community": 57,
+      "community": 62,
       "norm_label": "publishedlinks()"
     },
     {
@@ -6140,7 +6210,7 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "site_footer_footercolumns_footercolumns",
-      "community": 57,
+      "community": 62,
       "norm_label": "footercolumns()"
     },
     {
@@ -6160,7 +6230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "ui_button",
-      "community": 80,
+      "community": 65,
       "norm_label": "button.tsx"
     },
     {
@@ -6170,7 +6240,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "ui_button_btn",
-      "community": 80,
+      "community": 65,
       "norm_label": "btn()"
     },
     {
@@ -6200,7 +6270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "ui_localeswitcher",
-      "community": 70,
+      "community": 35,
       "norm_label": "localeswitcher.tsx"
     },
     {
@@ -6210,7 +6280,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "ui_localeswitcher_locales",
-      "community": 70,
+      "community": 35,
       "norm_label": "locales"
     },
     {
@@ -6220,7 +6290,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "ui_localeswitcher_localeswitcher",
-      "community": 70,
+      "community": 35,
       "norm_label": "localeswitcher()"
     },
     {
@@ -6340,7 +6410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "ui_showcaseslideshow",
-      "community": 35,
+      "community": 80,
       "norm_label": "showcaseslideshow.tsx"
     },
     {
@@ -6350,7 +6420,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "ui_showcaseslideshow_showcaseslideshow",
-      "community": 35,
+      "community": 80,
       "norm_label": "showcaseslideshow()"
     },
     {
@@ -6480,7 +6550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "i18n_request",
-      "community": 70,
+      "community": 64,
       "norm_label": "request.ts"
     },
     {
@@ -6490,7 +6560,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "i18n_request_lightpages",
-      "community": 70,
+      "community": 64,
       "norm_label": "lightpages()"
     },
     {
@@ -6500,7 +6570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "i18n_routing",
-      "community": 70,
+      "community": 64,
       "norm_label": "routing.ts"
     },
     {
@@ -6510,7 +6580,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "i18n_routing_routing",
-      "community": 70,
+      "community": 64,
       "norm_label": "routing"
     },
     {
@@ -6520,7 +6590,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "i18n_routing_link_redirect_usepathname_userouter_getpathname",
-      "community": 70,
+      "community": 64,
       "norm_label": "{link, redirect, usepathname, userouter, getpathname}"
     },
     {
@@ -6720,7 +6790,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "analytics_consent_useshowconsentbanner",
-      "community": 72,
+      "community": 18,
       "norm_label": "useshowconsentbanner()"
     },
     {
@@ -6740,7 +6810,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "analytics_consent_usetrackingallowed",
-      "community": 18,
+      "community": 85,
       "norm_label": "usetrackingallowed()"
     },
     {
@@ -7220,7 +7290,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cal_types",
-      "community": 73,
+      "community": 1,
       "norm_label": "types.ts"
     },
     {
@@ -7230,7 +7300,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "cal_types_calbookingref",
-      "community": 73,
+      "community": 1,
       "norm_label": "calbookingref"
     },
     {
@@ -7337,7 +7407,7 @@
       "label": "ArchivedVersion",
       "file_type": "code",
       "source_file": "lib/content/changelog.ts",
-      "source_location": "L588",
+      "source_location": "L599",
       "_origin": "ast",
       "id": "content_changelog_archivedversion",
       "community": 43,
@@ -7347,7 +7417,7 @@
       "label": "ARCHIVED_VERSIONS",
       "file_type": "code",
       "source_file": "lib/content/changelog.ts",
-      "source_location": "L597",
+      "source_location": "L608",
       "_origin": "ast",
       "id": "content_changelog_archived_versions",
       "community": 43,
@@ -7500,7 +7570,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "content_meta_relatedlink",
-      "community": 42,
+      "community": 12,
       "norm_label": "relatedlink"
     },
     {
@@ -7560,7 +7630,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "content_pages_schematype",
-      "community": 42,
+      "community": 34,
       "norm_label": "schematype"
     },
     {
@@ -7570,7 +7640,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "content_pages_pagemeta",
-      "community": 14,
+      "community": 54,
       "norm_label": "pagemeta"
     },
     {
@@ -7590,7 +7660,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "content_pages_showcase_images",
-      "community": 35,
+      "community": 80,
       "norm_label": "showcase_images"
     },
     {
@@ -7610,7 +7680,7 @@
       "source_location": "L516",
       "_origin": "ast",
       "id": "content_pages_getpublishedpages",
-      "community": 57,
+      "community": 34,
       "norm_label": "getpublishedpages()"
     },
     {
@@ -7780,7 +7850,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "text_index_pagescontent",
-      "community": 12,
+      "community": 64,
       "norm_label": "pagescontent"
     },
     {
@@ -8290,7 +8360,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "finance_charttokens",
-      "community": 44,
+      "community": 57,
       "norm_label": "charttokens.ts"
     },
     {
@@ -8300,7 +8370,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "finance_charttokens_chart",
-      "community": 44,
+      "community": 57,
       "norm_label": "chart"
     },
     {
@@ -8390,7 +8460,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "finance_format_formatmoney",
-      "community": 71,
+      "community": 63,
       "norm_label": "formatmoney()"
     },
     {
@@ -8400,7 +8470,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "finance_format_formatmoneysigned",
-      "community": 71,
+      "community": 63,
       "norm_label": "formatmoneysigned()"
     },
     {
@@ -8430,7 +8500,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "finance_format_formatmonth",
-      "community": 44,
+      "community": 57,
       "norm_label": "formatmonth()"
     },
     {
@@ -9440,7 +9510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_schemas",
-      "community": 1,
+      "community": 72,
       "norm_label": "schemas.ts"
     },
     {
@@ -9450,7 +9520,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "forms_schemas_turnstiletoken",
-      "community": 1,
+      "community": 72,
       "norm_label": "turnstiletoken"
     },
     {
@@ -9460,7 +9530,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "forms_schemas_honeypot",
-      "community": 1,
+      "community": 72,
       "norm_label": "honeypot"
     },
     {
@@ -9480,7 +9550,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "forms_schemas_intakeschema",
-      "community": 1,
+      "community": 72,
       "norm_label": "intakeschema"
     },
     {
@@ -9490,7 +9560,7 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "forms_schemas_bookingschema",
-      "community": 1,
+      "community": 72,
       "norm_label": "bookingschema"
     },
     {
@@ -9500,7 +9570,7 @@
       "source_location": "L87",
       "_origin": "ast",
       "id": "forms_schemas_callback_slots",
-      "community": 1,
+      "community": 72,
       "norm_label": "callback_slots"
     },
     {
@@ -9510,7 +9580,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "forms_schemas_callbackschema",
-      "community": 1,
+      "community": 72,
       "norm_label": "callbackschema"
     },
     {
@@ -9520,7 +9590,7 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "forms_schemas_careerschema",
-      "community": 1,
+      "community": 72,
       "norm_label": "careerschema"
     },
     {
@@ -9530,7 +9600,7 @@
       "source_location": "L127",
       "_origin": "ast",
       "id": "forms_schemas_waitlistschema",
-      "community": 1,
+      "community": 72,
       "norm_label": "waitlistschema"
     },
     {
@@ -9540,7 +9610,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "forms_schemas_intakepayload",
-      "community": 23,
+      "community": 1,
       "norm_label": "intakepayload"
     },
     {
@@ -9550,7 +9620,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "forms_schemas_bookingpayload",
-      "community": 23,
+      "community": 1,
       "norm_label": "bookingpayload"
     },
     {
@@ -9560,7 +9630,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "forms_schemas_callbackpayload",
-      "community": 23,
+      "community": 1,
       "norm_label": "callbackpayload"
     },
     {
@@ -9570,7 +9640,7 @@
       "source_location": "L145",
       "_origin": "ast",
       "id": "forms_schemas_careerpayload",
-      "community": 23,
+      "community": 1,
       "norm_label": "careerpayload"
     },
     {
@@ -9580,7 +9650,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "forms_schemas_waitlistpayload",
-      "community": 23,
+      "community": 1,
       "norm_label": "waitlistpayload"
     },
     {
@@ -9590,8 +9660,68 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_types",
-      "community": 23,
+      "community": 1,
       "norm_label": "types.ts"
+    },
+    {
+      "label": "time.ts",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "internal_time",
+      "community": 14,
+      "norm_label": "time.ts"
+    },
+    {
+      "label": "plural()",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "internal_time_plural",
+      "community": 14,
+      "norm_label": "plural()"
+    },
+    {
+      "label": "relativeLabel()",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "internal_time_relativelabel",
+      "community": 14,
+      "norm_label": "relativelabel()"
+    },
+    {
+      "label": "exactLabel()",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "internal_time_exactlabel",
+      "community": 14,
+      "norm_label": "exactlabel()"
+    },
+    {
+      "label": "shortLabel()",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "internal_time_shortlabel",
+      "community": 14,
+      "norm_label": "shortlabel()"
+    },
+    {
+      "label": "deviceZone()",
+      "file_type": "code",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "internal_time_devicezone",
+      "community": 14,
+      "norm_label": "devicezone()"
     },
     {
       "label": "motion.ts",
@@ -9760,7 +9890,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "lib_motion_staggernormal",
-      "community": 80,
+      "community": 65,
       "norm_label": "staggernormal"
     },
     {
@@ -9800,7 +9930,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "notify_discord",
-      "community": 73,
+      "community": 1,
       "norm_label": "discord.ts"
     },
     {
@@ -9810,7 +9940,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "notify_discord_discordfield",
-      "community": 73,
+      "community": 1,
       "norm_label": "discordfield"
     },
     {
@@ -9820,7 +9950,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "notify_discord_discordembed",
-      "community": 73,
+      "community": 1,
       "norm_label": "discordembed"
     },
     {
@@ -9830,7 +9960,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "notify_discord_truncate",
-      "community": 73,
+      "community": 1,
       "norm_label": "truncate()"
     },
     {
@@ -9840,7 +9970,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "notify_discord_postembed",
-      "community": 73,
+      "community": 1,
       "norm_label": "postembed()"
     },
     {
@@ -9850,7 +9980,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "notify_discord_base",
-      "community": 73,
+      "community": 1,
       "norm_label": "base()"
     },
     {
@@ -9860,7 +9990,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "notify_discord_sendintaketodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendintaketodiscord()"
     },
     {
@@ -9870,7 +10000,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "notify_discord_sendbookingtodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendbookingtodiscord()"
     },
     {
@@ -9880,7 +10010,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "notify_discord_sendcalupdatetodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendcalupdatetodiscord()"
     },
     {
@@ -9890,7 +10020,7 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "notify_discord_sendcallbacktodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendcallbacktodiscord()"
     },
     {
@@ -9900,7 +10030,7 @@
       "source_location": "L130",
       "_origin": "ast",
       "id": "notify_discord_sendcareertodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendcareertodiscord()"
     },
     {
@@ -9910,7 +10040,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "notify_discord_sendwaitlisttodiscord",
-      "community": 73,
+      "community": 1,
       "norm_label": "sendwaitlisttodiscord()"
     },
     {
@@ -10110,7 +10240,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "notify_followup_cancelfollowups",
-      "community": 62,
+      "community": 17,
       "norm_label": "cancelfollowups()"
     },
     {
@@ -10120,7 +10250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "notify_resend",
-      "community": 62,
+      "community": 4,
       "norm_label": "resend.ts"
     },
     {
@@ -10130,7 +10260,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "notify_resend_resend",
-      "community": 62,
+      "community": 4,
       "norm_label": "resend"
     },
     {
@@ -10140,7 +10270,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "notify_resend_to",
-      "community": 23,
+      "community": 4,
       "norm_label": "to"
     },
     {
@@ -10160,7 +10290,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "notify_templates_t",
-      "community": 54,
+      "community": 44,
       "norm_label": "t"
     },
     {
@@ -10410,7 +10540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "notion_mappers",
-      "community": 23,
+      "community": 1,
       "norm_label": "mappers.ts"
     },
     {
@@ -10440,7 +10570,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "notion_mappers_intakecontact",
-      "community": 73,
+      "community": 1,
       "norm_label": "intakecontact()"
     },
     {
@@ -10470,7 +10600,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "notion_mappers_callback_slot_labels",
-      "community": 23,
+      "community": 1,
       "norm_label": "callback_slot_labels"
     },
     {
@@ -10540,7 +10670,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "outreach_activity",
-      "community": 61,
+      "community": 58,
       "norm_label": "activity.ts"
     },
     {
@@ -10550,7 +10680,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "outreach_activity_logactivity",
-      "community": 61,
+      "community": 58,
       "norm_label": "logactivity()"
     },
     {
@@ -10560,7 +10690,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "outreach_benchmarks",
-      "community": 68,
+      "community": 51,
       "norm_label": "benchmarks.ts"
     },
     {
@@ -10570,7 +10700,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "outreach_benchmarks_benchmark",
-      "community": 68,
+      "community": 51,
       "norm_label": "benchmark"
     },
     {
@@ -10580,7 +10710,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "outreach_benchmarks_benchmarks",
-      "community": 68,
+      "community": 51,
       "norm_label": "benchmarks"
     },
     {
@@ -10590,7 +10720,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "outreach_benchmarks_channel_benchmark",
-      "community": 68,
+      "community": 51,
       "norm_label": "channel_benchmark"
     },
     {
@@ -10600,7 +10730,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "outreach_benchmarks_weekly_targets",
-      "community": 68,
+      "community": 51,
       "norm_label": "weekly_targets"
     },
     {
@@ -10880,7 +11010,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "outreach_logic_today",
-      "community": 62,
+      "community": 17,
       "norm_label": "today()"
     },
     {
@@ -10950,7 +11080,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "outreach_logic_sequencefor",
-      "community": 74,
+      "community": 55,
       "norm_label": "sequencefor()"
     },
     {
@@ -10960,7 +11090,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "outreach_logic_nexttemplate",
-      "community": 74,
+      "community": 55,
       "norm_label": "nexttemplate()"
     },
     {
@@ -10970,7 +11100,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "outreach_logic_aftersend",
-      "community": 62,
+      "community": 55,
       "norm_label": "aftersend()"
     },
     {
@@ -11000,7 +11130,7 @@
       "source_location": "L145",
       "_origin": "ast",
       "id": "outreach_logic_leadview",
-      "community": 55,
+      "community": 17,
       "norm_label": "leadview"
     },
     {
@@ -11010,7 +11140,7 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "outreach_logic_inview",
-      "community": 58,
+      "community": 55,
       "norm_label": "inview()"
     },
     {
@@ -11060,7 +11190,7 @@
       "source_location": "L168",
       "_origin": "ast",
       "id": "outreach_logic_sortleads",
-      "community": 58,
+      "community": 55,
       "norm_label": "sortleads()"
     },
     {
@@ -11070,7 +11200,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "outreach_logic_duefollowups",
-      "community": 68,
+      "community": 55,
       "norm_label": "duefollowups()"
     },
     {
@@ -11090,7 +11220,7 @@
       "source_location": "L183",
       "_origin": "ast",
       "id": "outreach_logic_row",
-      "community": 68,
+      "community": 51,
       "norm_label": "row"
     },
     {
@@ -11100,7 +11230,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "outreach_logic_tally",
-      "community": 68,
+      "community": 55,
       "norm_label": "tally()"
     },
     {
@@ -11110,7 +11240,7 @@
       "source_location": "L201",
       "_origin": "ast",
       "id": "outreach_logic_bychannel",
-      "community": 68,
+      "community": 55,
       "norm_label": "bychannel()"
     },
     {
@@ -11120,7 +11250,7 @@
       "source_location": "L202",
       "_origin": "ast",
       "id": "outreach_logic_byaudience",
-      "community": 68,
+      "community": 55,
       "norm_label": "byaudience()"
     },
     {
@@ -11130,7 +11260,7 @@
       "source_location": "L203",
       "_origin": "ast",
       "id": "outreach_logic_byclient",
-      "community": 68,
+      "community": 55,
       "norm_label": "byclient()"
     },
     {
@@ -11160,7 +11290,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "outreach_mcp_tools",
-      "community": 61,
+      "community": 58,
       "norm_label": "mcp-tools.ts"
     },
     {
@@ -11170,7 +11300,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "outreach_mcp_tools_ctx",
-      "community": 61,
+      "community": 58,
       "norm_label": "ctx"
     },
     {
@@ -11180,7 +11310,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "outreach_mcp_tools_who",
-      "community": 61,
+      "community": 58,
       "norm_label": "who()"
     },
     {
@@ -11190,7 +11320,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "outreach_mcp_tools_ok",
-      "community": 61,
+      "community": 58,
       "norm_label": "ok()"
     },
     {
@@ -11200,7 +11330,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "outreach_mcp_tools_fail",
-      "community": 61,
+      "community": 58,
       "norm_label": "fail()"
     },
     {
@@ -11210,7 +11340,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "outreach_mcp_tools_run",
-      "community": 61,
+      "community": 58,
       "norm_label": "run()"
     },
     {
@@ -11220,7 +11350,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "outreach_mcp_tools_log",
-      "community": 61,
+      "community": 58,
       "norm_label": "log"
     },
     {
@@ -11230,7 +11360,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "outreach_mcp_tools_runlogged",
-      "community": 61,
+      "community": 58,
       "norm_label": "runlogged()"
     },
     {
@@ -11240,7 +11370,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "outreach_mcp_tools_clip",
-      "community": 61,
+      "community": 58,
       "norm_label": "clip()"
     },
     {
@@ -11250,7 +11380,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "outreach_mcp_tools_brief",
-      "community": 61,
+      "community": 58,
       "norm_label": "brief()"
     },
     {
@@ -11260,7 +11390,7 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "outreach_mcp_tools_read",
-      "community": 61,
+      "community": 58,
       "norm_label": "read"
     },
     {
@@ -11270,7 +11400,7 @@
       "source_location": "L87",
       "_origin": "ast",
       "id": "outreach_mcp_tools_write",
-      "community": 61,
+      "community": 58,
       "norm_label": "write"
     },
     {
@@ -11280,7 +11410,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "outreach_mcp_tools_leadfields",
-      "community": 61,
+      "community": 58,
       "norm_label": "leadfields"
     },
     {
@@ -11440,7 +11570,7 @@
       "source_location": "L136",
       "_origin": "ast",
       "id": "outreach_notion_tolead",
-      "community": 62,
+      "community": 17,
       "norm_label": "tolead()"
     },
     {
@@ -11450,7 +11580,7 @@
       "source_location": "L172",
       "_origin": "ast",
       "id": "outreach_notion_leadprops",
-      "community": 62,
+      "community": 17,
       "norm_label": "leadprops()"
     },
     {
@@ -11460,7 +11590,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "outreach_notion_listleads",
-      "community": 58,
+      "community": 55,
       "norm_label": "listleads()"
     },
     {
@@ -11480,7 +11610,7 @@
       "source_location": "L196",
       "_origin": "ast",
       "id": "outreach_notion_getlead",
-      "community": 62,
+      "community": 17,
       "norm_label": "getlead()"
     },
     {
@@ -11490,7 +11620,7 @@
       "source_location": "L201",
       "_origin": "ast",
       "id": "outreach_notion_createlead",
-      "community": 62,
+      "community": 17,
       "norm_label": "createlead()"
     },
     {
@@ -11500,7 +11630,7 @@
       "source_location": "L205",
       "_origin": "ast",
       "id": "outreach_notion_updatelead",
-      "community": 62,
+      "community": 17,
       "norm_label": "updatelead()"
     },
     {
@@ -11510,7 +11640,7 @@
       "source_location": "L209",
       "_origin": "ast",
       "id": "outreach_notion_findleadbyemail",
-      "community": 62,
+      "community": 17,
       "norm_label": "findleadbyemail()"
     },
     {
@@ -11540,7 +11670,7 @@
       "source_location": "L238",
       "_origin": "ast",
       "id": "outreach_notion_createtouch",
-      "community": 62,
+      "community": 17,
       "norm_label": "createtouch()"
     },
     {
@@ -11560,7 +11690,7 @@
       "source_location": "L276",
       "_origin": "ast",
       "id": "outreach_notion_listtemplates",
-      "community": 74,
+      "community": 51,
       "norm_label": "listtemplates()"
     },
     {
@@ -11610,7 +11740,7 @@
       "source_location": "L356",
       "_origin": "ast",
       "id": "outreach_notion_listposts",
-      "community": 61,
+      "community": 74,
       "norm_label": "listposts()"
     },
     {
@@ -11660,7 +11790,7 @@
       "source_location": "L392",
       "_origin": "ast",
       "id": "outreach_notion_createactivity",
-      "community": 61,
+      "community": 58,
       "norm_label": "createactivity()"
     },
     {
@@ -11670,7 +11800,7 @@
       "source_location": "L405",
       "_origin": "ast",
       "id": "outreach_notion_listactivity",
-      "community": 58,
+      "community": 61,
       "norm_label": "listactivity()"
     },
     {
@@ -12040,7 +12170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "outreach_service",
-      "community": 62,
+      "community": 17,
       "norm_label": "service.ts"
     },
     {
@@ -12050,7 +12180,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "outreach_service_outreacherror",
-      "community": 61,
+      "community": 58,
       "norm_label": "outreacherror"
     },
     {
@@ -12060,7 +12190,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "outreach_service_addlead",
-      "community": 62,
+      "community": 17,
       "norm_label": "addlead()"
     },
     {
@@ -12070,7 +12200,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "outreach_service_addcheckedlead",
-      "community": 62,
+      "community": 17,
       "norm_label": "addcheckedlead()"
     },
     {
@@ -12080,7 +12210,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "outreach_service_logsend",
-      "community": 62,
+      "community": 17,
       "norm_label": "logsend()"
     },
     {
@@ -12090,7 +12220,7 @@
       "source_location": "L80",
       "_origin": "ast",
       "id": "outreach_service_logreply",
-      "community": 62,
+      "community": 17,
       "norm_label": "logreply()"
     },
     {
@@ -12100,7 +12230,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "outreach_service_sendbyresend",
-      "community": 62,
+      "community": 17,
       "norm_label": "sendbyresend()"
     },
     {
@@ -12110,7 +12240,7 @@
       "source_location": "L129",
       "_origin": "ast",
       "id": "outreach_service_archiveleads",
-      "community": 62,
+      "community": 17,
       "norm_label": "archiveleads()"
     },
     {
@@ -12120,7 +12250,7 @@
       "source_location": "L142",
       "_origin": "ast",
       "id": "outreach_service_deleteleads",
-      "community": 62,
+      "community": 17,
       "norm_label": "deleteleads()"
     },
     {
@@ -12130,7 +12260,7 @@
       "source_location": "L154",
       "_origin": "ast",
       "id": "outreach_service_markdonotcontact",
-      "community": 62,
+      "community": 17,
       "norm_label": "markdonotcontact()"
     },
     {
@@ -12140,7 +12270,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "outreach_service_cancelleadfollowups",
-      "community": 62,
+      "community": 17,
       "norm_label": "cancelleadfollowups()"
     },
     {
@@ -12150,7 +12280,7 @@
       "source_location": "L168",
       "_origin": "ast",
       "id": "outreach_service_geography",
-      "community": 62,
+      "community": 17,
       "norm_label": "geography"
     },
     {
@@ -12160,7 +12290,7 @@
       "source_location": "L173",
       "_origin": "ast",
       "id": "outreach_service_pushtopipeline",
-      "community": 62,
+      "community": 17,
       "norm_label": "pushtopipeline()"
     },
     {
@@ -12170,7 +12300,7 @@
       "source_location": "L198",
       "_origin": "ast",
       "id": "outreach_service_recordwebsiteenquiry",
-      "community": 62,
+      "community": 17,
       "norm_label": "recordwebsiteenquiry()"
     },
     {
@@ -12180,7 +12310,7 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "outreach_service_inboundaddress",
-      "community": 62,
+      "community": 17,
       "norm_label": "inboundaddress()"
     },
     {
@@ -12190,7 +12320,7 @@
       "source_location": "L233",
       "_origin": "ast",
       "id": "outreach_service_recordemailevent",
-      "community": 62,
+      "community": 17,
       "norm_label": "recordemailevent()"
     },
     {
@@ -12250,7 +12380,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "outreach_types_audiences",
-      "community": 68,
+      "community": 61,
       "norm_label": "audiences"
     },
     {
@@ -12260,7 +12390,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "outreach_types_audience_label",
-      "community": 51,
+      "community": 61,
       "norm_label": "audience_label"
     },
     {
@@ -12300,7 +12430,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "outreach_types_outcomes",
-      "community": 58,
+      "community": 61,
       "norm_label": "outcomes"
     },
     {
@@ -12360,7 +12490,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "outreach_types_added_via",
-      "community": 58,
+      "community": 61,
       "norm_label": "added_via"
     },
     {
@@ -12370,7 +12500,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "outreach_types_isfromclaude",
-      "community": 58,
+      "community": 61,
       "norm_label": "isfromclaude()"
     },
     {
@@ -12390,7 +12520,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "outreach_types_ownerof",
-      "community": 61,
+      "community": 58,
       "norm_label": "ownerof()"
     },
     {
@@ -12410,7 +12540,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "outreach_types_leadinput",
-      "community": 61,
+      "community": 17,
       "norm_label": "leadinput"
     },
     {
@@ -12460,7 +12590,7 @@
       "source_location": "L136",
       "_origin": "ast",
       "id": "outreach_types_postinput",
-      "community": 61,
+      "community": 17,
       "norm_label": "postinput"
     },
     {
@@ -12470,7 +12600,7 @@
       "source_location": "L139",
       "_origin": "ast",
       "id": "outreach_types_activity",
-      "community": 61,
+      "community": 17,
       "norm_label": "activity"
     },
     {
@@ -12480,7 +12610,7 @@
       "source_location": "L150",
       "_origin": "ast",
       "id": "outreach_types_activityinput",
-      "community": 61,
+      "community": 58,
       "norm_label": "activityinput"
     },
     {
@@ -12570,7 +12700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "seo_site",
-      "community": 14,
+      "community": 44,
       "norm_label": "site.ts"
     },
     {
@@ -13910,7 +14040,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_booking_test",
-      "community": 1,
+      "community": 72,
       "norm_label": "booking.test.ts"
     },
     {
@@ -13920,7 +14050,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "forms_booking_test_valid_base",
-      "community": 1,
+      "community": 72,
       "norm_label": "valid_base"
     },
     {
@@ -13930,7 +14060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_callback_test",
-      "community": 1,
+      "community": 72,
       "norm_label": "callback.test.ts"
     },
     {
@@ -13940,7 +14070,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "forms_callback_test_valid_base",
-      "community": 1,
+      "community": 72,
       "norm_label": "valid_base"
     },
     {
@@ -13950,7 +14080,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_career_test",
-      "community": 1,
+      "community": 72,
       "norm_label": "career.test.ts"
     },
     {
@@ -13960,7 +14090,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "forms_career_test_valid_base",
-      "community": 1,
+      "community": 72,
       "norm_label": "valid_base"
     },
     {
@@ -13970,7 +14100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_intake_test",
-      "community": 1,
+      "community": 72,
       "norm_label": "intake.test.ts"
     },
     {
@@ -13980,7 +14110,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "forms_intake_test_valid_base",
-      "community": 1,
+      "community": 72,
       "norm_label": "valid_base"
     },
     {
@@ -14000,7 +14130,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "forms_waitlist_test",
-      "community": 1,
+      "community": 72,
       "norm_label": "waitlist.test.ts"
     },
     {
@@ -14010,7 +14140,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "forms_waitlist_test_valid_base",
-      "community": 1,
+      "community": 72,
       "norm_label": "valid_base"
     },
     {
@@ -14084,13 +14214,53 @@
       "norm_label": "lookup()"
     },
     {
+      "label": "internal-time.test.ts",
+      "file_type": "code",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "tests_internal_time_test",
+      "community": 14,
+      "norm_label": "internal-time.test.ts"
+    },
+    {
+      "label": "now",
+      "file_type": "code",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "tests_internal_time_test_now",
+      "community": 14,
+      "norm_label": "now"
+    },
+    {
+      "label": "ago()",
+      "file_type": "code",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "tests_internal_time_test_ago",
+      "community": 14,
+      "norm_label": "ago()"
+    },
+    {
+      "label": "label()",
+      "file_type": "code",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "tests_internal_time_test_label",
+      "community": 14,
+      "norm_label": "label()"
+    },
+    {
       "label": "discord.test.ts",
       "file_type": "code",
       "source_file": "tests/notify/discord.test.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "notify_discord_test",
-      "community": 73,
+      "community": 1,
       "norm_label": "discord.test.ts"
     },
     {
@@ -14100,7 +14270,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "notify_discord_test_intake",
-      "community": 73,
+      "community": 1,
       "norm_label": "intake"
     },
     {
@@ -14110,7 +14280,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "notify_discord_test_booking",
-      "community": 73,
+      "community": 1,
       "norm_label": "booking"
     },
     {
@@ -14120,7 +14290,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "notify_discord_test_career",
-      "community": 73,
+      "community": 1,
       "norm_label": "career"
     },
     {
@@ -14130,7 +14300,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "notify_discord_test_waitlist",
-      "community": 73,
+      "community": 1,
       "norm_label": "waitlist"
     },
     {
@@ -14140,7 +14310,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "notify_discord_test_details",
-      "community": 73,
+      "community": 1,
       "norm_label": "details"
     },
     {
@@ -14894,14 +15064,14 @@
       "norm_label": "readme.md"
     },
     {
-      "label": "PRIONATION.io \u2014 v.3.22.3",
+      "label": "PRIONATION.io \u2014 v.3.22.4",
       "file_type": "document",
       "source_file": "README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "readme_prionation_io_v_3_22_3",
+      "id": "readme_prionation_io_v_3_22_4",
       "community": 27,
-      "norm_label": "prionation.io \u2014 v.3.22.3"
+      "norm_label": "prionation.io \u2014 v.3.22.4"
     },
     {
       "label": "What's in this repo",
@@ -15034,30 +15204,40 @@
       "norm_label": "summary"
     },
     {
-      "label": "1. Submitted (in the dashboard): 30",
+      "label": "1. Submitted (in the dashboard): 228",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "scrape_log_1_submitted_in_the_dashboard_30",
+      "id": "scrape_log_1_submitted_in_the_dashboard_228",
       "community": 0,
-      "norm_label": "1. submitted (in the dashboard): 30"
+      "norm_label": "1. submitted (in the dashboard): 228"
     },
     {
-      "label": "2. Scraped and valid, not submitted yet: 116",
+      "label": "2. Scraped and valid, not submitted yet: 0",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
       "source_location": "L29",
       "_origin": "ast",
-      "id": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "id": "scrape_log_2_scraped_and_valid_not_submitted_yet_0",
       "community": 0,
-      "norm_label": "2. scraped and valid, not submitted yet: 116"
+      "norm_label": "2. scraped and valid, not submitted yet: 0"
+    },
+    {
+      "label": "1b. Submitted in the second pass: 137",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "scrape_log_1b_submitted_in_the_second_pass_137",
+      "community": 0,
+      "norm_label": "1b. submitted in the second pass: 137"
     },
     {
       "label": "Epidom \u00b7 restaurant groups \u00b7 Australia (S12) (9)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L33",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "scrape_log_epidom_restaurant_groups_australia_s12_9",
       "community": 0,
@@ -15067,7 +15247,7 @@
       "label": "Epidom \u00b7 restaurant groups \u00b7 France (S13) (6)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L47",
+      "source_location": "L51",
       "_origin": "ast",
       "id": "scrape_log_epidom_restaurant_groups_france_s13_6",
       "community": 0,
@@ -15077,7 +15257,7 @@
       "label": "Epidom \u00b7 roasters and consultants \u00b7 Australia (S36) (8)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L58",
+      "source_location": "L62",
       "_origin": "ast",
       "id": "scrape_log_epidom_roasters_and_consultants_australia_s36_8",
       "community": 0,
@@ -15087,7 +15267,7 @@
       "label": "Epidom \u00b7 accountants and roasters \u00b7 France (S37) (5)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L71",
+      "source_location": "L75",
       "_origin": "ast",
       "id": "scrape_log_epidom_accountants_and_roasters_france_s37_5",
       "community": 0,
@@ -15097,7 +15277,7 @@
       "label": "PRIONATION \u00b7 freight, 3PL, wholesale \u00b7 Australia (S06/S07) (20)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L81",
+      "source_location": "L85",
       "_origin": "ast",
       "id": "scrape_log_prionation_freight_3pl_wholesale_australia_s06_s07_20",
       "community": 0,
@@ -15107,7 +15287,7 @@
       "label": "PRIONATION \u00b7 haulage and logistics \u00b7 UK (web version of S02) (13)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L106",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "scrape_log_prionation_haulage_and_logistics_uk_web_version_of_s02_13",
       "community": 0,
@@ -15117,7 +15297,7 @@
       "label": "PRIONATION \u00b7 transport \u00b7 France (web version of S03) (2)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L124",
+      "source_location": "L128",
       "_origin": "ast",
       "id": "scrape_log_prionation_transport_france_web_version_of_s03_2",
       "community": 0,
@@ -15127,7 +15307,7 @@
       "label": "Epidom \u00b7 roasters \u00b7 Bali (S38) (1)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L131",
+      "source_location": "L135",
       "_origin": "ast",
       "id": "scrape_log_epidom_roasters_bali_s38_1",
       "community": 0,
@@ -15137,7 +15317,7 @@
       "label": "Epidom \u00b7 investors (S44) (3)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L137",
+      "source_location": "L141",
       "_origin": "ast",
       "id": "scrape_log_epidom_investors_s44_3",
       "community": 0,
@@ -15147,7 +15327,7 @@
       "label": "PRIONATION \u00b7 transport \u00b7 France, second round (8)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L144",
+      "source_location": "L148",
       "_origin": "ast",
       "id": "scrape_log_prionation_transport_france_second_round_8",
       "community": 0,
@@ -15157,7 +15337,7 @@
       "label": "PRIONATION \u00b7 hauliers \u00b7 Ireland and UK, second round (5)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L157",
+      "source_location": "L161",
       "_origin": "ast",
       "id": "scrape_log_prionation_hauliers_ireland_and_uk_second_round_5",
       "community": 0,
@@ -15167,7 +15347,7 @@
       "label": "Epidom \u00b7 food investors, second round (3)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L167",
+      "source_location": "L171",
       "_origin": "ast",
       "id": "scrape_log_epidom_food_investors_second_round_3",
       "community": 0,
@@ -15177,7 +15357,7 @@
       "label": "Epidom \u00b7 restaurant groups \u00b7 South-East Asia, second round (4)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L175",
+      "source_location": "L179",
       "_origin": "ast",
       "id": "scrape_log_epidom_restaurant_groups_south_east_asia_second_round_4",
       "community": 0,
@@ -15187,7 +15367,7 @@
       "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Melbourne (S18) (10)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L184",
+      "source_location": "L188",
       "_origin": "ast",
       "id": "scrape_log_epidom_single_caf\u00e9s_melbourne_s18_10",
       "community": 0,
@@ -15197,7 +15377,7 @@
       "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Paris (S19) (7)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L199",
+      "source_location": "L203",
       "_origin": "ast",
       "id": "scrape_log_epidom_single_caf\u00e9s_paris_s19_7",
       "community": 0,
@@ -15207,7 +15387,7 @@
       "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Bali (S15/S16) (11)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L211",
+      "source_location": "L215",
       "_origin": "ast",
       "id": "scrape_log_epidom_single_caf\u00e9s_bali_s15_s16_11",
       "community": 0,
@@ -15217,27 +15397,247 @@
       "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Jakarta (S17) (1)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L227",
+      "source_location": "L231",
       "_origin": "ast",
       "id": "scrape_log_epidom_single_caf\u00e9s_jakarta_s17_1",
       "community": 0,
       "norm_label": "epidom \u00b7 single cafes \u00b7 jakarta (s17) (1)"
     },
     {
-      "label": "3. Scraped but refused by the gate: 16",
+      "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Bali, from two dated guide pages (S15/S16) (14)",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L244",
+      "source_location": "L237",
       "_origin": "ast",
-      "id": "scrape_log_3_scraped_but_refused_by_the_gate_16",
+      "id": "scrape_log_epidom_single_caf\u00e9s_bali_from_two_dated_guide_pages_s15_s16_14",
       "community": 0,
-      "norm_label": "3. scraped but refused by the gate: 16"
+      "norm_label": "epidom \u00b7 single cafes \u00b7 bali, from two dated guide pages (s15/s16) (14)"
+    },
+    {
+      "label": "PRIONATION \u00b7 larger hospitality groups \u00b7 Australia (S14) (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L256",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_larger_hospitality_groups_australia_s14_3",
+      "community": 0,
+      "norm_label": "prionation \u00b7 larger hospitality groups \u00b7 australia (s14) (3)"
+    },
+    {
+      "label": "Epidom \u00b7 food investors, fourth round (1)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L264",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_food_investors_fourth_round_1",
+      "community": 0,
+      "norm_label": "epidom \u00b7 food investors, fourth round (1)"
+    },
+    {
+      "label": "PRIONATION \u00b7 logistics \u00b7 South-East Asia (S04) (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L270",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_logistics_south_east_asia_s04_3",
+      "community": 0,
+      "norm_label": "prionation \u00b7 logistics \u00b7 south-east asia (s04) (3)"
+    },
+    {
+      "label": "1c. Submitted in the third pass (fifth scrape round): 18",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L279",
+      "_origin": "ast",
+      "id": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "community": 0,
+      "norm_label": "1c. submitted in the third pass (fifth scrape round): 18"
+    },
+    {
+      "label": "PRIONATION \u00b7 transport \u00b7 France, fifth round (2)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L283",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_transport_france_fifth_round_2",
+      "community": 0,
+      "norm_label": "prionation \u00b7 transport \u00b7 france, fifth round (2)"
+    },
+    {
+      "label": "PRIONATION \u00b7 logistics \u00b7 South-East Asia, fifth round (S04) (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L290",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_logistics_south_east_asia_fifth_round_s04_3",
+      "community": 0,
+      "norm_label": "prionation \u00b7 logistics \u00b7 south-east asia, fifth round (s04) (3)"
+    },
+    {
+      "label": "Epidom \u00b7 caf\u00e9 and restaurant groups \u00b7 Singapore and Malaysia, fifth round (S10) (5)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L298",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_caf\u00e9_and_restaurant_groups_singapore_and_malaysia_fifth_round_s10_5",
+      "community": 0,
+      "norm_label": "epidom \u00b7 cafe and restaurant groups \u00b7 singapore and malaysia, fifth round (s10) (5)"
+    },
+    {
+      "label": "PRIONATION \u00b7 larger hospitality groups \u00b7 Australia, fifth round (S14) (2)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L308",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_larger_hospitality_groups_australia_fifth_round_s14_2",
+      "community": 0,
+      "norm_label": "prionation \u00b7 larger hospitality groups \u00b7 australia, fifth round (s14) (2)"
+    },
+    {
+      "label": "Epidom \u00b7 restaurant investors, fifth round (S44) (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L315",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_restaurant_investors_fifth_round_s44_3",
+      "community": 0,
+      "norm_label": "epidom \u00b7 restaurant investors, fifth round (s44) (3)"
+    },
+    {
+      "label": "Epidom \u00b7 single caf\u00e9s and a roaster, fifth round (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L323",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_single_caf\u00e9s_and_a_roaster_fifth_round_3",
+      "community": 0,
+      "norm_label": "epidom \u00b7 single cafes and a roaster, fifth round (3)"
+    },
+    {
+      "label": "1d. Submitted in the fourth pass (sixth scrape round): 26",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L331",
+      "_origin": "ast",
+      "id": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "community": 0,
+      "norm_label": "1d. submitted in the fourth pass (sixth scrape round): 26"
+    },
+    {
+      "label": "PRIONATION \u00b7 transport \u00b7 France, sixth round (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L335",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_transport_france_sixth_round_3",
+      "community": 0,
+      "norm_label": "prionation \u00b7 transport \u00b7 france, sixth round (3)"
+    },
+    {
+      "label": "PRIONATION \u00b7 logistics \u00b7 South-East Asia, sixth round (S04) (6)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L343",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_logistics_south_east_asia_sixth_round_s04_6",
+      "community": 0,
+      "norm_label": "prionation \u00b7 logistics \u00b7 south-east asia, sixth round (s04) (6)"
+    },
+    {
+      "label": "Epidom \u00b7 caf\u00e9 and bakery groups \u00b7 Singapore and Malaysia, sixth round (S10) (5)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L354",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_caf\u00e9_and_bakery_groups_singapore_and_malaysia_sixth_round_s10_5",
+      "community": 0,
+      "norm_label": "epidom \u00b7 cafe and bakery groups \u00b7 singapore and malaysia, sixth round (s10) (5)"
+    },
+    {
+      "label": "PRIONATION \u00b7 larger hospitality groups \u00b7 Australia, sixth round (S14) (5)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L364",
+      "_origin": "ast",
+      "id": "scrape_log_prionation_larger_hospitality_groups_australia_sixth_round_s14_5",
+      "community": 0,
+      "norm_label": "prionation \u00b7 larger hospitality groups \u00b7 australia, sixth round (s14) (5)"
+    },
+    {
+      "label": "Epidom \u00b7 restaurant investors, sixth round (S44) (4)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L374",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_restaurant_investors_sixth_round_s44_4",
+      "community": 0,
+      "norm_label": "epidom \u00b7 restaurant investors, sixth round (s44) (4)"
+    },
+    {
+      "label": "Epidom \u00b7 single caf\u00e9s and a roaster \u00b7 Paris, sixth round (3)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L383",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_single_caf\u00e9s_and_a_roaster_paris_sixth_round_3",
+      "community": 0,
+      "norm_label": "epidom \u00b7 single cafes and a roaster \u00b7 paris, sixth round (3)"
+    },
+    {
+      "label": "1e. Submitted in the fifth pass (seventh scrape round): 17",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L391",
+      "_origin": "ast",
+      "id": "scrape_log_1e_submitted_in_the_fifth_pass_seventh_scrape_round_17",
+      "community": 0,
+      "norm_label": "1e. submitted in the fifth pass (seventh scrape round): 17"
+    },
+    {
+      "label": "Epidom \u00b7 roasteries \u00b7 Bali, seventh round (S38) (5)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L395",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_roasteries_bali_seventh_round_s38_5",
+      "community": 0,
+      "norm_label": "epidom \u00b7 roasteries \u00b7 bali, seventh round (s38) (5)"
+    },
+    {
+      "label": "Epidom \u00b7 single caf\u00e9s \u00b7 Jakarta, seventh round (S17) (11)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L405",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_single_caf\u00e9s_jakarta_seventh_round_s17_11",
+      "community": 0,
+      "norm_label": "epidom \u00b7 single cafes \u00b7 jakarta, seventh round (s17) (11)"
+    },
+    {
+      "label": "Epidom \u00b7 restaurant investors, seventh round (S44) (1)",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L421",
+      "_origin": "ast",
+      "id": "scrape_log_epidom_restaurant_investors_seventh_round_s44_1",
+      "community": 0,
+      "norm_label": "epidom \u00b7 restaurant investors, seventh round (s44) (1)"
+    },
+    {
+      "label": "3. Scraped but refused by the gate: 20",
+      "file_type": "document",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L441",
+      "_origin": "ast",
+      "id": "scrape_log_3_scraped_but_refused_by_the_gate_20",
+      "community": 0,
+      "norm_label": "3. scraped but refused by the gate: 20"
     },
     {
       "label": "4. Plan: what to scrape next, and how many",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L269",
+      "source_location": "L470",
       "_origin": "ast",
       "id": "scrape_log_4_plan_what_to_scrape_next_and_how_many",
       "community": 0,
@@ -15247,7 +15647,7 @@
       "label": "Submit record",
       "file_type": "document",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L300",
+      "source_location": "L499",
       "_origin": "ast",
       "id": "scrape_log_submit_record",
       "community": 0,
@@ -23529,6 +23929,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "app/finance/components/DashboardHeader.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_dashboardheader",
+      "target": "internal_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/finance/components/DashboardHeader.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "components_dashboardheader",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "app/finance/page.tsx",
       "source_location": "L6",
       "weight": 1.0,
@@ -25328,6 +25750,28 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/finance/terms/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "terms_page",
+      "target": "internal_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/finance/terms/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "terms_page",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/finance/terms/page.tsx",
       "source_location": "L5",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -26421,6 +26865,28 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/outreach/claude/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_page",
+      "target": "internal_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/claude/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "claude_page",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/claude/page.tsx",
       "source_location": "L2",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -26555,6 +27021,28 @@
       "confidence_score": 1.0,
       "source": "components_activitylog",
       "target": "components_ui_select"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/components/ActivityLog.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_activitylog",
+      "target": "internal_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/components/ActivityLog.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "components_activitylog",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -28557,6 +29045,28 @@
       "weight": 1.0,
       "source": "id_page_leadpage",
       "target": "outreach_session_requireinternal"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/leads/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "leads_page",
+      "target": "internal_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/outreach/leads/page.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "leads_page",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -32772,6 +33282,165 @@
       "confidence_score": 1.0,
       "source": "internal_areaswitch",
       "target": "internal_areaswitch_internalarea"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_listeners",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_localtime",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_serversnapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_snapshot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_subscribe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_localtime_tip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_time",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_time_devicezone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_time_exactlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_time_relativelabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "internal_localtime",
+      "target": "internal_time_shortlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "internal_localtime_localtime",
+      "target": "internal_time_devicezone"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "internal_localtime_localtime",
+      "target": "internal_time_exactlabel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "internal_localtime_localtime",
+      "target": "internal_time_relativelabel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "components/internal/LocalTime.tsx",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "internal_localtime_localtime",
+      "target": "internal_time_shortlabel"
     },
     {
       "relation": "imports_from",
@@ -42554,6 +43223,111 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "internal_time",
+      "target": "internal_time_devicezone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "internal_time",
+      "target": "internal_time_exactlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "internal_time",
+      "target": "internal_time_plural",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "internal_time",
+      "target": "internal_time_relativelabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "internal_time",
+      "target": "internal_time_shortlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "internal_time",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/internal/time.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "internal_time_relativelabel",
+      "target": "internal_time_plural",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "internal_time_relativelabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_internal_time_test_label",
+      "target": "internal_time_relativelabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "internal_time_exactlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "lib/motion.ts",
       "source_location": "L117",
       "weight": 1.0,
@@ -51142,6 +51916,47 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "tests_internal_time_test_ago",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "tests_internal_time_test_label",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_internal_time_test",
+      "target": "tests_internal_time_test_now",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/internal-time.test.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_internal_time_test_label",
+      "target": "tests_internal_time_test_ago",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "tests/notify/discord.test.ts",
       "source_location": "L27",
       "weight": 1.0,
@@ -51816,7 +52631,7 @@
       "source_location": "L1",
       "weight": 1.0,
       "source": "readme",
-      "target": "readme_prionation_io_v_3_22_3",
+      "target": "readme_prionation_io_v_3_22_4",
       "confidence_score": 1.0
     },
     {
@@ -51825,7 +52640,7 @@
       "source_file": "README.md",
       "source_location": "L196",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_form_pipelines",
       "confidence_score": 1.0
     },
@@ -51835,7 +52650,7 @@
       "source_file": "README.md",
       "source_location": "L99",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_getting_started",
       "confidence_score": 1.0
     },
@@ -51845,7 +52660,7 @@
       "source_file": "README.md",
       "source_location": "L49",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_project_structure",
       "confidence_score": 1.0
     },
@@ -51855,7 +52670,7 @@
       "source_file": "README.md",
       "source_location": "L29",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_tech_stack",
       "confidence_score": 1.0
     },
@@ -51865,7 +52680,7 @@
       "source_file": "README.md",
       "source_location": "L209",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_the_foundation",
       "confidence_score": 1.0
     },
@@ -51875,7 +52690,7 @@
       "source_file": "README.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "readme_prionation_io_v_3_22_3",
+      "source": "readme_prionation_io_v_3_22_4",
       "target": "readme_what_s_in_this_repo",
       "confidence_score": 1.0
     },
@@ -51937,7 +52752,47 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "scrape_log_outreach_scrape_log",
-      "target": "scrape_log_1_submitted_in_the_dashboard_30"
+      "target": "scrape_log_1_submitted_in_the_dashboard_228"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_outreach_scrape_log",
+      "target": "scrape_log_1b_submitted_in_the_second_pass_137"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L279",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_outreach_scrape_log",
+      "target": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L331",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_outreach_scrape_log",
+      "target": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L391",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_outreach_scrape_log",
+      "target": "scrape_log_1e_submitted_in_the_fifth_pass_seventh_scrape_round_17"
     },
     {
       "relation": "contains",
@@ -51947,17 +52802,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "scrape_log_outreach_scrape_log",
-      "target": "scrape_log_2_scraped_and_valid_not_submitted_yet_116"
+      "target": "scrape_log_2_scraped_and_valid_not_submitted_yet_0"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L244",
+      "source_location": "L343",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "scrape_log_outreach_scrape_log",
-      "target": "scrape_log_3_scraped_but_refused_by_the_gate_16"
+      "target": "scrape_log_3_scraped_but_refused_by_the_gate_20"
     },
     {
       "relation": "contains",
@@ -51993,171 +52848,361 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L71",
+      "source_location": "L75",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_accountants_and_roasters_france_s37_5"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L167",
+      "source_location": "L264",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
+      "target": "scrape_log_epidom_food_investors_fourth_round_1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L171",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_food_investors_second_round_3"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L137",
+      "source_location": "L141",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_investors_s44_3"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L33",
+      "source_location": "L37",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_restaurant_groups_australia_s12_9"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L47",
+      "source_location": "L51",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_restaurant_groups_france_s13_6"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L175",
+      "source_location": "L179",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_restaurant_groups_south_east_asia_second_round_4"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L58",
+      "source_location": "L62",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_roasters_and_consultants_australia_s36_8"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L131",
+      "source_location": "L135",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_roasters_bali_s38_1"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L211",
+      "source_location": "L237",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
+      "target": "scrape_log_epidom_single_caf\u00e9s_bali_from_two_dated_guide_pages_s15_s16_14"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L215",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_single_caf\u00e9s_bali_s15_s16_11"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L227",
+      "source_location": "L231",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_single_caf\u00e9s_jakarta_s17_1"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L184",
+      "source_location": "L188",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_single_caf\u00e9s_melbourne_s18_10"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L199",
+      "source_location": "L203",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_epidom_single_caf\u00e9s_paris_s19_7"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L81",
+      "source_location": "L85",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_prionation_freight_3pl_wholesale_australia_s06_s07_20"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L106",
+      "source_location": "L110",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_prionation_haulage_and_logistics_uk_web_version_of_s02_13"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L157",
+      "source_location": "L161",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_prionation_hauliers_ireland_and_uk_second_round_5"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L144",
+      "source_location": "L256",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
+      "target": "scrape_log_prionation_larger_hospitality_groups_australia_s14_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L270",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
+      "target": "scrape_log_prionation_logistics_south_east_asia_s04_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L148",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_prionation_transport_france_second_round_8"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "SCRAPE-LOG.md",
-      "source_location": "L124",
+      "source_location": "L128",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "scrape_log_2_scraped_and_valid_not_submitted_yet_116",
+      "source": "scrape_log_1b_submitted_in_the_second_pass_137",
       "target": "scrape_log_prionation_transport_france_web_version_of_s03_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L298",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_epidom_caf\u00e9_and_restaurant_groups_singapore_and_malaysia_fifth_round_s10_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L315",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_epidom_restaurant_investors_fifth_round_s44_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L323",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_epidom_single_caf\u00e9s_and_a_roaster_fifth_round_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L308",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_prionation_larger_hospitality_groups_australia_fifth_round_s14_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L290",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_prionation_logistics_south_east_asia_fifth_round_s04_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L283",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1c_submitted_in_the_third_pass_fifth_scrape_round_18",
+      "target": "scrape_log_prionation_transport_france_fifth_round_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L354",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_epidom_caf\u00e9_and_bakery_groups_singapore_and_malaysia_sixth_round_s10_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L374",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_epidom_restaurant_investors_sixth_round_s44_4"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L383",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_epidom_single_caf\u00e9s_and_a_roaster_paris_sixth_round_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L364",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_prionation_larger_hospitality_groups_australia_sixth_round_s14_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L343",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_prionation_logistics_south_east_asia_sixth_round_s04_6"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L335",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1d_submitted_in_the_fourth_pass_sixth_scrape_round_26",
+      "target": "scrape_log_prionation_transport_france_sixth_round_3"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L421",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1e_submitted_in_the_fifth_pass_seventh_scrape_round_17",
+      "target": "scrape_log_epidom_restaurant_investors_seventh_round_s44_1"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L395",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1e_submitted_in_the_fifth_pass_seventh_scrape_round_17",
+      "target": "scrape_log_epidom_roasteries_bali_seventh_round_s38_5"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "SCRAPE-LOG.md",
+      "source_location": "L405",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "scrape_log_1e_submitted_in_the_fifth_pass_seventh_scrape_round_17",
+      "target": "scrape_log_epidom_single_caf\u00e9s_jakarta_seventh_round_s17_11"
     },
     {
       "relation": "contains",
@@ -52669,5 +53714,5 @@
       "source_file": "public/work/expeditoo.png"
     }
   ],
-  "built_at_commit": "5d9e73b5bca2b07fe9bf977058b55460c2688e6c"
+  "built_at_commit": "494245169af6787cb195432f59d6aaefe0e69678"
 }

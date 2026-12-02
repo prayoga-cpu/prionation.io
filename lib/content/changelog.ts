@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.3";
+export const CURRENT_VERSION = "3.22.4";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.4",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Internal pages: times in your own time zone, shown as \"5 mins ago\"",
+    items: [
+      "Every timestamp in Outreach and Finance (Leads \"Added\", the Claude activity log, Claude connections, the Finance header and the terms acknowledgment) is now shown in the time zone and date format of the device you are using, instead of UTC.",
+      "Recent times read \"Just now\", \"5 mins ago\", \"3 hours ago\", \"Yesterday\", \"2 weeks ago\", then a plain date after about a month, and keep updating while the page is open.",
+      "Hover a time, or tap it on a phone, to see the exact date, time to the second and time zone.",
+    ],
+  },
   {
     version: "3.22.3",
     bump: "patch",

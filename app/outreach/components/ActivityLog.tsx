@@ -1,3 +1,4 @@
+import { LocalTime } from "@/components/internal/LocalTime";
 import Link from "next/link";
 import { listActivity, listLeads } from "@/lib/outreach/notion";
 import { isFromClaude } from "@/lib/outreach/types";
@@ -41,7 +42,7 @@ export async function ActivityLog({ result, action }: { result?: string; action?
             <tbody>
               {entries.map((e) => (
                 <tr key={e.id} className="border-b border-line align-top last:border-0">
-                  <td data-label="When" className={`${tdCls} md:whitespace-nowrap`}>{e.when.slice(0, 16).replace("T", " ")}</td>
+                  <td data-label="When" className={`${tdCls} md:whitespace-nowrap`}><LocalTime value={e.when} /></td>
                   <td data-label="Result" className={tdCls}><span><Badge tone={TONE[e.result as keyof typeof TONE] ?? "plain"}>{e.result || "–"}</Badge></span></td>
                   <td data-wide data-label="Action" className={`${tdCls} md:whitespace-nowrap`}>{e.action}</td>
                   <td data-wide data-label="What" className={tdCls}>

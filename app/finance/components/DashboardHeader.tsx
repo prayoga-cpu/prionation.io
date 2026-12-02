@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { CurrencyToggle } from "./CurrencyToggle";
 import { PillLogo } from "./PillLogo";
 import { AreaSwitch } from "@/components/internal/AreaSwitch";
+import { LocalTime } from "@/components/internal/LocalTime";
 
 const ROLE_LABEL: Record<string, string> = { ceo: "Founder & CEO", cro: "CRO" };
 
@@ -40,13 +41,6 @@ export function DashboardHeader({
     return () => document.removeEventListener("mousedown", onClick);
   }, [menuOpen]);
 
-  const asOf = new Intl.DateTimeFormat("en-GB", {
-    hour: "2-digit",
-    minute: "2-digit",
-    day: "2-digit",
-    month: "short",
-  }).format(new Date(fetchedAt));
-
   async function handleRefresh() {
     setRefreshing(true);
     try {
@@ -71,7 +65,7 @@ export function DashboardHeader({
           <PillLogo compact />
           <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mt-1.5 truncate">
             <span className="hidden sm:inline">{ROLE_LABEL[role] ?? role} · </span>
-            {asOf}
+            <LocalTime value={fetchedAt} format="short" />
           </p>
         </div>
 

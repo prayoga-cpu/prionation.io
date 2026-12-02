@@ -1,3 +1,4 @@
+import { LocalTime } from "@/components/internal/LocalTime";
 import { requireInternal } from "@/lib/outreach/session";
 import { listGrants } from "@/lib/outreach/oauth";
 import { SITE_URL } from "@/lib/seo/site";
@@ -79,8 +80,8 @@ export default async function ClaudePage({ searchParams }: { searchParams: Promi
                 <tr key={g.id} className="border-b border-line last:border-0">
                   <td data-primary className={`${tdCls} text-white`}>{g.client_name}</td>
                   <td data-wide data-label="Signed in as" className={tdCls}>{g.email} ({g.role.toUpperCase()})</td>
-                  <td data-label="Connected" className={tdCls}>{g.createdAt.slice(0, 10)}</td>
-                  <td data-label="Last used" className={tdCls}>{g.lastUsed.slice(0, 10)}</td>
+                  <td data-label="Connected" className={tdCls}><LocalTime value={g.createdAt} /></td>
+                  <td data-label="Last used" className={tdCls}><LocalTime value={g.lastUsed} /></td>
                   <td data-nolabel data-wide className={tdCls}>
                     <form action={revokeClaudeAction}><input type="hidden" name="id" value={g.id} /><SubmitButton className={btnGhostCls} pending="Removing…">Remove</SubmitButton></form>
                   </td>
