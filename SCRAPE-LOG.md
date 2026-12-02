@@ -6,7 +6,7 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 211 |
+| 1. Submitted, in the dashboard | 228 |
 | 2. Scraped and valid, not submitted yet | 0 |
 | 3. Scraped but refused by the gate (need a fix) | 20 |
 
@@ -14,9 +14,9 @@ Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). Th
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 211
+## 1. Submitted (in the dashboard): 228
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") and 26 from a sixth (under "1d").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") and 17 from a seventh (under "1e").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -388,6 +388,42 @@ Found, dry-run and submitted on 2026-12-02: 165 sites tried, 26 leads added, non
 | Echo (café and deli, Paris 2e) | https://echo-paris.com/ | 2 Dec |
 | Belleville Brûlerie (roaster, filed as partner) | https://cafesbelleville.com/ | 2 Dec |
 
+## 1e. Submitted in the fifth pass (seventh scrape round): 17
+
+Found and submitted on 2026-12-02. This round started from web searches for real company sites and dated directory pages instead of guessed addresses. 17 sent, 17 accepted.
+
+### Epidom · roasteries · Bali, seventh round (S38) (5)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Blacksmith Coffee Roastery | https://blacksmithroastery.com/ | 2 Dec |
+| Gangga Coffee | https://ganggacoffee.com/ | 2 Dec |
+| Lawang Coffee Roasters | https://lawangroasters.com/ | 2 Dec |
+| Domba Coffee | https://www.dombacoffee.com/ | 2 Dec |
+| Bali Coffee Factory | https://balicoffeefactory.company.site/ | 2 Dec |
+
+### Epidom · single cafés · Jakarta, seventh round (S17) (11)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Smoking Barrels Atelier | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Lucky Cat Coffee & Kitchen | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Pison Jakarta | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Sophie Authentique | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Kopikalyan | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Koultoura Coffee | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| KINA | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Chief Coffee | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Pigeonhole Coffee | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| 1/15 Coffee | https://wanderlog.com/list/geoCategory/1861443/best-coffee-roasters-in-jakarta | 2 Dec |
+| Magia Coffee | https://magia-coffee.menujoys.com/ | 2 Dec |
+
+### Epidom · restaurant investors, seventh round (S44) (1)
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Branded Hospitality | https://branded.nyc/ | 2 Dec |
+
 Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
@@ -399,6 +435,7 @@ Notes on these lists:
 - The 14 Bali cafés of the fourth round come from two guide pages (The Honeycombers, updated April and September 2026), not from the cafés' own sites. They have a WhatsApp or phone number only, no email and no website link.
 - Fifth round: Puninar Logistics and Pancaran Group are well above 200 staff, and PS.Cafe and 1-Group run many venues. Check size before writing. Kitchen Fund and Savory Fund are US funds; White Rabbit Projects is a UK hospitality incubator. Feros Group went in with a reservations address, the only one on its page.
 - Sixth round: Dakota Cargo, Sentral Cargo and Transocean are larger than 200 staff. Soul Origin, Ribs & Burgers and Fonda are chains (Soul Origin is a franchise), filed under larger groups. The four investors are US restaurant private-equity firms; Rosser Capital Partners went in with a phone only because its page shows only a named person's address. Plain Vanilla has only an orders address.
+- Seventh round: ten of the Jakarta cafés come from one directory page (Wanderlog, updated 23 July 2026, which marks closed places), not from the cafés' own sites. They have a phone number only, and the numbers come from public business listings, so confirm before a call. The directory describes Koultoura Coffee as being in west Jakarta although its address is in Kebayoran Baru. 1/15 Coffee and Kopikalyan have several outlets. Bali Coffee Factory is an exporter with a Gmail address; Lawang Coffee Roasters belongs to a larger group.
 - Jet Couriers went in with a phone only (the email on its page uses a .us address that looked wrong).
 
 ## 3. Scraped but refused by the gate: 20
@@ -445,18 +482,19 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 14 | 0 (done, 4 over) | Group websites; Bali groups still at zero |
 | S36 | Epidom, roasters, Australia | 5 | 11 | 0 (done) | |
 | S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Four French roasters also found as extras |
-| S38 | Epidom, roasteries, Bali | 5 | 1 | 4 | By hand: the sites block automated reads |
-| S44 | Epidom, food investors | list of 15 | 14 | 1 | Fund websites; check each fund's stage before writing |
+| S38 | Epidom, roasteries, Bali | 5 | 6 | 0 (done) | Found through a web search for roaster sites with a wholesale contact |
+| S44 | Epidom, food investors | list of 15 | 15 | 0 (done) | Fund websites; check each fund's stage before writing |
 | S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 10 | 0 (done) | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
-| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 47 (Bali 25, Melbourne 10, Paris 10, Jakarta 2) | 8 (Jakarta 8); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
+| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 58 (Bali 25, Melbourne 10, Paris 10, Jakarta 13) | 0 (done); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43).
 
-What is left:
-1. Food investors (1).
-2. By hand only: Jakarta cafés (8) and Bali roasteries (4). Two rounds tried 39 Jakarta café sites and 15 Bali roaster sites: 1 gave a usable contact. Most Jakarta cafés publish a contact only on Instagram, and the Bali roasters' sites block automated reads or do not exist.
+What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it.
 
-That is 13 leads still to find, 12 of them by hand. Every other search has reached its target.
+Next steps that are not scraping:
+1. The 20 refused leads in section 3 can be added by hand where the fix says so.
+2. The LinkedIn, Instagram and Facebook searches stay with a person.
+3. A new scrape round is only worth it when the weekly targets reset or a new search is added.
 
 ## Submit record
 
@@ -466,3 +504,4 @@ That is 13 leads still to find, 12 of them by hand. Every other search has reach
 | 2026-12-02 | 137 | 137 | Second pass, after v3.22.3 removed the caps. Sent in 14 calls of up to 10. None refused, none left unprocessed |
 | 2026-12-02 | 18 | 18 | Third pass: fifth scrape round (107 sites tried, plus 21 hits left from the round before). 24 dry-run, 6 refused there |
 | 2026-12-02 | 26 | 26 | Fourth pass: sixth scrape round (165 sites tried). 23 dry-run, 2 quotes fixed, then all accepted |
+| 2026-12-02 | 17 | 17 | Fifth pass: seventh scrape round (Bali roasters, Jakarta cafés, one investor) |
