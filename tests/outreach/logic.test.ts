@@ -7,7 +7,7 @@ import type { Lead, Template, Touch } from "@/lib/outreach/types";
 
 const lead = (over: Partial<Lead> = {}): Lead => ({
   id: "l1", name: "Ana Example", role: "Owner", company: "Sample Co", client: "PRIONATION", audience: "G",
-  market: "France", platform: "LinkedIn", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
+  market: "France", platform: "LinkedIn", addedVia: "", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
   channel: "LinkedIn", lastTemplate: "", step: "", firstTouch: "", nextFollowUp: "", replied: false,
   optedIn: false, doNotContact: false, outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
   followupIds: "", notionUrl: "", ...over,

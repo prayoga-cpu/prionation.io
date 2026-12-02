@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads } from "@/lib/outreach/notion";
-import { AUDIENCES, CLIENTS, OUTCOMES } from "@/lib/outreach/types";
+import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction } from "../actions";
 import { Shell } from "../components/Shell";
 import { LeadFields } from "../components/LeadFields";
@@ -9,7 +9,7 @@ import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, inputCls, outcom
 
 export const dynamic = "force-dynamic";
 
-type Search = { client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
+type Search = { via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
 
 export default async function LeadsPage({ searchParams }: { searchParams: Promise<Search> }) {
   const user = await requireInternal("/outreach/leads");
@@ -19,6 +19,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
   const leads = all
     .filter((l) => !sp.client || l.client === sp.client)
     .filter((l) => !sp.audience || l.audience === sp.audience)
+    .filter((l) => !sp.via || (sp.via === "Claude" ? isFromClaude(l.addedVia) : l.addedVia === sp.via))
     .filter((l) => !sp.outcome || (l.outcome || "Not contacted") === sp.outcome)
     .filter((l) => !q || `${l.name} ${l.company} ${l.email}`.toLowerCase().includes(q))
     .sort((a, b) => (a.nextFollowUp || "9999").localeCompare(b.nextFollowUp || "9999") || a.name.localeCompare(b.name));
@@ -37,11 +38,12 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
         </form>
       </details>
 
-      <form method="get" className="mb-4 grid gap-3 sm:grid-cols-[2fr_1fr_1fr_1fr_auto]">
+      <form method="get" className="mb-4 grid gap-3 sm:grid-cols-[2fr_1fr_1fr_1fr_1fr_auto]">
         <input name="q" defaultValue={sp.q} placeholder="Search name, company or email" className={inputCls} />
         <Select name="client" options={CLIENTS} defaultValue={sp.client} blank="All clients" />
         <Select name="audience" options={AUDIENCES} defaultValue={sp.audience} blank="All audiences" />
         <Select name="outcome" options={OUTCOMES} defaultValue={sp.outcome} blank="All outcomes" />
+        <Select name="via" options={["Claude", ...ADDED_VIA]} defaultValue={sp.via} blank="All sources" />
         <button type="submit" className={btnGhostCls}>Filter</button>
       </form>
 
@@ -51,7 +53,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
         <div className="overflow-x-auto rounded-2xl border border-line">
           <table className="w-full border-collapse">
             <thead><tr className="border-b border-line">
-              <th className={thCls}>Lead</th><th className={thCls}>Client</th><th className={thCls}>Aud.</th><th className={thCls}>Market</th>
+              <th className={thCls}>Lead</th><th className={thCls}>Client</th><th className={thCls}>Aud.</th><th className={thCls}>Market</th><th className={thCls}>Added via</th>
               <th className={thCls}>Channel</th><th className={thCls}>Step</th><th className={thCls}>Next follow-up</th><th className={thCls}>Outcome</th>
             </tr></thead>
             <tbody>
@@ -64,6 +66,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
                   <td className={tdCls}>{l.client}</td>
                   <td className={tdCls}>{l.audience}</td>
                   <td className={tdCls}>{l.market}</td>
+                  <td className={tdCls}>{l.addedVia ? <Badge tone={isFromClaude(l.addedVia) ? "accent" : "plain"}>{l.addedVia}</Badge> : "–"}</td>
                   <td className={tdCls}>{l.channel}</td>
                   <td className={tdCls}>{l.step || "–"}</td>
                   <td className={tdCls}>{l.nextFollowUp || "–"}</td>

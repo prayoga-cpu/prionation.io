@@ -7,7 +7,8 @@ import { afterSend, sendOptions, today } from "./logic";
 import {
   createLead, createTouch, findLeadByEmail, getLead, listTemplates, updateLead,
 } from "./notion";
-import type { Lead, LeadInput, Owner, Touch } from "./types";
+import type { Candidate } from "./gate";
+import { VIA_SCRAPE, type Lead, type LeadInput, type Owner, type Touch } from "./types";
 
 // What the dashboard's buttons and the Claude tools both do. Every rule that
 // protects a lead (do not contact, no cold email through Resend, no duplicate
@@ -24,6 +25,23 @@ export async function addLead(input: LeadInput, by: Owner): Promise<Lead> {
     if (existing) throw new OutreachError(`${existing.name} already has this email address.`);
   }
   return createLead({ ...input, name, email, owner: input.owner || by });
+}
+
+/**
+ * Adds a lead that passed the scraping gate (lib/outreach/gate.ts). Never call
+ * this with a candidate the gate has not accepted: the gate is what checked the
+ * facts against the source page. The provenance goes into the lead's notes.
+ */
+export async function addCheckedLead(c: Candidate, source: string, by: Owner): Promise<Lead> {
+  const email = (c.email ?? "").trim().toLowerCase();
+  return createLead({
+    name: c.name.trim(), company: c.company.trim(), role: c.role?.trim(), client: c.client, audience: c.audience, market: c.market,
+    platform: c.platform ?? "Google", email, phone: c.phone?.trim(), profileUrl: c.profileUrl, otherContact: c.otherContact,
+    channel: c.channel ?? (email ? "Email" : "Other"),
+    detail: c.evidence.trim().slice(0, 600),
+    notes: `Found by Claude on ${today()}, checked against its source page.\nSource: ${source}\nEvidence: "${c.evidence.trim()}"`.slice(0, 1800),
+    addedVia: VIA_SCRAPE, owner: by,
+  });
 }
 
 /** Records a message that was sent, and moves the lead to its next step. */
@@ -166,7 +184,7 @@ export async function recordWebsiteEnquiry(args: {
       ? await updateLead(existing.id, keepOutcome ? { ...fields, outcome: existing.outcome } : fields)
       : await createLead({
           ...fields, name: args.name, company: args.company, email, phone: args.phone,
-          client: "PRIONATION", audience: "G", platform: "Website form",
+          client: "PRIONATION", audience: "G", platform: "Website form", addedVia: "Website form",
           channel: email ? "Email" : "WhatsApp", notes: args.notes, firstTouch: today(),
         });
     await createTouch({

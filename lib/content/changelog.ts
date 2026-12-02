@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.19.0";
+export const CURRENT_VERSION = "3.20.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.20.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Outreach: a checked way to add scraped leads, and a log of what Claude changes",
+    items: [
+      "Leads that Claude finds on the web now go through a gate before they reach the Leads list. Claude must cite the page each lead came from and quote it word for word; the server reads that page itself and adds the lead only if the page really contains the quote, names the business, and shows the email, phone and link given. Duplicates, do-not-contact leads, unreadable sources and social-network or Google pages are refused, with the reason.",
+      "The gate also caps a batch at 10 leads and 30 accepted leads a day.",
+      "The Claude page now has a log of every change a connected Claude makes (leads added or updated, messages and replies recorded, post drafts), including the leads the gate refused, with the source page and a link to the lead.",
+      "Every lead now shows how it got in (dashboard, import, website form, or Claude), and the Leads list can be filtered by that, so leads found by Claude are easy to find and review.",
+    ],
+  },
   {
     version: "3.19.0",
     bump: "minor",

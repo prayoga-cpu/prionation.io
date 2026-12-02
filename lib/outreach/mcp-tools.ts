@@ -5,14 +5,16 @@ import { SITE_URL } from "@/lib/seo/site";
 import { getPublishedPages } from "@/lib/content/pages";
 import { pagesContent } from "@/lib/content/text";
 import {
-  createPost, findLeadByEmail, getLead, getPost, listLeads, listPosts, listSearches, listTemplates, listTouches, updateLead, updatePost,
+  createPost, findLeadByEmail, getLead, getPost, listActivity, listLeads, listPosts, listSearches, listTemplates, listTouches, updateLead, updatePost,
 } from "./notion";
-import { OutreachError, addLead, logReply, logSend } from "./service";
+import { OutreachError, addCheckedLead, addLead, logReply, logSend } from "./service";
+import { logActivity } from "./activity";
+import { MAX_ACCEPTED_PER_DAY, MAX_BATCH, runGate, type Candidate } from "./gate";
 import {
   byAudience, byChannel, byClient, dueFollowUps, fillTemplate, nextTemplate, placeholders, repliesWaiting, sendOptions,
   sentThisWeek, sequenceFor, today,
 } from "./logic";
-import { AUDIENCES, AUDIENCE_LABEL, CHANNELS, CLIENTS, LANGS, MARKETS, OUTCOMES, PLATFORMS, POST_CHANNELS, POST_STATUSES, ownerOf, type Lead } from "./types";
+import { AUDIENCES, AUDIENCE_LABEL, CHANNELS, CLIENTS, LANGS, MARKETS, OUTCOMES, PLATFORMS, POST_CHANNELS, POST_STATUSES, VIA_CLAUDE_MANUAL, ownerOf, type ActivityInput, type Lead } from "./types";
 
 // What a connected Claude can do in the Outreach workspace. It reads and writes
 // the same five Notion databases as the dashboard, through the same rules.
@@ -26,6 +28,9 @@ export const INSTRUCTIONS = `This is the outreach workspace of PRIONATION and it
 You can read everything and you can add leads, record what was sent or answered, and write post drafts. You cannot send anything: the person sends messages and publishes posts themselves, then you record it. Never tell the person a message was sent unless they said they sent it.
 
 Rules of this workspace:
+- Leads you find on the web (a company website, a directory) go in through submit_scraped_leads, never add_lead. That tool checks each lead against the page you cite and refuses what it cannot confirm. add_lead is only for people the user told you about.
+- LinkedIn, Instagram, Facebook and Google result pages are never scraped: the person searches those by hand.
+- Every change you make is written to the Claude activity log on the dashboard.
 - Never invent facts about a lead, numbers, client names or results. A [bracket] in a template that the lead's record cannot fill stays a question for the person.
 - The only price that may appear in a message or a post is the Blueprint Sprint at 300 euros.
 - A lead marked "do not contact" is never messaged, and nothing is logged for them.
@@ -49,6 +54,28 @@ async function run(work: () => Promise<unknown>) {
     return fail("The workspace could not complete this. Try again, or check the dashboard.");
   }
 }
+
+type Log = Partial<Pick<ActivityInput, "result" | "leadId" | "sourceUrl" | "details">> & { summary: string };
+
+/**
+ * Runs a tool that changes something, then writes what happened to the Claude
+ * activity log. A refused change is logged too, as an Error.
+ */
+async function runLogged(action: string, ctx: Ctx, work: () => Promise<{ data: unknown; logs: Log[] }>) {
+  const by = who(ctx);
+  try {
+    const { data, logs } = await work();
+    for (const l of logs) await logActivity({ action, by, ...l });
+    return ok(data);
+  } catch (e) {
+    const message = e instanceof OutreachError ? e.message : "The workspace could not complete this.";
+    if (!(e instanceof OutreachError)) console.error("[mcp] tool failed", e);
+    await logActivity({ action, by, result: "Error", summary: message });
+    return fail(e instanceof OutreachError ? message : `${message} Try again, or check the dashboard.`);
+  }
+}
+
+const clip = (v: unknown) => { const t = typeof v === "string" ? v : JSON.stringify(v); return t.length > 120 ? `${t.slice(0, 117)}...` : t; };
 
 const brief = (l: Lead) => ({
   id: l.id, name: l.name, role: l.role, company: l.company, client: l.client, audience: l.audience, market: l.market,
@@ -129,12 +156,67 @@ export function registerOutreachTools(server: McpServer) {
 
   server.registerTool("add_lead", {
     title: "Add a lead",
-    description: "Adds a person to the Leads list. If the email is already in the list, the existing lead is returned instead of a duplicate. Only add people the user gave you or asked you to add, with details that are true.",
+    description: "Adds a person the user gave you or asked you to add. If the email is already in the list, the existing lead is returned instead of a duplicate. For leads you found on the web use submit_scraped_leads instead: it checks them against their source.",
     inputSchema: z.object(leadFields), annotations: WRITE,
-  }, (input, ctx) => run(async () => {
+  }, (input, ctx) => runLogged("add_lead", ctx as Ctx, async () => {
     const existing = input.email ? await findLeadByEmail(input.email) : null;
-    if (existing) return { alreadyInTheList: true, ...brief(existing) };
-    return brief(await addLead({ client: "PRIONATION", ...input }, who(ctx as Ctx)));
+    if (existing) return { data: { alreadyInTheList: true, ...brief(existing) }, logs: [{ summary: `Not added, already in the list: ${existing.name}`, leadId: existing.id }] };
+    const lead = await addLead({ client: "PRIONATION", ...input, addedVia: VIA_CLAUDE_MANUAL }, who(ctx as Ctx));
+    return { data: brief(lead), logs: [{ summary: `Added lead: ${lead.name}${lead.company ? ` (${lead.company})` : ""}`, leadId: lead.id }] };
+  }));
+
+  server.registerTool("submit_scraped_leads", {
+    title: "Submit leads found on the web (checked)",
+    description: `The only way to add leads you found by searching the web. Up to ${MAX_BATCH} per call. For each lead give the page it came from (sourceUrl: the business's own site or a public directory, never LinkedIn, Instagram, Facebook or Google) and evidence: one sentence copied word for word from that page. The server reads the page itself and adds a lead only if the page really contains the evidence, names the company, and shows the email, phone and link you give; if it is not already in the list; and within ${MAX_ACCEPTED_PER_DAY} accepted leads a day. Everything else is refused with the reason. Never guess an owner name: if the page does not name a person, use the business as the name. Use dryRun to see the verdicts without adding anything.`,
+    inputSchema: z.object({
+      dryRun: z.boolean().optional(),
+      candidates: z.array(z.object({
+        name: z.string().min(2).max(120).describe("The person's name if the page gives it, otherwise the business name."),
+        company: z.string().min(2).max(160),
+        role: z.string().max(120).optional(),
+        client: z.enum(CLIENTS),
+        audience: z.enum(AUDIENCES),
+        market: z.enum(MARKETS),
+        platform: z.enum(["Google", "Directory", "Other"]).optional(),
+        email: z.string().email().max(200).optional(),
+        phone: z.string().max(40).optional(),
+        profileUrl: z.string().url().max(400).optional().describe("The business website."),
+        otherContact: z.string().max(200).optional(),
+        channel: z.enum(CHANNELS).optional(),
+        sourceUrl: z.string().url().max(500),
+        evidence: z.string().min(15).max(400).describe("One sentence copied word for word from the source page."),
+      })).min(1).max(MAX_BATCH),
+    }), annotations: { ...WRITE, openWorldHint: true },
+  }, ({ candidates, dryRun }, ctx) => runLogged("submit_scraped_leads", ctx as Ctx, async () => {
+    const leads = await listLeads();
+    const verdicts = await runGate(candidates as Candidate[], { leads });
+
+    if (dryRun) {
+      const pass = verdicts.filter((v) => v.status === "accepted").length;
+      return {
+        data: { dryRun: true, wouldAdd: pass, verdicts },
+        logs: [{ result: "Done", summary: `Dry run: ${pass} of ${verdicts.length} would pass the gate`, details: verdicts.filter((v) => v.reasons.length).map((v) => `${v.name}: ${v.reasons.join(" ")}`).join("\n") }],
+      };
+    }
+
+    const sinceDay = `${new Date().toISOString().slice(0, 10)}T00:00:00Z`;
+    let room = MAX_ACCEPTED_PER_DAY - (await listActivity({ since: sinceDay, action: "submit_scraped_leads", result: "Accepted" })).length;
+    const by = who(ctx as Ctx);
+    const added: { id: string; name: string; company: string }[] = [];
+    const logs: Log[] = [];
+    for (const v of verdicts) {
+      const c = candidates[v.index] as Candidate;
+      if (v.status === "accepted" && room <= 0) { v.status = "rejected"; v.reasons.push(`Daily limit reached (${MAX_ACCEPTED_PER_DAY} checked leads a day). Try again tomorrow.`); }
+      if (v.status === "accepted") {
+        const lead = await addCheckedLead(c, v.source ?? c.sourceUrl, by);
+        room -= 1;
+        added.push({ id: lead.id, name: lead.name, company: lead.company });
+        logs.push({ result: "Accepted", summary: `Scraped lead added: ${lead.name}${lead.company ? ` (${lead.company})` : ""}`, leadId: lead.id, sourceUrl: v.source ?? c.sourceUrl, details: `Evidence: "${c.evidence}"` });
+      } else {
+        logs.push({ result: "Rejected", summary: `Scraped lead refused: ${c.name} (${c.company})`, leadId: v.duplicateOf?.id, sourceUrl: c.sourceUrl, details: v.reasons.join("\n") });
+      }
+    }
+    return { data: { added, refused: verdicts.filter((v) => v.status === "rejected").map((v) => ({ name: v.name, reasons: v.reasons })), acceptedLeftToday: Math.max(room, 0) }, logs };
   }));
 
   server.registerTool("update_lead", {
@@ -147,9 +229,11 @@ export function registerOutreachTools(server: McpServer) {
       nextFollowUp: z.string().regex(/^(\d{4}-\d{2}-\d{2})?$/).optional().describe("YYYY-MM-DD, or an empty string to clear it."),
       optedIn: z.boolean().optional(),
     }), annotations: { ...WRITE, idempotentHint: true },
-  }, ({ id, ...fields }) => run(async () => {
+  }, ({ id, ...fields }, ctx) => runLogged("update_lead", ctx as Ctx, async () => {
     if (!(await getLead(id))) throw new OutreachError("Lead not found.");
-    return brief(await updateLead(id, fields));
+    const lead = await updateLead(id, fields);
+    const changed = Object.entries(fields).filter(([, v]) => v !== undefined);
+    return { data: brief(lead), logs: [{ summary: `Updated ${lead.name}: ${changed.map(([k]) => k).join(", ") || "nothing"}`, leadId: lead.id, details: changed.map(([k, v]) => `${k} = ${clip(v)}`).join("\n") }] };
   }));
 
   server.registerTool("list_templates", {
@@ -193,15 +277,20 @@ export function registerOutreachTools(server: McpServer) {
       channel: z.enum(CHANNELS).optional(),
       date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("Day it was sent, default today."),
     }), annotations: WRITE,
-  }, ({ leadId, body, templateCode, channel, date }, ctx) => run(async () =>
-    brief(await logSend({ leadId, body, templateCode: templateCode?.toUpperCase(), channel, date, via: "Claude", by: who(ctx as Ctx) }))));
+  }, ({ leadId, body, templateCode, channel, date }, ctx) => runLogged("log_sent_message", ctx as Ctx, async () => {
+    const lead = await logSend({ leadId, body, templateCode: templateCode?.toUpperCase(), channel, date, via: "Claude", by: who(ctx as Ctx) });
+    return { data: brief(lead), logs: [{ summary: `Recorded a sent message to ${lead.name}`, leadId: lead.id, details: clip(body) }] };
+  }));
 
   server.registerTool("log_reply", {
     title: "Record a reply from a lead",
     description: "Records what the lead answered. This stops their follow-ups and marks them as replied.",
     inputSchema: z.object({ leadId: z.string().min(10).max(60), body: z.string().min(1).max(6000), channel: z.enum(CHANNELS).optional() }),
     annotations: WRITE,
-  }, ({ leadId, body, channel }, ctx) => run(async () => brief(await logReply(leadId, body, who(ctx as Ctx), channel))));
+  }, ({ leadId, body, channel }, ctx) => runLogged("log_reply", ctx as Ctx, async () => {
+    const lead = await logReply(leadId, body, who(ctx as Ctx), channel);
+    return { data: brief(lead), logs: [{ summary: `Recorded a reply from ${lead.name}`, leadId: lead.id, details: clip(body) }] };
+  }));
 
   server.registerTool("list_searches", {
     title: "List saved searches",
@@ -274,9 +363,9 @@ export function registerOutreachTools(server: McpServer) {
       voice: z.enum(["Founder", "Company"]).optional(),
       client: z.enum(CLIENTS).optional(),
     }), annotations: WRITE,
-  }, (input, ctx) => run(async () => {
+  }, (input, ctx) => runLogged("create_post_draft", ctx as Ctx, async () => {
     const post = await createPost({ client: "PRIONATION", ...input, status: "Draft", by: who(ctx as Ctx) });
-    return { id: post.id, title: post.title, status: post.status, characters: post.draft.length };
+    return { data: { id: post.id, title: post.title, status: post.status, characters: post.draft.length }, logs: [{ summary: `Saved a post draft: ${post.title}`, details: `${post.channel} · ${post.lang}` }] };
   }));
 
   server.registerTool("update_post", {
@@ -290,10 +379,11 @@ export function registerOutreachTools(server: McpServer) {
       postedUrl: z.string().url().max(400).optional(),
       postedOn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
     }), annotations: { ...WRITE, idempotentHint: true },
-  }, ({ id, ...fields }) => run(async () => {
+  }, ({ id, ...fields }, ctx) => runLogged("update_post", ctx as Ctx, async () => {
     if (!(await getPost(id))) throw new OutreachError("Post not found.");
     const post = await updatePost(id, { ...fields, ...(fields.status === "Posted" && !fields.postedOn ? { postedOn: today() } : {}) });
     if (!post) throw new OutreachError("Post not found.");
-    return { id: post.id, title: post.title, status: post.status, postedUrl: post.postedUrl, characters: post.draft.length };
+    const changed = Object.entries(fields).filter(([, v]) => v !== undefined).map(([k]) => k);
+    return { data: { id: post.id, title: post.title, status: post.status, postedUrl: post.postedUrl, characters: post.draft.length }, logs: [{ summary: `Edited post "${post.title}": ${changed.join(", ")}`, details: fields.status ? `status = ${fields.status}` : "" }] };
   }));
 }

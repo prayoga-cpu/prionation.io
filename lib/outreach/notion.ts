@@ -1,7 +1,7 @@
 import "server-only";
 import type { PageObjectResponse } from "@notionhq/client";
 import { notion } from "@/lib/notion/client";
-import type { Lead, LeadInput, Post, PostInput, SavedSearch, Template, Touch } from "./types";
+import type { Activity, ActivityInput, Lead, LeadInput, Post, PostInput, SavedSearch, Template, Touch } from "./types";
 
 // The five Outreach databases in Notion (PRIONATION HQ → 01 — Sales →
 // Outreach), read and written through the website's Notion integration. This
@@ -16,6 +16,7 @@ const DS = {
   templates: process.env.OUTREACH_DS_TEMPLATES ?? "42a8e359-36bf-81a8-9eba-000b9c7e24d1",
   searches: process.env.OUTREACH_DS_SEARCHES ?? "42a8e359-36bf-8144-9b60-000ba5ad42f8",
   posts: process.env.OUTREACH_DS_POSTS ?? "42a8e359-36bf-815f-99d7-000be8e389fe",
+  activity: process.env.OUTREACH_DS_ACTIVITY ?? "42a8e359-36bf-819d-b95d-000b79e7f050",
 };
 
 // ─── reading and writing Notion properties ─────────────────────────────────
@@ -108,6 +109,7 @@ const LEAD_COLUMNS: { [K in keyof LeadInput]-?: [string, keyof typeof write] } =
   audience: ["Audience", "select"],
   market: ["Market", "select"],
   platform: ["Platform found", "select"],
+  addedVia: ["Added via", "select"],
   profileUrl: ["Profile link", "url"],
   email: ["Email", "email"],
   phone: ["Phone", "phone"],
@@ -139,6 +141,7 @@ function toLead(page: PageObjectResponse): Lead {
     audience: read.select(p, "Audience"),
     market: read.select(p, "Market"),
     platform: read.select(p, "Platform found"),
+    addedVia: read.select(p, "Added via"),
     profileUrl: read.url(p, "Profile link"),
     email: read.email(p, "Email"),
     phone: read.phone(p, "Phone"),
@@ -353,4 +356,49 @@ export async function createPost(input: PostInput): Promise<Post> {
 export async function updatePost(id: string, input: PostInput): Promise<Post | null> {
   if (!(await getPage(id, DS.posts))) return null;
   return toPost(await update(id, postProps(input)));
+}
+
+// ─── Claude activity ───────────────────────────────────────────────────────
+
+function toActivity(page: PageObjectResponse): Activity {
+  const p = page.properties;
+  const created = p.When?.type === "created_time" ? p.When.created_time : page.created_time;
+  return {
+    id: page.id,
+    summary: read.title(p, "Summary"),
+    action: read.select(p, "Action"),
+    result: read.select(p, "Result"),
+    by: read.select(p, "By"),
+    leadId: read.text(p, "Lead ID"),
+    sourceUrl: read.url(p, "Source URL"),
+    details: read.text(p, "Details"),
+    when: created,
+  };
+}
+
+export async function createActivity(a: ActivityInput): Promise<void> {
+  await create(DS.activity, {
+    Summary: write.title(a.summary),
+    Action: write.select(a.action),
+    Result: write.select(a.result),
+    By: write.select(a.by),
+    "Lead ID": write.text(a.leadId),
+    "Source URL": write.url(a.sourceUrl),
+    Details: write.text(a.details.slice(0, 6000)),
+  });
+}
+
+/** Newest first, at most `limit` (default 100, max 100). `since` is an ISO timestamp. */
+export async function listActivity(opts: { since?: string; action?: string; result?: string; limit?: number } = {}): Promise<Activity[]> {
+  const and: Filter[] = [];
+  if (opts.since) and.push({ timestamp: "created_time", created_time: { on_or_after: opts.since } });
+  if (opts.action) and.push({ property: "Action", select: { equals: opts.action } });
+  if (opts.result) and.push({ property: "Result", select: { equals: opts.result } });
+  const res = await notion.dataSources.query({
+    data_source_id: DS.activity,
+    page_size: Math.min(opts.limit ?? 100, 100),
+    sorts: [{ timestamp: "created_time", direction: "descending" }],
+    ...(and.length ? { filter: { and } as any } : {}),
+  });
+  return res.results.filter((p): p is PageObjectResponse => "properties" in p).map(toActivity);
 }

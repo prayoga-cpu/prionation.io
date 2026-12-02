@@ -44,7 +44,7 @@ export async function addLeadAction(f: FormData) {
   const user = await requireInternal();
   let target: string;
   try {
-    const lead = await addLead(leadFields(f), user.owner);
+    const lead = await addLead({ ...leadFields(f), addedVia: "Dashboard" }, user.owner);
     target = `/outreach/leads/${lead.id}?msg=${encodeURIComponent("Lead added.")}`;
   } catch (e) {
     if (!(e instanceof OutreachError)) console.error("[outreach] add lead failed", e);

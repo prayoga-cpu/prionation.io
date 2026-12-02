@@ -4,6 +4,7 @@ import { SITE_URL } from "@/lib/seo/site";
 import { revokeClaudeAction } from "../actions";
 import { Shell } from "../components/Shell";
 import { CopyButton } from "../components/CopyButton";
+import { ActivityLog } from "../components/ActivityLog";
 import { Card, Eyebrow, Notice, PageTitle, btnGhostCls, tdCls, thCls } from "../components/ui";
 
 export const dynamic = "force-dynamic";
@@ -18,7 +19,7 @@ const ASKS = [
   "Read our newest guide and write a LinkedIn draft in the founder voice, in English and in French. Save both as drafts.",
 ];
 
-export default async function ClaudePage({ searchParams }: { searchParams: Promise<{ msg?: string; error?: string }> }) {
+export default async function ClaudePage({ searchParams }: { searchParams: Promise<{ msg?: string; error?: string; result?: string; action?: string }> }) {
   const user = await requireInternal("/outreach/claude");
   const sp = await searchParams;
   const grants = await listGrants();
@@ -89,6 +90,7 @@ export default async function ClaudePage({ searchParams }: { searchParams: Promi
         </div>
       )}
       <p className="mt-3 max-w-[75ch] text-[12px] text-muted leading-[1.6]">A connection that is not used for 30 days ends by itself. &quot;Last used&quot; is the last time Claude renewed its access, about once an hour while it is in use. Removing a connection takes effect on Claude&apos;s next request.</p>
+      <ActivityLog result={sp.result} action={sp.action} />
     </Shell>
   );
 }

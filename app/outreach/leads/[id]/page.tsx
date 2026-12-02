@@ -102,7 +102,7 @@ export default async function LeadPage({
             <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 text-[13px]">
               {[
                 ["Profile", lead.profileUrl], ["Email", lead.email], ["Phone", lead.phone], ["Other", lead.otherContact],
-                ["Detail", lead.detail], ["Found on", lead.platform], ["Owner", lead.owner],
+                ["Detail", lead.detail], ["Found on", lead.platform], ["Added via", lead.addedVia], ["Owner", lead.owner],
                 ["First touch", lead.firstTouch], ["Next follow-up", lead.nextFollowUp], ["Notes", lead.notes],
               ].filter(([, v]) => v).map(([k, v]) => (
                 <div key={k} className="contents">

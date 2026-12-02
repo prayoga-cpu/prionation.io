@@ -26,6 +26,12 @@ export const POST_CHANNELS = ["LinkedIn", "Discord", "Instagram", "Facebook", "O
 export const LANGS = ["EN", "FR", "ID"] as const;
 export const SENT_VIA = ["Mailbox", "Resend", "Copy", "Claude", "Website"] as const;
 
+/** How a lead got into the list. "Claude · checked scrape" passed the scraping gate (lib/outreach/gate.ts). */
+export const ADDED_VIA = ["Dashboard", "Claude · checked scrape", "Claude · manual", "Import", "Website form"] as const;
+export const VIA_SCRAPE = "Claude · checked scrape";
+export const VIA_CLAUDE_MANUAL = "Claude · manual";
+export const isFromClaude = (addedVia: string) => addedVia.startsWith("Claude");
+
 export type Owner = "CEO" | "CRO";
 export const ownerOf = (role: string): Owner => (role === "cro" ? "CRO" : "CEO");
 
@@ -38,6 +44,7 @@ export type Lead = {
   audience: string;
   market: string;
   platform: string;
+  addedVia: string;
   profileUrl: string;
   email: string;
   phone: string;
@@ -123,3 +130,17 @@ export type Post = {
 };
 
 export type PostInput = Partial<Omit<Post, "id">>;
+
+/** One line of the Claude activity log: a change a connected Claude made. */
+export type Activity = {
+  id: string;
+  summary: string;
+  action: string;
+  result: string; // Done | Accepted | Rejected | Error
+  by: string;
+  leadId: string;
+  sourceUrl: string;
+  details: string;
+  when: string; // ISO timestamp
+};
+export type ActivityInput = Omit<Activity, "id" | "when">;
