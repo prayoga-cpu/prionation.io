@@ -6,7 +6,7 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 243 |
+| 1. Submitted, in the dashboard | 258 |
 | 2. Scraped and valid, not submitted yet | 0 |
 | 3. Scraped but refused by the gate (need a fix) | 5 |
 
@@ -14,9 +14,9 @@ Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). Th
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 243
+## 1. Submitted (in the dashboard): 258
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") and 15 earlier refusals that were fixed (under "1f").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") 15 earlier refusals that were fixed (under "1f") and 15 audience E leads (under "1g").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -454,6 +454,30 @@ Leads from this group that went in without an email or phone, to complete by han
 
 Other points: Siba Surya's phone comes from a local business directory, not its own site, and it is based in Semarang, not Jakarta. Bistro Régent's site shows only a named person's address, so it went in with the phone. Odd Culture Group's number is the one shared by all its venues. Ribs & Burgers, added earlier as its own lead, is a Seagrass brand: treat the two as one company.
 
+## 1g. Audience E (influencers and partners who reach café owners): 15
+
+Scraped and submitted on 2026-12-02. The saved searches for audience E (S39 to S42) are all Instagram and LinkedIn, which are not scraped, so this is a web version: the same kind of people and firms, found through their own websites. 36 sites tried, 16 sent to the dry run, 15 accepted, 1 was already in the dashboard under another name.
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| The Hospitality Coach (café coach, Australia) | https://thehospitalitycoach.net/ | 2 Dec |
+| Threadbare Coffee Consulting (café coaching and courses, US) | https://threadbarecoffeeconsulting.com/ | 2 Dec |
+| Canadian Barista Institute (café-opening course, Canada) | https://canadianbaristainstitute.com/ | 2 Dec |
+| Coffee Culture (café-opening workshops, Ireland) | https://www.coffeeculture.ie/ | 2 Dec |
+| HG Coffee School (barista school with a café start-up course, Adelaide) | https://hgcoffee.com.au/ | 2 Dec |
+| Coffee Shop Startups (how-to site for new coffee shops) | https://coffeeshopstartups.com/about/ | 2 Dec |
+| Keys to the Shop (podcast for café owners) | https://keystotheshop.com/2020/09/wholesale-entitlement-syndrome/ | 2 Dec |
+| Perfect Daily Grind (coffee trade publication) | https://perfectdailygrind.com/ | 2 Dec |
+| 360 Restaurant Marketing (agency, Australia) | https://360restaurantmarketing.agency/ | 2 Dec |
+| Your SocialChef (agency, Melbourne) | https://yoursocialchef.com/ | 2 Dec |
+| rankONE (agency, Melbourne) | https://www.rankone.com.au/contact-us/ | 2 Dec |
+| CPM Online Marketing (agency, Sydney) | https://www.cpmonlinemarketing.com/ | 2 Dec |
+| Saucisse Purée (agency, Paris) | https://saucissepuree.fr/ | 2 Dec |
+| Social Society (agency, Bordeaux / Paris / Toulouse) | https://socialsociety.fr/ | 2 Dec |
+| Digital Gourmet (agency, Paris) | https://digitalgourmet.fr/contact-digital-gourmet/ | 2 Dec |
+
+Notes: Threadbare Coffee Consulting and Keys to the Shop show only a named person's address, so they went in with the website link only. Coffee Shop Startups went in with the link only because the address printed on its page has a typo in the domain. Coffee Culture went in with the link only. Follower counts were not checked: the 5k to 100k rule of S39 to S41 is about Instagram and stays a hand check.
+
 Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
@@ -502,9 +526,10 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | S38 | Epidom, roasteries, Bali | 5 | 6 | 0 (done) | Found through a web search for roaster sites with a wholesale contact |
 | S44 | Epidom, food investors | list of 15 | 15 | 0 (done) | Fund websites; check each fund's stage before writing |
 | S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 10 | 0 (done) | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
+| S39 to S42 (web version) | Epidom, café-business coaches, creators and hospitality marketing agencies | 14 (3 + 3 + 3 DMs, 5 agencies) | 15 (8 coaches and media, 7 agencies) | 0 (done) | Their own websites. The Instagram and LinkedIn searches themselves stay with a person |
 | S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 58 (Bali 25, Melbourne 10, Paris 10, Jakarta 13) | 0 (done); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
-Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43).
+Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43; S39 to S42 now also have a web version, above).
 
 What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it.
 
@@ -523,3 +548,4 @@ Next steps that are not scraping:
 | 2026-12-02 | 26 | 26 | Fourth pass: sixth scrape round (165 sites tried). 23 dry-run, 2 quotes fixed, then all accepted |
 | 2026-12-02 | 17 | 17 | Fifth pass: seventh scrape round (Bali roasters, Jakarta cafés, one investor) |
 | 2026-12-02 | 20 (earlier refusals) | 15 | Sixth pass: fixes. 5 remain refused, see section 3 |
+| 2026-12-02 | 15 | 15 | Seventh pass: audience E, first leads for this audience |
