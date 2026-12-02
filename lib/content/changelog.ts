@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.1";
+export const CURRENT_VERSION = "3.22.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.2",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: choose how the Leads table is sorted",
+    items: [
+      "A new sort menu next to the filters: Newest first (the default), Oldest first, Name A–Z, Company A–Z, Next follow-up (leads with no date last) or Outcome.",
+      "It works together with the search and filters, in the Active and Archived lists, and on a phone.",
+    ],
+  },
   {
     version: "3.22.1",
     bump: "patch",

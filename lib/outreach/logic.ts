@@ -148,9 +148,25 @@ export type LeadView = "active" | "archived" | "all";
 export const inView = (leads: readonly Lead[], view: LeadView = "active"): Lead[] =>
   leads.filter((l) => (view === "all" ? true : view === "archived" ? l.archived : !l.archived));
 
+const byName = (a: Lead, b: Lead) => a.name.localeCompare(b.name);
+
 /** Newest first by the day the lead was added; ties and rows without a date fall back to name. */
-export const newestFirst = (a: Lead, b: Lead): number =>
-  (b.addedAt || "").localeCompare(a.addedAt || "") || a.name.localeCompare(b.name);
+export const newestFirst = (a: Lead, b: Lead): number => (b.addedAt || "").localeCompare(a.addedAt || "") || byName(a, b);
+
+/** The sort choices of the Leads table. The first one is the default. */
+export const LEAD_SORTS = {
+  "Newest first": newestFirst,
+  "Oldest first": (a: Lead, b: Lead) => (a.addedAt || "9").localeCompare(b.addedAt || "9") || byName(a, b),
+  "Name A–Z": byName,
+  "Company A–Z": (a: Lead, b: Lead) => (a.company || a.name).localeCompare(b.company || b.name) || byName(a, b),
+  // Leads without a follow-up date go last.
+  "Next follow-up": (a: Lead, b: Lead) => (a.nextFollowUp || "9999").localeCompare(b.nextFollowUp || "9999") || newestFirst(a, b),
+  "Outcome": (a: Lead, b: Lead) => (a.outcome || "Not contacted").localeCompare(b.outcome || "Not contacted") || newestFirst(a, b),
+} satisfies Record<string, (a: Lead, b: Lead) => number>;
+export type LeadSort = keyof typeof LEAD_SORTS;
+export const LEAD_SORT_NAMES = Object.keys(LEAD_SORTS) as LeadSort[];
+export const sortLeads = (leads: readonly Lead[], by?: string): Lead[] =>
+  [...leads].sort(LEAD_SORTS[(by && by in LEAD_SORTS ? by : "Newest first") as LeadSort]);
 
 // ─── today and metrics ─────────────────────────────────────────────────────
 

@@ -141,7 +141,7 @@ describe("today and metrics", () => {
   });
 });
 
-import { inView, newestFirst } from "@/lib/outreach/logic";
+import { LEAD_SORT_NAMES, inView, newestFirst, sortLeads } from "@/lib/outreach/logic";
 describe("inView", () => {
   const a = lead({ id: "a" });
   const b = lead({ id: "b", archived: true });
@@ -158,5 +158,29 @@ describe("newestFirst", () => {
     const fresh = lead({ id: "fresh", name: "Yan", addedAt: "2026-12-02T08:00:00.000Z" });
     const same = lead({ id: "same", name: "Abe", addedAt: "2026-12-02T08:00:00.000Z" });
     expect([old, fresh, same].sort(newestFirst).map((l) => l.id)).toEqual(["same", "fresh", "old"]);
+  });
+});
+
+describe("sortLeads", () => {
+  const x = lead({ id: "x", name: "Bea", company: "Zeta", addedAt: "2026-12-01T00:00:00.000Z", nextFollowUp: "2026-12-09", outcome: "Replied" });
+  const y = lead({ id: "y", name: "Cal", company: "Alpha", addedAt: "2026-12-02T00:00:00.000Z", nextFollowUp: "" });
+  const z = lead({ id: "z", name: "Abe", company: "", addedAt: "2026-11-20T00:00:00.000Z", nextFollowUp: "2026-12-03" });
+  const ids = (by?: string) => sortLeads([x, y, z], by).map((l) => l.id);
+  it("defaults to newest first and ignores an unknown choice", () => {
+    expect(ids()).toEqual(["y", "x", "z"]);
+    expect(ids("nonsense")).toEqual(["y", "x", "z"]);
+  });
+  it("sorts by each choice", () => {
+    expect(ids("Oldest first")).toEqual(["z", "x", "y"]);
+    expect(ids("Name A–Z")).toEqual(["z", "x", "y"]);
+    expect(ids("Company A–Z")).toEqual(["z", "y", "x"]);
+    expect(ids("Next follow-up")).toEqual(["z", "x", "y"]);
+    expect(ids("Outcome")).toEqual(["y", "z", "x"]);
+  });
+  it("does not change the list it is given, and lists every choice", () => {
+    const list = [x, y, z];
+    sortLeads(list, "Name A–Z");
+    expect(list.map((l) => l.id)).toEqual(["x", "y", "z"]);
+    expect(LEAD_SORT_NAMES[0]).toBe("Newest first");
   });
 });
