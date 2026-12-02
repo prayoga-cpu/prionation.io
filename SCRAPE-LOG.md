@@ -7,10 +7,10 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 | Status | Count |
 |---|---|
 | 1. Submitted, in the dashboard | 30 |
-| 2. Scraped and valid, not submitted yet | 116 |
-| 3. Scraped but refused by the gate (need a fix) | 16 |
+| 2. Scraped and valid, not submitted yet | 137 |
+| 3. Scraped but refused by the gate (need a fix) | 18 |
 
-Rules that shape the schedule: the gate accepts 30 leads per day (the day resets at 08:00 WITA, midnight UTC) and 10 per call. So 116 waiting leads take four days: 30 a day on 3, 4 and 5 Dec, then 26 on 6 Dec.
+Rules that shape the schedule: the gate accepts 30 leads per day (the day resets at 08:00 WITA, midnight UTC) and 10 per call. So 137 waiting leads take five days: 30 a day from 3 to 6 Dec, then 17 on 7 Dec.
 
 Private files (not in git): `pending-scrape-2026-12-03.json` and `pending-queue.json` in `private-assets/outreach/` hold the exact payloads.
 
@@ -26,9 +26,9 @@ All added on 2026-12-02 through the gate, all "Not contacted".
 | Epidom | D (partners) | Australia | Melbourne Coffee Roasting Co., Coffee for the People Roasting Co, Blume Coffee (3) |
 | Epidom | D (partners) | France | Nexco, Compta Resto (2) |
 
-## 2. Scraped and valid, not submitted yet: 116
+## 2. Scraped and valid, not submitted yet: 137
 
-Each one passed the gate's dry run on 2026-12-02 (67 in the first round, 20 in the second, 29 single cafés in the third) (the server read the page and found the quote, the company name and the contact). "Planned submit" follows the 30-a-day limit.
+Each one passed the gate's dry run on 2026-12-02 (67 in the first round, 20 in the second, 29 single cafés in the third, 21 in the fourth) (the server read the page and found the quote, the company name and the contact). "Planned submit" follows the 30-a-day limit.
 
 ### Epidom · restaurant groups · Australia (S12) (9)
 
@@ -230,6 +230,47 @@ Each one passed the gate's dry run on 2026-12-02 (67 in the first round, 20 in t
 |---|---|---|
 | First Crack Coffee | https://firstcrackcoffee.id/ | 5 to 6 Dec |
 
+### Epidom · single cafés · Bali, from two dated guide pages (S15/S16) (14)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| The Avocado Factory | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| Milk & Madu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| The Goat Father | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| BAKED. | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| Rize | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| Little Frenchie | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| Gigi Susu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| Touché | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
+| The Cashew Tree | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| Drifter Cafe | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| Analog | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| Tanah Uluwatu | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| Suka Espresso | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| Tarabelle | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+
+### PRIONATION · larger hospitality groups · Australia (S14) (3)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Solotel | https://solotel.com.au/ | 6 to 7 Dec |
+| Laundy Hotels | https://laundy.com.au/contact | 6 to 7 Dec |
+| Black Rhino Group | https://www.blackrhinogroup.com.au/ | 6 to 7 Dec |
+
+### Epidom · food investors, fourth round (1)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Bread and Butter Ventures | https://www.breadandbutterventures.com/ | 6 to 7 Dec |
+
+### PRIONATION · logistics · South-East Asia (S04) (3)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Mahaka Logistics | https://mahakalogistics.com/contact/ | 6 to 7 Dec |
+| Bok Seng Logistics | https://bokseng.com/ | 6 to 7 Dec |
+| Infinity Logistics | https://www.infinity.com.my/ | 6 to 7 Dec |
+
 
 Notes on this list:
 - Groupe Joulie goes in without an email; the address is on their contact page, to add by hand.
@@ -239,9 +280,10 @@ Notes on this list:
 - Future Food is a hospitality consultancy, not a roaster.
 - Stagger Lee's goes in with a phone only: the email printed on its site has a typo in the domain.
 - Single cafés: the Bali ones mix Canggu (6) with Seminyak and the Bukit (5), and a few are restaurants more than cafés (Sea Circus, Ginger Moon, Penny Lane, Corner House). Bleu Olive is in Paris 7e and Le Peloton in the 4e, not the 11e.
+- The 14 Bali cafés of the fourth round come from two guide pages (The Honeycombers, updated April and September 2026), not from the cafés' own sites. They have a WhatsApp or phone number only, no email and no website link.
 - Jet Couriers goes in with a phone only (the email on its page uses a .us address that looked wrong).
 
-## 3. Scraped but refused by the gate: 16
+## 3. Scraped but refused by the gate: 18
 
 | Lead | Why it was refused | Fix |
 |---|---|---|
@@ -261,6 +303,8 @@ Notes on this list:
 | Mesguen (FR) | No usable sentence on the contact page | Use the home page |
 | Ismaya Group (Jakarta) | Page answers 403 to the server | Add by hand |
 | Made's Warung (Bali) | Contact page answers 404 to the server | Use the home page |
+| Poh Tiong Choon Logistics (Singapore) | Site answered 500 to the server | Retry another day |
+| Hup Soon Cheong (Singapore) | Contact page only says "HSC", not the full name | Use the home page |
 
 Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
 
@@ -275,27 +319,26 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | S06 + S07 | PRIONATION, freight / 3PL / wholesale, Australia | 20 | 39 | 0 (done, 19 over) | Stop here for now |
 | S02 (web version) | PRIONATION, haulage and logistics, UK / Ireland | 15 | 18 | 0 (done) | |
 | S03 (web version) | PRIONATION, transport and wholesale, France | 15 | 10 | 5 | French company sites; many hide the email behind a form, so expect phone-only leads |
-| S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 0 | 10 | Company sites |
+| S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 3 | 7 | Company sites |
 | S12 | Epidom, restaurant groups, Australia | 10 | 11 | 0 (done) | |
 | S13 | Epidom, restaurant groups, France | 10 | 10 | 0 (done) | |
 | S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 4 | 6 | Group websites; Bali groups still at zero |
 | S36 | Epidom, roasters, Australia | 5 | 11 | 0 (done) | |
 | S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Two French roasters also found as extras |
 | S38 | Epidom, roasteries, Bali | 5 | 1 | 4 | By hand: the sites block automated reads |
-| S44 | Epidom, food investors | list of 15 | 6 | 9 | Fund websites; check each fund's stage before writing |
-| S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 0 | 10 | Group websites, larger groups set aside above (Trader House, Lucas, Hunter St.) |
-| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 29 (Melbourne 10, Paris 7, Canggu 6, Seminyak and Bukit 5, Jakarta 1) | 21 (Jakarta 9, Seminyak 5, Canggu 4, Paris 3) | Cafés' own websites only. Google Maps itself is never scraped. Jakarta cafés rarely have a website with a contact, so most of those need a hand search on Instagram |
+| S44 | Epidom, food investors | list of 15 | 7 | 8 | Fund websites; check each fund's stage before writing |
+| S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 3 | 7 | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
+| S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 43 (Bali 25, Melbourne 10, Paris 7, Jakarta 1) | 12 (Jakarta 9, Paris 3); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43).
 
-Next scraping sessions, in order:
-1. France transport (5).
-2. Investors (9). General tech funds were left out on purpose: only food-focused funds count.
-3. South-East Asia: logistics (10) and café groups (6).
-4. Single cafés: 21 left, mostly Jakarta.
-5. Larger restaurant groups for S14 (10).
+What is left, in order of how reachable it is by scraping:
+1. France transport (5), South-East Asian logistics (7) and café groups (6).
+2. Larger restaurant groups (7).
+3. Food investors (8). Alternative-protein and farming funds were left out: they do not invest in restaurant software.
+4. By hand only: Jakarta cafés (9), Paris cafés (3), Bali roasteries (4).
 
-That is 65 leads still to find. Together with the 116 waiting, at 30 a day the dashboard needs about 7 days to take them all.
+That is 49 leads still to find. Together with the 137 waiting, at 30 a day the dashboard needs about 7 days to take them all (5 days for what is already waiting).
 
 ## Submit record
 
@@ -305,4 +348,5 @@ That is 65 leads still to find. Together with the 116 waiting, at 30 a day the d
 | 2026-12-03 | planned 30 | | First 14 file, then the first 16 of the queue |
 | 2026-12-04 | planned 30 | | |
 | 2026-12-05 | planned 30 | | Rest of the first round, the second round, first cafés |
-| 2026-12-06 | planned 26 | | Rest of the cafés |
+| 2026-12-06 | planned 30 | | Cafés |
+| 2026-12-07 | planned 17 | | Fourth round |
