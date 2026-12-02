@@ -47,6 +47,9 @@ const nextConfig: NextConfig = {
         : "script-src 'self' 'unsafe-inline' 'unsafe-eval'";
 
     return [
+      // The internal areas (/finance and /outreach) get the same locked-down
+      // headers. See proxy.ts for the session gate.
+      ...["/finance/:path*", "/outreach/:path*"].map((source) => (
       {
         // Internal-only, auth-gated route (see proxy.ts + AGENTS.md). Blocks
         // third-party script/style/frame origins entirely. Keeps
@@ -54,7 +57,7 @@ const nextConfig: NextConfig = {
         // payload and next/font's injected @font-face rules aren't verifiable
         // against a stricter nonce-based CSP without a live browser pass
         // against real data — tighten this once that's been tested.
-        source: "/finance/:path*",
+        source,
         headers: [
           {
             key: "Content-Security-Policy",
@@ -83,7 +86,8 @@ const nextConfig: NextConfig = {
           // redirect instead of re-checking the new cookie with the server.
           { key: "Cache-Control", value: "private, no-store" },
         ],
-      },
+      }
+      )),
     ];
   },
 };

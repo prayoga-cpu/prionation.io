@@ -42,12 +42,22 @@ export default async function FinanceTermsPage() {
 
   return (
     <div className="max-w-[720px] mx-auto px-6 py-16">
-      <Link
-        href="/finance"
-        className="font-sans text-[13px] text-muted hover:text-white transition-colors"
-      >
-        ← Dashboard
-      </Link>
+      <div className="flex items-center justify-between gap-4">
+        <Link
+          href="/finance"
+          className="font-sans text-[13px] text-muted hover:text-white transition-colors"
+        >
+          ← Dashboard
+        </Link>
+        {/* Full page load: Outreach has its own root layout. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+        <a
+          href="/outreach"
+          className="font-sans text-[13px] text-muted hover:text-white transition-colors"
+        >
+          Outreach →
+        </a>
+      </div>
       <h1 className="font-sans text-2xl font-bold text-white mt-6 mb-1">
         Finance terms &amp; conditions
       </h1>

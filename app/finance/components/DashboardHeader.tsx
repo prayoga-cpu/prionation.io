@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { CurrencyToggle } from "./CurrencyToggle";
 import { PillLogo } from "./PillLogo";
+import { AreaSwitch } from "@/components/internal/AreaSwitch";
 
 const ROLE_LABEL: Record<string, string> = { ceo: "Founder & CEO", cro: "CRO" };
 
@@ -82,6 +83,7 @@ export function DashboardHeader({
 
           {/* Desktop: full actions inline */}
           <div className="hidden sm:flex items-center gap-3">
+            <AreaSwitch to="outreach" />
             <button
               onClick={handleRefresh}
               disabled={refreshing}
@@ -115,6 +117,7 @@ export function DashboardHeader({
                   </p>
                   <CurrencyToggle />
                 </div>
+                <AreaSwitch to="outreach" variant="menu" />
                 <button
                   onClick={handleRefresh}
                   disabled={refreshing}

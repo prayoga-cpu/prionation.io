@@ -110,7 +110,10 @@ export function LoginClient() {
         setBusy(false);
         return;
       }
-      window.location.href = "/finance";
+      // Back to the internal area the visitor asked for. Only our own two
+      // areas are accepted, so the parameter cannot send anyone off-site.
+      const next = new URLSearchParams(window.location.search).get("next") ?? "";
+      window.location.href = /^\/(finance|outreach)(\/[\w\-/]*)?$/.test(next) ? next : "/finance";
     } catch {
       setError(ERROR_COPY.generic);
       setBusy(false);

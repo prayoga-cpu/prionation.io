@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.17.0";
+export const CURRENT_VERSION = "3.18.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.18.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Internal outreach workspace, first step",
+    items: [
+      "A second internal area, Outreach, now sits next to Finance behind the same emailed-code login. It is not public and not indexed.",
+      "Every internal page has a button to switch between Finance and Outreach without signing in again.",
+    ],
+  },
   {
     version: "3.17.0",
     bump: "minor",

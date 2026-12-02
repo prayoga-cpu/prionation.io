@@ -21,6 +21,12 @@ const CONSENT_REQUIRED = new Set([
 
 const FINANCE_LOGIN_PATH = '/finance/login';
 
+// The internal areas. They share one login (the emailed code on
+// /finance/login) and one session cookie.
+const INTERNAL_PREFIXES = ['/finance', '/outreach'];
+const isInternal = (pathname: string) =>
+  INTERNAL_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+
 // Every /finance response depends on the per-user session cookie and must
 // never be cached or reused across requests. next.config.ts's headers()
 // declares this too, but confirmed live that Vercel's edge overrides a
@@ -42,7 +48,11 @@ async function financeGuard(request: NextRequest): Promise<NextResponse> {
   const session = token ? await verifyFinanceSession(token) : null;
   if (!session) {
     const url = request.nextUrl.clone();
+    const wanted = request.nextUrl.pathname;
     url.pathname = FINANCE_LOGIN_PATH;
+    url.search = '';
+    // Send the visitor back to the area they asked for after signing in.
+    if (!wanted.startsWith('/finance')) url.searchParams.set('next', wanted);
     return noStore(NextResponse.redirect(url));
   }
   return noStore(NextResponse.next());
@@ -53,7 +63,7 @@ async function financeGuard(request: NextRequest): Promise<NextResponse> {
 // (consent-management), so it is exempt from consent. Pages stay fully static —
 // no request headers are read during rendering.
 export default async function proxy(request: NextRequest) {
-  if (request.nextUrl.pathname.startsWith('/finance')) {
+  if (isInternal(request.nextUrl.pathname)) {
     return financeGuard(request);
   }
 

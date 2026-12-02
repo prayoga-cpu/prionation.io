@@ -92,13 +92,18 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
             Consent-free counters, last 14 days (Paris time). WhatsApp chats are counted in Evan&apos;s inbox by ref code.
           </p>
         </div>
-        <nav className="flex gap-4 text-[13px]">
+        <nav className="flex flex-wrap gap-4 text-[13px]">
           <Link href={isQa ? "/finance/funnel" : "/finance/funnel?qa=1"} className="text-accent hover:underline">
             {isQa ? "Live traffic" : "QA bucket"}
           </Link>
           <Link href="/finance" className="text-soft hover:text-white">
             ← Finance
           </Link>
+          {/* Full page load: Outreach has its own root layout. */}
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+          <a href="/outreach" className="text-soft hover:text-white">
+            Outreach →
+          </a>
         </nav>
       </header>
 
