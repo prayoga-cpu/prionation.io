@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.6";
+export const CURRENT_VERSION = "3.22.7";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,15 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.7",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: the scraping check accepts sites hosted on WordPress.com",
+    items: [
+      "The check that reads a lead's source page refused every site served from a 192.0.x.x address as \"not a public website\". Only two small reserved blocks in that range are private; the rest is public and includes WordPress.com hosting. Those sites are now read like any other.",
+    ],
+  },
   {
     version: "3.22.6",
     bump: "patch",
