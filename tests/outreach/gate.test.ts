@@ -90,6 +90,15 @@ describe("runGate", () => {
     expect(v.map((x) => x.status)).toEqual(["accepted", "rejected"]);
     expect(v[1].reasons.join()).toMatch(/Already in the list/);
   });
+  it("has no cap on batch size, and reads the pages a few at a time, once each", async () => {
+    let calls = 0, running = 0, peak = 0;
+    const slow = async () => { calls++; running++; peak = Math.max(peak, running); await new Promise((r) => setTimeout(r, 2)); running--; return page; };
+    const many = Array.from({ length: 80 }, (_, i) => cand({ sourceUrl: `https://harbourfreight.example.au/p${i}`, email: i === 0 ? "ops@harbourfreight.example.au" : undefined, company: "Harbour Freight Co", name: `Harbour Freight ${i}` }));
+    const v = await runGate(many, { leads: [], fetchSource: slow });
+    expect(v).toHaveLength(80);
+    expect(calls).toBe(80);
+    expect(peak).toBeLessThanOrEqual(8);
+  });
   it("refuses a lead that is marked do not contact", async () => {
     const v = await runGate([cand()], { leads: [lead({ email: "ops@harbourfreight.example.au", doNotContact: true }) as Lead], fetchSource });
     expect(v[0].reasons.join()).toMatch(/do not contact/);

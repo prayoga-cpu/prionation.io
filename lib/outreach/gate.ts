@@ -15,8 +15,8 @@ import type { Lead } from "./types";
 // rejected with the reason, so the person can see why and nothing unverified
 // reaches the dashboard.
 
-export const MAX_BATCH = 10;
-export const MAX_ACCEPTED_PER_DAY = 30;
+/** Source pages are read this many at a time, so a large submission stays inside the request time. */
+const FETCH_CONCURRENCY = 8;
 
 export type Candidate = {
   name: string;
@@ -239,8 +239,18 @@ export type GateDeps = { leads: Lead[]; fetchSource?: SourceFetcher };
 export async function runGate(candidates: Candidate[], deps: GateDeps): Promise<Verdict[]> {
   const fetchPage = deps.fetchSource ?? fetchSource;
   const pool: Pick<Lead, "id" | "name" | "company" | "email" | "phone" | "profileUrl" | "doNotContact">[] = [...deps.leads];
-  const pages = new Map<string, Promise<SourcePage | string>>();
+  const pages = new Map<string, SourcePage | string>();
   const verdicts: Verdict[] = [];
+
+  // Read every distinct source page up front, a few at a time, instead of one after the other.
+  const urls = [...new Set(candidates.filter((c) => staticReasons(c).length === 0).map((c) => c.sourceUrl))];
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(FETCH_CONCURRENCY, urls.length) }, async () => {
+    while (next < urls.length) {
+      const url = urls[next++];
+      pages.set(url, await fetchPage(url).catch((e: unknown) => (e instanceof Error ? e.message : "The source page could not be read.")));
+    }
+  }));
 
   for (const [index, c] of candidates.entries()) {
     const reasons = staticReasons(c);
@@ -253,8 +263,7 @@ export async function runGate(candidates: Candidate[], deps: GateDeps): Promise<
 
     let source: string | undefined;
     if (reasons.length === 0) {
-      if (!pages.has(c.sourceUrl)) pages.set(c.sourceUrl, fetchPage(c.sourceUrl).catch((e: unknown) => (e instanceof Error ? e.message : "The source page could not be read.")));
-      const page = await pages.get(c.sourceUrl)!;
+      const page = pages.get(c.sourceUrl) ?? "The source page could not be read.";
       if (typeof page === "string") reasons.push(`${page} The facts cannot be checked, so the lead was not added.`);
       else { reasons.push(...sourceReasons(c, page)); source = page.finalUrl; }
     }

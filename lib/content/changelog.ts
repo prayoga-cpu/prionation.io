@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.2";
+export const CURRENT_VERSION = "3.22.3";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.3",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: no limit on how many checked leads Claude can submit",
+    items: [
+      "The caps of 10 leads per submission and 30 accepted leads a day are gone. Every lead still goes through the same checks against its source page.",
+      "Source pages are now read several at a time, so a large submission finishes in time. If one call is so large it runs out of time, the leads it did not reach are listed as not processed (and are not logged as refused) so Claude can send them again.",
+    ],
+  },
   {
     version: "3.22.2",
     bump: "patch",

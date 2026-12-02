@@ -5,11 +5,11 @@ import { SITE_URL } from "@/lib/seo/site";
 import { getPublishedPages } from "@/lib/content/pages";
 import { pagesContent } from "@/lib/content/text";
 import {
-  createPost, findLeadByEmail, getLead, getPost, listActivity, listLeads, listPosts, listSearches, listTemplates, listTouches, updateLead, updatePost,
+  createPost, findLeadByEmail, getLead, getPost, listLeads, listPosts, listSearches, listTemplates, listTouches, updateLead, updatePost,
 } from "./notion";
 import { OutreachError, addCheckedLead, addLead, logReply, logSend } from "./service";
 import { logActivity } from "./activity";
-import { MAX_ACCEPTED_PER_DAY, MAX_BATCH, runGate, type Candidate } from "./gate";
+import { runGate, type Candidate } from "./gate";
 import {
   byAudience, byChannel, byClient, dueFollowUps, fillTemplate, nextTemplate, placeholders, repliesWaiting, sendOptions,
   sentThisWeek, sequenceFor, today,
@@ -167,7 +167,7 @@ export function registerOutreachTools(server: McpServer) {
 
   server.registerTool("submit_scraped_leads", {
     title: "Submit leads found on the web (checked)",
-    description: `The only way to add leads you found by searching the web. Up to ${MAX_BATCH} per call. For each lead give the page it came from (sourceUrl: the business's own site or a public directory, never LinkedIn, Instagram, Facebook or Google) and evidence: one sentence copied word for word from that page. The server reads the page itself and adds a lead only if the page really contains the evidence, names the company, and shows the email, phone and link you give; if it is not already in the list; and within ${MAX_ACCEPTED_PER_DAY} accepted leads a day. Everything else is refused with the reason. Never guess an owner name: if the page does not name a person, use the business as the name. Use dryRun to see the verdicts without adding anything.`,
+    description: `The only way to add leads you found by searching the web. No limit on how many leads you send or add; a very large call may run out of time, in which case the leads it did not get to are listed in notProcessed and you send those again. For each lead give the page it came from (sourceUrl: the business's own site or a public directory, never LinkedIn, Instagram, Facebook or Google) and evidence: one sentence copied word for word from that page. The server reads the page itself and adds a lead only if the page really contains the evidence, names the company, and shows the email, phone and link you give; and if it is not already in the list. Everything else is refused with the reason. Never guess an owner name: if the page does not name a person, use the business as the name. Use dryRun to see the verdicts without adding anything.`,
     inputSchema: z.object({
       dryRun: z.boolean().optional(),
       candidates: z.array(z.object({
@@ -185,9 +185,10 @@ export function registerOutreachTools(server: McpServer) {
         channel: z.enum(CHANNELS).optional(),
         sourceUrl: z.string().url().max(500),
         evidence: z.string().min(15).max(400).describe("One sentence copied word for word from the source page."),
-      })).min(1).max(MAX_BATCH),
+      })).min(1),
     }), annotations: { ...WRITE, openWorldHint: true },
   }, ({ candidates, dryRun }, ctx) => runLogged("submit_scraped_leads", ctx as Ctx, async () => {
+    const started = Date.now();
     // Archived leads count too: a business that was archived must not come back as new.
     const leads = await listLeads("all");
     const verdicts = await runGate(candidates as Candidate[], { leads });
@@ -200,24 +201,24 @@ export function registerOutreachTools(server: McpServer) {
       };
     }
 
-    const sinceDay = `${new Date().toISOString().slice(0, 10)}T00:00:00Z`;
-    let room = MAX_ACCEPTED_PER_DAY - (await listActivity({ since: sinceDay, action: "submit_scraped_leads", result: "Accepted" })).length;
     const by = who(ctx as Ctx);
+    // The request has 60 seconds in total; stop adding well before that and say what is left.
+    const deadline = started + 45_000;
+    const notProcessed: string[] = [];
     const added: { id: string; name: string; company: string }[] = [];
     const logs: Log[] = [];
     for (const v of verdicts) {
       const c = candidates[v.index] as Candidate;
-      if (v.status === "accepted" && room <= 0) { v.status = "rejected"; v.reasons.push(`Daily limit reached (${MAX_ACCEPTED_PER_DAY} checked leads a day). Try again tomorrow.`); }
+      if (Date.now() > deadline) { notProcessed.push(`${c.name} (${c.company})`); continue; }
       if (v.status === "accepted") {
         const lead = await addCheckedLead(c, v.source ?? c.sourceUrl, by);
-        room -= 1;
         added.push({ id: lead.id, name: lead.name, company: lead.company });
         logs.push({ result: "Accepted", summary: `Scraped lead added: ${lead.name}${lead.company ? ` (${lead.company})` : ""}`, leadId: lead.id, sourceUrl: v.source ?? c.sourceUrl, details: `Evidence: "${c.evidence}"` });
       } else {
         logs.push({ result: "Rejected", summary: `Scraped lead refused: ${c.name} (${c.company})`, leadId: v.duplicateOf?.id, sourceUrl: c.sourceUrl, details: v.reasons.join("\n") });
       }
     }
-    return { data: { added, refused: verdicts.filter((v) => v.status === "rejected").map((v) => ({ name: v.name, reasons: v.reasons })), acceptedLeftToday: Math.max(room, 0) }, logs };
+    return { data: { added, refused: verdicts.filter((v) => v.status === "rejected").map((v) => ({ name: v.name, reasons: v.reasons })), notProcessed }, logs };
   }));
 
   server.registerTool("update_lead", {
