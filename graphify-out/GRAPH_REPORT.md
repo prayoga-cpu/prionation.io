@@ -1,16 +1,16 @@
 # Graph Report - prionation.io  (2026-12-02)
 
 ## Corpus Check
-- 286 files · ~621,020 words
+- 286 files · ~621,027 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1586 nodes · 3541 edges · 92 communities (78 shown, 14 thin omitted)
+- 1586 nodes · 3541 edges · 91 communities (77 shown, 14 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 67 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8481dc4f`
+- Built from commit: `0377b1de`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -76,7 +76,6 @@
 - [[_COMMUNITY_Community 59|Community 59]]
 - [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
-- [[_COMMUNITY_Community 62|Community 62]]
 - [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
 - [[_COMMUNITY_Community 65|Community 65]]
@@ -115,9 +114,9 @@
 5. `useCurrency()` - 17 edges
 6. `getFinanceSession()` - 17 edges
 7. `compilerOptions` - 16 edges
-8. `SiteFooter()` - 15 edges
-9. `getLead()` - 15 edges
-10. `updateLead()` - 15 edges
+8. `Outreach scrape log` - 15 edges
+9. `SiteFooter()` - 15 edges
+10. `getLead()` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `generateMetadata()` --calls--> `T`  [INFERRED]
@@ -152,7 +151,7 @@
 - **Prionation Portfolio Work Items** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.85]
 - **SaaS Landing Page Designs** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.75]
 
-## Communities (92 total, 14 thin omitted)
+## Communities (91 total, 14 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.09
@@ -168,7 +167,7 @@ Nodes (45): browserslist, dependencies, framer-motion, jose, @marsidev/react-tur
 
 ### Community 3 - "Start Page & Discord Page"
 Cohesion: 0.10
-Nodes (30): BlueprintForm(), EMPTY_FORM, FieldKey, FormState, COUNTRIES, CountryRow, ALL_COUNTRIES, applyInput() (+22 more)
+Nodes (29): EMPTY_FORM, FieldKey, FormState, COUNTRIES, CountryRow, ALL_COUNTRIES, applyInput(), BY_ISO (+21 more)
 
 ### Community 4 - "Community 4"
 Cohesion: 0.13
@@ -295,8 +294,8 @@ Cohesion: 0.20
 Nodes (16): logSuccessfulLogin(), attemptsKey(), FinanceRole, generateCode(), hashCode(), otpKey(), redis, storeOtp() (+8 more)
 
 ### Community 44 - "Community 44"
-Cohesion: 0.12
-Nodes (17): generateMetadata(), BlueprintSprintPage(), generateMetadata(), OG_LOCALE, Page(), DiscordPageClient(), generateMetadata(), OG_LOCALE (+9 more)
+Cohesion: 0.11
+Nodes (18): generateMetadata(), BlueprintSprintPage(), generateMetadata(), OG_LOCALE, Page(), DiscordPageClient(), generateMetadata(), OG_LOCALE (+10 more)
 
 ### Community 45 - "Community 45"
 Cohesion: 0.23
@@ -348,7 +347,7 @@ Nodes (12): adRef(), beaconTap(), qaSuffix(), TapChannel, tapUrl(), TelLink(), C
 
 ### Community 57 - "Community 57"
 Cohesion: 0.17
-Nodes (11): 1. Submitted (in the dashboard): 290, 1f. Earlier refusals, fixed and submitted: 15, 1g. Audience E (influencers and partners who reach café owners): 15, 1h. Audience E, second round: 16, 1i. Bali and Jakarta: audience E, restaurant groups and two suppliers: 16, 2. Scraped and valid, not submitted yet: 0, 3. Scraped but refused by the gate: 6, 4. Plan: what to scrape next, and how many (+3 more)
+Nodes (11): 1. Submitted (in the dashboard): 291, 1f. Earlier refusals, fixed and submitted: 15, 1g. Audience E (influencers and partners who reach café owners): 15, 1h. Audience E, second round: 16, 1i. Bali and Jakarta: audience E, restaurant groups and two suppliers: 17, 2. Scraped and valid, not submitted yet: 0, 3. Scraped but refused by the gate: 5, 4. Plan: what to scrape next, and how many (+3 more)
 
 ### Community 58 - "Community 58"
 Cohesion: 0.10
@@ -366,13 +365,9 @@ Nodes (9): LEGAL, LegalDoc, LegalLocale, generateMetadata(), LegalNoticePage(), 
 Cohesion: 0.36
 Nodes (8): outcomeTone(), LeadPage(), telHref(), whatsappHref(), whatsappNumber(), nextTemplate(), sendOptions(), sequenceFor()
 
-### Community 62 - "Community 62"
-Cohesion: 0.22
-Nodes (7): CurrencyToggle(), OPTIONS, DashboardHeader(), ROLE_LABEL, AREAS, AreaSwitch(), InternalArea
-
 ### Community 63 - "Community 63"
-Cohesion: 0.16
-Nodes (15): CurrencyContext, CurrencyContextValue, CurrencyProvider(), DetailRow, KpiGrid(), Kpis, rowsFor(), TileKey (+7 more)
+Cohesion: 0.14
+Nodes (17): CurrencyContext, CurrencyContextValue, CurrencyProvider(), CurrencyToggle(), OPTIONS, DetailRow, KpiGrid(), Kpis (+9 more)
 
 ### Community 64 - "Community 64"
 Cohesion: 0.32
@@ -415,8 +410,8 @@ Cohesion: 0.15
 Nodes (19): OutreachHeader(), ROLE_LABEL, Shell(), PageTitle(), dueFollowUps(), placeholders(), repliesWaiting(), sentThisWeek() (+11 more)
 
 ### Community 74 - "Community 74"
-Cohesion: 0.21
-Nodes (9): BudgetVsActual(), DataQualityPanel(), PipelineByStage(), Stages, fetchFxRates(), FinanceDashboardPage(), metadata, DataQualityIssue (+1 more)
+Cohesion: 0.12
+Nodes (14): BudgetVsActual(), DashboardHeader(), ROLE_LABEL, DataQualityPanel(), PipelineByStage(), Stages, fetchFxRates(), FinanceDashboardPage() (+6 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.50
@@ -463,7 +458,7 @@ Cohesion: 0.60
 Nodes (3): requestOtpSchema, roleSchema, verifyOtpSchema
 
 ## Knowledge Gaps
-- **479 isolated node(s):** `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE` (+474 more)
+- **479 isolated node(s):** `Features`, `Tech stack`, `Project structure`, `Environment variables`, `Analytics & consent` (+474 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -471,16 +466,16 @@ Nodes (3): requestOtpSchema, roleSchema, verifyOtpSchema
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `getFinanceSession()` connect `Community 85` to `Community 66`, `Community 73`, `Community 74`, `Community 48`, `Community 52`, `Community 89`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
-- **Why does `T` connect `Community 44` to `Community 65`, `Community 34`, `Community 35`, `Start Page & Discord Page`, `Community 6`, `Header, Modal & Motion Library`, `Community 40`, `Community 12`, `Community 46`, `Community 18`, `Community 50`, `Hero Section & Animations`, `Community 53`, `Community 23`, `Community 56`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+  _High betweenness centrality (0.045) - this node is a cross-community bridge._
+- **Why does `T` connect `Community 44` to `Community 65`, `Community 34`, `Community 35`, `Community 6`, `Header, Modal & Motion Library`, `Community 40`, `Community 12`, `Community 46`, `Community 18`, `Community 50`, `Hero Section & Animations`, `Community 53`, `Community 23`, `Community 56`?**
+  _High betweenness centrality (0.028) - this node is a cross-community bridge._
 - **Why does `getPublishedPages()` connect `Community 34` to `Community 4`, `Community 6`, `Community 12`, `Community 46`, `Community 15`, `Community 80`, `Community 87`, `Community 58`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `T` (e.g. with `generateMetadata()` and `BlueprintSprintPage()`) actually correct?**
   _`T` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 4 inferred relationships involving `getPublishedPages()` (e.g. with `generateStaticParams()` and `generateStaticParams()`) actually correct?**
   _`getPublishedPages()` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE` to the rest of the system?**
+- **What connects `Features`, `Tech stack`, `Project structure` to the rest of the system?**
   _479 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
