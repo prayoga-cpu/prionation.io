@@ -6,17 +6,17 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 30 |
-| 2. Scraped and valid, not submitted yet | 137 |
+| 1. Submitted, in the dashboard | 167 |
+| 2. Scraped and valid, not submitted yet | 0 |
 | 3. Scraped but refused by the gate (need a fix) | 18 |
 
-Rules that shape the schedule: the gate accepts 30 leads per day (the day resets at 08:00 WITA, midnight UTC) and 10 per call. So 137 waiting leads take five days: 30 a day from 3 to 6 Dec, then 17 on 7 Dec.
+Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). The gate still reads every source page and checks the quote, the company name and the contact. Leads it has no time to check within about 45 seconds come back as not processed and are sent again.
 
-Private files (not in git): `pending-scrape-2026-12-03.json` and `pending-queue.json` in `private-assets/outreach/` hold the exact payloads.
+Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 30
+## 1. Submitted (in the dashboard): 167
 
-All added on 2026-12-02 through the gate, all "Not contacted".
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -26,262 +26,266 @@ All added on 2026-12-02 through the gate, all "Not contacted".
 | Epidom | D (partners) | Australia | Melbourne Coffee Roasting Co., Coffee for the People Roasting Co, Blume Coffee (3) |
 | Epidom | D (partners) | France | Nexco, Compta Resto (2) |
 
-## 2. Scraped and valid, not submitted yet: 137
+## 2. Scraped and valid, not submitted yet: 0
 
-Each one passed the gate's dry run on 2026-12-02 (67 in the first round, 20 in the second, 29 single cafés in the third, 21 in the fourth) (the server read the page and found the quote, the company name and the contact). "Planned submit" follows the 30-a-day limit.
+Nothing is waiting. Every lead that passed the dry run is in the dashboard.
+
+## 1b. Submitted in the second pass: 137
+
+Each one passed the dry run and then the real submit on 2026-12-02 (67 in the first round, 20 in the second, 29 single cafés in the third, 21 in the fourth): 137 sent, 137 accepted, none refused, none left unprocessed.
 
 ### Epidom · restaurant groups · Australia (S12) (9)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Ghanem Group | https://ghanemgroup.com.au/ | 3 Dec |
-| Scott Pickett Group | https://scottpickettgroup.com.au/contact/ | 3 Dec |
-| Grossi Hospitality | https://www.grossi.com.au/ | 3 Dec |
-| Commune Group | https://communegroup.com.au/contact/ | 3 Dec |
-| Red Rock Venues | https://redrockvenues.com.au/ | 3 Dec |
-| Applejack Hospitality | https://www.applejackhospitality.com.au/contact | 3 Dec |
-| Fink Group | https://finkgroup.com.au/contact/ | 4 Dec |
-| The Boathouse Group | https://www.theboathousegroup.com.au/ | 4 Dec |
-| Milieu Hospitality | https://milieuhospitality.com.au/ | 4 Dec |
+| Ghanem Group | https://ghanemgroup.com.au/ | 2 Dec |
+| Scott Pickett Group | https://scottpickettgroup.com.au/contact/ | 2 Dec |
+| Grossi Hospitality | https://www.grossi.com.au/ | 2 Dec |
+| Commune Group | https://communegroup.com.au/contact/ | 2 Dec |
+| Red Rock Venues | https://redrockvenues.com.au/ | 2 Dec |
+| Applejack Hospitality | https://www.applejackhospitality.com.au/contact | 2 Dec |
+| Fink Group | https://finkgroup.com.au/contact/ | 2 Dec |
+| The Boathouse Group | https://www.theboathousegroup.com.au/ | 2 Dec |
+| Milieu Hospitality | https://milieuhospitality.com.au/ | 2 Dec |
 
 ### Epidom · restaurant groups · France (S13) (6)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Beaumarly | https://www.beaumarly.com/ | 3 Dec |
-| Groupe Joulie | https://www.groupe-joulie.com/ | 3 Dec |
-| PNY Burger | https://www.pnyburger.com/ | 4 Dec |
-| La Nouvelle Garde | https://lanouvellegarde.com/fr/ | 4 Dec |
-| Kodawari Ramen | https://www.kodawari-ramen.com/contact/ | 4 Dec |
-| Blend Hamburger | https://www.blendhamburger.com/ | 4 Dec |
+| Beaumarly | https://www.beaumarly.com/ | 2 Dec |
+| Groupe Joulie | https://www.groupe-joulie.com/ | 2 Dec |
+| PNY Burger | https://www.pnyburger.com/ | 2 Dec |
+| La Nouvelle Garde | https://lanouvellegarde.com/fr/ | 2 Dec |
+| Kodawari Ramen | https://www.kodawari-ramen.com/contact/ | 2 Dec |
+| Blend Hamburger | https://www.blendhamburger.com/ | 2 Dec |
 
 ### Epidom · roasters and consultants · Australia (S36) (8)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Genovese Coffee | https://www.genovese.com.au/wholesale/ | 3 Dec |
-| Small Batch Roasting Co. | https://www.smallbatch.com.au/wholesale | 3 Dec |
-| Gridlock Coffee Roasters | https://gridlockcoffee.com.au/ | 3 Dec |
-| Cottle Coffee | https://www.cottlecoffee.com.au/wholesale | 3 Dec |
-| Toby's Estate | https://www.tobysestate.com.au/contact/ | 4 Dec |
-| Elixir Coffee | https://www.elixircoffee.com.au/contact/ | 5 Dec |
-| Bean Alliance | https://www.beanalliance.com.au/ | 5 Dec |
-| Future Food | https://futurefood.com.au/ | 5 Dec |
+| Genovese Coffee | https://www.genovese.com.au/wholesale/ | 2 Dec |
+| Small Batch Roasting Co. | https://www.smallbatch.com.au/wholesale | 2 Dec |
+| Gridlock Coffee Roasters | https://gridlockcoffee.com.au/ | 2 Dec |
+| Cottle Coffee | https://www.cottlecoffee.com.au/wholesale | 2 Dec |
+| Toby's Estate | https://www.tobysestate.com.au/contact/ | 2 Dec |
+| Elixir Coffee | https://www.elixircoffee.com.au/contact/ | 2 Dec |
+| Bean Alliance | https://www.beanalliance.com.au/ | 2 Dec |
+| Future Food | https://futurefood.com.au/ | 2 Dec |
 
 ### Epidom · accountants and roasters · France (S37) (5)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Hayot Expertise | https://hayot-expertise.fr/secteurs/expert-comptable-restauration | 3 Dec |
-| AdvizExperts | https://advizexperts.fr/expert-comptable-restaurant/ | 3 Dec |
-| La Caféothèque | https://lacafeotheque.com/ | 4 Dec |
-| L'Alchimiste | https://www.alchimiste-cafes.com/contact/ | 4 Dec |
-| Amarris | https://www.amarris.fr/contact/ | 4 Dec |
+| Hayot Expertise | https://hayot-expertise.fr/secteurs/expert-comptable-restauration | 2 Dec |
+| AdvizExperts | https://advizexperts.fr/expert-comptable-restaurant/ | 2 Dec |
+| La Caféothèque | https://lacafeotheque.com/ | 2 Dec |
+| L'Alchimiste | https://www.alchimiste-cafes.com/contact/ | 2 Dec |
+| Amarris | https://www.amarris.fr/contact/ | 2 Dec |
 
 ### PRIONATION · freight, 3PL, wholesale · Australia (S06/S07) (20)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Johnstons Transport | https://johnstons.com.au/ | 3 Dec |
-| Slingshot Haulage | https://www.slingshothaulage.com.au/ | 3 Dec |
-| CKC Haulage | https://www.ckchaulage.com.au/ | 3 Dec |
-| CSG3PL | https://csg3pl.com.au/ | 3 Dec |
-| Hinbro | https://www.hinbro.com.au/ | 3 Dec |
-| Melba Fresh | https://www.melbafresh.com.au/ | 3 Dec |
-| Complete Food Services | https://completefoodservices.com.au/ | 3 Dec |
-| Foodlink Australia | https://www.foodlinkaustralia.com.au/contact | 3 Dec |
-| Cahill Transport | https://cahilltransport.com.au/ | 3 Dec |
-| Wettenhalls | https://wettenhalls.com.au/ | 3 Dec |
-| Arrow Transport | https://arrowtransport.com.au/ | 3 Dec |
-| Blenners Transport | https://www.blenners.com.au/ | 3 Dec |
-| Matic Transport | https://www.matictransport.com.au/ | 3 Dec |
-| Symons Clark Logistics | https://www.symonsclark.com.au/ | 3 Dec |
-| eStore Logistics | https://www.estorelogistics.com.au/ | 3 Dec |
-| Dawsons Haulage | https://dawsonshaulage.com.au/ | 3 Dec |
-| Cameron | https://www.cameron.com.au/ | 4 Dec |
-| Hawk Logistics | https://www.hawklogistics.com.au/contact | 4 Dec |
-| Sadleirs | https://www.sadleirs.com.au/ | 4 Dec |
-| Jet Couriers | https://www.jetcouriers.com.au/ | 4 Dec |
+| Johnstons Transport | https://johnstons.com.au/ | 2 Dec |
+| Slingshot Haulage | https://www.slingshothaulage.com.au/ | 2 Dec |
+| CKC Haulage | https://www.ckchaulage.com.au/ | 2 Dec |
+| CSG3PL | https://csg3pl.com.au/ | 2 Dec |
+| Hinbro | https://www.hinbro.com.au/ | 2 Dec |
+| Melba Fresh | https://www.melbafresh.com.au/ | 2 Dec |
+| Complete Food Services | https://completefoodservices.com.au/ | 2 Dec |
+| Foodlink Australia | https://www.foodlinkaustralia.com.au/contact | 2 Dec |
+| Cahill Transport | https://cahilltransport.com.au/ | 2 Dec |
+| Wettenhalls | https://wettenhalls.com.au/ | 2 Dec |
+| Arrow Transport | https://arrowtransport.com.au/ | 2 Dec |
+| Blenners Transport | https://www.blenners.com.au/ | 2 Dec |
+| Matic Transport | https://www.matictransport.com.au/ | 2 Dec |
+| Symons Clark Logistics | https://www.symonsclark.com.au/ | 2 Dec |
+| eStore Logistics | https://www.estorelogistics.com.au/ | 2 Dec |
+| Dawsons Haulage | https://dawsonshaulage.com.au/ | 2 Dec |
+| Cameron | https://www.cameron.com.au/ | 2 Dec |
+| Hawk Logistics | https://www.hawklogistics.com.au/contact | 2 Dec |
+| Sadleirs | https://www.sadleirs.com.au/ | 2 Dec |
+| Jet Couriers | https://www.jetcouriers.com.au/ | 2 Dec |
 
 ### PRIONATION · haulage and logistics · UK (web version of S02) (13)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Tomsetts Distribution | https://tomsetts.co.uk/ | 4 Dec |
-| Bartrums | https://bartrums.com/ | 4 Dec |
-| Meachers Global Logistics | https://meachersglobal.com/ | 4 Dec |
-| Bullet Express | https://www.bulletexpress.co.uk/ | 4 Dec |
-| Walkers Transport | https://walkers-transport.co.uk/ | 4 Dec |
-| Expect Logistics | https://www.expectlogistics.com/ | 4 Dec |
-| Chiltern Distribution | https://www.chilterndistribution.com/ | 4 Dec |
-| Howard Tenens | https://tenens.com/ | 4 Dec |
-| Freightroute | https://www.freightroute.co.uk/ | 4 Dec |
-| Jack Richards & Son | https://www.jackrichards.co.uk/ | 4 Dec |
-| Fagan & Whalley | https://faganwhalley.co.uk/ | 4 Dec |
-| Ramage Transport | https://ramagetransport.co.uk/ | 4 Dec |
-| Barnes Logistics | https://www.barneslogistics.com/ | 4 Dec |
+| Tomsetts Distribution | https://tomsetts.co.uk/ | 2 Dec |
+| Bartrums | https://bartrums.com/ | 2 Dec |
+| Meachers Global Logistics | https://meachersglobal.com/ | 2 Dec |
+| Bullet Express | https://www.bulletexpress.co.uk/ | 2 Dec |
+| Walkers Transport | https://walkers-transport.co.uk/ | 2 Dec |
+| Expect Logistics | https://www.expectlogistics.com/ | 2 Dec |
+| Chiltern Distribution | https://www.chilterndistribution.com/ | 2 Dec |
+| Howard Tenens | https://tenens.com/ | 2 Dec |
+| Freightroute | https://www.freightroute.co.uk/ | 2 Dec |
+| Jack Richards & Son | https://www.jackrichards.co.uk/ | 2 Dec |
+| Fagan & Whalley | https://faganwhalley.co.uk/ | 2 Dec |
+| Ramage Transport | https://ramagetransport.co.uk/ | 2 Dec |
+| Barnes Logistics | https://www.barneslogistics.com/ | 2 Dec |
 
 ### PRIONATION · transport · France (web version of S03) (2)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Groupe Desert | https://www.groupe-desert.com/ | 4 Dec |
-| Transports Guyamier | https://www.guyamier.com/contact/ | 4 Dec |
+| Groupe Desert | https://www.groupe-desert.com/ | 2 Dec |
+| Transports Guyamier | https://www.guyamier.com/contact/ | 2 Dec |
 
 ### Epidom · roasters · Bali (S38) (1)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Kopi Bali | https://www.kopibali.com/ | 5 Dec |
+| Kopi Bali | https://www.kopibali.com/ | 2 Dec |
 
 ### Epidom · investors (S44) (3)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Better Bite Ventures | https://www.betterbite.vc/ | 5 Dec |
-| Five Seasons Ventures | https://www.fiveseasons.vc/ | 5 Dec |
-| Capagro | https://capagro.fr/ | 5 Dec |
+| Better Bite Ventures | https://www.betterbite.vc/ | 2 Dec |
+| Five Seasons Ventures | https://www.fiveseasons.vc/ | 2 Dec |
+| Capagro | https://capagro.fr/ | 2 Dec |
 ### PRIONATION · transport · France, second round (8)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Vingeanne Transports | https://www.vingeanne-transports.com/ | 5 Dec |
-| Transports Clot | https://www.transportsclot.fr/ | 5 Dec |
-| Groupe Mazet | https://www.mazet.com/ | 5 Dec |
-| Fatton | https://www.fatton.com/ | 5 Dec |
-| Rautureau | https://www.rautureau.fr/ | 5 Dec |
-| Groupe Cayon | https://www.transport-cayon.fr/ | 5 Dec |
-| Dupessey | https://www.dupessey.com/ | 5 Dec |
-| Alainé | https://alaine.fr/ | 5 Dec |
+| Vingeanne Transports | https://www.vingeanne-transports.com/ | 2 Dec |
+| Transports Clot | https://www.transportsclot.fr/ | 2 Dec |
+| Groupe Mazet | https://www.mazet.com/ | 2 Dec |
+| Fatton | https://www.fatton.com/ | 2 Dec |
+| Rautureau | https://www.rautureau.fr/ | 2 Dec |
+| Groupe Cayon | https://www.transport-cayon.fr/ | 2 Dec |
+| Dupessey | https://www.dupessey.com/ | 2 Dec |
+| Alainé | https://alaine.fr/ | 2 Dec |
 
 ### PRIONATION · hauliers · Ireland and UK, second round (5)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Nolan Transport | https://www.nolantransport.com/ | 5 Dec |
-| Caffrey International | https://caffreyinternational.com/contact/ | 5 Dec |
-| Hannon Transport | https://hannontransport.com/ | 5 Dec |
-| Perennial Freight | https://www.perennialfreight.com/ | 5 Dec |
-| Brian Yeardley | https://brianyeardley.com/ | 5 Dec |
+| Nolan Transport | https://www.nolantransport.com/ | 2 Dec |
+| Caffrey International | https://caffreyinternational.com/contact/ | 2 Dec |
+| Hannon Transport | https://hannontransport.com/ | 2 Dec |
+| Perennial Freight | https://www.perennialfreight.com/ | 2 Dec |
+| Brian Yeardley | https://brianyeardley.com/ | 2 Dec |
 
 ### Epidom · food investors, second round (3)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Seventure Partners | https://www.seventure.fr/contact/ | 5 Dec |
-| FrenchFood Capital | https://frenchfoodcapital.com/contact/ | 5 Dec |
-| Unigrains | https://www.unigrains.fr/fr/contact | 5 Dec |
+| Seventure Partners | https://www.seventure.fr/contact/ | 2 Dec |
+| FrenchFood Capital | https://frenchfoodcapital.com/contact/ | 2 Dec |
+| Unigrains | https://www.unigrains.fr/fr/contact | 2 Dec |
 
 ### Epidom · restaurant groups · South-East Asia, second round (4)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| The Union Group | https://uniongroupjakarta.com/ | 5 Dec |
-| Unlisted Collection | https://unlistedcollection.com/contact/ | 5 Dec |
-| Jigger & Pony | https://www.jiggerandpony.com/ | 5 Dec |
-| Tung Lok Group | https://www.tunglok.com/en/home | 5 Dec |
+| The Union Group | https://uniongroupjakarta.com/ | 2 Dec |
+| Unlisted Collection | https://unlistedcollection.com/contact/ | 2 Dec |
+| Jigger & Pony | https://www.jiggerandpony.com/ | 2 Dec |
+| Tung Lok Group | https://www.tunglok.com/en/home | 2 Dec |
 
 ### Epidom · single cafés · Melbourne (S18) (10)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Bentwood | https://www.bentwoodfitzroy.com.au/ | 5 to 6 Dec |
-| Stagger Lee's | https://staggerlees.com.au/ | 5 to 6 Dec |
-| Rustica | https://rusticasourdough.com.au/ | 5 to 6 Dec |
-| Marios Cafe | https://marioscafe.com.au/ | 5 to 6 Dec |
-| Terror Twilight | https://www.terrortwilight.com.au/contact | 5 to 6 Dec |
-| South of Johnston | https://www.southofjohnston.com.au/ | 5 to 6 Dec |
-| Tin Pot Cafe | https://www.tinpot.com.au/ | 5 to 6 Dec |
-| Friends of Mine | https://www.friendsofmine.com.au/ | 5 to 6 Dec |
-| Three Bags Full | https://threebagsfullcafe.com.au/ | 5 to 6 Dec |
-| Auction Rooms | https://www.auctionroomscafe.com.au/ | 5 to 6 Dec |
+| Bentwood | https://www.bentwoodfitzroy.com.au/ | 2 Dec |
+| Stagger Lee's | https://staggerlees.com.au/ | 2 Dec |
+| Rustica | https://rusticasourdough.com.au/ | 2 Dec |
+| Marios Cafe | https://marioscafe.com.au/ | 2 Dec |
+| Terror Twilight | https://www.terrortwilight.com.au/contact | 2 Dec |
+| South of Johnston | https://www.southofjohnston.com.au/ | 2 Dec |
+| Tin Pot Cafe | https://www.tinpot.com.au/ | 2 Dec |
+| Friends of Mine | https://www.friendsofmine.com.au/ | 2 Dec |
+| Three Bags Full | https://threebagsfullcafe.com.au/ | 2 Dec |
+| Auction Rooms | https://www.auctionroomscafe.com.au/ | 2 Dec |
 
 ### Epidom · single cafés · Paris (S19) (7)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| The Hood Paris | https://www.thehoodparis.com/ | 5 to 6 Dec |
-| Ten Belles | https://www.tenbelles.com/contact | 5 to 6 Dec |
-| Aujourd'hui Demain | https://aujourdhui-demain.com/ | 5 to 6 Dec |
-| Hardware Société | https://www.hardwaresociete.com/ | 5 to 6 Dec |
-| Le Peloton Café | https://www.lepelotoncafe.cc/ | 5 to 6 Dec |
-| Immersion | https://immersionparis.fr/contact/ | 5 to 6 Dec |
-| Bleu Olive | https://bleuolive.fr/ | 5 to 6 Dec |
+| The Hood Paris | https://www.thehoodparis.com/ | 2 Dec |
+| Ten Belles | https://www.tenbelles.com/contact | 2 Dec |
+| Aujourd'hui Demain | https://aujourdhui-demain.com/ | 2 Dec |
+| Hardware Société | https://www.hardwaresociete.com/ | 2 Dec |
+| Le Peloton Café | https://www.lepelotoncafe.cc/ | 2 Dec |
+| Immersion | https://immersionparis.fr/contact/ | 2 Dec |
+| Bleu Olive | https://bleuolive.fr/ | 2 Dec |
 
 ### Epidom · single cafés · Bali (S15/S16) (11)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Crate Cafe | https://lifescrate.com/ | 5 to 6 Dec |
-| Penny Lane | https://pennylanebali.com/reservations | 5 to 6 Dec |
-| Brunch Club Bali | https://brunchclubbali.com/ | 5 to 6 Dec |
-| Shady Shack | https://www.theshadyshackbali.com/ | 5 to 6 Dec |
-| Cinta Cafe | https://cintabali.com/ | 5 to 6 Dec |
-| Give Cafe | https://www.givecafe.org/ | 5 to 6 Dec |
-| Corner House | https://cornerhousebali.com/ | 5 to 6 Dec |
-| Sea Circus | https://seacircus-bali.com/contact/ | 5 to 6 Dec |
-| Cafe Bali | https://cafebaliseminyak.com/ | 5 to 6 Dec |
-| Bukit Cafe | https://bukitcafe.com/ | 5 to 6 Dec |
-| Ginger Moon | https://gingermoonbali.com/ | 5 to 6 Dec |
+| Crate Cafe | https://lifescrate.com/ | 2 Dec |
+| Penny Lane | https://pennylanebali.com/reservations | 2 Dec |
+| Brunch Club Bali | https://brunchclubbali.com/ | 2 Dec |
+| Shady Shack | https://www.theshadyshackbali.com/ | 2 Dec |
+| Cinta Cafe | https://cintabali.com/ | 2 Dec |
+| Give Cafe | https://www.givecafe.org/ | 2 Dec |
+| Corner House | https://cornerhousebali.com/ | 2 Dec |
+| Sea Circus | https://seacircus-bali.com/contact/ | 2 Dec |
+| Cafe Bali | https://cafebaliseminyak.com/ | 2 Dec |
+| Bukit Cafe | https://bukitcafe.com/ | 2 Dec |
+| Ginger Moon | https://gingermoonbali.com/ | 2 Dec |
 
 ### Epidom · single cafés · Jakarta (S17) (1)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| First Crack Coffee | https://firstcrackcoffee.id/ | 5 to 6 Dec |
+| First Crack Coffee | https://firstcrackcoffee.id/ | 2 Dec |
 
 ### Epidom · single cafés · Bali, from two dated guide pages (S15/S16) (14)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| The Avocado Factory | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| Milk & Madu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| The Goat Father | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| BAKED. | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| Rize | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| Little Frenchie | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| Gigi Susu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| Touché | https://thehoneycombers.com/bali/placestoeatincanggu/ | 6 to 7 Dec |
-| The Cashew Tree | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
-| Drifter Cafe | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
-| Analog | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
-| Tanah Uluwatu | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
-| Suka Espresso | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
-| Tarabelle | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 6 to 7 Dec |
+| The Avocado Factory | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| Milk & Madu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| The Goat Father | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| BAKED. | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| Rize | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| Little Frenchie | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| Gigi Susu | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| Touché | https://thehoneycombers.com/bali/placestoeatincanggu/ | 2 Dec |
+| The Cashew Tree | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
+| Drifter Cafe | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
+| Analog | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
+| Tanah Uluwatu | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
+| Suka Espresso | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
+| Tarabelle | https://thehoneycombers.com/bali/best-cafes-in-uluwatu/ | 2 Dec |
 
 ### PRIONATION · larger hospitality groups · Australia (S14) (3)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Solotel | https://solotel.com.au/ | 6 to 7 Dec |
-| Laundy Hotels | https://laundy.com.au/contact | 6 to 7 Dec |
-| Black Rhino Group | https://www.blackrhinogroup.com.au/ | 6 to 7 Dec |
+| Solotel | https://solotel.com.au/ | 2 Dec |
+| Laundy Hotels | https://laundy.com.au/contact | 2 Dec |
+| Black Rhino Group | https://www.blackrhinogroup.com.au/ | 2 Dec |
 
 ### Epidom · food investors, fourth round (1)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Bread and Butter Ventures | https://www.breadandbutterventures.com/ | 6 to 7 Dec |
+| Bread and Butter Ventures | https://www.breadandbutterventures.com/ | 2 Dec |
 
 ### PRIONATION · logistics · South-East Asia (S04) (3)
 
-| Lead | Source page | Planned submit |
+| Lead | Source page | Submitted |
 |---|---|---|
-| Mahaka Logistics | https://mahakalogistics.com/contact/ | 6 to 7 Dec |
-| Bok Seng Logistics | https://bokseng.com/ | 6 to 7 Dec |
-| Infinity Logistics | https://www.infinity.com.my/ | 6 to 7 Dec |
+| Mahaka Logistics | https://mahakalogistics.com/contact/ | 2 Dec |
+| Bok Seng Logistics | https://bokseng.com/ | 2 Dec |
+| Infinity Logistics | https://www.infinity.com.my/ | 2 Dec |
 
 
 Notes on this list:
-- Groupe Joulie goes in without an email; the address is on their contact page, to add by hand.
+- Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
 - Ghanem Group is headquartered in Brisbane with venues in Melbourne. Applejack, Fink Group and The Boathouse Group are Sydney groups.
 - Toby's Estate, Howard Tenens and Sadleirs are larger than the 20 to 200 staff target. Check before writing to them.
 - Future Food is a hospitality consultancy, not a roaster.
-- Stagger Lee's goes in with a phone only: the email printed on its site has a typo in the domain.
+- Stagger Lee's went in with a phone only: the email printed on its site has a typo in the domain.
 - Single cafés: the Bali ones mix Canggu (6) with Seminyak and the Bukit (5), and a few are restaurants more than cafés (Sea Circus, Ginger Moon, Penny Lane, Corner House). Bleu Olive is in Paris 7e and Le Peloton in the 4e, not the 11e.
 - The 14 Bali cafés of the fourth round come from two guide pages (The Honeycombers, updated April and September 2026), not from the cafés' own sites. They have a WhatsApp or phone number only, no email and no website link.
-- Jet Couriers goes in with a phone only (the email on its page uses a .us address that looked wrong).
+- Jet Couriers went in with a phone only (the email on its page uses a .us address that looked wrong).
 
 ## 3. Scraped but refused by the gate: 18
 
@@ -312,7 +316,7 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 
 ## 4. Plan: what to scrape next, and how many
 
-"Have" counts dashboard plus valid-waiting leads. Targets are the weekly targets of the saved searches.
+"Have" counts leads in the dashboard. Targets are the weekly targets of the saved searches.
 
 | Search | Who | Target | Have | Still to find | How |
 |---|---|---|---|---|---|
@@ -338,15 +342,11 @@ What is left, in order of how reachable it is by scraping:
 3. Food investors (8). Alternative-protein and farming funds were left out: they do not invest in restaurant software.
 4. By hand only: Jakarta cafés (9), Paris cafés (3), Bali roasteries (4).
 
-That is 49 leads still to find. Together with the 137 waiting, at 30 a day the dashboard needs about 7 days to take them all (5 days for what is already waiting).
+That is 49 leads still to find. With the caps gone, new valid leads can be submitted the day they are found.
 
 ## Submit record
 
 | Date | Submitted | Accepted | Notes |
 |---|---|---|---|
-| 2026-12-02 | 30 | 30 | Daily limit reached. Later attempts the same day were refused for the limit only |
-| 2026-12-03 | planned 30 | | First 14 file, then the first 16 of the queue |
-| 2026-12-04 | planned 30 | | |
-| 2026-12-05 | planned 30 | | Rest of the first round, the second round, first cafés |
-| 2026-12-06 | planned 30 | | Cafés |
-| 2026-12-07 | planned 17 | | Fourth round |
+| 2026-12-02 | 30 | 30 | First pass. The old daily limit of 30 was reached |
+| 2026-12-02 | 137 | 137 | Second pass, after v3.22.3 removed the caps. Sent in 14 calls of up to 10. None refused, none left unprocessed |
