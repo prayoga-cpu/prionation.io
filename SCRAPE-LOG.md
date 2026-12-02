@@ -6,17 +6,17 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 274 |
+| 1. Submitted, in the dashboard | 289 |
 | 2. Scraped and valid, not submitted yet | 0 |
-| 3. Scraped but refused by the gate (need a fix) | 5 |
+| 3. Scraped but refused by the gate (need a fix) | 7 |
 
 Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). The gate still reads every source page and checks the quote, the company name and the contact. Leads it has no time to check within about 45 seconds come back as not processed and are sent again.
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 274
+## 1. Submitted (in the dashboard): 289
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") 15 earlier refusals that were fixed (under "1f") 15 audience E leads (under "1g") and 16 more (under "1h").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") 15 earlier refusals that were fixed (under "1f") 15 audience E leads (under "1g") and 16 more (under "1h") and 15 from Bali and Jakarta (under "1i").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -503,6 +503,30 @@ Scraped and submitted on 2026-12-02: 44 more sites tried, 16 fit, all 16 in the 
 
 Notes: five went in with the website link only. Intrinsic Marketing, Restaurant Rockstars and RestoConnection show only a named person's address. YellowFin's phone and Barista Magazine's contact page could not be read by the gate. Left out: Restaurant Systems Pro (restaurant management software, a competitor), Graphic Kitchen (general design agency), Stay Grounded (a roaster), and agencies whose only address is a named person's with no other fit signal.
 
+## 1i. Bali and Jakarta: audience E, restaurant groups and one supplier: 15
+
+Scraped and submitted on 2026-12-02: 45 sites tried, 17 fit, 15 in the dashboard, 2 refused (section 3).
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Sreative (E, digital and social media agency, Denpasar) | https://sreative.id/ | 2 Dec |
+| CreativPOPS (E, social media agency, Bali) | https://www.creativpops.com/ | 2 Dec |
+| The Honeycombers Bali (E, food and lifestyle guide) | https://thehoneycombers.com/bali/contact/ | 2 Dec |
+| Serviamo (E, commercial kitchen and F&B consulting, Jakarta) | https://serviamo.id/ | 2 Dec |
+| Konsultan Resto Indonesia (E, restaurant consultants) | https://www.konsultanrestoindonesia.com/ | 2 Dec |
+| Efba (E, business consultants with F&B clients, Jakarta) | https://efba.co.id/ | 2 Dec |
+| Efkofie (E, coffee shop consulting and supply, Jakarta) | https://efkofie.id/ | 2 Dec |
+| Manual Jakarta (E, city and food magazine) | https://manual.co.id/ | 2 Dec |
+| NOW! Jakarta (E, city magazine) | https://www.nowjakarta.co.id/ | 2 Dec |
+| The Wonderspace (B, restaurant group, Bali) | https://thewonderspace.com/brand | 2 Dec |
+| Nostimo (B, three restaurants, Bali) | https://nostimobali.com/ | 2 Dec |
+| Kanaya Hospitality (B, hospitality management, Bali) | https://www.kanayahospitality.com/ | 2 Dec |
+| Eatwell Culinary (B, restaurant chains, Jakarta) | https://eatwell.co.id/ | 2 Dec |
+| Champ Group (B, restaurant chains, Jakarta) | https://www.champ-group.com/ | 2 Dec |
+| Sugarhead Bali (D, wholesale bakery and baking academy) | https://sugarheadbali.com/ | 2 Dec |
+
+Notes: CreativPOPS and Champ Group went in with the website link only (the first shows a named person's address, the second only a customer complaints address). Eatwell Culinary and Champ Group are chains in many cities, larger than the 20 to 200 staff target. Left out: single restaurants (Da Maria, Mama San, Naughty Nuri's Seminyak, Bottega Italiana), hotel groups (Plataran, Tugu), a general web agency and a travel booking site. 20 of the 45 sites gave no readable contact.
+
 Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
@@ -517,9 +541,9 @@ Notes on these lists:
 - Seventh round: ten of the Jakarta cafés come from one directory page (Wanderlog, updated 23 July 2026, which marks closed places), not from the cafés' own sites. They have a phone number only, and the numbers come from public business listings, so confirm before a call. The directory describes Koultoura Coffee as being in west Jakarta although its address is in Kebayoran Baru. 1/15 Coffee and Kopikalyan have several outlets. Bali Coffee Factory is an exporter with a Gmail address; Lawang Coffee Roasters belongs to a larger group.
 - Jet Couriers went in with a phone only (the email on its page uses a .us address that looked wrong).
 
-## 3. Scraped but refused by the gate: 5
+## 3. Scraped but refused by the gate: 7
 
-These five could not be fixed by scraping. Add them by hand if wanted.
+These seven could not be fixed by scraping. Add them by hand if wanted.
 
 | Lead | Why it cannot go through the gate | Contact on its own site |
 |---|---|---|
@@ -528,6 +552,8 @@ These five could not be fixed by scraping. Add them by hand if wanted.
 | Pedretti (FR) | The server cannot open the site over https (three tries); http is not accepted | a general address |
 | Groupe Bocuse / Maisons Bocuse (Lyon) | The group site answers 403; the other site is one restaurant with a reservations line | none for the group |
 | Hup Soon Cheong (Singapore) | The site found (hsc.com.sg) never shows the full name, so it cannot be confirmed as this company | not confirmed |
+| Jaya Coffee Roasters (Ubud, roaster with barista training) | The server timed out reading the site, twice | a WhatsApp number on its own site |
+| Billy Leonardo (Bali, F&B consultant) | The gate answers "The source link must be a public website" | a personal address on his own site |
 
 Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Goldbell (vehicle leasing), Tiong Nam, Tasco, Kiat Ananda and Cipta Krida Bahari (1,000+ staff), Groupe Brangeon (2,000+ staff), Chasen (only a shareholder address), Transports Lecamus (heating firm), Transports Martin (crane hire), The Mulberry Group (carpentry), Melitas, Experienced Capital, Imbiba, Piper and TriSpan (no restaurant focus shown), Finns and Zouk (no head-office contact), Kopi Kenangan (a national chain), Jeantet (a law firm), Extendam (hotels only), &vest (no restaurant focus), Pandu Logistics, Risk Capital Partners and Lomi (only a named person's address), Roll'd (only a listings address), Munduk Moding Plantation (a resort), Space Roastery (in Yogyakarta), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
 
@@ -545,13 +571,13 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 12 | 0 (done, 2 over) | Company sites; most firms with a readable site are larger than the target |
 | S12 | Epidom, restaurant groups, Australia | 10 | 11 | 0 (done) | |
 | S13 | Epidom, restaurant groups, France | 10 | 10 | 0 (done) | |
-| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 14 | 0 (done, 4 over) | Group websites; Bali groups still at zero |
+| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 19 | 0 (done, 9 over) | Group websites; Bali now has 3 groups |
 | S36 | Epidom, roasters, Australia | 5 | 11 | 0 (done) | |
 | S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Four French roasters also found as extras |
 | S38 | Epidom, roasteries, Bali | 5 | 6 | 0 (done) | Found through a web search for roaster sites with a wholesale contact |
 | S44 | Epidom, food investors | list of 15 | 15 | 0 (done) | Fund websites; check each fund's stage before writing |
 | S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 10 | 0 (done) | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
-| S39 to S42 (web version) | Epidom, café-business coaches, creators and hospitality marketing agencies | 14 (3 + 3 + 3 DMs, 5 agencies) | 31 (16 coaches, media and networks, 15 agencies) | 0 (done, 17 over) | Their own websites. The Instagram and LinkedIn searches themselves stay with a person |
+| S39 to S42 (web version) | Epidom, café-business coaches, creators and hospitality marketing agencies | 14 (3 + 3 + 3 DMs, 5 agencies) | 40 (22 coaches, consultants, media and networks, 18 agencies; 3 in Bali, 6 in Jakarta) | 0 (done, 26 over) | Their own websites. The Instagram and LinkedIn searches themselves stay with a person |
 | S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 58 (Bali 25, Melbourne 10, Paris 10, Jakarta 13) | 0 (done); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43; S39 to S42 now also have a web version, above).
@@ -559,7 +585,7 @@ Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebo
 What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it.
 
 Next steps that are not scraping:
-1. The 5 refused leads left in section 3 can only be added by hand.
+1. The 7 refused leads left in section 3 can only be added by hand.
 2. The LinkedIn, Instagram and Facebook searches stay with a person.
 3. A new scrape round is only worth it when the weekly targets reset or a new search is added.
 
@@ -575,3 +601,4 @@ Next steps that are not scraping:
 | 2026-12-02 | 20 (earlier refusals) | 15 | Sixth pass: fixes. 5 remain refused, see section 3 |
 | 2026-12-02 | 15 | 15 | Seventh pass: audience E, first leads for this audience |
 | 2026-12-02 | 16 | 16 | Eighth pass: audience E, second round |
+| 2026-12-02 | 17 | 15 | Ninth pass: Bali and Jakarta (9 audience E, 5 restaurant groups, 1 supplier). 2 refused, see section 3 |
