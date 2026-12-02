@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.5";
+export const CURRENT_VERSION = "3.22.6";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.6",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: add the filters you need, and filter by market",
+    items: [
+      "The Leads bar now shows only the search box and the sort menu. A \"+ Filter\" button adds a filter (Client, Audience, Market, Outcome or Source) when you want it, and its ✕ removes it again. A filter that is in use stays visible.",
+      "New Market filter. The list holds the usual markets plus any other market that a lead carries.",
+      "Changing a sort or a filter applies straight away; the search box applies with Enter or Apply.",
+    ],
+  },
   {
     version: "3.22.5",
     bump: "patch",

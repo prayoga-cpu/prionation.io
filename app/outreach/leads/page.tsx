@@ -2,18 +2,19 @@ import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads } from "@/lib/outreach/notion";
 import { LEAD_SORT_NAMES, inView, leadMatches, sortLeads } from "@/lib/outreach/logic";
-import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
+import { ADDED_VIA, AUDIENCES, CLIENTS, MARKETS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction, bulkLeadsAction } from "../actions";
 import { BulkForm } from "../components/BulkForm";
 import { Shell } from "../components/Shell";
 import { LocalTime } from "@/components/internal/LocalTime";
 import { LeadFields } from "../components/LeadFields";
+import { LeadFilters, type FilterDef } from "../components/LeadFilters";
 import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, checkCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
 import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
-type Search = { show?: string; sort?: string; via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
+type Search = { show?: string; sort?: string; market?: string; via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
 
 // The line under the name: role and company, without repeating the name when the lead is a business.
 const sub = (l: { name: string; role: string; company: string }) =>
@@ -30,9 +31,19 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
   const leads = sortLeads(all
     .filter((l) => !sp.client || l.client === sp.client)
     .filter((l) => !sp.audience || l.audience === sp.audience)
+    .filter((l) => !sp.market || l.market === sp.market)
     .filter((l) => !sp.via || (sp.via === "Claude" ? isFromClaude(l.addedVia) : l.addedVia === sp.via))
     .filter((l) => !sp.outcome || (l.outcome || "Not contacted") === sp.outcome)
     .filter((l) => leadMatches(l, sp.q ?? "")), sp.sort);
+  // The markets to pick from: the usual ones, plus any other that a lead carries.
+  const markets = [...new Set([...MARKETS, ...everything.map((l) => l.market).filter(Boolean)])];
+  const filterDefs: FilterDef[] = [
+    { key: "client", label: "Client", blank: "All clients", options: CLIENTS },
+    { key: "audience", label: "Audience", blank: "All audiences", options: AUDIENCES },
+    { key: "market", label: "Market", blank: "All markets", options: markets },
+    { key: "outcome", label: "Outcome", blank: "All outcomes", options: OUTCOMES },
+    { key: "via", label: "Source", blank: "All sources", options: ["Claude", ...ADDED_VIA] },
+  ];
   const sortName = sp.sort && LEAD_SORT_NAMES.includes(sp.sort as never) ? sp.sort : LEAD_SORT_NAMES[0];
 
   return (
@@ -54,16 +65,14 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
         </form>
       </details>}
 
-      <form method="get" className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-[2fr_1fr_1fr_1fr_1fr_1fr_auto]">
-        {archivedView && <input type="hidden" name="show" value="archived" />}
-        <input name="q" type="search" defaultValue={sp.q} placeholder="Search anything: name, market, email, phone, notes…" aria-label="Search leads" className={`${inputCls} col-span-2 md:col-span-1`} />
-        <Select name="client" options={CLIENTS} defaultValue={sp.client} blank="All clients" />
-        <Select name="audience" options={AUDIENCES} defaultValue={sp.audience} blank="All audiences" />
-        <Select name="outcome" options={OUTCOMES} defaultValue={sp.outcome} blank="All outcomes" />
-        <Select name="via" options={["Claude", ...ADDED_VIA]} defaultValue={sp.via} blank="All sources" />
-        <Select name="sort" options={LEAD_SORT_NAMES} defaultValue={sortName} />
-        <button type="submit" className={`${btnGhostCls} col-span-2 md:col-span-1`}>Apply</button>
-      </form>
+      <LeadFilters
+        filters={filterDefs}
+        values={{ client: sp.client, audience: sp.audience, market: sp.market, outcome: sp.outcome, via: sp.via }}
+        q={sp.q}
+        sort={sortName}
+        sorts={LEAD_SORT_NAMES}
+        hidden={archivedView ? { show: "archived" } : {}}
+      />
 
       {leads.length === 0 ? (
         <p className="text-muted text-[14px] py-8">No lead matches. Add one above, or ask Claude to add the ones you found.</p>
