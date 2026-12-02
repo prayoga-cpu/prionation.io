@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.4";
+export const CURRENT_VERSION = "3.22.5";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.5",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Outreach: search the Leads table by any keyword",
+    items: [
+      "The search box on the Leads page now looks in every field of a lead, not only name, company and email: market, client, audience, role, phone, other contact, personal detail, notes, source, outcome, channel, step, owner and dates.",
+      "Type several words and each one must be found (for example \"australia logistics\"). Phone numbers match however they are typed, with or without spaces.",
+    ],
+  },
   {
     version: "3.22.4",
     bump: "patch",

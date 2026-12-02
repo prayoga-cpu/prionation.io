@@ -141,7 +141,7 @@ describe("today and metrics", () => {
   });
 });
 
-import { LEAD_SORT_NAMES, inView, newestFirst, sortLeads } from "@/lib/outreach/logic";
+import { LEAD_SORT_NAMES, inView, leadMatches, newestFirst, sortLeads } from "@/lib/outreach/logic";
 describe("inView", () => {
   const a = lead({ id: "a" });
   const b = lead({ id: "b", archived: true });
@@ -182,5 +182,23 @@ describe("sortLeads", () => {
     sortLeads(list, "Name A–Z");
     expect(list.map((l) => l.id)).toEqual(["x", "y", "z"]);
     expect(LEAD_SORT_NAMES[0]).toBe("Newest first");
+  });
+});
+
+describe("leadMatches", () => {
+  const l = lead({ name: "Harbour Freight", company: "Harbour Freight Co", market: "Australia", email: "ops@harbour.example.au", phone: "+61 3 8374 8200", notes: "Quote form by email", outcome: "Replied", addedVia: "Claude · checked scrape" });
+  it("matches any field, in any letter case", () => {
+    for (const q of ["australia", "AUSTRALIA", "prionation", "harbour", "freight co", "ops@harbour", "quote form", "replied", "claude", "scrape", "2026-12-01"]) expect(leadMatches(l, q), q).toBe(true);
+  });
+  it("needs every word to be found, and finds phones however they are typed", () => {
+    expect(leadMatches(l, "australia freight")).toBe(true);
+    expect(leadMatches(l, "australia france")).toBe(false);
+    expect(leadMatches(l, "61383748200")).toBe(true);
+    expect(leadMatches(l, "(03) 8374")).toBe(false);
+    expect(leadMatches(l, "8374 8200")).toBe(true);
+  });
+  it("matches everything when empty, and the default outcome by its label", () => {
+    expect(leadMatches(l, "   ")).toBe(true);
+    expect(leadMatches(lead({ outcome: "" }), "not contacted")).toBe(true);
   });
 });

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads } from "@/lib/outreach/notion";
-import { LEAD_SORT_NAMES, inView, sortLeads } from "@/lib/outreach/logic";
+import { LEAD_SORT_NAMES, inView, leadMatches, sortLeads } from "@/lib/outreach/logic";
 import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction, bulkLeadsAction } from "../actions";
 import { BulkForm } from "../components/BulkForm";
@@ -22,7 +22,6 @@ const sub = (l: { name: string; role: string; company: string }) =>
 export default async function LeadsPage({ searchParams }: { searchParams: Promise<Search> }) {
   const user = await requireInternal("/outreach/leads");
   const sp = await searchParams;
-  const q = (sp.q ?? "").toLowerCase();
   const archivedView = sp.show === "archived";
   const everything = await listLeads("all");
   const activeCount = inView(everything, "active").length;
@@ -33,7 +32,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
     .filter((l) => !sp.audience || l.audience === sp.audience)
     .filter((l) => !sp.via || (sp.via === "Claude" ? isFromClaude(l.addedVia) : l.addedVia === sp.via))
     .filter((l) => !sp.outcome || (l.outcome || "Not contacted") === sp.outcome)
-    .filter((l) => !q || `${l.name} ${l.company} ${l.email}`.toLowerCase().includes(q)), sp.sort);
+    .filter((l) => leadMatches(l, sp.q ?? "")), sp.sort);
   const sortName = sp.sort && LEAD_SORT_NAMES.includes(sp.sort as never) ? sp.sort : LEAD_SORT_NAMES[0];
 
   return (
@@ -57,7 +56,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
 
       <form method="get" className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-[2fr_1fr_1fr_1fr_1fr_1fr_auto]">
         {archivedView && <input type="hidden" name="show" value="archived" />}
-        <input name="q" type="search" defaultValue={sp.q} placeholder="Search name, company or email" className={`${inputCls} col-span-2 md:col-span-1`} />
+        <input name="q" type="search" defaultValue={sp.q} placeholder="Search anything: name, market, email, phone, notes…" aria-label="Search leads" className={`${inputCls} col-span-2 md:col-span-1`} />
         <Select name="client" options={CLIENTS} defaultValue={sp.client} blank="All clients" />
         <Select name="audience" options={AUDIENCES} defaultValue={sp.audience} blank="All audiences" />
         <Select name="outcome" options={OUTCOMES} defaultValue={sp.outcome} blank="All outcomes" />

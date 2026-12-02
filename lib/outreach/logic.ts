@@ -150,6 +150,21 @@ export const inView = (leads: readonly Lead[], view: LeadView = "active"): Lead[
 
 const byName = (a: Lead, b: Lead) => a.name.localeCompare(b.name);
 
+/** The words a lead can be found by: every text field of the record, plus the phone as bare digits. */
+const searchText = (l: Lead): string =>
+  [l.name, l.role, l.company, l.client, l.audience, l.market, l.platform, l.addedVia, l.email, l.phone, l.phone.replace(/\D/g, ""), l.otherContact,
+    l.detail, l.channel, l.lastTemplate, l.step, l.outcome || "Not contacted", l.doNotContact ? "do not contact" : "", l.replied ? "replied" : "",
+    l.optedIn ? "opted in" : "", l.owner, l.notes, l.profileUrl, l.nextFollowUp, l.firstTouch, l.addedAt.slice(0, 10)]
+    .join(" ").toLowerCase();
+
+/** True when every word typed is found somewhere in the lead ("france logistics", "+61 3", "reply"). Empty matches all. */
+export function leadMatches(l: Lead, query: string): boolean {
+  const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+  if (words.length === 0) return true;
+  const text = searchText(l);
+  return words.every((w) => text.includes(w) || (/^[\d+()-]{3,}$/.test(w) && text.includes(w.replace(/\D/g, ""))));
+}
+
 /** Newest first by the day the lead was added; ties and rows without a date fall back to name. */
 export const newestFirst = (a: Lead, b: Lead): number => (b.addedAt || "").localeCompare(a.addedAt || "") || byName(a, b);
 
