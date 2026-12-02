@@ -6,7 +6,7 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 258 |
+| 1. Submitted, in the dashboard | 274 |
 | 2. Scraped and valid, not submitted yet | 0 |
 | 3. Scraped but refused by the gate (need a fix) | 5 |
 
@@ -14,9 +14,9 @@ Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). Th
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 258
+## 1. Submitted (in the dashboard): 274
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") 15 earlier refusals that were fixed (under "1f") and 15 audience E leads (under "1g").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") 15 earlier refusals that were fixed (under "1f") 15 audience E leads (under "1g") and 16 more (under "1h").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -478,6 +478,31 @@ Scraped and submitted on 2026-12-02. The saved searches for audience E (S39 to S
 
 Notes: Threadbare Coffee Consulting and Keys to the Shop show only a named person's address, so they went in with the website link only. Coffee Shop Startups went in with the link only because the address printed on its page has a typo in the domain. Coffee Culture went in with the link only. Follower counts were not checked: the 5k to 100k rule of S39 to S41 is about Instagram and stays a hand check.
 
+## 1h. Audience E, second round: 16
+
+Scraped and submitted on 2026-12-02: 44 more sites tried, 16 fit, all 16 in the dashboard (two needed a second try without a contact the gate could not find).
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Coffee Ideology (café consulting and coaching, Australia) | https://coffeeideology.com.au/ | 2 Dec |
+| Foodie Coaches (hospitality business coaching, Australia) | https://www.foodiecoaches.com/ | 2 Dec |
+| The Coffee Commune (members' network for coffee businesses, Brisbane) | https://www.coffeecommune.com.au/contact/ | 2 Dec |
+| Restaurant & Catering Australia (industry association) | https://www.rca.asn.au/ | 2 Dec |
+| Texas Coffee School (coffee business classes, US) | https://texascoffeeschool.com/ | 2 Dec |
+| Restaurant Rockstars (training and podcast, US) | https://www.restaurantrockstars.com/ | 2 Dec |
+| Barista Magazine (trade magazine, US) | https://www.baristamagazine.com/ | 2 Dec |
+| RestoConnection (online magazine for restaurateurs, France) | https://www.restoconnection.fr/ | 2 Dec |
+| SideDish Media (agency, London) | https://www.sidedishmedia.co.uk/ | 2 Dec |
+| Toast Marketing Studio (agency, London) | https://www.toastmarketing.studio/ | 2 Dec |
+| MeMo (agency, London) | https://wearememo.com/ | 2 Dec |
+| Mason Circle (agency, London) | https://www.masoncircle.com/about-us/ | 2 Dec |
+| Intrinsic Marketing (agency, London) | https://www.intrinsicmarketing.uk/ | 2 Dec |
+| YellowFin (agency, UK) | https://yellowfin.agency/ | 2 Dec |
+| Protegie (F&B marketing consultancy, Singapore) | https://protegie.com/ | 2 Dec |
+| Jraft Creative (agency, Singapore) | https://jraftcreative.com/ | 2 Dec |
+
+Notes: five went in with the website link only. Intrinsic Marketing, Restaurant Rockstars and RestoConnection show only a named person's address. YellowFin's phone and Barista Magazine's contact page could not be read by the gate. Left out: Restaurant Systems Pro (restaurant management software, a competitor), Graphic Kitchen (general design agency), Stay Grounded (a roaster), and agencies whose only address is a named person's with no other fit signal.
+
 Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
@@ -526,7 +551,7 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | S38 | Epidom, roasteries, Bali | 5 | 6 | 0 (done) | Found through a web search for roaster sites with a wholesale contact |
 | S44 | Epidom, food investors | list of 15 | 15 | 0 (done) | Fund websites; check each fund's stage before writing |
 | S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 10 | 0 (done) | Group websites. Very large groups (Bertrand, Le Duff, Big Mamma) show only venue or privacy addresses |
-| S39 to S42 (web version) | Epidom, café-business coaches, creators and hospitality marketing agencies | 14 (3 + 3 + 3 DMs, 5 agencies) | 15 (8 coaches and media, 7 agencies) | 0 (done) | Their own websites. The Instagram and LinkedIn searches themselves stay with a person |
+| S39 to S42 (web version) | Epidom, café-business coaches, creators and hospitality marketing agencies | 14 (3 + 3 + 3 DMs, 5 agencies) | 31 (16 coaches, media and networks, 15 agencies) | 0 (done, 17 over) | Their own websites. The Instagram and LinkedIn searches themselves stay with a person |
 | S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 58 (Bali 25, Melbourne 10, Paris 10, Jakarta 13) | 0 (done); Bali is 5 over its 20 | Jakarta cafés rarely publish a contact outside Instagram, and the one Jakarta guide found is undated, so its numbers were not used. Hand search |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43; S39 to S42 now also have a web version, above).
@@ -549,3 +574,4 @@ Next steps that are not scraping:
 | 2026-12-02 | 17 | 17 | Fifth pass: seventh scrape round (Bali roasters, Jakarta cafés, one investor) |
 | 2026-12-02 | 20 (earlier refusals) | 15 | Sixth pass: fixes. 5 remain refused, see section 3 |
 | 2026-12-02 | 15 | 15 | Seventh pass: audience E, first leads for this audience |
+| 2026-12-02 | 16 | 16 | Eighth pass: audience E, second round |
