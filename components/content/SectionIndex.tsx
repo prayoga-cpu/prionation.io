@@ -12,14 +12,13 @@ const SCHEMA_HUE: Record<string, string> = {
 };
 
 const SECTION_META: Record<PageSection, { label: string; desc: string }> = {
-  methodology:  { label: "Methodology", desc: "The four engineering principles that make fixed-price AI production possible." },
   showcases:    { label: "Showcases", desc: "First-party case studies from real builds: AI products, platforms and local-business sites." },
   frameworks:   { label: "Frameworks", desc: "Decision tools and calculators for AI operators." },
-  guides:       { label: "Guides", desc: "Honest answers to the questions buyers ask before signing." },
+  guides:       { label: "Guides", desc: "Plain answers for owners replacing spreadsheets: what it costs, how to scope it, and how to pay for it." },
   intelligence: { label: "Intelligence", desc: "First-party observations from real engagements by vertical." },
 };
 
-const ALL_SECTIONS: PageSection[] = ["methodology", "showcases", "frameworks", "guides", "intelligence"];
+const ALL_SECTIONS: PageSection[] = ["showcases", "frameworks", "guides", "intelligence"];
 const ANCHOR_PATH = "/ai-product-engineering-for-mid-market-companies";
 
 function FeaturedCard({ page, section }: { page: PageMeta; section: PageSection }) {

@@ -28,7 +28,6 @@ export type CommonContent = {
 
 export type LocalePages = {
   common: CommonContent;
-  methodology?: SectionContent;
   showcases?: SectionContent;
   frameworks?: SectionContent;
   guides?: SectionContent;

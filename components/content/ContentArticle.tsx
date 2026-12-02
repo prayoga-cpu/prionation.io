@@ -16,7 +16,6 @@ type Section = { h2: string; body: string[] };
 type Faq = { q: string; a: string };
 
 const SECTION_LABEL: Record<PageSection, string> = {
-  methodology:  "Methodology",
   showcases:    "Showcases",
   frameworks:   "Frameworks",
   guides:       "Guides",

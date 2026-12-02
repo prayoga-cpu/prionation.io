@@ -4,7 +4,6 @@ import type { PageSection } from "@/lib/content/pages";
 // Shared by app/sitemap.ts (which generates /sitemap/<id>.xml) and the index at
 // app/sitemap.xml/route.ts so the two never drift.
 export const SITEMAP_SECTIONS: PageSection[] = [
-  "methodology",
   "showcases",
   "frameworks",
   "guides",

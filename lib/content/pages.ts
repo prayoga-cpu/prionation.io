@@ -9,12 +9,11 @@
 
 export type PageStatus = "draft" | "published";
 export type PageSection =
-  | "methodology"
   | "showcases"
   | "frameworks"
   | "guides"
   | "intelligence";
-export type PageAudience = "cto" | "coo" | "ceo" | "mixed";
+export type PageAudience = "cto" | "coo" | "ceo" | "owner" | "mixed";
 export type SchemaType = "TechArticle" | "CaseStudy" | "HowTo" | "Article";
 
 export interface PageMeta {
@@ -113,110 +112,6 @@ export const SHOWCASE_IMAGES: Record<string, ShowcaseImages> = {
 };
 
 export const pages: PageMeta[] = [
-  // ── METHODOLOGY ───────────────────────────────────────────────────────────
-  {
-    slug: "evals-before-features",
-    section: "methodology",
-    status: "published",
-    seoTitle: "Evals before features · PRIONATION.io",
-    metaDescription:
-      "Why writing the test suite before the prompt is non-negotiable in production AI. The principle that makes fixed-price engagements honest.",
-    ogTitle: "Evals before features · PRIONATION.io",
-    audience: "cto",
-    schema: "TechArticle",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-03",
-    sitemapPriority: 0.85,
-    changeFreq: "monthly",
-    tier1Keywords: [
-      "AI eval framework production",
-      "LLM evaluation suite before deployment",
-      "test-driven development for AI products",
-    ],
-    interlinkTo: [
-      ANCHOR_PATH,
-      "/methodology/telemetry-from-day-one",
-      "/methodology/lean-pods-fixed-clocks",
-      "/frameworks/8-week-build-readiness-checklist",
-    ],
-  },
-  {
-    slug: "telemetry-from-day-one",
-    section: "methodology",
-    status: "published",
-    seoTitle: "Telemetry from day one · PRIONATION.io",
-    metaDescription:
-      'The instrumentation pattern that prevents "the model is wrong" debates. How PRIONATION monitors production AI from the first deployment.',
-    ogTitle: "Telemetry from day one · PRIONATION.io",
-    audience: "cto",
-    schema: "TechArticle",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-03",
-    sitemapPriority: 0.85,
-    changeFreq: "monthly",
-    tier1Keywords: [
-      "LLM telemetry production monitoring",
-      "AI observability mid-market deployment",
-      "how to instrument AI products in production",
-    ],
-    interlinkTo: [
-      ANCHOR_PATH,
-      "/methodology/evals-before-features",
-      "/methodology/owned-infrastructure",
-    ],
-  },
-  {
-    slug: "owned-infrastructure",
-    section: "methodology",
-    status: "published",
-    seoTitle: "Owned infrastructure · PRIONATION.io",
-    metaDescription:
-      "Why clients hold the code, hosting, data, and models at the end of every PRIONATION engagement. The case against AI vendor lock-in.",
-    ogTitle: "Owned infrastructure · PRIONATION.io",
-    audience: "cto",
-    schema: "TechArticle",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-03",
-    sitemapPriority: 0.85,
-    changeFreq: "monthly",
-    tier1Keywords: [
-      "AI consulting client owns the code",
-      "vendor lock-in AI development",
-      "owned AI infrastructure mid-market",
-    ],
-    interlinkTo: [
-      ANCHOR_PATH,
-      "/methodology/telemetry-from-day-one",
-      "/guides/fixed-price-vs-hourly-ai-consulting",
-    ],
-  },
-  {
-    slug: "lean-pods-fixed-clocks",
-    section: "methodology",
-    status: "published",
-    seoTitle: "Lean pods, fixed clocks · PRIONATION.io",
-    metaDescription:
-      "How a small senior team and a fixed clock make fixed-price AI delivery possible. The commercial-engineering link explained.",
-    ogTitle: "Lean pods, fixed clocks · PRIONATION.io",
-    audience: "ceo",
-    schema: "TechArticle",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-03",
-    sitemapPriority: 0.85,
-    changeFreq: "monthly",
-    tier1Keywords: [
-      "fixed scope AI development timeline",
-      "AI consulting pod structure",
-      "8-week AI build engagement",
-    ],
-    interlinkTo: [
-      ANCHOR_PATH,
-      "/methodology/evals-before-features",
-      "/frameworks/pod-vs-hire-cost-model",
-      "/guides/fixed-price-vs-hourly-ai-consulting",
-    ],
-  },
-
   // ── SHOWCASES ─────────────────────────────────────────────────────────────
   {
     slug: "epidom",
@@ -239,8 +134,7 @@ export const pages: PageMeta[] = [
     ],
     interlinkTo: [
       ANCHOR_PATH,
-      "/methodology/owned-infrastructure",
-      "/methodology/evals-before-features",
+      "/guides/scope-system-to-replace-spreadsheets",
     ],
   },
   {
@@ -265,7 +159,7 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/intelligence/ai-bottlenecks-mid-market-logistics",
-      "/methodology/evals-before-features",
+      "/guides/custom-operations-system-cost",
     ],
   },
   {
@@ -290,7 +184,6 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/intelligence/ai-lead-generation-mid-market",
-      "/methodology/evals-before-features",
     ],
   },
   {
@@ -314,8 +207,7 @@ export const pages: PageMeta[] = [
     ],
     interlinkTo: [
       ANCHOR_PATH,
-      "/methodology/evals-before-features",
-      "/methodology/owned-infrastructure",
+      "/guides/fixed-price-vs-hourly-custom-software",
     ],
   },
   {
@@ -380,7 +272,7 @@ export const pages: PageMeta[] = [
       "offline-first installable web app",
       "local-first PWA with cloud sync",
     ],
-    interlinkTo: [ANCHOR_PATH, "/methodology/owned-infrastructure", "/showcases/epidom"],
+    interlinkTo: [ANCHOR_PATH, "/showcases/epidom"],
   },
 
   // ── FRAMEWORKS ────────────────────────────────────────────────────────────
@@ -406,7 +298,7 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/frameworks/pod-vs-hire-cost-model",
-      "/guides/ai-consulting-cost-mid-market-companies",
+      "/guides/custom-operations-system-cost",
     ],
   },
   {
@@ -430,8 +322,7 @@ export const pages: PageMeta[] = [
     ],
     interlinkTo: [
       ANCHOR_PATH,
-      "/methodology/lean-pods-fixed-clocks",
-      "/guides/ai-consulting-cost-mid-market-companies",
+      "/guides/custom-operations-system-cost",
     ],
   },
   {
@@ -456,85 +347,88 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/frameworks/ai-build-vs-buy-calculator",
-      "/methodology/evals-before-features",
-      "/guides/scoping-ai-build-engagement",
+      "/guides/scope-system-to-replace-spreadsheets",
     ],
   },
 
   // ── GUIDES ────────────────────────────────────────────────────────────────
+  // Rewritten on 2026-12-02 for the buyer the homepage sells to: the owner of a
+  // 20 to 200 person business that runs on spreadsheets. The three earlier
+  // guides (AI consulting cost, scoping an AI build, fixed-price vs hourly AI
+  // consulting) redirect here; see next.config.ts.
   {
-    slug: "ai-consulting-cost-mid-market-companies",
+    slug: "custom-operations-system-cost",
     section: "guides",
     status: "published",
-    seoTitle: "AI consulting cost for mid-market companies",
+    seoTitle: "What a custom operations system costs · PRIONATION",
     metaDescription:
-      "What AI engagements cost for owner-led businesses: a €300 Blueprint Sprint, then a fixed MVP Launch price given after the demo. All three pricing models compared.",
-    ogTitle: "AI consulting cost for mid-market companies · PRIONATION",
-    audience: "ceo",
+      "What decides the price of a system that replaces your spreadsheets, what you keep paying after launch, and how to get a fixed price before you commit.",
+    ogTitle: "What a custom operations system costs · PRIONATION",
+    audience: "owner",
     schema: "Article",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-15",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
-      "AI consulting cost mid-market company",
-      "how much does AI consulting cost €5M €50M company",
-      "AI implementation budget mid-size business",
+      "custom operations system cost",
+      "cost to replace spreadsheets with software",
+      "custom business software price small business",
     ],
     interlinkTo: [
-      ANCHOR_PATH,
-      "/frameworks/pod-vs-hire-cost-model",
-      "/guides/fixed-price-vs-hourly-ai-consulting",
+      "/guides/fixed-price-vs-hourly-custom-software",
+      "/guides/scope-system-to-replace-spreadsheets",
+      "/showcases/expeditop",
     ],
   },
   {
-    slug: "scoping-ai-build-engagement",
+    slug: "scope-system-to-replace-spreadsheets",
     section: "guides",
     status: "published",
-    seoTitle: "How to scope an AI build engagement · PRIONATION",
+    seoTitle: "How to scope a system that replaces your spreadsheets · PRIONATION",
     metaDescription:
-      "The 6 components every AI scope document needs before talking to a vendor. Good and bad examples for each. How to avoid the scoping mistakes that kill projects.",
-    ogTitle: "How to scope an AI build engagement · PRIONATION.io",
-    audience: "cto",
+      "A one-page brief any owner can write before talking to a developer: the job, the people, the data, the tools, the rules and the date.",
+    ogTitle: "How to scope a system that replaces your spreadsheets · PRIONATION",
+    audience: "owner",
     schema: "HowTo",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-15",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
     sitemapPriority: 0.8,
     changeFreq: "monthly",
     tier1Keywords: [
-      "how to scope AI project",
-      "AI consulting RFP requirements",
-      "AI build engagement scope of work",
+      "replace spreadsheets with custom software",
+      "how to write a software brief",
+      "custom software requirements small business",
     ],
     interlinkTo: [
-      ANCHOR_PATH,
+      "/guides/custom-operations-system-cost",
       "/frameworks/8-week-build-readiness-checklist",
-      "/methodology/lean-pods-fixed-clocks",
+      "/showcases/epidom",
     ],
   },
   {
-    slug: "fixed-price-vs-hourly-ai-consulting",
+    slug: "fixed-price-vs-hourly-custom-software",
     section: "guides",
     status: "published",
-    seoTitle: "Fixed-price vs hourly AI consulting · PRIONATION",
+    seoTitle: "Fixed price vs hourly for custom software · PRIONATION",
     metaDescription:
-      "The 4 AI consulting pricing models and the structural incentive each creates for the vendor. Why PRIONATION's fixed-price model only works because of the methodology.",
-    ogTitle: "Fixed-price vs hourly AI consulting · PRIONATION.io",
-    audience: "ceo",
+      "Who carries the risk when the work takes longer than planned, when hourly is the right choice, and what makes a fixed price one you can trust.",
+    ogTitle: "Fixed price vs hourly for custom software · PRIONATION",
+    audience: "owner",
     schema: "Article",
-    publishedAt: "2026-05-31",
-    updatedAt: "2026-06-15",
+    publishedAt: "2026-12-02",
+    updatedAt: "2026-12-02",
     sitemapPriority: 0.8,
     changeFreq: "monthly",
     tier1Keywords: [
-      "fixed price vs hourly AI consulting",
-      "time and materials AI development risk",
-      "AI consultant pricing models compared",
+      "fixed price vs hourly software development",
+      "fixed price custom software",
+      "time and materials vs fixed price",
     ],
     interlinkTo: [
-      ANCHOR_PATH,
-      "/methodology/lean-pods-fixed-clocks",
-      "/guides/ai-consulting-cost-mid-market-companies",
+      "/guides/custom-operations-system-cost",
+      "/guides/scope-system-to-replace-spreadsheets",
+      "/showcases/acte",
     ],
   },
 
@@ -587,7 +481,6 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/showcases/the-lead-agent",
-      "/methodology/evals-before-features",
     ],
   },
 ];

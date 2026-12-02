@@ -13,26 +13,6 @@ export type Interlink = { href: string; phrases: Record<string, string[]> };
 
 export const INTERLINKS: Interlink[] = [
   {
-    href: "/methodology/evals-before-features",
-    phrases: { en: ["eval suite"], fr: ["suite d'evals"], id: ["suite eval"] },
-  },
-  {
-    href: "/methodology/telemetry-from-day-one",
-    phrases: { en: ["telemetry"], fr: ["télémétrie"], id: ["telemetri"] },
-  },
-  {
-    href: "/methodology/owned-infrastructure",
-    phrases: {
-      en: ["owned infrastructure"],
-      fr: ["infrastructure possédée"],
-      id: ["infrastruktur yang dimiliki"],
-    },
-  },
-  {
-    href: "/methodology/lean-pods-fixed-clocks",
-    phrases: { en: ["fixed clock"], fr: ["horloge fixe"], id: ["jam tetap"] },
-  },
-  {
     href: "/ai-product-engineering-for-mid-market-companies/glossary",
     phrases: {
       en: ["golden dataset", "golden set"],

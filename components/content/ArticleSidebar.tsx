@@ -4,14 +4,13 @@ import { Link } from "@/i18n/routing";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
 
 const SECTION_LABEL: Record<PageSection, string> = {
-  methodology:  "Methodology",
   showcases:    "Showcases",
   frameworks:   "Frameworks",
   guides:       "Guides",
   intelligence: "Intelligence",
 };
 
-const SECTIONS: PageSection[] = ["methodology", "showcases", "frameworks", "guides", "intelligence"];
+const SECTIONS: PageSection[] = ["showcases", "frameworks", "guides", "intelligence"];
 
 export function ArticleSidebar({
   section,

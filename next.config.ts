@@ -20,6 +20,20 @@ const nextConfig: NextConfig = {
       { source: "/work/:slug(epidom|expeditop)", destination: "/en/showcases/:slug", permanent: true },
       { source: `/${L}/work`, destination: "/:locale/showcases", permanent: true },
       { source: "/work", destination: "/en/showcases", permanent: true },
+      // Guides rewritten on 2026-12-02 for owners replacing spreadsheets; each
+      // old AI-consulting slug points at the guide that answers the same question.
+      ...Object.entries({
+        "ai-consulting-cost-mid-market-companies": "custom-operations-system-cost",
+        "scoping-ai-build-engagement": "scope-system-to-replace-spreadsheets",
+        "fixed-price-vs-hourly-ai-consulting": "fixed-price-vs-hourly-custom-software",
+      }).flatMap(([from, to]) => [
+        { source: `/${L}/guides/${from}`, destination: `/:locale/guides/${to}`, permanent: true },
+        { source: `/guides/${from}`, destination: `/en/guides/${to}`, permanent: true },
+      ]),
+      // The methodology section was retired the same day. Its pages described
+      // how we work, which the Blueprint Sprint page now covers.
+      { source: `/${L}/methodology/:path*`, destination: "/:locale/blueprint-sprint", permanent: true },
+      { source: "/methodology/:path*", destination: "/en/blueprint-sprint", permanent: true },
     ];
   },
   async headers() {

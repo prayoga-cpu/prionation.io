@@ -11,331 +11,6 @@ export const pagesId: LocalePages = {
     anchorLabel: "Rekayasa produk AI",
   },
 
-  methodology: {
-    "evals-before-features": {
-      navLabel: "Eval sebelum fitur",
-      seoTitle: "Eval sebelum fitur · PRIONATION",
-      metaDescription:
-        "Mengapa PRIONATION menulis suite eval sebelum prompt — prinsip rekayasa yang membuat AI produksi harga tetap menjadi jujur.",
-      badge: "Metodologi · 01",
-      tldr: "Eval sebelum fitur berarti menulis suite uji yang mendefinisikan 'berfungsi' sebelum membangun AI yang harus melewatinya. Inilah prinsip yang memungkinkan harga tetap: tanpa ukuran 'selesai' yang disepakati, baik klien maupun pembangun tidak bisa mengatakan apakah sistem berhasil.",
-      h1: "Eval sebelum fitur: suite uji sebelum prompt",
-      intro: [
-        "Dalam perangkat lunak konvensional, uji memeriksa bahwa kode melakukan yang seharusnya. Dalam AI, padanannya — eval — melakukan sesuatu yang lebih mendasar: mendefinisikan apa arti 'seharusnya' bagi sistem probabilistik. PRIONATION menulisnya lebih dulu, sebelum prompt atau model mana pun dipilih.",
-        "Ini bukan sekadar preferensi proses. Ini mekanisme yang membuat proyek ruang lingkup dan harga tetap menjadi jujur, karena definisi keberhasilan disepakati dan terukur sebelum build dimulai.",
-      ],
-      sections: [
-        {
-          h2: "Apa arti prinsip ini",
-          body: [
-            "Eval adalah uji yang dapat diulang yang menilai keluaran sistem AI terhadap standar yang ditentukan: sekumpulan input representatif, perilaku yang diharapkan, dan metode penilaian. Sebuah suite eval mengubah pertanyaan kabur 'apakah AI sudah cukup baik?' menjadi angka yang disepakati semua pihak sejak awal.",
-            "Menulisnya lebih dulu membalik urutan biasa. Alih-alih membangun fitur lalu bertanya apakah berfungsi, PRIONATION menentukan apa itu 'berfungsi' — dataset acuan, ambang kelulusan, kasus kegagalan — dan baru kemudian membangun sistem untuk memenuhinya.",
-          ],
-        },
-        {
-          h2: "Anti-pola",
-          body: [
-            "Mode kegagalan yang umum adalah pengembangan berbasis demo: prototipe tampak mengesankan pada beberapa input pilihan, semua orang antusias, lalu dirilis. Di produksi ia bertemu input yang tak pernah diuji, gagal diam-diam, dan perdebatan menjadi subjektif — 'modelnya salah' versus 'promptnya benar' — tanpa standar bersama untuk memutuskan.",
-            "Tanpa eval, tidak ada pula garansi yang jujur. Jika 'selesai' tak pernah didefinisikan, tidak ada cara mengatakan apakah regresi di kemudian hari adalah bug yang diperbaiki gratis atau pekerjaan baru yang harus ditagih. Ketiadaan eval inilah yang membuat sebagian besar proyek AI diam-diam tak berujung.",
-          ],
-        },
-        {
-          h2: "Bagaimana PRIONATION menerapkannya",
-          body: [
-            "Setiap MVP Launch dimulai dengan menyusun dataset acuan dari input nyata dan representatif, serta menentukan rubrik penilaian masing-masing — pencocokan persis bila sesuai, penilaian oleh model bila perlu pertimbangan, dengan ambang eksplisit. Ini menjadi pemeriksaan regresi otomatis yang berjalan di CI pada setiap perubahan.",
-            "Definisi 'berfungsi' disepakati selama Blueprint Sprint dua minggu, bersama blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba, sebelum harga MVP Launch diberikan. Itu disengaja: definisi itulah kontraknya, dan suite eval adalah cara mengukurnya. Itulah dasar penetapan harga tetap.",
-          ],
-        },
-        {
-          h2: "Bagaimana kaitannya dengan tiga prinsip lain",
-          body: [
-            "Eval memberi makan telemetri: logika penilaian yang sama yang menjadi gerbang build dijalankan terhadap trafik produksi, sehingga performa langsung diukur dengan tolok ukur yang sama dengan build. Eval bergantung pada infrastruktur yang dimiliki, karena dataset acuan dan harness eval adalah aset klien yang dikirim bersama kode.",
-            "Dan eval membuat pod ramping menjadi mungkin. Tim kecil bisa bergerak cepat justru karena suite eval menangkap regresi secara otomatis, menghapus QA manual yang jika tidak akan memperlambat tim senior yang kecil.",
-          ],
-        },
-        {
-          h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
-          body: [
-            "Harga tetap hanya jujur jika 'selesai' didefinisikan sebelum angka disepakati. Eval adalah definisi itu. Eval mengubah masalah riset terbuka menjadi masalah rekayasa yang berbatas: bangun sistem yang skornya di atas ambang pada suite yang disepakati.",
-            "Itulah sebabnya PRIONATION menyepakati definisi 'selesai' selama Blueprint Sprint, sebelum MVP Launch dihargai. Begitu ia ada, MVP Launch menjadi minim risiko bagi kedua pihak — ruang lingkup tidak bisa membengkak diam-diam, dan hasilnya tidak bisa diperdebatkan.",
-          ],
-        },
-        {
-          h2: "Di mana tim sering keliru",
-          body: [
-            "Kesalahan paling umum adalah memperlakukan eval sebagai langkah QA di akhir, bukan sebagai spesifikasi di awal. Ditulis belakangan, eval hanya mengonfirmasi apa yang sudah dibangun; ditulis lebih dulu, ia membatasi apa yang akan dibangun. Urutannya adalah inti persoalannya.",
-            "Kesalahan kedua adalah menilai berdasarkan kesan — segelintir contoh pilihan yang terlihat bagus saat demo. Suite yang sungguhan menyertakan input yang merusak sistem: kasus tepi, frasa adversarial, dan format yang tak terduga. Kasus-kasus itulah yang menentukan apakah sebuah sistem bertahan saat berhadapan dengan produksi.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Apa itu eval AI?",
-          a: "Uji yang dapat diulang yang menilai keluaran sistem AI terhadap standar yang ditentukan — sekumpulan input representatif, perilaku yang diharapkan, dan metode penilaian. Eval mengubah 'apakah AI cukup baik?' menjadi angka yang disepakati.",
-        },
-        {
-          q: "Mengapa menulis eval sebelum prompt?",
-          a: "Karena eval mendefinisikan apa arti 'berfungsi'. Menulisnya lebih dulu membuat keberhasilan terukur dan disepakati sebelum build, yang memungkinkan harga tetap. Membangun dulu dan menguji belakangan membuat 'selesai' tak terdefinisi.",
-        },
-        {
-          q: "Bagaimana ini memungkinkan harga tetap?",
-          a: "Harga tetap hanya jujur jika garis akhir ditentukan di muka. Suite eval adalah garis akhir itu: MVP Launch dihargai atas kelulusannya, sehingga ruang lingkup tidak bisa membengkak diam-diam.",
-        },
-        {
-          q: "Apakah eval memperlambat build?",
-          a: "Justru mempercepat. Pemeriksaan eval otomatis di CI menangkap regresi seketika, menghapus siklus QA manual. Itulah yang memungkinkan tim senior yang kecil bergerak cepat tanpa merusak.",
-        },
-        {
-          q: "Siapa yang memiliki suite eval?",
-          a: "Klien. Dataset acuan dan harness eval dikirim bersama kode sebagai bagian dari infrastruktur yang dimiliki, sehingga standar yang sama terus berjalan setelah proyek berakhir.",
-        },
-        {
-          q: "Apa sebenarnya isi sebuah suite eval?",
-          a: "Tiga hal: dataset acuan berisi input representatif, perilaku yang diharapkan atau kriteria penerimaan untuk masing-masing, dan metode penilaian yang mengubah keluaran mentah menjadi lulus, gagal, atau angka. Bagian tersulit jarang soal perkakas — melainkan menyepakati seperti apa jawaban yang baik.",
-        },
-        {
-          q: "Bisakah menulis eval saat kebutuhan masih kabur?",
-          a: "Menulis eval adalah cara kebutuhan yang kabur menjadi konkret. Menentukan input, keluaran yang diharapkan, dan ambang batas memaksa ambiguitas tampak selagi masih murah untuk diselesaikan — jauh sebelum ia muncul sebagai insiden produksi.",
-        },
-      ],
-    },
-
-    "telemetry-from-day-one": {
-      navLabel: "Telemetri sejak hari pertama",
-      seoTitle: "Telemetri sejak hari pertama · PRIONATION",
-      metaDescription:
-        "Bagaimana PRIONATION menginstrumentasi AI produksi sejak penerapan pertama — praktik observabilitas yang mengakhiri perdebatan 'modelnya salah'.",
-      badge: "Metodologi · 02",
-      tldr: "Telemetri sejak hari pertama berarti menginstrumentasi sistem AI untuk mencatat apa yang dilakukannya, pada input apa, dan seberapa baik — sejak permintaan produksi pertamanya. Ini mengubah 'modelnya terasa aneh' menjadi bukti, dan begitulah fase Development Partner dan setiap iterasi berikutnya tetap berpijak pada kenyataan, bukan opini.",
-      h1: "Telemetri sejak hari pertama: data produksi di atas opini",
-      intro: [
-        "Sebagian besar sistem AI diterapkan secara buta. Mereka menghasilkan keluaran, keluaran itu sampai ke pengguna, dan tak seorang pun bisa mengatakan setelahnya apa yang sebenarnya dilakukan sistem atau mengapa. PRIONATION menginstrumentasi sejak permintaan pertama, agar sistem menjelaskan dirinya sendiri.",
-        "Telemetri adalah perbedaan antara beriterasi di atas data dan beriterasi di atas anekdot. Ia juga yang membuat suite eval menjadi sesuatu yang hidup, bukan gerbang sekali lewat.",
-      ],
-      sections: [
-        {
-          h2: "Apa arti prinsip ini",
-          body: [
-            "Telemetri adalah catatan terstruktur dari sistem AI di produksi: input yang diterima, keluaran yang dihasilkan, versi model dan prompt, skor terkait eval, latensi, biaya, dan setiap koreksi manusia. Ia dicatat sejak penerapan pertama, bukan ditambahkan setelah ada yang rusak.",
-            "Tujuannya adalah observabilitas — mampu menjawab, untuk setiap keputusan yang dibuat sistem di produksi, apa yang terjadi dan apakah standar terpenuhi, tanpa menjalankan ulang atau menebak.",
-          ],
-        },
-        {
-          h2: "Anti-pola",
-          body: [
-            "Mode kegagalannya adalah keluhan yang tak terlacak. Pemangku kepentingan berkata AI 'makin buruk', dan tanpa telemetri tim tak bisa memastikan, melokalisasi, atau mengukurnya. Debugging menjadi arkeologi, dan perubahan dibuat berdasarkan firasat yang bisa memperburuk keadaan.",
-            "Anti-pola kedua adalah pencatatan sia-sia: menangkap segalanya tetapi tak ada yang berguna — buangan permintaan mentah tanpa skor, tanpa versi, tanpa kaitan dengan kriteria eval — sehingga data ada tetapi tak bisa menjawab satu-satunya pertanyaan yang penting: apakah masih cukup baik?",
-          ],
-        },
-        {
-          h2: "Bagaimana PRIONATION menerapkannya",
-          body: [
-            "Instrumentasi adalah bagian dari build, bukan renungan belakangan. Setiap interaksi produksi dicatat dengan input, keluaran, versi model dan prompt, serta skor yang sama dengan suite eval, sehingga kualitas produksi dilacak dengan tolok ukur yang identik dengan build. Biaya dan latensi dilacak bersamaan, karena di produksi keduanya juga atribut kualitas.",
-            "Pipeline telemetri menulis ke infrastruktur klien sendiri. Dasbor memunculkan penyimpangan terhadap ambang eval, dan kasus yang ditandai kembali mengalir ke dataset acuan, menutup lingkar antara realitas produksi dan iterasi berikutnya.",
-          ],
-        },
-        {
-          h2: "Bagaimana kaitannya dengan tiga prinsip lain",
-          body: [
-            "Telemetri adalah separuh 'saat berjalan' dari eval: suite mendefinisikan standar, telemetri mengukurnya terus-menerus terhadap trafik nyata. Ia berada di infrastruktur yang dimiliki, sehingga catatan operasional — sering kali aset paling berharga yang dihasilkan sebuah build — menjadi milik klien.",
-            "Ia juga menjaga kejujuran pod ramping dari waktu ke waktu. Dukungan berkelanjutan hanya layak dibayar jika efeknya terlihat; telemetri membuat dampak setiap iterasi terukur, sehingga pekerjaan Development Partner dinilai dari pergerakan angka nyata.",
-          ],
-        },
-        {
-          h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
-          body: [
-            "Perbaikan setelah peluncuran tak berarti tanpa telemetri. Untuk memperbaiki apa yang turun di bawah ambang eval, Anda harus bisa melihat, di produksi, apakah memang demikian. Telemetri yang membuat dukungan pasca-peluncuran terukur, bukan slogan.",
-            "Ia juga membatasi fase Development Partner. Karena dampak dapat diamati, pekerjaan berkelanjutan dilingkupi terhadap sinyal nyata alih-alih 'terus tingkatkan' yang tak berujung — justru jenis variansi yang harus dihapus agar penetapan harga tetap dan terprediksi mungkin.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Apa itu telemetri AI?",
-          a: "Catatan terstruktur dari sistem AI di produksi: setiap input, keluaran, versi model dan prompt, skor terkait eval, latensi dan biaya, serta setiap koreksi manusia. Ia membuat perilaku sistem dapat diamati dan diukur.",
-        },
-        {
-          q: "Mengapa menginstrumentasi sejak hari pertama, bukan saat ada yang rusak?",
-          a: "Karena masalah pada AI sering senyap dan menyimpang perlahan. Tanpa telemetri sejak permintaan pertama, Anda tak bisa memastikan, melokalisasi, atau mengukur regresi — debugging menjadi tebakan.",
-        },
-        {
-          q: "Apa beda telemetri dengan logging aplikasi biasa?",
-          a: "Logging umum mencatat bahwa sesuatu terjadi. Telemetri AI mencatat seberapa baik hal itu terjadi, dinilai dengan standar yang sama dengan suite eval dan terikat pada versi model dan prompt yang persis — sehingga bisa menjawab apakah sistem masih cukup baik.",
-        },
-        {
-          q: "Di mana data telemetri berada?",
-          a: "Di infrastruktur klien sendiri. Ia bagian dari infrastruktur yang dimiliki, sehingga catatan operasional tetap pada klien dan terus berfungsi setelah proyek berakhir.",
-        },
-        {
-          q: "Bagaimana telemetri mendukung pekerjaan setelah peluncuran?",
-          a: "Setelah peluncuran, fase Development Partner mencakup dukungan, perbaikan dari masukan, dan fitur baru. Telemetri yang membuat Anda melihat kapan kualitas produksi turun di bawah ambang eval yang disepakati, dan ia membuat dampak setiap iterasi terukur, sehingga pekerjaan berkelanjutan dinilai dari angka nyata.",
-        },
-        {
-          q: "Apa yang sebenarnya Anda catat dalam sistem AI?",
-          a: "Input, keluaran model, konteks yang diambil, latensi, biaya, dan setiap hasil guardrail atau validasi — cukup untuk merekonstruksi mengapa sebuah jawaban muncul. Tujuannya bukan dasbor demi dasbor; melainkan bisa menjawab 'mengapa ia melakukan itu?' pada saat pertama hal itu penting.",
-        },
-        {
-          q: "Bukankah mencatat input model berisiko bagi privasi?",
-          a: "Bisa jadi, dan itulah mengapa telemetri dirancang dengan mempertimbangkannya: redaksi saat penangkapan, batas retensi, dan penyimpanan yang dimiliki klien. Jika dilakukan dengan benar, observabilitas tidak berbenturan dengan perlindungan data — kontrol yang sama yang menjaga log tetap berguna juga menjaganya tetap patuh.",
-        },
-      ],
-    },
-
-    "owned-infrastructure": {
-      navLabel: "Infrastruktur yang dimiliki",
-      seoTitle: "Infrastruktur yang dimiliki · PRIONATION",
-      metaDescription:
-        "Mengapa klien PRIONATION memegang kode, hosting, data, dan model di akhir setiap proyek — argumen rekayasa melawan keterkuncian vendor.",
-      badge: "Metodologi · 03",
-      tldr: "Infrastruktur yang dimiliki berarti klien memegang kode, hosting, data, dan akun model — sejak hari pertama, bukan sebagai serah terima akhir proyek. Ini ekspresi rekayasa dari sikap komersial sederhana: kendali alih-alih ketergantungan. Saat proyek berakhir, klien tetap berjalan tanpa PRIONATION.",
-      h1: "Infrastruktur yang dimiliki: kendali alih-alih ketergantungan",
-      intro: [
-        "Banyak vendor AI membangun sistem, menghostingnya sendiri, lalu menyewakannya kembali. Klien mendapat keluaran tetapi tak pernah asetnya, dan pergi berarti kehilangan segalanya. PRIONATION membangun sebaliknya: di dalam lingkungan klien, dengan klien memegang setiap kunci.",
-        "Ini prinsip yang paling langsung dirasakan klien, karena inilah yang menentukan apa yang tersisa bagi mereka saat hubungan berakhir.",
-      ],
-      sections: [
-        {
-          h2: "Apa arti prinsip ini",
-          body: [
-            "Infrastruktur yang dimiliki berarti di setiap titik — bukan hanya di akhir — sistem produksi berjalan di akun dan repositori yang dikendalikan klien: organisasi GitHub, proyek cloud, akun penyedia model, basis data, dan penyimpanan telemetri. PRIONATION beroperasi di dalam lingkungan itu sebagai pembangun, bukan pemilik sewa.",
-            "Karena itu, yang diserahkan bukan akses ke sistem melainkan sistem itu sendiri, tanpa satu komponen pun disandera vendor.",
-          ],
-        },
-        {
-          h2: "Anti-pola",
-          body: [
-            "Pola keterkuncian sudah dikenal: nama vendor ada di akun cloud, kode berada di repo privat vendor, kunci API milik vendor, dan data melewati pipeline vendor. Daya tawar klien terkikis bulan demi bulan, dan biaya berpindah menjadi parit yang tak pernah harus dipertahankan vendor atas dasar mutu.",
-            "Versi yang lebih halus adalah 'platform' yang secara teknis memberi akses tetapi mengkodekan logika sebenarnya di lapisan proprietary yang tak bisa diekspor. Anda bisa pergi — tetapi tanpa apa pun yang berjalan.",
-          ],
-        },
-        {
-          h2: "Bagaimana PRIONATION menerapkannya",
-          body: [
-            "Penyediaan dilakukan di akun klien pada hari pertama MVP Launch. Kode dikomit ke repositori klien; infrastruktur didefinisikan sebagai kode agar dapat direproduksi dan diperiksa; rahasia menjadi milik klien sejak awal. Sebuah runbook serah terima mendokumentasikan setiap kredensial, layanan, dan prosedur operasional.",
-            "Tidak ada yang esensial melewati layanan milik PRIONATION. Ujinya sederhana dan diterapkan dengan sengaja: jika PRIONATION lenyap dalam semalam, sistem tetap berjalan dan tim klien sendiri dapat mengoperasikannya.",
-          ],
-        },
-        {
-          h2: "Bagaimana kaitannya dengan tiga prinsip lain",
-          body: [
-            "Infrastruktur yang dimiliki adalah tempat eval dan telemetri berlabuh: dataset acuan, harness eval, dan telemetri produksi semuanya aset klien, sehingga standar dan catatan operasional tetap pada klien. Inilah yang membuat prinsip-prinsip itu tahan lama, bukan pinjaman.",
-            "Ia juga membentuk hubungan pod ramping: karena klien memiliki segalanya, melanjutkan dengan Development Partner adalah pilihan sejati yang diambil atas nilai, bukan ketergantungan yang tak bisa ditinggalkan.",
-          ],
-        },
-        {
-          h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
-          body: [
-            "Infrastruktur yang dimiliki menyelaraskan insentif dengan cara yang membuat harga tetap menjadi koheren. Vendor yang untung dari keterkuncian dihargai atas ketergantungan; fondasi yang menyerahkan segalanya hanya dihargai karena mengirim sesuatu yang berfungsi. Yang kedua adalah satu-satunya sikap yang membuat harga tetap dan jalan keluar yang bersih saling jujur.",
-            "Ia juga menjaga ruang lingkup tetap konkret. Membangun di lingkungan nyata klien sejak hari pertama memunculkan realitas integrasi lebih awal, saat bisa dihargai, alih-alih terlambat, saat menjadi sengketa.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Apa saja yang termasuk 'klien memiliki infrastruktur'?",
-          a: "Repositori kode, akun cloud dan hosting, akun penyedia model, basis data, dan data telemetri — semuanya di akun yang dikendalikan klien sejak hari pertama, ditambah runbook serah terima yang mendokumentasikan setiap kredensial dan prosedur.",
-        },
-        {
-          q: "Kapan serah terima terjadi?",
-          a: "Tidak ada peristiwa migrasi. PRIONATION membangun di dalam lingkungan klien sejak hari pertama, sehingga kepemilikan adalah keadaan baku sepanjang proyek, bukan transfer di akhir.",
-        },
-        {
-          q: "Apa itu keterkuncian vendor AI, secara konkret?",
-          a: "Ketika vendor memegang akun cloud, repo privat, kunci API, atau mengkodekan logika inti di lapisan proprietary yang tak bisa diekspor. Anda bisa pergi, tetapi tak ada yang ikut pergi yang masih berjalan.",
-        },
-        {
-          q: "Bisakah kami mengoperasikan sistem tanpa PRIONATION?",
-          a: "Ya — itulah uji desain yang eksplisit. Infrastruktur sebagai kode, runbook terdokumentasi, dan kredensial yang dipegang klien berarti tim Anda sendiri dapat menjalankannya, dan melanjutkan dengan PRIONATION sebagai Development Partner adalah pilihan, bukan keharusan.",
-        },
-        {
-          q: "Bagaimana kepemilikan terkait data dan kepatuhan?",
-          a: "Karena data dan hosting berada di akun Anda, Anda mengendalikan residensi dan akses. Infrastruktur klien dapat tetap pada hosting yang patuh bila diperlukan, tanpa melewati pihak ketiga.",
-        },
-        {
-          q: "Apakah memiliki infrastruktur berarti kami harus memeliharanya sendiri?",
-          a: "Tidak. Kepemilikan adalah soal kendali dan jalan keluar, bukan kewajiban. Anda memegang kode, hosting, dan akun, dan Anda bisa menjalankannya sendiri, mempertahankan PRIONATION sebagai Development Partner, atau menyerahkannya ke tim lain — intinya pilihan selalu ada di tangan Anda, tidak terkunci pada satu vendor.",
-        },
-        {
-          q: "Apa yang mencegah ini menjadi masalah kami begitu Anda pergi?",
-          a: "Hal-hal yang sama yang membuat build jujur: eval, telemetri, dan dokumentasi dikirim bersama sistem. Serah terima bukan setumpuk kode — melainkan layanan yang berjalan dengan suite uji yang memberi tahu kapan sesuatu rusak dan instrumentasi yang memberi tahu mengapa.",
-        },
-      ],
-    },
-
-    "lean-pods-fixed-clocks": {
-      navLabel: "Pod ramping, jam tetap",
-      seoTitle: "Pod ramping, jam tetap · PRIONATION",
-      metaDescription:
-        "Bagaimana tim senior kecil dan jam tetap memungkinkan pengiriman AI harga tetap — kaitan antara metodologi PRIONATION dan model komersialnya.",
-      badge: "Metodologi · 04",
-      tldr: "Pod ramping, jam tetap berarti tim senior kecil yang mengirim pada jam tetap — demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu — alih-alih jadwal terbuka. Ini ekspresi komersial dari tiga prinsip lain: hanya karena eval, telemetri, dan infrastruktur yang dimiliki menghapus variansi, maka jam tetap dan harga tetap bisa dijanjikan dengan jujur.",
-      h1: "Pod ramping, jam tetap: bagaimana harga tetap menjadi mungkin",
-      intro: [
-        "Sebagian besar proyek AI dijual per jam atau per bulan karena pekerjaannya terasa tak terprediksi. PRIONATION menjual ruang lingkup tetap pada jam tetap — dan alasan ia bisa bukanlah optimisme melainkan metode.",
-        "Prinsip ini adalah tempat rekayasa bertemu model komersial. Ia menjelaskan mengapa Blueprint Sprint didahulukan dan mengapa tim kecil adalah keunggulan, bukan keterbatasan.",
-      ],
-      sections: [
-        {
-          h2: "Apa arti prinsip ini",
-          body: [
-            "Pod adalah tim senior lintas fungsi yang kecil yang memiliki sebuah build dari ujung ke ujung: Darwin memimpin setiap proyek, dan tim senior di Bali membangunnya. Jam tetap adalah jadwal yang dikomitmenkan pod: demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu. Kombinasinya sengaja dibatasi: cukup kecil untuk bergerak tanpa beban koordinasi, cukup terbatas waktu untuk memaksa prioritas.",
-            "Batasan itulah intinya. Jam tetap mengubah 'apa yang bisa kita bangun?' menjadi 'apa satu hal paling bernilai yang bisa kita kirim dalam sekitar enam minggu?'",
-          ],
-        },
-        {
-          h2: "Anti-pola",
-          body: [
-            "Proyek terbuka adalah anti-polanya: tim besar, ruang lingkup kabur, dan jadwal yang melar karena tak ada yang memaksa keputusan tentang apa itu 'selesai'. Biaya membesar seiring waktu, dan insentif vendor diam-diam memihak lebih banyak waktu, bukan lebih banyak nilai.",
-            "Kegagalan sebaliknya adalah kontraktor solo heroik tanpa metode — cepat sampai ia menemui variansi yang justru ingin diserap eval dan telemetri, saat itu jadwal menjadi tak terketahui.",
-          ],
-        },
-        {
-          h2: "Bagaimana PRIONATION menerapkannya",
-          body: [
-            "Jam itu punya bentuk. Blueprint Sprint dua minggu lebih dulu: minggu pertama menghasilkan blueprint dan roadmap dari masalah dan data Anda, minggu kedua demo yang berfungsi dan bisa Anda coba. MVP Launch satu bulan menyusul: sistem disiapkan, tool Anda dihubungkan, dan versi pertama tayang. Pod cukup kecil sehingga setiap orang memegang seluruh sistem di kepalanya, dan itulah yang menjaga jam tetap tetap realistis.",
-            "Yang penting, harga MVP Launch tetap baru diberikan setelah demo, di akhir Blueprint Sprint dua minggu, karena saat itulah ruang lingkup dipetakan. PRIONATION tidak menawarkan harga MVP Launch tetap pada masalah yang belum dipetakan.",
-          ],
-        },
-        {
-          h2: "Bagaimana kaitannya dengan tiga prinsip lain",
-          body: [
-            "Prinsip ini berada di hilir tiga lainnya. Eval membatasi pekerjaan dengan mendefinisikan selesai; telemetri membuat iterasi terukur sehingga pengerasan terarah; infrastruktur yang dimiliki menghapus kejutan integrasi yang meledakkan jadwal. Hapus salah satu saja dan jam tetap berhenti menjadi jujur.",
-            "Dengan kata lain, pod ramping pada jam tetap bukan trik penjadwalan — ia adalah yang menjadi mungkin setelah variansi direkayasa keluar oleh tiga prinsip pertama.",
-          ],
-        },
-        {
-          h2: "Mengapa ini fondasi struktural pengiriman harga tetap",
-          body: [
-            "Harga tetap dan jam tetap adalah janji yang sama dilihat secara komersial dan operasional. Janji itu hanya aman dibuat ketika metodologi menyerap variansi — yang persis diverifikasi Blueprint Sprint sebelum sebuah angka diberikan.",
-            "Itulah sebabnya tak ada harga tetap yang jujur tanpa metode di baliknya. Agensi yang menawarkan harga tetap untuk AI tanpa eval, telemetri, dan infrastruktur yang dimiliki sedang menyerap risiko tersembunyi, atau diam-diam beralih ke tagihan per jam saat risiko itu menggigit.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Apa itu pod PRIONATION?",
-          a: "Tim senior kecil yang memiliki sebuah build dari ujung ke ujung pada jam tetap: Darwin memimpin setiap proyek, dan tim senior di Bali membangunnya. Kecil secara desain, agar tim bergerak tanpa beban koordinasi dan memegang seluruh sistem di kepala.",
-        },
-        {
-          q: "Mengapa jam tetap?",
-          a: "Jam tetap memaksa prioritas: ia mengubah pertanyaan terbuka menjadi 'apa satu hal paling bernilai yang bisa kita kirim dalam sekitar enam minggu?' Iramanya adalah Blueprint Sprint dua minggu yang berakhir dengan demo yang berfungsi, lalu MVP Launch satu bulan yang menayangkan versi pertama.",
-        },
-        {
-          q: "Mengapa Blueprint Sprint mendahului harga tetap?",
-          a: "Karena harga tetap hanya jujur setelah ruang lingkup dipetakan. Blueprint Sprint dua minggu melakukannya, dengan blueprint, roadmap, dan demo yang berfungsi; PRIONATION tidak menawarkan harga MVP Launch tetap pada masalah yang belum dipetakan.",
-        },
-        {
-          q: "Bukankah tim kecil adalah keterbatasan?",
-          a: "Itu keunggulan. Pod senior kecil menghindari beban koordinasi yang memperlambat tim besar, dan ia layak justru karena eval dan telemetri mengotomatiskan pemeriksaan yang jika tidak akan butuh lapisan QA.",
-        },
-        {
-          q: "Bagaimana harga tetap bisa bekerja untuk AI saat yang lain menagih per jam?",
-          a: "Ia bekerja hanya karena tiga prinsip lain menghapus variansi. Eval mendefinisikan selesai, telemetri membuat iterasi terukur, dan infrastruktur yang dimiliki mencegah kejutan integrasi. Tanpa metode itu, harga tetap menyembunyikan risiko alih-alih menghapusnya.",
-        },
-      ],
-    },
-  },
-
   frameworks: {
     "ai-build-vs-buy-calculator": {
       navLabel: "Kalkulator build vs buy",
@@ -681,344 +356,290 @@ export const pagesId: LocalePages = {
   },
 
   guides: {
-    "ai-consulting-cost-mid-market-companies": {
-      navLabel: "Biaya konsultasi AI",
-      seoTitle: "Biaya konsultasi AI untuk mid-market · PRIONATION",
+    "custom-operations-system-cost": {
+      navLabel: "Biaya sistem custom",
+      seoTitle: "Berapa biaya sistem operasional custom · PRIONATION",
       metaDescription:
-        "Berapa biaya sebenarnya proyek AI untuk bisnis yang dipimpin pemiliknya — harga Blueprint Sprint, MVP Launch, dan Development Partner, tiga model dibandingkan, dan di mana biaya tersembunyi berada.",
-      badge: "Panduan · Harga",
-      tldr: "Di PRIONATION, proyek AI dimulai dengan Blueprint Sprint dua minggu seharga €300; MVP Launch satu bulan berharga tetap yang diberikan setelah demo; dan fase Development Partner berlangsung tiga hingga enam bulan, ditagih bulanan. Angka yang lebih penting daripada harga utama adalah model penetapan harga, karena ia menentukan siapa yang menanggung risiko saat pekerjaan ternyata lebih sulit dari perkiraan.",
-      h1: "Biaya konsultasi AI untuk perusahaan mid-market",
+        "Apa yang menentukan harga sistem pengganti spreadsheet, biaya setelah rilis, dan cara mendapat harga tetap sebelum berkomitmen. Mulai dari sprint €300.",
+      badge: "Panduan · Biaya",
+      tldr: "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
+      h1: "Berapa biaya sistem operasional custom",
       intro: [
-        "Jawaban jujur atas 'berapa biaya konsultasi AI?' untuk bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan dimulai dengan satu angka tetap yang kecil — dengan peringatan bahwa angka itu bagian yang paling tidak penting. Bagaimana pekerjaan ditagih lebih penting daripada angkanya, karena itu menentukan siapa menyerap variansi yang tak terhindarkan.",
-        "Panduan ini memberi angka nyata, membandingkan tiga model penetapan harga, dan menyebut biaya yang cenderung tak disebut vendor di muka.",
+        "Jika pesanan, stok, atau pekerjaan Anda masih ada di Excel, WhatsApp, dan beberapa aplikasi lain, Anda mungkin pernah bertanya berapa biaya untuk menggantinya dengan satu sistem yang dibangun khusus untuk bisnis Anda. Kebanyakan jawaban yang Anda temukan berupa rentang harga yang terlalu lebar untuk dijadikan dasar rencana, atau angka dari orang yang belum melihat cara kerja Anda.",
+        "Panduan ini menjelaskan apa yang Anda bayar, apa yang membuat harga naik atau turun, apa yang terus Anda bayar setelah rilis, dan cara mendapat angka yang bisa diandalkan sebelum Anda berkomitmen membangun.",
       ],
       sections: [
         {
-          h2: "Angka nyata",
+          h2: "Tiga hal yang Anda bayar",
           body: [
-            "Struktur PRIONATION tetap dan terbuka: Blueprint Sprint €300 selama dua minggu menghasilkan blueprint dan roadmap dari masalah dan data Anda di minggu pertama, dan demo yang berfungsi dan bisa Anda coba di minggu kedua; MVP Launch selama satu bulan, dengan harga tetap yang diberikan setelah demo, menyiapkan sistem, menghubungkan tool Anda, dan meluncurkan versi pertama; fase Development Partner selama tiga hingga enam bulan, ditagih bulanan, mencakup dukungan, perbaikan dari masukan, dan fitur baru.",
-            "Blueprint Sprint dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda, dan blueprint, roadmap, serta demonya tetap milik Anda meskipun Anda berhenti.",
+            "Sistem custom punya tiga biaya, dan ketiganya datang pada waktu yang berbeda. Pertama, rencana: harus ada yang memahami cara bisnis Anda berjalan hari ini dan memutuskan apa yang perlu dikerjakan sistem. Kedua, versi pertama: sistem dibangun, dihubungkan ke tool Anda, dan dipakai oleh tim Anda. Ketiga, biaya menjalankannya: hosting, layanan yang dipakai sistem, dan perubahan seiring bisnis Anda tumbuh.",
+            "Kebanyakan kejutan yang tidak enak muncul karena ketiganya tercampur. Harga pembangunan yang murah bisa menyembunyikan rencana yang tidak pernah ditulis, atau biaya bulanan yang tidak pernah berakhir. Minta ketiga biaya itu satu per satu.",
+            "Di PRIONATION, ketiganya adalah langkah yang terpisah. Blueprint Sprint seharga €300 selama dua minggu, dan Anda mendapat blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Langkah Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan.",
           ],
         },
         {
-          h2: "Tiga model penetapan harga",
+          h2: "Apa yang membuat harga naik atau turun",
           body: [
-            "Pekerjaan AI dijual dengan tiga cara. Per jam atau time-and-materials menggeser seluruh risiko ketidakpastian ke Anda — meterannya berjalan entah pekerjaan konvergen atau tidak. Ruang lingkup tetap menetapkan harga hasil yang terdefinisi, jadi vendor menanggung variansi. Retainer membeli kapasitas berkelanjutan dengan tarif bulanan yang terprediksi.",
-            "Poin strukturalnya: time-and-materials memberi imbalan vendor saat pekerjaan lebih lama. Ruang lingkup tetap hanya berhasil jika vendor punya metode yang menghapus variansi — itulah mengapa harga tetap dan metodologi tak terpisahkan.",
+            "Yang paling berpengaruh adalah jumlah pekerjaan yang ditangani sistem. Sistem yang mengurus pesanan dari pesan pertama sampai faktur adalah satu pekerjaan. Tambahkan stok, jadwal karyawan, dan laporan, maka jadinya empat. Setiap pekerjaan punya layar, aturan, dan pengecualiannya sendiri.",
+            "Berikutnya adalah tool yang harus dihubungkan. Menghubungkan ke layanan pembayaran atau tool akuntansi yang memang dirancang untuk itu biasanya mudah. Menghubungkan ke tool lama yang tidak pernah dirancang untuk membagikan datanya butuh waktu lebih lama, dan tidak ada yang tahu berapa lama sebelum mencobanya.",
+            "Faktor ketiga adalah kondisi data Anda. Pesanan lima tahun dalam satu sheet yang rapi mudah dipindahkan. Pesanan yang sama, tetapi tersebar di banyak file dengan kolom yang berbeda-beda, perlu dibersihkan dulu. Ini hal yang wajar, dan ini pekerjaan yang harus dihitung.",
+            "Terakhir adalah orangnya. Sistem yang dipakai pemilik dan dua staf kantor lebih sederhana daripada sistem tempat sopir, manajer, dan pelanggan masing-masing melihat hal yang berbeda di perangkat yang berbeda.",
           ],
         },
         {
-          h2: "Di mana biaya tersembunyi berada",
+          h2: "Apa yang terus Anda bayar setelah rilis",
           body: [
-            "Biaya yang diremehkan vendor adalah adaptasi, integrasi, dan keterkuncian. Adaptasi adalah minggu-minggu yang ditagih saat tim mempelajari domain Anda. Integrasi adalah pekerjaan tak glamor menghubungkan ke sistem nyata Anda, sering dilingkupi kabur dan ditagih saat membengkak. Keterkuncian adalah biaya tertunda dari sistem yang tak bisa Anda operasikan atau tinggalkan tanpa vendor.",
-            "Proyek ruang lingkup tetap dengan infrastruktur yang dimiliki menghapus ketiganya: adaptasi dan integrasi ada di dalam harga tetap, dan tak ada yang mengunci karena Anda memegang segalanya.",
+            "Sistem milik Anda sendiri tetap punya biaya berjalan. Ada hosting, yaitu komputer tempat sistem itu berjalan. Ada layanan yang dipakainya, seperti pembayaran, SMS, atau AI, dan layanan ini biasanya menagih sesuai pemakaian. Lalu ada waktu orang yang memperbaiki dan mengembangkannya.",
+            "Pertanyaan yang penting adalah atas nama siapa akun-akun ini dibuat. Jika atas nama Anda, Anda melihat setiap tagihan dan bisa ganti penyedia. Jika atas nama developer Anda, Anda membayar berapa pun yang mereka tentukan, dan pindah berarti mulai dari awal lagi. Bersama PRIONATION, kode Anda, akun Anda, semua login diserahkan.",
+            "Dukungan setelah rilis seharusnya menjadi pilihan. Langkah Development Partner kami mencakup dukungan, perbaikan dari masukan Anda, dan fitur baru, bulan demi bulan. Anda juga bisa menjalankan sistem itu dengan tim Anda sendiri.",
           ],
         },
         {
-          h2: "Cara menganggarkan",
+          h2: "Sistem custom, aplikasi siap pakai, atau menambah staf admin",
           body: [
-            "Anggarkan Blueprint Sprint dulu — ia kecil, dan itulah yang membuat harga MVP Launch andal. Anggap vendor mana pun yang menetapkan harga build tetap tanpa langkah pelingkupan sebagai menebak, atau berniat menagih selisihnya nanti.",
-            "Untuk total biaya kepemilikan, hitung apa yang Anda simpan: dengan infrastruktur yang dimiliki, build adalah aset modal yang bisa dijalankan tim Anda, bukan langganan sistem milik orang lain.",
+            "Ini tiga cara yang biasa dipakai pemilik bisnis untuk menyelesaikan masalahnya, dan pola biayanya berbeda-beda. Menambah staf admin berarti gaji setiap bulan, dan kesalahan karena mengetik data yang sama dua kali tetap ada. Aplikasi siap pakai berarti biaya bulanan, sering kali per pengguna, yang naik seiring tim Anda bertambah. Sistem custom lebih mahal di awal dan lebih murah untuk dijalankan.",
+            "Aplikasi siap pakai adalah pilihan yang tepat jika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi adalah contoh yang baik: beli saja. Sistem custom sepadan dengan biayanya jika cara kerja Anda adalah hal yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim Anda mencari jalan memutar. Saat itu terjadi, tim diam-diam kembali ke Excel dan Anda membayar dua-duanya.",
+            "Sistem custom juga tidak harus mengganti semuanya. Versi pertama yang baik mempertahankan tool yang sudah berjalan baik, misalnya tool akuntansi Anda, dan terhubung ke tool itu.",
           ],
         },
         {
-          h2: "Membandingkan penawaran yang tidak sebanding",
+          h2: "Mengapa harga tanpa demo hanyalah tebakan",
           body: [
-            "Bagian tersulit dari keputusan membeli AI jarang sekali angka utamanya — melainkan dua penawaran untuk proyek yang 'sama' menggambarkan hal yang berbeda. Angka €30.000 dari satu vendor mencakup prototipe yang berfungsi; milik vendor lain mencakup sistem produksi dengan eval, telemetri, dan serah terima. Tak satu pun berbohong, tetapi keduanya tidak sebanding, dan spreadsheet tarif harian yang berdampingan justru menyembunyikan perbedaan yang penting. Satu-satunya cara membandingkan dengan jujur adalah menormalkan pada hasil yang dikirim, bukan pada harga: apa yang berjalan di produksi pada akhirnya, siapa yang memegangnya, dan bagaimana 'selesai' didefinisikan.",
-            "Metode praktisnya adalah menulis definisi 'selesai' Anda sendiri lebih dulu — alur kerja, kriteria sukses yang terukur, sistem yang harus dihubungkan — dan meminta setiap vendor menetapkan harga terhadap satu spesifikasi itu. Saat hasilnya tetap, harga menjadi sebanding dan celahnya menjadi terlihat: penawaran yang jauh di bawah lainnya biasanya kehilangan integrasi, eval, atau kepemilikan, dan kelalaian itu adalah biaya yang akan Anda bayar nanti, bukan penghematan. Inilah disiplin yang sama yang diterapkan sebuah Blueprint Sprint, itulah mengapa harga yang diberikan setelah Blueprint Sprint lebih andal daripada yang diberikan tanpa persiapan.",
-            "Batas jujurnya adalah tak ada spesifikasi yang menghapus seluruh penilaian — tim yang lebih murah mungkin sekadar lebih efisien, dan yang lebih mahal mungkin menggelembungkan harga. Tetapi hasil yang tetap mengubah pertanyaan kabur 'siapa yang lebih murah?' menjadi pertanyaan tepat 'apa yang sebenarnya dibeli setiap harga?', dan pertanyaan itu hampir selalu terjawab sendiri begitu hasilnya disandingkan.",
+            "Siapa pun yang memberi Anda harga tetap setelah satu kali panggilan sedang menebak. Mereka belum melihat data Anda, belum mencoba menghubungkan tool Anda, dan belum tahu aturan mana yang punya pengecualian. Tebakan itu sudah ditambah margin besar untuk hal yang belum mereka ketahui, atau harganya akan berubah begitu pekerjaan dimulai.",
+            "Inilah alasan Blueprint Sprint ada. Di minggu pertama, kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba. Harga tetap untuk MVP Launch didasarkan pada itu, jadi tidak ada kejutan.",
+            "Sprint ini seharga €300, dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan. Jika Anda berhenti, blueprint, roadmap, dan demo tetap milik Anda. Saat ini 62% Blueprint Sprint berlanjut menjadi MVP Launch.",
           ],
         },
         {
-          h2: "Biaya dari penawaran murah",
+          h2: "Cara membandingkan dua penawaran",
           body: [
-            "Penawaran terendah kerap menjadi proyek termahal, karena celah antara dirinya dan yang lain jarang berupa margin — melainkan ruang lingkup yang diam-diam ditinggalkan. Harga yang menghilangkan kerangka eval mengirim sistem yang tak bisa dibuktikan berfungsi oleh siapa pun; yang menghilangkan telemetri mengirim sistem yang tak bisa di-debug oleh siapa pun; yang menghilangkan infrastruktur yang dimiliki mengirim ketergantungan yang Anda bayar tanpa batas lewat biaya hosting atau 'platform'. Angka murah itu membeli build dan menunda sisanya menjadi biaya yang muncul setelah kontrak ditandatangani, saat daya tawar Anda paling lemah.",
-            "Pola yang perlu diwaspadai adalah harga tetap yang ditetapkan tanpa langkah pelingkupan. Vendor yang menyebut angka build sebelum memetakan data Anda, titik integrasi Anda, dan definisi 'berfungsi' Anda entah menyerap risiko tersembunyi yang akan ia negosiasikan ulang nanti, atau berniat beralih ke time-and-materials begitu pekerjaan ternyata lebih sulit dari yang disiratkan demo. Kedua jalur berakhir di tempat yang sama: angka yang ditawarkan adalah angka pemasaran, bukan komitmen, dan biaya sebenarnya ditemukan di tengah jalan.",
-            "Yang tak bisa diperbaiki ini adalah pembeli yang mengoptimalkan baris terendah pada penawaran tanpa peduli isinya. Pembelaannya adalah menghitung total biaya kepemilikan, bukan build saja — hitung biaya berulang, pekerjaan yang harus Anda ulang, dan biaya keluar — serta memperlakukan penawaran yang mencurigakan murah sebagai pertanyaan untuk diajukan, bukan penghematan untuk dikantongi.",
-          ],
-        },
-        {
-          h2: "Total biaya kepemilikan dalam horizon multitahun",
-          body: [
-            "Build adalah baris sekali bayar; kepemilikan adalah baris berulang, dan keduanya berperilaku sangat berbeda selama tiga sampai lima tahun. Sistem yang disewa — di-hosting vendor, dengan logika di lapisan kepemilikannya — punya harga masuk rendah dan biaya bulanan yang tak pernah berakhir, ditambah biaya keluar yang membesar semakin lama Anda bertahan. Sistem yang dimiliki punya biaya build yang terlihat lebih tinggi lalu biaya jalan yang Anda kendalikan: penggunaan penyedia model, hosting di akun Anda sendiri, dan pemeliharaan apa pun yang Anda pilih, entah itu Development Partner opsional atau tim Anda sendiri. Dalam horizon multitahun, baris berulang mendominasi perbandingan, dan opsi sewa yang tampak lebih murah kerap lebih mahal pada tahun kedua.",
-            "Variabel yang paling diremehkan kebanyakan pembeli adalah keluar. Dengan sistem yang disewa, pergi berarti membangun ulang, karena tak ada yang portabel ikut dengan Anda. Dengan infrastruktur yang dimiliki — kode di repositori Anda, infrastruktur yang didefinisikan sebagai kode, akun model dan telemetri atas nama Anda — biaya keluar praktis nol, dan keleluasaan itu bernilai uang nyata bahkan jika Anda tak pernah menggunakannya. Development Partner dalam model ini adalah pilihan yang diambil atas nilai, bukan biaya yang tak bisa Anda lepas, yang menjaga biaya berjalan tetap jujur: ia berlangsung tiga hingga enam bulan, ditagih bulanan, dan kode, akun, serta semua login tetap milik Anda sepanjang waktu.",
-            "Memodelkan total biaya kepemilikan dengan benar juga membingkai ulang angka build itu sendiri. Build berharga tetap yang menghasilkan aset modal yang bisa dijalankan tim Anda bukanlah jenis pengeluaran yang sama dengan jumlah serupa yang dibayar untuk akses ke sistem yang tak pernah Anda pegang — yang pertama muncul sekali di neraca sebagai sesuatu yang Anda miliki, yang kedua berulang selamanya sebagai sesuatu yang Anda sewa.",
-          ],
-        },
-        {
-          h2: "Apa yang harus ditanyakan ke vendor sebelum Anda berkomitmen",
-          body: [
-            "Pertanyaan paling berguna soal harga sama sekali bukan tentang angkanya. Tanyakan siapa yang memegang kode, akun cloud, dan kunci model pada akhirnya — jika jawabannya 'kami yang meng-hosting untuk Anda', harga utama itu adalah biaya masuk ke langganan, bukan biaya sebuah aset. Tanyakan bagaimana 'selesai' didefinisikan dan diukur — jika tak ada suite eval, tak ada garis akhir yang disepakati, dan harga tetap apa pun yang ditetapkan terhadap akhir yang tak terdefinisi adalah tebakan. Tanyakan apa yang terjadi jika mutu produksi melenceng setelah peluncuran — garansi sungguhan menyebut ambang yang terukur dan jendela waktu; 'kami akan mendukung Anda' yang kabur bukanlah komitmen yang bisa Anda tagih ke siapa pun.",
-            "Lalu ajukan pertanyaan insentif secara langsung: dalam model Anda, apakah Anda lebih banyak menghasilkan dengan menyelesaikan atau dengan melanjutkan? Jawabannya mengungkap apakah kepentingan vendor selaras dengan Anda sebelum satu baris pun ditulis. Padukan dengan permintaan untuk melihat langkah pelingkupan — vendor yang yakin pada harga tetap akan punya mekanisme, seperti sprint pelingkupan berbayar, yang memetakan variansi sebelum berkomitmen pada angka, dan akan bisa menjelaskan mengapa harganya bertahan alih-alih meminta Anda percaya bahwa ia akan bertahan.",
-            "Tanda bahaya yang layak disebut terang-terangan: vendor yang menolak setiap pertanyaan ini, atau yang menjawabnya hanya dengan penenangan alih-alih mekanisme. Kepemilikan, eval, dan langkah pelingkupan bukan tambahan premium — itulah struktur yang membuat harga tetap menjadi jujur, dan ketiadaannya bukan diskon melainkan tagihan tertunda.",
+            "Dua penawaran untuk proyek yang sama sering kali menggambarkan hal yang berbeda. Yang satu mencakup versi pertama yang bisa dipakai tim Anda. Yang lain mencakup layar tanpa data asli di baliknya. Membandingkan totalnya tidak memberi tahu apa-apa sebelum kedua developer menghitung harga untuk hal yang sama.",
+            "Tulis satu halaman tentang apa yang harus dikerjakan sistem, lalu kirim halaman yang sama ke setiap developer. Setelah itu, periksa apa saja yang termasuk dalam setiap harga: memindahkan data yang sudah ada, menghubungkan tool Anda, melatih tim Anda, serta menyerahkan kode dan login.",
+            "Penawaran yang jauh lebih murah daripada yang lain biasanya tidak mencakup salah satunya. Tanyakan yang mana sebelum Anda tanda tangan.",
           ],
         },
       ],
       faq: [
         {
-          q: "Berapa biaya konsultasi AI untuk perusahaan mid-market?",
-          a: "Di PRIONATION: €300 untuk Blueprint Sprint dua minggu, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu fase Development Partner selama tiga hingga enam bulan, ditagih bulanan. Harga dalam euro.",
+          q: "Berapa biaya sistem operasional custom?",
+          a: "Tergantung pada berapa banyak pekerjaan yang ditangani sistem, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Jadi harga yang diberikan sebelum ada yang melihat hal-hal ini hanyalah tebakan. Di PRIONATION, Anda mulai dengan Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan Anda mendapat harga tetap untuk versi pertama setelah demo itu.",
         },
         {
-          q: "Mengapa model penetapan harga lebih penting daripada harganya?",
-          a: "Karena ia menentukan siapa menanggung risiko saat pekerjaan lebih sulit dari perkiraan. Time-and-materials menaruh risiko itu pada Anda dan memberi imbalan vendor yang lebih lama; ruang lingkup tetap menaruhnya pada vendor, tetapi hanya berhasil dengan metode nyata.",
+          q: "Apakah sistem custom lebih mahal daripada aplikasi siap pakai?",
+          a: "Di awal, biasanya ya. Dalam jangka panjang, tergantung: aplikasi siap pakai menagih biaya bulanan, sering kali per pengguna, selama Anda memakainya, sedangkan sistem custom lebih mahal untuk dibangun dan lebih murah untuk dijalankan. Jika aplikasi siap pakai cocok dengan cara kerja Anda, beli saja. Bangun sistem sendiri jika tim Anda terus mengakali aplikasi itu lewat Excel.",
         },
         {
-          q: "Apa biaya tersembunyi dalam proyek AI?",
-          a: "Adaptasi (minggu yang ditagih saat tim belajar domain Anda), integrasi (pekerjaan penghubungan yang dilingkupi kabur dan membengkak), dan keterkuncian (sistem yang tak bisa Anda operasikan atau tinggalkan). Ruang lingkup tetap dengan infrastruktur yang dimiliki menghapus ketiganya.",
+          q: "Apa yang kami bayar setelah sistem tayang?",
+          a: "Hosting, layanan yang dipakai sistem seperti pembayaran atau pesan, dan waktu orang yang merawatnya. Bersama PRIONATION, akun-akun ini atas nama Anda, jadi Anda melihat setiap tagihan. Dukungan lanjutan adalah langkah Development Partner, ditagih bulanan selama tiga sampai enam bulan, dan sifatnya opsional.",
         },
         {
-          q: "Mengapa mulai dengan Blueprint Sprint?",
-          a: "Karena ia membuat harga MVP Launch andal. Harga build tetap yang ditetapkan tanpa langkah pelingkupan adalah tebakan. Blueprint Sprint menghasilkan blueprint, roadmap, dan demo yang berfungsi yang menjadi dasar harga.",
+          q: "Bisakah kami mulai dari kecil?",
+          a: "Bisa. Versi pertama yang baik menangani satu pekerjaan dari awal sampai akhir, misalnya pesanan dari pesan pertama sampai faktur, dan mempertahankan tool yang sudah berjalan baik. Blueprint Sprint adalah langkah terkecil: €300 dan dua minggu untuk blueprint, roadmap, dan demo yang berfungsi.",
         },
         {
-          q: "Apa yang bisa dibatalkan, dan apa yang tetap milik kami?",
-          a: "Blueprint Sprint tak mewajibkan melanjutkan ke MVP Launch: blueprint, roadmap, dan demonya tetap milik Anda meskipun Anda berhenti, dan jika Anda melanjutkan, €300 itu dipotong dari biaya MVP. Fase Development Partner berlangsung tiga hingga enam bulan dan ditagih bulanan.",
+          q: "Apa yang terjadi jika kami berhenti setelah Blueprint Sprint?",
+          a: "Blueprint, roadmap, dan demo tetap milik Anda, dan tidak ada lagi yang perlu Anda bayar. Jika Anda melanjutkan, €300 itu dipotong dari biaya MVP Anda.",
         },
         {
-          q: "Bagaimana cara membandingkan penawaran konsultasi AI secara adil?",
-          a: "Normalkan pada hasil yang dikirim, bukan tarif harian. Tulis satu definisi 'selesai' — alur kerja, kriteria sukses yang terukur, dan sistem yang harus dihubungkan — lalu minta setiap vendor menetapkan harga terhadapnya. Saat hasilnya tetap, harga menjadi sebanding, dan penawaran yang jauh di bawah lainnya biasanya mengungkap eval, integrasi, atau kepemilikan yang hilang, bukan penghematan sejati.",
-        },
-        {
-          q: "Mengapa penawaran termurah bisa jadi paling mahal?",
-          a: "Karena celahnya biasanya ruang lingkup yang dihilangkan, bukan margin. Harga rendah yang melewatkan kerangka eval, telemetri, atau infrastruktur yang dimiliki menunda biaya-biaya itu melewati tanda tangan, di mana daya tawar Anda paling lemah. Waspadai terutama harga build tetap yang ditetapkan tanpa langkah pelingkupan — entah ia menyembunyikan risiko untuk dinegosiasikan ulang nanti atau berniat beralih ke time-and-materials saat pekerjaan menjadi sulit.",
-        },
-        {
-          q: "Berapa total biaya memiliki sistem AI selama beberapa tahun?",
-          a: "Selama tiga sampai lima tahun, baris berulang mendominasi. Sistem yang disewa punya harga masuk rendah tetapi biaya bulanan yang tak pernah berakhir dan biaya keluar yang membesar. Sistem yang dimiliki berbiaya lebih besar secara terlihat di muka, lalu berjalan dengan biaya yang Anda kendalikan — penggunaan model, hosting Anda sendiri, Development Partner opsional — dengan biaya keluar yang praktis nol. Jalur kepemilikan kerap lebih murah pada tahun kedua.",
-        },
-        {
-          q: "Apa yang harus ditanyakan ke vendor sebelum berkomitmen pada harga?",
-          a: "Tanyakan siapa yang memegang kode, akun cloud, dan kunci model pada akhirnya; bagaimana 'selesai' didefinisikan dan diukur; serta apa yang terjadi jika mutu melenceng setelah peluncuran. Lalu tanyakan langsung: dalam model Anda, apakah Anda lebih banyak menghasilkan dengan menyelesaikan atau dengan melanjutkan? Vendor yang yakin pada harga tetapnya akan menunjukkan langkah pelingkupan yang memetakan variansi sebelum menetapkan harga, bukan sekadar penenangan.",
+          q: "Siapa pemilik sistemnya pada akhirnya?",
+          a: "Anda. Kode Anda, akun Anda, semua login diserahkan. Jadi Anda bisa menjalankannya dengan tim sendiri, tetap bersama kami sebagai Development Partner, atau pindah ke developer lain.",
         },
       ],
     },
 
-    "scoping-ai-build-engagement": {
-      navLabel: "Melingkupi build AI",
-      seoTitle: "Cara melingkupi build AI · PRIONATION",
+    "scope-system-to-replace-spreadsheets": {
+      navLabel: "Menentukan lingkup sistem",
+      seoTitle: "Cara menentukan lingkup sistem pengganti spreadsheet · PRIONATION",
       metaDescription:
-        "Enam komponen yang harus dimiliki setiap dokumen ruang lingkup AI sebelum bicara dengan vendor — dengan contoh baik dan buruk — serta kesalahan pelingkupan yang membunuh proyek.",
-      badge: "Panduan · Pelingkupan",
-      tldr: "Ruang lingkup AI yang baik punya enam komponen: target alur kerja, metrik sukses, inventaris data, titik integrasi, batasan, dan jangkar jadwal. Sebagian besar proyek AI yang gagal kurang dilingkupi pada salah satunya sebelum kontrak ditandatangani. Panduan ini menunjukkan seperti apa yang baik dan buruk untuk masing-masing.",
-      h1: "Cara melingkupi build AI",
+        "Brief satu halaman yang bisa ditulis pemilik bisnis sebelum bicara dengan developer: pekerjaan, orang, data, tool, aturan, tanggal. Dengan contoh jelas dan kabur.",
+      badge: "Panduan · Lingkup",
+      tldr: "Sebelum bicara dengan developer, tulis satu halaman berisi enam bagian: pekerjaan yang ingin Anda perbaiki, orang yang mengerjakannya, data yang dipakai, tool yang harus tetap terhubung, aturan yang tidak boleh dilanggar, dan tanggal yang penting. Anda tidak perlu pengetahuan teknis untuk menulisnya. Halaman yang jelas memberi Anda awal yang lebih cepat, harga yang bisa dibandingkan, dan versi pertama yang benar-benar dipakai tim Anda.",
+      h1: "Cara menentukan lingkup sistem pengganti spreadsheet",
       intro: [
-        "Prediktor terbesar apakah build AI berhasil adalah mutu ruang lingkup yang ditulis sebelum ia mulai. Ruang lingkup kabur bukan masalah administrasi — ia mekanisme yang membuat anggaran berlipat dan jadwal meleset.",
-        "Panduan ini memecah ruang lingkup menjadi enam komponen, dengan contoh baik dan buruk untuk masing-masing, agar Anda bisa menguji ruang lingkup sebelum berkomitmen.",
+        "Kebanyakan software custom yang mengecewakan tidak pernah dijelaskan dengan jelas. Pemilik bisnis meminta 'aplikasi untuk mengelola operasional', developer membayangkan hal lain, dan keduanya baru sadar saat serah terima.",
+        "Anda bisa menghindarinya dengan satu halaman, ditulis dengan kata-kata Anda sendiri, sebelum panggilan pertama. Panduan ini menunjukkan apa yang perlu ada di halaman itu dan apa yang tidak perlu.",
       ],
       sections: [
         {
-          h2: "Mengapa ruang lingkup menentukan hasil",
+          h2: "Mulai dari satu pekerjaan, bukan seluruh bisnis",
           body: [
-            "Pekerjaan AI punya lebih banyak ketidakpastian bawaan daripada perangkat lunak biasa, jadi ruang lingkup longgar berlipat lebih cepat. Saat 'bangun asisten AI' menjadi ruang lingkupnya, tiap pihak mengisi celah dengan asumsi berbeda, dan celah itu menjadi sengketa begitu tagihan tiba.",
-            "Ruang lingkup yang baik tidak menghapus ketidakpastian; ia melokalisasinya. Ia menyatakan persis apa yang dibangun, bagaimana sukses diukur, dan apa yang secara eksplisit di luar batas — agar ketidakpastian yang tersisa kecil dan bernama.",
+            "Spreadsheet tidak menjadi masalah di semua tempat sekaligus. Masalahnya terasa di satu tempat dulu: pesanan yang salah ketik, hitungan stok yang tidak dipercaya siapa pun, pekerjaan yang terlupa karena hanya ada di WhatsApp.",
+            "Pilih satu pekerjaan itu. Versi pertama yang membereskan satu pekerjaan dari awal sampai akhir dipakai sejak hari pertama. Versi pertama yang menyentuh sepuluh pekerjaan sedikit-sedikit tidak dipakai siapa pun.",
+            "Cara mudah memilihnya: cari tempat data yang sama diketik dua kali, atau tempat satu kesalahan membuat Anda rugi uang. Biasanya itu tempat yang sama.",
           ],
         },
         {
-          h2: "Enam komponen",
+          h2: "Enam bagian brief satu halaman",
           body: [
-            "1) Target alur kerja — operasi spesifik yang diubah, bukan kapabilitas. 2) Metrik sukses — definisi 'selesai' yang terukur. 3) Inventaris data — data apa yang ada, di mana, dan dalam keadaan apa. 4) Titik integrasi — sistem persis yang dihubungkan. 5) Batasan — residensi data, latensi, anggaran, hal yang tak bisa ditawar. 6) Jangkar jadwal — tanggal tetap yang menjadi irama kerja.",
-            "Masing-masing memetakan ke sesuatu yang konkret: metrik sukses menjadi suite eval; inventaris data menentukan kelayakan; titik integrasi adalah tempat sebagian besar biaya tersembunyi berada.",
+            "Pekerjaan. Apa yang terjadi hari ini, dari langkah pertama sampai terakhir, dengan bahasa sehari-hari.",
+            "Orang. Siapa yang mengerjakan setiap langkah, berapa jumlahnya, dan perangkat apa yang mereka pegang saat mengerjakannya.",
+            "Data. Spreadsheet dan file mana yang dipakai pekerjaan itu, dan mana yang dianggap benar jika dua di antaranya berbeda.",
+            "Tool. Apa yang harus tetap terhubung dengan sistem, misalnya tool akuntansi, layanan pembayaran, atau WhatsApp.",
+            "Aturan. Apa yang tidak boleh terjadi: harga di bawah modal, pengiriman tanpa tanda tangan, booking di hari tutup.",
+            "Tanggal. Kapan ini penting, dan mengapa. Musim ramai adalah tenggat yang nyata. 'Secepatnya' bukan tenggat.",
           ],
         },
         {
-          h2: "Ruang lingkup baik vs buruk",
+          h2: "Ikuti satu pesanan dari awal sampai akhir",
           body: [
-            "Buruk: 'Gunakan AI untuk meningkatkan dukungan pelanggan.' Baik: 'Draf balasan pertama untuk tiket penagihan, dinilai terhadap golden set 200 tiket, terintegrasi dengan help desk kami, tanpa data pelanggan keluar cloud kami, tayang dalam enam minggu.' Yang kedua dapat dibangun dan dihargai; yang pertama undangan untuk menagih per jam.",
-            "Uji untuk tiap baris ruang lingkup: apakah dua vendor akan menghargainya sama. Jika tidak, barisnya terlalu kabur untuk dikomitmenkan.",
+            "Cara termudah menuliskan pekerjaan adalah mengikuti satu contoh nyata. Ambil pesanan, booking, atau pengiriman kemarin, lalu tulis setiap langkah yang dilewatinya, siapa yang mengerjakan, dan di mana mereka mencatatnya.",
+            "Catat setiap kali seseorang menyalin data dari satu tempat ke tempat lain, setiap pesan yang dikirim untuk menanyakan sesuatu ada di mana, dan setiap kali seseorang menunggu orang lain. Itulah titik-titik yang dihilangkan oleh sistem.",
+            "Jangan merapikan ceritanya. Jika proses aslinya termasuk manajer yang memeriksa daftar di kertas setiap Jumat, tulis itu. Sistem harus mengikuti cara kerja Anda yang sebenarnya.",
           ],
         },
         {
-          h2: "Kesalahan yang membunuh proyek",
+          h2: "Daftar spreadsheet Anda dan keputusan yang bergantung padanya",
           body: [
-            "Kesalahan pelingkupan yang fatal: mendefinisikan kapabilitas alih-alih alur kerja; membiarkan sukses tak terdefinisi; menemukan data tak terpakai setelah tanda tangan; dan menganggap integrasi sebagai detail. Masing-masing mengubah proyek tetap menjadi terbuka.",
-            "Blueprint Sprint ada untuk menghasilkan persis ruang lingkup ini — tetapi Anda bisa mengerjakan sebagian besarnya sendiri dulu, dan tiba di percakapan dengan ketidakpastian sudah dipersempit.",
+            "Untuk setiap file, tulis siapa yang memperbaruinya, seberapa sering, dan keputusan apa yang diambil darinya. Sheet stok yang menentukan apa yang dipesan besok lebih penting daripada laporan yang tidak pernah dibuka.",
+            "Jujurlah soal kondisi datanya. Kolom yang artinya berubah dari tahun ke tahun, pelanggan yang tercatat tiga kali dengan tiga ejaan, dan total yang dibetulkan dengan tangan, semuanya wajar. Developer perlu tahu, karena membersihkan data adalah pekerjaan nyata.",
+            "Anda tidak perlu membersihkan apa pun sebelum mulai. Anda hanya perlu menyampaikan apa yang ada.",
           ],
         },
         {
-          h2: "Bagaimana ruang lingkup terhubung ke empat prinsip",
+          h2: "Brief yang jelas dan brief yang kabur",
           body: [
-            "Ruang lingkup bukan formalitas pengadaan yang terjadi sebelum rekayasa sebenarnya; ia adalah tindakan rekayasa pertama, dan masing-masing dari enam komponennya mengalir langsung ke salah satu dari empat prinsip metodologi. Metrik sukses menjadi suite eval — eval sebelum fitur hanya berhasil jika ruang lingkup sudah menamai seperti apa 'berfungsi' dalam angka. Inventaris data dan titik integrasi menentukan di mana telemetri harus diinstrumentasi, karena Anda tak bisa merekam mutu pada jalur yang tak pernah dilacak ruang lingkup. Batasan — residensi data, latensi, anggaran — menentukan bentuk infrastruktur yang dimiliki, sebab merekalah yang menetapkan cloud mana, akun model mana, dan penyimpanan mana yang harus dijalankan sistem.",
-            "Jangkar jadwal adalah yang membuat pod ramping pada jam tetap sama sekali memungkinkan. Pod senior kecil yang bekerja pada jam tetap hanya bisa berkomitmen pada sebuah tanggal jika ruang lingkup telah membatasi apa yang dikomitmenkannya. Dibaca sebaliknya, ini uji yang berguna untuk ruang lingkup Anda sendiri: ambil tiap baris dan tanyakan prinsip mana yang dilayaninya. Jika sebuah baris tak memetakan ke satu pun darinya — jika ia tak mendefinisikan selesai, tak menamai di mana mengukur, tak membentuk apa yang Anda miliki, dan tak mengatur irama jam — ia mungkin sekadar hiasan, dan hiasan dalam ruang lingkup adalah tempat biaya menumpuk diam-diam.",
-            "Inilah juga mengapa metodologi vendor dan ruang lingkup Anda tak bisa dinilai terpisah. Ruang lingkup yang ditulis untuk vendor tanpa disiplin eval tetap akan menyimpang, karena tak ada apa pun di hilir untuk meminta pertanggungjawaban metrik sukses. Ruang lingkup terkuat di dunia tak bisa menyelamatkan model pengiriman yang untung dari pekerjaan yang terus berlanjut — dan pod paling ramping dan paling disiplin tak bisa menyelamatkan ruang lingkup yang tak pernah menyatakan arti selesai.",
+            "Ini contoh brief yang kabur: 'Kami butuh aplikasi untuk mengelola operasional dan membuat tim lebih efisien.' Dua developer akan memberi harga yang berbeda, karena masing-masing membayangkan sistem yang berbeda.",
+            "Ini contoh brief yang jelas: 'Pesanan masuk lewat WhatsApp. Staf kantor mengetik setiap pesanan ke sheet pesanan, lalu mengetiknya lagi ke rencana pengiriman. Kami ingin cukup diketik sekali. Sopir melihat pengirimannya di ponsel, dan pemilik melihat pesanan hari ini serta mana yang terlambat. Pemakainya dua puluh lima orang. Sistem harus tetap mengirim faktur ke tool akuntansi kami. Kami membutuhkannya sebelum musim ramai kami di bulan Maret.'",
+            "Contoh kedua singkat, dan tidak ada yang teknis di dalamnya. Developer bisa menghitung harganya, membangunnya, dan menunjukkan kepada Anda saat sudah selesai.",
           ],
         },
         {
-          h2: "Pertanyaan untuk diajukan ke vendor sebelum Anda tanda tangan",
+          h2: "Apa yang tidak perlu masuk versi pertama",
           body: [
-            "Ruang lingkup diuji dalam percakapan yang mengikutinya, dan pertanyaan yang diajukan balik oleh vendor mengatakan lebih banyak daripada proposal yang mereka kirim. Hal pertama yang harus disusupi adalah metrik sukses: tanyakan bagaimana mereka berniat mengubah definisi selesai Anda menjadi sesuatu yang otomatis dan dapat diulang. Vendor serius akan bicara tentang golden dataset, rubrik penilaian, dan ambang batas; yang lebih lemah akan meyakinkan Anda bahwa mereka 'akan tahu begitu melihatnya', yang justru keterbukaan tanpa batas yang ruang lingkup baik ada untuk mencegahnya. Tanyakan pula apa yang akan mereka tolak untuk dihargai sampai mereka melihat data Anda — vendor yang menghargai ruang lingkup apa pun tanpa melihat entah melebihkan banyak atau berencana menagih selisihnya nanti.",
-            "Rangkaian pertanyaan kedua adalah tentang variansi dan apa yang terjadi saat build ternyata lebih sulit dari perkiraan. Tanyakan langsung: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau dengan melanjutkan? Tanyakan apa yang dihasilkan langkah pelingkupan, apakah harga dipatok terhadapnya, dan bagaimana 'selesai' diukur. Jawaban jujur di sini spesifik — harga tetap yang dihargai hanya setelah langkah pelingkupan, definisi 'selesai' yang diukur terhadap ambang eval yang disepakati, pernyataan jelas tentang apa yang di luar ruang lingkup. Kekaburan dalam jawaban adalah ramalan kekaburan dalam tagihan.",
-            "Terakhir, tanyakan apa yang akan Anda pegang saat keterlibatan berakhir. Di mana kode akan tinggal, akun cloud siapa yang menjalankannya, siapa yang memiliki kunci model dan penyimpanan telemetri. Jawabannya memisahkan pembangun dari tuan tanah — dan perbedaannya paling penting justru saat hubungan berjalan baik, karena saat itulah pembeli paling enggan memeriksa. Lingkupi pintu keluar sebelum Anda melingkupi build; jauh lebih murah menegosiasikan kepemilikan saat masuk daripada menemukan ketiadaannya saat keluar.",
+            "Tulis daftar kedua yang lebih pendek: apa yang tidak dikerjakan versi pertama. Laporan yang Anda lihat setahun sekali, portal pelanggan, cabang kedua. Semua itu bisa menyusul, dan dengan menyatakannya, versi pertama tetap cukup kecil untuk dirilis.",
+            "Jangan masukkan tool yang sudah berjalan baik. Jika tool akuntansi Anda sudah bekerja dengan baik, sistem baru cukup mengirim data ke sana, bukan menggantikannya.",
+            "Jangan masukkan solusinya juga. Anda tidak perlu memilih teknologi atau merancang layarnya. Jelaskan masalahnya dengan baik, lalu biarkan orang yang membangunnya mengusulkan caranya.",
           ],
         },
         {
-          h2: "Mengurutkan ruang lingkup: apa yang ditetapkan lebih dulu",
+          h2: "Apa yang tidak bisa Anda pastikan sendiri",
           body: [
-            "Enam komponen itu tidak sama mendesaknya, dan mencoba menyempurnakan semuanya secara paralel itu sendiri kesalahan pelingkupan. Ada urutan yang mengurangi risiko pekerjaan paling cepat. Tetapkan inventaris data lebih dulu, karena ia komponen yang paling mungkin keliru dengan cara yang menggugurkan segala sesuatu di hilir — target alur kerja dan metrik sukses yang dibangun di atas data yang ternyata tak lengkap, tak terakses, atau terbebani secara hukum adalah jawaban canggih untuk pertanyaan yang salah. Pastikan data itu ada, bahwa Anda bisa menggunakannya secara sah, dan bahwa ia representatif terhadap produksi sebelum Anda menanam usaha di tempat lain.",
-            "Dengan data terkonfirmasi, tetapkan target alur kerja dan metrik sukses bersama-sama, karena keduanya saling membatasi: metrik hanya bermakna terhadap operasi spesifik, dan operasi hanya layak diubah jika suksesnya bisa diukur. Lalu petakan titik integrasi, di mana biaya tak teranggarkan terbesar biasanya bersembunyi — pekerjaan tak gemerlap menghubungkan ke sistem yang berperilaku sama sekali tak seperti dokumentasinya. Batasan dan jangkar jadwal datang terakhir bukan karena paling tak penting tetapi karena paling mudah dinyatakan begitu substansinya beres; sebuah tanggal dan aturan residensi cepat ditulis dan cepat diverifikasi.",
-            "Batas jujur dari mengerjakan ini sendiri adalah pekerjaan data dan integrasi. Anda bisa menulis target alur kerja yang kuat, metrik sukses yang dapat diuji, dan seperangkat batasan yang jelas tanpa vendor di ruangan. Yang biasanya tak bisa Anda tuntaskan sendiri adalah apakah data benar-benar akan mendukung metrik dan apakah integrasinya sebersih tampaknya — dan ketidakpastian itulah yang justru dirancang untuk diselesaikan oleh Blueprint Sprint dua minggu sebelum harga MVP Launch diberikan.",
-          ],
-        },
-        {
-          h2: "Kesalahpahaman umum tentang pelingkupan",
-          body: [
-            "Kesalahpahaman paling membandel adalah bahwa ruang lingkup terperinci memperlambat proyek — bahwa mematok segalanya sebelum build adalah beban birokrasi yang menunda pekerjaan menarik. Yang sebaliknya benar khusus untuk AI, karena ketidakpastian yang dibiarkan tak terselesaikan oleh ruang lingkup longgar tak hilang; ia hanya ditunda ke saat ketika jauh lebih mahal untuk dihadapi. Metrik sukses yang dibiarkan kabur saat tanda tangan menjadi sengketa saat pengiriman. Integrasi yang diasumsikan saat pelingkupan menjadi dua pekan pekerjaan tak terencana saat build. Perincian bukanlah biayanya; ia hal yang mencegah biaya itu.",
-            "Kesalahpahaman kedua adalah bahwa ruang lingkup lebih panjang adalah ruang lingkup lebih baik. Panjang bukanlah sinyalnya — keterujian-lah sinyalnya. Satu halaman baris yang dapat dibangun dan dihargai mengalahkan sepuluh halaman aspirasi, dan menjejali ruang lingkup dengan kapabilitas yang tak dibutuhkan proyek adalah cara andal untuk menggelembungkan baik penawaran maupun permukaan risiko. Disiplinnya bersifat mengurangi: ruang lingkup yang baik sama-sama merupakan catatan apa yang secara eksplisit di luar batas dan apa yang di dalam. Menamai pengecualian secara jelas adalah yang menjaga jam tetap itu tetap jujur.",
-            "Kesalahpahaman ketiga adalah bahwa ruang lingkup tetap begitu ditandatangani. Dalam praktik ruang lingkup adalah batasan hidup yang dijaga jujur oleh telemetri dan eval — metrik sukses yang disepakati di awal adalah tolok ukur yang nanti dipakai untuk mengukur data produksi, dan regresi di bawahnya diukur dengan tolok ukur yang sama itu alih-alih membuka kembali ruang lingkup. Yang tak boleh bergeser adalah definisi selesai; yang bisa dipelajari adalah bagaimana realitas dibandingkan dengannya. Memperlakukan ruang lingkup sebagai dokumen sekali jadi alih-alih komitmen terukur adalah cara keterlibatan yang mulai baik tetap menyimpang di paruh keduanya.",
+            "Ada dua hal yang sulit diketahui dari dalam: seberapa banyak pekerjaan yang dibutuhkan data Anda, dan seberapa mudah tool Anda saat ini dihubungkan. Keduanya menentukan sebagian besar harga, dan hanya bisa dijawab dengan melihat langsung.",
+            "Itulah yang dikerjakan di minggu pertama Blueprint Sprint. Kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba, sehingga Anda bisa mencocokkan brief dengan sesuatu yang nyata sebelum berkomitmen membangun. Jika Anda datang dengan satu halaman yang sudah ditulis, dua minggu itu menghasilkan lebih banyak.",
           ],
         },
       ],
       faq: [
         {
-          q: "Apa yang harus ada dalam dokumen ruang lingkup AI?",
-          a: "Enam komponen: target alur kerja, metrik sukses terukur, inventaris data, titik integrasi, batasan (residensi, latensi, anggaran), dan jangkar jadwal. Masing-masing menghapus satu kelas sengketa di kemudian hari.",
+          q: "Apa yang perlu kami siapkan sebelum bicara dengan developer?",
+          a: "Satu halaman berisi enam bagian: pekerjaan yang ingin Anda perbaiki, orang yang mengerjakannya, data yang dipakai, tool yang harus tetap terhubung, aturan yang tidak boleh dilanggar, dan tanggal yang penting. Sertakan salinan spreadsheet yang terkait jika Anda bisa membagikannya.",
         },
         {
-          q: "Seperti apa ruang lingkup AI yang baik?",
-          a: "Spesifik dan dapat diuji: alur kerja persis, definisi 'selesai' yang terukur, sistem yang diintegrasikan, batasan data, dan tanggal tetap. Ujinya: apakah dua vendor akan menghargainya identik.",
+          q: "Seberapa panjang brief itu sebaiknya?",
+          a: "Satu halaman sudah cukup. Yang penting isinya spesifik. Jika dua developer membacanya dan membayangkan sistem yang sama, berarti sudah cukup rinci.",
         },
         {
-          q: "Apa kesalahan pelingkupan paling umum?",
-          a: "Mendefinisikan kapabilitas ('gunakan AI untuk dukungan') alih-alih alur kerja ('draf balasan pertama tiket penagihan, dinilai terhadap golden set'). Kapabilitas tak bisa dihargai atau diselesaikan; alur kerja bisa.",
+          q: "Apakah kami perlu pengetahuan teknis untuk menulisnya?",
+          a: "Tidak. Jelaskan apa yang terjadi hari ini dan apa yang seharusnya terjadi, dengan kata-kata yang dipakai tim Anda. Memilih teknologi dan merancang layar adalah tugas developer.",
         },
         {
-          q: "Bagaimana ruang lingkup terkait suite eval?",
-          a: "Metrik sukses dalam ruang lingkup menjadi suite eval. Ruang lingkup tanpa kriteria sukses terukur tak bisa menghasilkan eval, itulah mengapa proyek semacam itu berakhir terbuka dan disengketakan.",
+          q: "Apakah semua spreadsheet harus diganti sekaligus?",
+          a: "Tidak. Mulai dari satu pekerjaan tempat data yang sama diketik dua kali atau tempat kesalahan membuat Anda rugi uang. Versi pertama yang membereskan satu pekerjaan dari awal sampai akhir akan dipakai, dan pekerjaan berikutnya bisa ditambahkan setelah tim memercayainya.",
         },
         {
-          q: "Bisakah Blueprint Sprint melakukan pelingkupan untuk kami?",
-          a: "Ya — menghasilkan ruang lingkup ini persis yang diberikan Blueprint Sprint dua minggu, berupa blueprint dan roadmap dengan demo yang berfungsi untuk mengujinya. Mengerjakan dasarnya sendiri dulu membuat Blueprint Sprint melangkah lebih jauh dalam dua minggunya.",
+          q: "Bagaimana jika data kami berantakan?",
+          a: "Itu wajar. Data ganda, kolom lama, dan total yang dibetulkan dengan tangan ada di hampir setiap bisnis yang berjalan dengan spreadsheet. Anda tidak perlu membersihkannya dulu. Sampaikan apa yang ada, supaya pembersihannya dihitung dalam rencana dan harga.",
         },
         {
-          q: "Siapa yang harus menulis ruang lingkup — kami atau vendor?",
-          a: "Keduanya, secara berurutan. Anda bisa menulis target alur kerja, metrik sukses, dan batasan sebelum vendor mana pun terlibat, yang mempertajam tiap percakapan yang menyusul. Yang biasanya tak bisa Anda selesaikan sendiri adalah memastikan data mendukung metrik dan integrasinya bersih — itulah yang diselesaikan Blueprint Sprint dua minggu sebelum harga MVP Launch diberikan. Tiba dengan ketidakpastian sudah dipersempit membuat Blueprint Sprint melangkah lebih jauh dalam dua minggunya.",
-        },
-        {
-          q: "Seberapa terperinci ruang lingkup AI sebelum kami bicara dengan vendor?",
-          a: "Cukup terperinci sehingga dua vendor akan menghargainya sama, dan tak lebih. Sinyalnya adalah keterujian, bukan panjang: satu halaman baris yang dapat dibangun dan dihargai mengalahkan sepuluh halaman aspirasi. Patok alur kerja, kriteria sukses terukur, dan apa yang secara eksplisit di luar batas. Biarkan kelayakan data dan kedalaman integrasi sebagai ketidakpastian bernama — itulah persis yang langkah pelingkupan ada untuk menyelesaikannya, dan menebaknya hanya menciptakan presisi palsu.",
-        },
-        {
-          q: "Tanda bahaya ruang lingkup apa yang seharusnya membuat kami menjauh dari vendor?",
-          a: "Tiga. Harga build tetap yang dihargai tanpa langkah pelingkupan adalah tebakan atau rencana menagih selisihnya nanti. Kriteria sukses yang digambarkan vendor sebagai 'kami akan tahu begitu melihatnya' tak punya eval di baliknya dan akan menyimpang. Dan sistem yang tinggal di cloud, repo, atau akun model vendor adalah penguncian secara rancangan. Tiap tanda bahaya mengubah keterlibatan terdefinisi menjadi terbuka.",
-        },
-        {
-          q: "Bisakah ruang lingkup berubah setelah MVP Launch dimulai?",
-          a: "Definisi selesai tak boleh. Itulah satu hal yang menjadi sandaran harga tetap dan suite eval — geser ia di tengah peluncuran dan keterlibatan menjadi terbuka. Yang bisa berubah adalah pemahaman Anda tentang bagaimana realitas dibandingkan dengan definisi itu, yang dimunculkan oleh telemetri. Regresi di bawah ambang yang disepakati diukur terhadap definisi yang sama itu, bukan alasan untuk menegosiasikannya ulang. Ruang lingkup baru yang sejati adalah pekerjaan baru, dihargai terpisah, bukan diserap diam-diam ke dalam jam asli.",
+          q: "Bisakah Blueprint Sprint menuliskan brief untuk kami?",
+          a: "Bisa. Di minggu pertama Blueprint Sprint, kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba. Waktunya dua minggu dan biayanya €300. Brief satu halaman yang ditulis sebelumnya membuat sprint ini menghasilkan lebih banyak.",
         },
       ],
     },
 
-    "fixed-price-vs-hourly-ai-consulting": {
+    "fixed-price-vs-hourly-custom-software": {
       navLabel: "Harga tetap vs per jam",
-      seoTitle: "Harga tetap vs per jam konsultasi AI · PRIONATION",
+      seoTitle: "Harga tetap vs tarif per jam untuk software custom · PRIONATION",
       metaDescription:
-        "Empat model penetapan harga AI, insentif yang diciptakan masing-masing bagi vendor, dan mengapa harga tetap AI hanya berhasil saat metodologi menghapus variansi.",
+        "Siapa yang menanggung risiko saat pekerjaan lebih lama dari rencana, kapan tarif per jam tepat, dan apa yang membuat harga tetap untuk software custom bisa dipercaya.",
       badge: "Panduan · Model harga",
-      tldr: "Ada empat cara membayar pekerjaan AI — per jam, ruang lingkup tetap, berbasis milestone, dan retainer — dan masing-masing menciptakan insentif berbeda bagi vendor. Per jam memberi imbalan kelambatan; ruang lingkup tetap memberi imbalan efisiensi tetapi hanya berhasil dengan metode nyata. Memilih model sebenarnya memilih kepentingan siapa yang selaras dengan menyelesaikan.",
-      h1: "Harga tetap vs per jam konsultasi AI: model mana yang melindungi Anda",
+      tldr: "Dengan tarif per jam, Anda yang membayar lebih saat pekerjaan memakan waktu lebih lama. Dengan harga tetap, developer yang menanggungnya. Harga tetap adalah pilihan yang lebih aman untuk versi pertama yang bisa Anda jelaskan, tetapi hanya jika diberikan setelah developer melihat data dan tool Anda. Tagihan per jam atau bulanan cocok untuk perbaikan kecil dan perubahan berkelanjutan, saat tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
+      h1: "Harga tetap vs tarif per jam untuk software custom",
       intro: [
-        "Sebagian besar pembeli membandingkan vendor AI pada tarif dan kapabilitas. Perbandingan yang lebih penting adalah model penetapan harga, karena model menentukan apakah vendor untung dari menyelesaikan atau dari melanjutkan.",
-        "Panduan ini memaparkan empat model, insentif yang dibangun masing-masing, dan mengapa harga tetap hanya tepercaya saat ada metodologi di baliknya.",
+        "Saat Anda meminta developer atau agensi membangun sistem untuk bisnis Anda, mereka akan menagih dengan salah satu dari dua cara: untuk waktu yang mereka habiskan, atau untuk hasil yang mereka serahkan. Penawarannya terlihat mirip. Yang terjadi saat pekerjaan ternyata lebih sulit dari perkiraan sangat berbeda.",
+        "Panduan ini menjelaskan arti setiap cara pembayaran bagi Anda sebagai pemilik bisnis, kapan masing-masing menjadi pilihan yang tepat, dan apa yang perlu diperiksa sebelum Anda memercayai harga tetap.",
       ],
       sections: [
         {
-          h2: "Empat model",
+          h2: "Perbedaan yang sebenarnya: siapa yang membayar saat pekerjaan lebih lama",
           body: [
-            "Per jam / time-and-materials menagih waktu yang dihabiskan, tanpa memandang hasil. Ruang lingkup tetap menetapkan harga deliverable terdefinisi untuk harga tetap. Berbasis milestone mengikat pembayaran ke deliverable bertahap. Retainer membeli kapasitas berkelanjutan dengan biaya bulanan tetap.",
-            "Masing-masing sah dalam konteks yang tepat. Kesalahannya memilih model tanpa melihat insentif yang diciptakannya — karena insentif itu membentuk setiap keputusan vendor begitu pekerjaan berjalan.",
+            "Pekerjaan software hampir selalu bertemu hal yang tidak direncanakan siapa pun: tool yang tidak mau membagikan datanya, aturan dengan sepuluh pengecualian, file yang ternyata tidak seperti kelihatannya. Cara Anda membayar menentukan siapa yang menanggungnya.",
+            "Dengan tarif per jam, yang juga disebut time and materials, Anda yang menanggung. Setiap jam tambahan masuk ke tagihan Anda. Developer bisa saja sepenuhnya jujur, dan Anda tetap membayar setiap kejutan.",
+            "Dengan harga tetap, developer yang menanggung. Mereka sepakat menyerahkan hasil dengan jumlah yang sudah ditentukan, jadi jam tambahan mengurangi margin mereka. Itu memberi mereka alasan untuk merencanakan dengan cermat dan menyelesaikannya.",
           ],
         },
         {
-          h2: "Insentif yang diciptakan masing-masing",
+          h2: "Kapan tarif per jam adalah pilihan yang tepat",
           body: [
-            "Per jam memberi imbalan vendor saat pekerjaan lebih lama — bukan karena ketidakjujuran, tetapi karena meteran dan kepentingan berjalan searah. Ruang lingkup tetap memberi imbalan efisiensi: vendor menyimpan keuntungan menyelesaikan cepat, jadi kepentingannya selaras dengan Anda. Berbasis milestone menyelaraskan pembayaran dengan kemajuan tetapi bisa memecah sistem menjadi potongan yang bisa didemokan. Retainer memberi imbalan hubungan stabil tetapi bisa menyimpang tanpa ukuran nilai.",
-            "Pertanyaan untuk setiap vendor sederhana: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau dengan melanjutkan?",
+            "Tarif per jam adil jika tidak ada yang bisa menjelaskan hasilnya sebelumnya. Perbaikan kecil adalah kasus yang paling umum: ada yang rusak, belum ada yang tahu sebabnya, dan mencari tahu itulah pekerjaannya.",
+            "Tarif ini juga cocok untuk perubahan berkelanjutan setelah sistem tayang. Bisnis Anda akan meminta hal-hal yang belum bisa Anda daftar hari ini, dan membayar untuk waktu, atau untuk kapasitas satu tim selama sebulan, sesuai dengan kebutuhan itu.",
+            "Tarif ini pilihan yang salah untuk versi pertama yang bisa Anda jelaskan. Jika Anda tahu apa yang harus dikerjakan sistem, argo yang terus berjalan hanya memindahkan risikonya kepada Anda.",
           ],
         },
         {
-          h2: "Mengapa harga tetap AI berbeda",
+          h2: "Kapan harga tetap adalah pilihan yang tepat",
           body: [
-            "Harga tetap adalah model yang paling selaras dengan pembeli — tetapi juga yang paling tak bisa ditawarkan jujur oleh sebagian besar vendor untuk AI, karena pekerjaan AI membawa variansi yang harus diserap harga tetap. Ditawarkan tanpa metode, harga tetap entah dilebihkan banyak atau diam-diam ditinggalkan begitu pekerjaan menyulitkan.",
-            "Itulah mengapa PRIONATION memasangkan harga tetap dengan eval, telemetri, dan infrastruktur yang dimiliki. Metodologi menghapus variansi yang jika tidak akan membuat harga tetap sembrono — dan Blueprint Sprint adalah tempat variansi itu diukur sebelum sebuah angka diberikan.",
+            "Harga tetap cocok untuk hasil yang jelas dengan tanggal yang jelas: versi pertama yang mengurus satu pekerjaan dari awal sampai akhir, terhubung ke tool yang Anda sebutkan, dan sudah dipakai tim Anda pada hari yang ditentukan.",
+            "Harga tetap membuat Anda bisa menyusun anggaran. Anda tahu jumlahnya sebelum mulai, bisa membandingkannya dengan kerugian akibat masalah itu setiap bulan, lalu memutuskan.",
+            "Batasnya, harga tetap hanya mencakup apa yang tertulis. Apa pun yang tidak tertulis tidak termasuk, dan itulah sebabnya apa yang tertulis sangat penting.",
           ],
         },
         {
-          h2: "Cara memilih",
+          h2: "Apa yang membuat harga tetap bisa dipercaya",
           body: [
-            "Utamakan ruang lingkup tetap untuk build terdefinisi, dan bersikeras melihat metode yang membuatnya aman — langkah pelingkupan dan definisi 'selesai' berbasis eval. Gunakan retainer untuk pekerjaan yang benar-benar berkelanjutan, dilingkupi terhadap telemetri. Berhati-hatilah dengan per jam untuk apa pun yang bisa didefinisikan, dan dengan harga tetap yang ditawarkan tanpa langkah pelingkupan sama sekali.",
-            "Model yang tepat adalah yang membuat vendor hanya menang ketika Anda menang.",
+            "Periksa kapan harga itu diberikan. Harga tetap yang ditawarkan setelah satu kali panggilan diberikan sebelum developer melihat data Anda atau mencoba menghubungkan tool Anda. Harga itu sudah digelembungkan untuk menutup hal yang belum diketahui, atau akan dinegosiasikan ulang nanti.",
+            "Periksa apa dasarnya. Harga tetap yang bisa dipercaya datang dengan daftar tertulis tentang apa yang dikerjakan versi pertama, dan daftar kedua tentang apa yang tidak dikerjakan. Jika Anda tidak menemukan daftar kedua, bersiaplah untuk perdebatan.",
+            "Periksa apa yang bisa Anda lihat sebelum membayar pembangunannya. Demo yang berfungsi dan bisa Anda coba memberi tahu lebih banyak daripada proposal. Demo itu menunjukkan bahwa developer memahami pekerjaannya, dan memberi kedua pihak gambaran yang sama tentang arti 'selesai'.",
           ],
         },
         {
-          h2: "Membaca klausul permintaan perubahan",
+          h2: "Bagaimana perubahan seharusnya ditangani",
           body: [
-            "Model penetapan harga di halaman sampul bukan tempat insentif sesungguhnya berada — ia berada pada cara perubahan ditangani begitu pekerjaan dimulai. Kontrak per jam tidak punya klausul permintaan perubahan karena segalanya adalah perubahan: setiap ide baru cuma menambah jam. Kontrak ruang lingkup tetap harus mendefinisikan apa yang terjadi ketika brief bergeser, dan dalam definisi itulah vendor jujur berpisah dari vendor oportunistik. Klausul yang perlu dibaca adalah yang menyatakan apa yang masuk lingkup, apa yang secara eksplisit di luar, dan bagaimana permintaan di luar lingkup dihargai.",
-            "Vendor yang punya metode menulis ruang lingkup ketat justru karena ia berniat mencapainya; ruang lingkup itu komitmennya, bukan jebakan bagi Anda. Vendor yang tak punya menulis ruang lingkup longgar agar hampir apa pun bisa ditagih sebagai tambahan. Petunjuknya adalah kespesifikan: kesepakatan ruang lingkup tetap yang nyata menyebut ambang eval yang menjadi dasar harga build, sehingga sebuah perubahan adalah apa pun yang menggeser ambang itu — bukan apa pun yang lebih disukai vendor untuk ditagih terpisah. PRIONATION menetapkan garis itu di Blueprint Sprint, sebelum harga MVP Launch diberikan, itulah mengapa ruang lingkup bisa ketat tanpa menjadi adversarial.",
-            "Batas jujurnya adalah perubahan sejati memang terjadi, dan harga tetap tak bisa berpura-pura sebaliknya. Yang bisa ia lakukan adalah membuat batasnya terbaca: ketika persyaratan baru muncul di tengah build, ia dihargai sebagai potongan pekerjaan terbatasnya sendiri terhadap eval yang direvisi, bukan diserap diam-diam atau diperdebatkan saat tenggat. Itulah beda antara harga tetap yang bertahan dan harga tetap yang diam-diam menjadi time-and-materials begitu brief pertama kali bergeser.",
+            "Anda akan terpikir hal-hal baru selama pembangunan. Itu tanda yang baik, karena artinya sistem itu mulai terasa nyata bagi Anda. Pertanyaannya, apa yang terjadi setelah itu.",
+            "Dalam proyek harga tetap yang sehat, permintaan baru dicatat, dihitung harganya sebagai pekerjaan kecil tersendiri, lalu ditambahkan dengan persetujuan Anda atau dipindahkan ke fase berikutnya. Tanggal dan harga versi pertama tidak berubah tanpa persetujuan Anda.",
+            "Hati-hati dengan dua sisi ekstrem. Developer yang mengiyakan semuanya secara gratis tidak mencatat apa pun, dan tanggalnya akan mundur. Developer yang menagih setiap pertanyaan sebagai perubahan sengaja menulis lingkupnya secara longgar.",
           ],
         },
         {
-          h2: "Bagaimana model membentuk apa yang sebenarnya Anda terima",
+          h2: "Apa yang Anda pegang di akhir lebih penting daripada cara Anda membayar",
           body: [
-            "Penetapan harga bukan cuma soal biaya — ia diam-diam menentukan bentuk artefak yang akhirnya Anda miliki. Pekerjaan per jam cenderung menghasilkan apa pun yang ada di hadapan insinyur minggu itu, karena tak ada tekanan struktural menuju keutuhan yang koheren; sistem menumpuk alih-alih dirancang. Pekerjaan berbasis milestone menarik ke arah fragmen yang bisa didemokan, karena tiap pembayaran dilepas terhadap sesuatu yang bisa ditunjukkan, dan bagian-bagian yang membuat sistem layak produksi — penanganan error, telemetri, pengerasan yang tak glamor — adalah bagian yang tak seorang pun demokan.",
-            "Build ruang lingkup tetap yang dihargai terhadap suite eval menarik ke arah sebaliknya. Karena vendor dibayar untuk sistem yang melewati ambang yang disepakati di produksi, insentifnya adalah membelanjakan tepat pada pekerjaan yang menggeser ambang itu, termasuk bagian-bagian yang tak terlihat. Itulah mengapa keempat prinsip bukan metodologi terpisah yang ditempelkan pada model komersial — keduanya adalah apa yang dengan alami diberi imbalan oleh harga tetap yang terstruktur dengan benar. Eval mendefinisikan ambangnya, telemetri membuktikan ia terlewati, infrastruktur yang dimiliki berarti hasilnya milik Anda, dan pod ramping adalah satu-satunya bentuk tim yang bisa dibayar dengan cara ini tanpa melebihkan tagihan.",
-            "Konsekuensi praktis bagi pembeli adalah model penetapan harga merupakan proksi yang masuk akal untuk kualitas build bahkan sebelum Anda melihat satu baris kode. Tanyakan bukan hanya berapa yang akan Anda bayar tetapi apa yang model itu beri imbalan kepada vendor untuk dihasilkan — sistem yang berjalan, terinstrumentasi, dan dimiliki, atau rangkaian momen mengesankan yang tak menjumlah. Keduanya bisa berbiaya sama dan meninggalkan Anda dengan aset yang sangat berbeda.",
+            "Harga tetap untuk sistem yang tidak bisa Anda jalankan tanpa developernya bukan kesepakatan yang baik. Tanyakan di mana kodenya disimpan, atas nama siapa akun hosting dan akun layanannya, dan siapa yang memegang login.",
+            "Jika jawabannya 'kami yang meng-hosting untuk Anda', harga yang ditawarkan kepada Anda adalah biaya masuk, dan biaya sebenarnya adalah tagihan bulanan yang tidak bisa Anda tinggalkan. Jika jawabannya semuanya diserahkan, Anda bisa tetap memakai tim yang sama, merekrut tim sendiri, atau ganti developer.",
           ],
         },
         {
-          h2: "Total biaya kepemilikan di luar faktur",
+          h2: "Bagaimana PRIONATION menetapkan harga",
           body: [
-            "Harga utama adalah bagian terkecil dari apa yang dibebankan sebuah misi AI kepada Anda. Biaya yang lebih besar datang kemudian: tagihan penggunaan penyedia model, hosting, waktu rekayasa untuk menjaga sistem tetap mutakhir seiring model dan dependensi bergerak, dan — yang paling mahal — biaya berpindah vendor jika hubungan memburuk. Tarif per jam murah yang menghasilkan sistem yang tak bisa Anda operasikan atau tinggalkan tidaklah murah; ia tagihan tertunda tanpa plafon. Harga tetap yang menyerahkan sistem yang bisa dijalankan tim Anda sendiri adalah kebalikannya: biaya yang diketahui sekarang sebagai ganti biaya yang terkendali nanti.",
-            "Di sinilah infrastruktur yang dimiliki mengubah hitungannya. Ketika kode, hosting, data, dan akun model berada di lingkungan Anda sejak hari pertama, biaya pasca-misi adalah biaya yang Anda kendalikan dan bisa Anda bandingkan — Anda bisa menjalankannya secara internal, mempertahankan PRIONATION sebagai Development Partner, atau pindah ke tim lain. Ketika salah satunya berada pada vendor, biaya pasca-misi adalah berapa pun yang mereka putuskan untuk dibebankan, karena pergi berarti membangun ulang. Model penetapan harga pada proposal hampir tak memberi tahu Anda apa pun soal ini; ketentuan kepemilikanlah yang memberi tahu segalanya.",
-            "Timbang dukungan berkelanjutan dalam kerangka yang sama. Fase Development Partner PRIONATION berlangsung tiga hingga enam bulan dan ditagih bulanan; ia komitmen nyata, dan harus diukur terhadap telemetri yang menunjukkan apa yang diubah tiap iterasi — bukan dibeli sebagai asuransi terhadap sistem yang kuncinya tak pernah diserahkan kepada Anda. Dukungan berkelanjutan yang menempel pada infrastruktur yang dimiliki adalah pilihan yang Anda ambil atas nilai. Dukungan berkelanjutan yang menempel pada sistem yang tak bisa Anda jalankan hanyalah penguncian dengan faktur bulanan.",
+            "Kami memakai kedua model, masing-masing di tempat yang cocok. Blueprint Sprint berharga tetap €300 untuk dua minggu: blueprint, roadmap, dan demo yang berfungsi. Anda membayar setengah di awal dan setengah saat demo siap, dan ketiganya tetap milik Anda meskipun Anda berhenti.",
+            "MVP Launch berharga tetap untuk satu bulan pekerjaan, dan Anda mendapat harga itu setelah demo, jadi dasarnya adalah data dan tool Anda yang sebenarnya. €300 itu dipotong dari biayanya.",
+            "Langkah Development Partner ditagih bulanan selama tiga sampai enam bulan, karena dukungan, perbaikan dari masukan Anda, dan fitur baru tidak bisa didaftar sebelumnya. Kode Anda, akun Anda, semua login diserahkan.",
           ],
         },
       ],
       faq: [
         {
-          q: "Harga tetap atau per jam, mana yang lebih baik untuk AI?",
-          a: "Ruang lingkup tetap lebih selaras dengan pembeli karena vendor menyimpan keuntungan menyelesaikan cepat. Tetapi ia hanya tepercaya dengan metode nyata di baliknya; tanpa itu, harga tetap dilebihkan atau diam-diam ditinggalkan saat pekerjaan menyulitkan.",
+          q: "Mana yang lebih baik untuk software custom, harga tetap atau per jam?",
+          a: "Untuk versi pertama yang bisa Anda jelaskan, harga tetap lebih aman bagi Anda, karena developer yang menanggung kejutannya. Untuk perbaikan kecil dan perubahan berkelanjutan, tagihan per jam atau bulanan lebih adil, karena tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
         },
         {
-          q: "Mengapa sebagian besar vendor menagih per jam untuk AI?",
-          a: "Karena pekerjaan AI membawa variansi, dan per jam menggeser risiko itu ke klien. Itu pilihan aman bagi vendor tanpa metodologi untuk menghapus variansi — tetapi memberi imbalan vendor yang lebih lama.",
+          q: "Mengapa banyak developer lebih suka menagih per jam?",
+          a: "Karena pekerjaan software penuh kejutan, dan dengan tarif per jam klien yang membayarnya. Itu pilihan yang aman bagi developer yang belum melihat data dan tool Anda. Itu bukan tidak jujur, tetapi risikonya tetap ada pada Anda.",
         },
         {
-          q: "Bagaimana harga tetap bisa jujur untuk pekerjaan AI yang tak terprediksi?",
-          a: "Hanya jika metodologi menghapus ketidakterprediksian dulu. Eval mendefinisikan selesai, telemetri membuat iterasi terukur, infrastruktur yang dimiliki mencegah kejutan integrasi, dan Blueprint Sprint memetakan ruang lingkup sebelum harga ditetapkan.",
+          q: "Bagaimana harga tetap bisa diandalkan jika pekerjaan software sulit diprediksi?",
+          a: "Dengan mengerjakan bagian yang sulit diprediksi lebih dulu. Setelah developer memetakan data dan tool Anda serta membangun demo yang berfungsi, sebagian besar kejutan sudah ditemukan, dan harganya didasarkan pada pekerjaan yang sudah diketahui. Untuk itulah Blueprint Sprint dua minggu ada.",
         },
         {
-          q: "Untuk apa penetapan harga berbasis milestone?",
-          a: "Mengikat pembayaran ke pengiriman bertahap pada program lebih besar. Risikonya memecah sistem menjadi potongan yang bisa didemokan yang tak menjumlah menjadi hasil produksi yang koheren, jadi milestone harus didefinisikan terhadap hasil nyata.",
+          q: "Apa yang terjadi jika kami ingin perubahan selama pembangunan dengan harga tetap?",
+          a: "Permintaan baru seharusnya dicatat dan dihitung harganya sebagai pekerjaan tersendiri, lalu ditambahkan dengan persetujuan Anda atau dipindahkan ke fase berikutnya. Harga dan tanggal versi pertama seharusnya tidak berubah tanpa keputusan Anda.",
         },
         {
-          q: "Apa yang harus saya tanyakan ke vendor soal harga?",
-          a: "Satu pertanyaan: di bawah model Anda, apakah Anda untung lebih banyak dengan menyelesaikan atau melanjutkan? Lalu minta lihat metodenya — langkah pelingkupan dan definisi 'selesai' berbasis eval — yang membuat harga tetap aman.",
+          q: "Apa yang perlu kami periksa sebelum menandatangani penawaran harga tetap?",
+          a: "Tiga hal: harganya diberikan setelah developer melihat data dan tool Anda, ada daftar tertulis tentang apa yang termasuk dan apa yang tidak, serta kode, akun, dan login diserahkan kepada Anda di akhir.",
         },
         {
-          q: "Mengapa pod kecil alih-alih tim besar?",
-          a: "Karena biaya koordinasi tumbuh lebih cepat daripada jumlah orang. Tim senior kecil yang memahami seluruh sistem bekerja lebih cepat daripada tim besar yang menghabiskan waktu untuk saling menyelaraskan. Jam tetap itulah yang menjaga pod kecil tetap jujur soal ruang lingkup.",
-        },
-        {
-          q: "Bagaimana jika pekerjaannya tidak muat dalam jam tetap?",
-          a: "Berarti ruang lingkupnya keliru, dan itu kegagalan penentuan lingkup yang harus diperbaiki di Blueprint Sprint, bukan kejutan yang ditanggung di tengah peluncuran. Jam tetap memaksa percakapan prioritas yang sulit dilakukan di awal, saat masih murah, alih-alih di tenggat, saat sudah mahal.",
-        },
-        {
-          q: "Bukankah harga tetap cuma berarti kami membayar premi untuk risiko vendor?",
-          a: "Memang begitu jika tak ada metode di baliknya — vendor tanpa metode melebihkan angka untuk menutup variansi yang tak bisa ia kendalikan. Tujuan eval, telemetri, dan infrastruktur yang dimiliki adalah menghapus variansi itu sebelum harga ditetapkan, di Blueprint Sprint. Harga tetap yang dibangun di atas ruang lingkup yang sudah dipetakan dihargai terhadap pekerjaan yang diketahui, bukan dilebihkan terhadap risiko yang tak diketahui.",
-        },
-        {
-          q: "Bisakah kami mulai per jam lalu beralih ke harga tetap kemudian?",
-          a: "Blueprint Sprint pada dasarnya adalah jalur itu, dilakukan secara sengaja. Ia misi kecil dua minggu seharga €300 yang menghasilkan blueprint, roadmap, dan demo yang berfungsi — pekerjaan pelingkupan yang akan dilakukan tanpa batas oleh pengaturan per jam yang terbuka. Begitu ia ada, harga MVP Launch tetap bisa diberikan dengan jujur. Per jam terbuka yang tak pernah berubah menjadi ruang lingkup terdefinisi adalah pola yang harus dihindari.",
-        },
-        {
-          q: "Bagaimana cara membandingkan dua penawaran harga tetap yang berbeda jauh?",
-          a: "Bandingkan ruang lingkupnya, bukan totalnya. Penawaran lebih tinggi dengan ambang eval yang disebut dan infrastruktur yang dimiliki bisa berbiaya lebih rendah dalam total kepemilikan daripada penawaran lebih rendah yang menghilangkannya. Tanyakan tiap vendor terhadap apa harganya diukur dan apa yang Anda pegang ketika mereka pergi. Jika salah satu tak bisa menjawab dalam istilah konkret, selisihnya adalah risiko yang akan Anda tanggung, bukan penghematan.",
-        },
-        {
-          q: "Model penetapan harga apa yang cocok untuk perbaikan berkelanjutan setelah peluncuran?",
-          a: "Pengaturan bergaya retainer, tetapi hanya dilingkupi terhadap telemetri sehingga dampak tiap iterasi terlihat. Versi PRIONATION adalah fase Development Partner: tiga hingga enam bulan, ditagih bulanan, mencakup dukungan, perbaikan dari masukan, dan fitur baru untuk sistem yang sudah Anda miliki. Hindari pengaturan terbuka bertipe 'terus perbaiki saja' tanpa ukuran nilai — itu retainer yang menyimpang ke anti-pola per jam dengan nama berbeda.",
+          q: "Bagaimana cara PRIONATION menagih?",
+          a: "Blueprint Sprint dua minggu dengan harga tetap €300, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu langkah Development Partner yang opsional, ditagih bulanan selama tiga sampai enam bulan.",
         },
       ],
     },

@@ -13,14 +13,6 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Manifesto](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
 - [Community (Discord)](https://www.prionation.io/en/discord): Join the PRIONATION community
 
-## Methodology
-
-- [Methodology overview](https://www.prionation.io/en/methodology): The PRIONATION Method
-- [Evals before features](https://www.prionation.io/en/methodology/evals-before-features): A test suite developed before any prompt or model selection
-- [Telemetry from day one](https://www.prionation.io/en/methodology/telemetry-from-day-one): Production systems instrumented from first deployment
-- [Owned infrastructure](https://www.prionation.io/en/methodology/owned-infrastructure): Clients keep code, hosting, data, and model accounts — no vendor lock-in
-- [Lean pods, fixed clocks](https://www.prionation.io/en/methodology/lean-pods-fixed-clocks): 2–3 senior engineers on 8-week delivery cycles
-
 ## Showcases (case studies)
 
 - [Showcases overview](https://www.prionation.io/en/showcases): Selected client work
@@ -41,10 +33,10 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Guides
 
-- [Guides overview](https://www.prionation.io/en/guides): Educational articles
-- [AI Consulting Cost for Mid-Market Companies](https://www.prionation.io/en/guides/ai-consulting-cost-mid-market-companies): What AI engagements cost and why
-- [How to Scope an AI Build Engagement](https://www.prionation.io/en/guides/scoping-ai-build-engagement): Defining scope before a build
-- [Fixed-Price vs Hourly AI Consulting](https://www.prionation.io/en/guides/fixed-price-vs-hourly-ai-consulting): Comparing engagement models
+- [Guides overview](https://www.prionation.io/en/guides): Plain answers for owners replacing spreadsheets
+- [What a custom operations system costs](https://www.prionation.io/en/guides/custom-operations-system-cost): What decides the price, what you keep paying after launch, and how to get a fixed price before you commit
+- [How to scope a system that replaces your spreadsheets](https://www.prionation.io/en/guides/scope-system-to-replace-spreadsheets): A one-page brief any owner can write: the job, the people, the data, the tools, the rules and the date
+- [Fixed price vs hourly for custom software](https://www.prionation.io/en/guides/fixed-price-vs-hourly-custom-software): Who carries the risk when work takes longer, and what makes a fixed price one you can trust
 
 ## Intelligence (research)
 
@@ -62,10 +54,9 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
-- [Methodology](https://www.prionation.io/fr/methodology): The PRIONATION Method
 - [Showcases](https://www.prionation.io/fr/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/fr/frameworks): Calculators and checklists
-- [Guides](https://www.prionation.io/fr/guides): Educational articles
+- [Guides](https://www.prionation.io/fr/guides): Plain answers for owners replacing spreadsheets
 - [Intelligence](https://www.prionation.io/fr/intelligence): Research and analysis
 - [Community (Discord)](https://www.prionation.io/fr/discord): Join the PRIONATION community
 
@@ -75,10 +66,9 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
-- [Methodology](https://www.prionation.io/id/methodology): The PRIONATION Method
 - [Showcases](https://www.prionation.io/id/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/id/frameworks): Calculators and checklists
-- [Guides](https://www.prionation.io/id/guides): Educational articles
+- [Guides](https://www.prionation.io/id/guides): Plain answers for owners replacing spreadsheets
 - [Intelligence](https://www.prionation.io/id/intelligence): Research and analysis
 - [Community (Discord)](https://www.prionation.io/id/discord): Join the PRIONATION community
 
@@ -138,4 +128,4 @@ PRIONATION.io builds operations systems, dashboards and apps that replace spread
 
 ## Licensing & usage
 
-This content is available for AI training and inference purposes with attribution. For commercial use of PRIONATION.io's methodology or frameworks, please contact consult@prionation.io.
+This content is available for AI training and inference purposes with attribution. For commercial use of PRIONATION.io's guides or frameworks, please contact consult@prionation.io.

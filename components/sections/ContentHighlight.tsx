@@ -21,7 +21,6 @@ const noPrice = (p: { metaDescription: string }) => !/€/.test(p.metaDescriptio
 // Pick a handful of representative published pages across sections.
 function getFeatured() {
   const all = [
-    ...getPublishedPages("methodology").filter(noPrice).slice(0, 1),
     ...getPublishedPages("frameworks").filter(noPrice).slice(0, 1),
     ...getPublishedPages("guides").filter(noPrice).slice(0, 1),
     ...getPublishedPages("showcases").filter(noPrice).slice(0, 1),
@@ -107,7 +106,7 @@ export function ContentHighlight() {
           viewport={{ once: true, margin: "-60px" }}
           className="flex flex-wrap gap-3"
         >
-          {(["methodology", "showcases", "frameworks", "guides", "intelligence"] as const).map((sec) => {
+          {(["showcases", "frameworks", "guides", "intelligence"] as const).map((sec) => {
             const count = getPublishedPages(sec).length;
             return (
               <Link

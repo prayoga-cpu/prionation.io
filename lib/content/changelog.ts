@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.14.0";
+export const CURRENT_VERSION = "3.14.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.14.1",
+    bump: "patch",
+    date: "2026-12-02",
+    title: "Guides rewritten for owners replacing spreadsheets; methodology section retired",
+    items: [
+      "The three guides were written for buyers of AI consulting, while the homepage speaks to owners of 20 to 200 person businesses that run on spreadsheets. They are rewritten for that owner, in plain words, in English, French and Indonesian: what a custom operations system costs, how to scope a system that replaces your spreadsheets, and fixed price vs hourly for custom software.",
+      "The guides have new addresses that match their subject, and each old address redirects permanently to the guide that answers the same question.",
+      "The methodology section (four engineering-principle pages and its index) is retired. Its addresses redirect permanently to the Blueprint Sprint page, and it is removed from the footer, the category lists, the sitemap, the in-article links and llms.txt.",
+      "Guides no longer link to the AI engineering glossary, and the case studies for Epidom, Expeditop and ACTE each link to one of the new guides.",
+    ],
+  },
   {
     version: "3.14.0",
     bump: "minor",

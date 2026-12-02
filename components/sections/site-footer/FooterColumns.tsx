@@ -214,11 +214,6 @@ export function FooterColumns() {
 
 
           <li>
-            <Link href="/methodology" className={LINK_CLS}>
-              Methodology
-            </Link>
-          </li>
-          <li>
             <Link href="/showcases" className={LINK_CLS}>
               Showcases
             </Link>

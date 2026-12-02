@@ -11,331 +11,6 @@ export const pagesFr: LocalePages = {
     anchorLabel: "Ingénierie produit IA",
   },
 
-  methodology: {
-    "evals-before-features": {
-      navLabel: "Les evals avant les fonctionnalités",
-      seoTitle: "Les evals avant les fonctionnalités · PRIONATION",
-      metaDescription:
-        "Pourquoi PRIONATION écrit la suite d'evals avant le prompt — le principe d'ingénierie qui rend honnête l'IA de production à prix fixe.",
-      badge: "Méthodologie · 01",
-      tldr: "Les evals avant les fonctionnalités, c'est écrire la suite de tests qui définit « fonctionne » avant de construire l'IA qui doit la réussir. C'est le principe qui rend possible un prix fixe : sans mesure convenue du « terminé », ni le client ni le constructeur ne peuvent dire si le système a réussi.",
-      h1: "Les evals avant les fonctionnalités : la suite de tests avant le prompt",
-      intro: [
-        "Dans le logiciel classique, les tests vérifient que le code fait ce qu'il doit. En IA, l'équivalent — les evals — fait quelque chose de plus fondamental : il définit ce que « doit » signifie pour un système probabiliste. PRIONATION les écrit en premier, avant de choisir le moindre prompt ou modèle.",
-        "Ce n'est pas une préférence de processus. C'est le mécanisme qui permet à une mission à périmètre et prix fixes d'être honnête, parce que la définition du succès est convenue et mesurable avant le début du build.",
-      ],
-      sections: [
-        {
-          h2: "Ce que signifie ce principe",
-          body: [
-            "Une eval est un test reproductible qui note la sortie d'un système d'IA selon une norme définie : un ensemble d'entrées représentatives, un comportement attendu et une méthode de notation. Une suite d'evals transforme la question vague « l'IA est-elle assez bonne ? » en un chiffre convenu à l'avance par tous.",
-            "Les écrire d'abord inverse l'ordre habituel. Au lieu de construire une fonctionnalité puis de se demander si elle marche, PRIONATION précise ce que « marche » veut dire — le jeu de données de référence, les seuils de réussite, les cas d'échec — et ne construit qu'ensuite le système pour y répondre.",
-          ],
-        },
-        {
-          h2: "L'anti-modèle",
-          body: [
-            "Le mode d'échec courant est le développement piloté par la démo : un prototype impressionne sur quelques entrées triées sur le volet, tout le monde s'enthousiasme, et on déploie. En production, il rencontre des entrées que personne n'a testées, échoue en silence, et le débat devient subjectif — « le modèle se trompe » contre « le prompt est bon » — sans norme commune pour trancher.",
-            "Sans evals, il n'y a pas non plus de garantie honnête. Si le « terminé » n'a jamais été défini, impossible de dire si une régression ultérieure est un bug à corriger gratuitement ou un nouveau travail à chiffrer. L'absence d'evals est ce qui rend la plupart des missions d'IA discrètement sans fin.",
-          ],
-        },
-        {
-          h2: "Comment PRIONATION l'applique",
-          body: [
-            "Chaque MVP Launch commence par construire un jeu de données de référence à partir d'entrées réelles et représentatives, et par définir la grille de notation de chacune — correspondance exacte lorsque c'est pertinent, notation par modèle lorsque le jugement est nécessaire, avec des seuils explicites. Celles-ci deviennent des contrôles de non-régression automatisés exécutés en CI à chaque changement.",
-            "La définition de « fonctionne » est convenue pendant le Blueprint Sprint de deux semaines, en même temps que le plan, la feuille de route et une démo fonctionnelle à tester, avant que le prix du MVP Launch soit donné. C'est délibéré : cette définition est le contrat, et la suite d'evals est la façon de la mesurer. C'est ce sur quoi le prix fixe est calculé.",
-          ],
-        },
-        {
-          h2: "Comment cela se relie aux trois autres principes",
-          body: [
-            "Les evals alimentent la télémétrie : la même logique de notation qui valide le build s'exécute sur le trafic de production, de sorte que la performance en direct est mesurée à la même aune que le build. Elles dépendent de l'infrastructure possédée, car le jeu de données de référence et le harnais d'evals sont des actifs du client livrés avec le code.",
-            "Et elles rendent les pods réduits possibles. Une petite équipe peut avancer vite précisément parce que la suite d'evals détecte automatiquement les régressions, supprimant le contrôle qualité manuel qui ralentirait sinon une petite équipe senior.",
-          ],
-        },
-        {
-          h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
-          body: [
-            "Un prix fixe n'est honnête que si le « terminé » est défini avant que le chiffre soit convenu. Les evals sont cette définition. Elles transforment un problème de recherche ouvert en un problème d'ingénierie borné : construire le système qui dépasse le seuil sur la suite convenue.",
-            "C'est pourquoi PRIONATION convient de la définition du terminé pendant le Blueprint Sprint, avant que le MVP Launch soit chiffré. Une fois qu'elle existe, le MVP Launch est dérisqué des deux côtés — le périmètre ne peut pas s'étendre en silence, et le résultat ne peut pas être contesté.",
-          ],
-        },
-        {
-          h2: "Là où les équipes se trompent",
-          body: [
-            "L'erreur la plus courante est de traiter les evals comme une étape de QA à la fin plutôt que comme la spécification au départ. Écrites en dernier, elles ne font que confirmer ce qui a déjà été construit ; écrites en premier, elles contraignent ce qui sera construit. L'ordre est tout l'enjeu.",
-            "La deuxième erreur est de juger au feeling — une poignée d'exemples triés sur le volet qui font bonne figure en démo. Une vraie suite inclut les entrées qui cassent le système : les cas limites, les formulations adverses, les formats que personne n'avait prévus. Ce sont ces cas qui décident si un système survit au contact de la production.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Qu'est-ce qu'une eval en IA ?",
-          a: "Un test reproductible qui note la sortie d'un système d'IA selon une norme définie — un ensemble d'entrées représentatives, un comportement attendu et une méthode de notation. Les evals transforment « l'IA est-elle assez bonne ? » en un chiffre convenu.",
-        },
-        {
-          q: "Pourquoi écrire les evals avant le prompt ?",
-          a: "Parce que l'eval définit ce que « fonctionne » signifie. L'écrire d'abord rend le succès mesurable et convenu avant le build, ce qui permet un prix fixe. Construire d'abord et tester ensuite laisse le « terminé » indéfini.",
-        },
-        {
-          q: "En quoi cela rend-il un prix fixe possible ?",
-          a: "Un prix fixe n'est honnête que si la ligne d'arrivée est définie à l'avance. La suite d'evals est cette ligne d'arrivée : le MVP Launch est chiffré sur sa réussite, donc le périmètre ne peut pas s'étendre en silence.",
-        },
-        {
-          q: "Les evals ralentissent-elles le build ?",
-          a: "Elles l'accélèrent. Les contrôles d'evals automatisés en CI détectent les régressions instantanément, supprimant les cycles de QA manuels. C'est ce qui permet à une petite équipe senior d'avancer vite sans rien casser.",
-        },
-        {
-          q: "À qui appartient la suite d'evals ?",
-          a: "Au client. Le jeu de données de référence et le harnais d'evals sont livrés avec le code dans le cadre de l'infrastructure possédée, de sorte que la même norme continue de tourner après la fin de la mission.",
-        },
-        {
-          q: "Que contient réellement une suite d'evals ?",
-          a: "Trois choses : un jeu de données de référence d'entrées représentatives, le comportement attendu ou les critères d'acceptation pour chacune, et une méthode de notation qui transforme les sorties brutes en réussite, échec ou chiffre. Le plus difficile est rarement l'outillage — c'est de s'accorder sur ce qu'est une bonne réponse.",
-        },
-        {
-          q: "Peut-on écrire des evals quand les besoins sont encore flous ?",
-          a: "Écrire les evals est la façon dont des besoins flous deviennent concrets. Spécifier les entrées, les sorties attendues et les seuils met l'ambiguïté au grand jour tant qu'elle est encore peu coûteuse à lever — bien avant qu'elle ne surgisse comme un incident de production.",
-        },
-      ],
-    },
-
-    "telemetry-from-day-one": {
-      navLabel: "La télémétrie dès le premier jour",
-      seoTitle: "La télémétrie dès le premier jour · PRIONATION",
-      metaDescription:
-        "Comment PRIONATION instrumente l'IA de production dès le premier déploiement — la pratique d'observabilité qui met fin aux débats « le modèle se trompe ».",
-      badge: "Méthodologie · 02",
-      tldr: "La télémétrie dès le premier jour, c'est instrumenter un système d'IA pour enregistrer ce qu'il a fait, sur quelle entrée et avec quelle qualité — dès sa toute première requête en production. Cela transforme « le modèle semble bizarre » en preuves, et c'est ainsi que la phase Development Partner et chaque itération ultérieure restent ancrées dans le réel plutôt que dans l'opinion.",
-      h1: "La télémétrie dès le premier jour : les données de production avant l'opinion",
-      intro: [
-        "La plupart des systèmes d'IA sont déployés à l'aveugle. Ils produisent des sorties, ces sorties atteignent les utilisateurs, et personne ne peut dire ensuite ce que le système a réellement fait ni pourquoi. PRIONATION instrumente dès la première requête, pour que le système s'explique lui-même.",
-        "La télémétrie, c'est la différence entre itérer sur des données et itérer sur des anecdotes. C'est aussi ce qui fait de la suite d'evals une chose vivante plutôt qu'une porte franchie une seule fois.",
-      ],
-      sections: [
-        {
-          h2: "Ce que signifie ce principe",
-          body: [
-            "La télémétrie est l'enregistrement structuré d'un système d'IA en production : l'entrée reçue, la sortie produite, la version du modèle et du prompt, les scores liés aux evals, la latence, le coût et toute correction humaine. Elle est journalisée dès le premier déploiement, pas ajoutée après une panne.",
-            "L'objectif est l'observabilité — pouvoir répondre, pour toute décision prise par le système en production, à ce qui s'est passé et si la norme a été respectée, sans rejouer ni deviner.",
-          ],
-        },
-        {
-          h2: "L'anti-modèle",
-          body: [
-            "Le mode d'échec est la plainte intraçable. Une partie prenante dit que l'IA « se dégrade », et sans télémétrie l'équipe ne peut ni le confirmer, ni le localiser, ni le mesurer. Le débogage devient de l'archéologie, et les changements se font sur des intuitions qui peuvent empirer les choses.",
-            "Le second anti-modèle est la journalisation cosmétique : tout capturer sans rien d'utile — des vidages bruts de requêtes sans scores, sans versions, sans lien avec les critères d'evals — de sorte que les données existent mais ne peuvent répondre à la seule question qui compte : est-ce toujours assez bon ?",
-          ],
-        },
-        {
-          h2: "Comment PRIONATION l'applique",
-          body: [
-            "L'instrumentation fait partie du build, pas d'un après-coup. Chaque interaction de production est journalisée avec l'entrée, la sortie, la version du modèle et du prompt, et les mêmes scores que la suite d'evals, de sorte que la qualité en production est suivie à la même aune que le build. Les coûts et la latence sont suivis en parallèle, car en production ce sont aussi des attributs de qualité.",
-            "Le pipeline de télémétrie écrit dans l'infrastructure du client. Des tableaux de bord font apparaître la dérive par rapport aux seuils d'evals, et les cas signalés réalimentent le jeu de données de référence, bouclant la boucle entre la réalité de la production et l'itération suivante.",
-          ],
-        },
-        {
-          h2: "Comment cela se relie aux trois autres principes",
-          body: [
-            "La télémétrie est la moitié « en exécution » des evals : la suite définit la norme, la télémétrie la mesure en continu sur le trafic réel. Elle réside sur l'infrastructure possédée, de sorte que l'enregistrement opérationnel — souvent l'actif le plus précieux qu'un build produit — appartient au client.",
-            "Elle maintient aussi l'honnêteté des pods réduits dans la durée. Un accompagnement continu ne vaut la peine d'être payé que si son effet est visible ; la télémétrie rend l'impact de chaque itération mesurable, de sorte que le travail du Development Partner est jugé sur l'évolution de chiffres réels.",
-          ],
-        },
-        {
-          h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
-          body: [
-            "Les corrections après le lancement n'ont aucun sens sans télémétrie. Pour corriger ce qui est passé sous les seuils d'evals, il faut pouvoir voir, en production, si c'est le cas. La télémétrie est ce qui rend l'accompagnement après le lancement mesurable plutôt qu'un slogan.",
-            "Elle borne aussi la phase Development Partner. Parce que l'impact est observable, le travail continu est cadré sur des signaux réels plutôt que sur un « continuez à l'améliorer » sans fin, qui est exactement le type de variance que des prix fixes et prévisibles requièrent d'éliminer.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Qu'est-ce que la télémétrie en IA ?",
-          a: "L'enregistrement structuré d'un système d'IA en production : chaque entrée, sortie, version de modèle et de prompt, score lié aux evals, latence et coût, plus toute correction humaine. Elle rend le comportement du système observable et mesurable.",
-        },
-        {
-          q: "Pourquoi instrumenter dès le premier jour plutôt qu'à la première panne ?",
-          a: "Parce que les problèmes en IA sont souvent silencieux et dérivent lentement. Sans télémétrie dès la première requête, vous ne pouvez ni confirmer, ni localiser, ni mesurer une régression — le débogage devient de la devinette.",
-        },
-        {
-          q: "En quoi la télémétrie diffère-t-elle de la journalisation classique ?",
-          a: "La journalisation générale enregistre qu'un événement a eu lieu. La télémétrie d'IA enregistre avec quelle qualité, notée selon la même norme que la suite d'evals et liée à la version exacte du modèle et du prompt — pour répondre si le système est toujours assez bon.",
-        },
-        {
-          q: "Où résident les données de télémétrie ?",
-          a: "Dans l'infrastructure du client. Elles font partie de l'infrastructure possédée, de sorte que l'enregistrement opérationnel reste chez le client et continue de fonctionner après la mission.",
-        },
-        {
-          q: "Comment la télémétrie soutient-elle le travail après le lancement ?",
-          a: "Après le lancement, la phase Development Partner couvre le support, les corrections issues des retours et les nouvelles fonctionnalités. La télémétrie est ce qui permet de voir quand la qualité en production est passée sous les seuils d'evals convenus, et elle rend l'impact de chaque itération mesurable, de sorte que le travail continu est jugé sur des chiffres réels.",
-        },
-        {
-          q: "Que journalisez-vous réellement dans un système d'IA ?",
-          a: "Les entrées, les sorties du modèle, le contexte récupéré, la latence, le coût et tout résultat de garde-fou ou de validation — de quoi reconstituer pourquoi une réponse donnée s'est produite. Le but n'est pas le tableau de bord pour lui-même ; c'est de pouvoir répondre à « pourquoi a-t-il fait ça ? » dès la première fois que cela compte.",
-        },
-        {
-          q: "Journaliser les entrées du modèle n'est-il pas un risque pour la vie privée ?",
-          a: "Cela peut l'être, et c'est pourquoi la télémétrie est conçue autour de ce risque : caviardage à la capture, limites de rétention et stockage possédé par le client. Bien faite, l'observabilité n'est pas en tension avec la protection des données — les mêmes contrôles qui gardent les journaux utiles les gardent conformes.",
-        },
-      ],
-    },
-
-    "owned-infrastructure": {
-      navLabel: "L'infrastructure possédée",
-      seoTitle: "L'infrastructure possédée · PRIONATION",
-      metaDescription:
-        "Pourquoi les clients de PRIONATION détiennent le code, l'hébergement, les données et les modèles à la fin de chaque mission — le plaidoyer d'ingénierie contre l'enfermement propriétaire.",
-      badge: "Méthodologie · 03",
-      tldr: "L'infrastructure possédée signifie que le client détient le code, l'hébergement, les données et les comptes de modèles — dès le premier jour, et non comme une remise de fin de projet. C'est l'expression d'ingénierie d'une position commerciale simple : le contrôle plutôt que la dépendance. Quand la mission se termine, le client continue de tourner sans PRIONATION.",
-      h1: "L'infrastructure possédée : le contrôle plutôt que la dépendance",
-      intro: [
-        "De nombreux prestataires d'IA construisent un système, l'hébergent eux-mêmes et le louent en retour. Le client obtient une sortie mais jamais l'actif, et partir signifie tout perdre. PRIONATION construit à l'inverse : dans l'environnement du client, avec le client qui détient chaque clé.",
-        "C'est le principe que les clients ressentent le plus directement, car c'est celui qui détermine ce qu'il leur reste lorsque la relation se termine.",
-      ],
-      sections: [
-        {
-          h2: "Ce que signifie ce principe",
-          body: [
-            "L'infrastructure possédée signifie qu'à chaque instant — pas seulement à la fin — le système de production tourne sur des comptes et des dépôts contrôlés par le client : l'organisation GitHub, le projet cloud, les comptes des fournisseurs de modèles, la base de données et le magasin de télémétrie. PRIONATION opère dans cet environnement en tant que constructeur, pas en tant que propriétaire.",
-            "Le livrable n'est donc pas l'accès à un système mais le système lui-même, sans aucun composant retenu en otage par le prestataire.",
-          ],
-        },
-        {
-          h2: "L'anti-modèle",
-          body: [
-            "Le schéma d'enfermement est connu : le nom du prestataire est sur le compte cloud, le code vit dans son dépôt privé, les clés d'API sont les siennes, et les données passent par son pipeline. Le levier du client s'érode mois après mois, et le coût de changement devient un fossé que le prestataire n'a jamais à défendre sur le mérite.",
-            "La version plus subtile est la « plateforme » qui donne techniquement l'accès mais encode la vraie logique dans une couche propriétaire inexportable. Vous pouvez partir — mais sans rien qui fonctionne.",
-          ],
-        },
-        {
-          h2: "Comment PRIONATION l'applique",
-          body: [
-            "Le provisionnement se fait dans les comptes du client dès le premier jour du MVP Launch. Le code est commité dans le dépôt du client ; l'infrastructure est définie comme du code afin d'être reproductible et inspectable ; les secrets appartiennent au client dès le départ. Un runbook de remise documente chaque accès, service et procédure opérationnelle.",
-            "Rien d'essentiel ne transite par des services détenus par PRIONATION. Le test est simple et appliqué délibérément : si PRIONATION disparaissait du jour au lendemain, le système continue de tourner et l'équipe du client peut l'exploiter.",
-          ],
-        },
-        {
-          h2: "Comment cela se relie aux trois autres principes",
-          body: [
-            "L'infrastructure possédée est l'endroit où les evals et la télémétrie se posent : le jeu de données de référence, le harnais d'evals et la télémétrie de production sont tous des actifs du client, de sorte que les normes et l'enregistrement opérationnel restent chez le client. C'est ce qui rend ces principes durables plutôt qu'empruntés.",
-            "Elle façonne aussi la relation de pod réduit : parce que le client possède tout, poursuivre avec un Development Partner est un vrai choix fait sur la valeur, pas une dépendance dont on ne peut sortir.",
-          ],
-        },
-        {
-          h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
-          body: [
-            "L'infrastructure possédée aligne les incitations d'une manière qui rend le prix fixe cohérent. Un prestataire qui profite de l'enfermement est récompensé pour la dépendance ; une fondation qui remet tout n'est récompensée que pour avoir livré quelque chose qui fonctionne. La seconde est la seule posture sous laquelle un prix fixe et une sortie propre sont mutuellement honnêtes.",
-            "Elle garde aussi le périmètre concret. Construire dès le premier jour dans l'environnement réel du client fait remonter tôt les réalités d'intégration, quand elles peuvent être chiffrées, plutôt que tard, quand elles deviennent des litiges.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Que comprend « le client possède l'infrastructure » ?",
-          a: "Le dépôt de code, les comptes cloud et l'hébergement, les comptes des fournisseurs de modèles, la base de données et les données de télémétrie — tous sur des comptes contrôlés par le client dès le premier jour, plus un runbook de remise documentant chaque accès et procédure.",
-        },
-        {
-          q: "Quand a lieu la remise ?",
-          a: "Il n'y a pas d'événement de migration. PRIONATION construit dans l'environnement du client dès le premier jour, de sorte que la possession est l'état par défaut tout du long, pas un transfert à la fin.",
-        },
-        {
-          q: "Qu'est-ce que l'enfermement propriétaire en IA, concrètement ?",
-          a: "Quand le prestataire détient le compte cloud, le dépôt privé, les clés d'API, ou encode la logique centrale dans une couche propriétaire inexportable. Vous pouvez partir, mais rien ne part avec vous qui fonctionne encore.",
-        },
-        {
-          q: "Pouvons-nous exploiter le système sans PRIONATION ?",
-          a: "Oui — c'est le test de conception explicite. L'infrastructure comme code, un runbook documenté et des accès détenus par le client signifient que votre propre équipe peut l'exploiter, et poursuivre avec PRIONATION comme Development Partner est un choix plutôt qu'une nécessité.",
-        },
-        {
-          q: "Quel est le lien entre la possession, les données et la conformité ?",
-          a: "Parce que les données et l'hébergement résident dans vos comptes, vous contrôlez la résidence et les accès. L'infrastructure client peut rester sur un hébergement conforme lorsque c'est requis, sans transiter par un tiers.",
-        },
-        {
-          q: "Posséder l'infrastructure signifie-t-il que nous devons la maintenir nous-mêmes ?",
-          a: "Non. La propriété concerne le contrôle et la sortie, pas l'obligation. Vous détenez le code, l'hébergement et les comptes, et vous pouvez les exploiter vous-même, garder PRIONATION comme Development Partner, ou les confier à une autre équipe — l'essentiel est que le choix reste toujours le vôtre, non verrouillé à un fournisseur.",
-        },
-        {
-          q: "Qu'est-ce qui empêche que cela devienne notre problème le jour où vous partez ?",
-          a: "Les mêmes choses qui rendent le build honnête : les evals, la télémétrie et la documentation sont livrées avec le système. Une passation n'est pas un tas de code — c'est un service en marche avec une suite de tests qui vous dit quand quelque chose casse et une instrumentation qui vous dit pourquoi.",
-        },
-      ],
-    },
-
-    "lean-pods-fixed-clocks": {
-      navLabel: "Pods réduits, horloges fixes",
-      seoTitle: "Pods réduits, horloges fixes · PRIONATION",
-      metaDescription:
-        "Comment une petite équipe senior et une horloge fixe rendent possible la livraison d'IA à prix fixe — le lien entre la méthodologie de PRIONATION et son modèle commercial.",
-      badge: "Méthodologie · 04",
-      tldr: "Pods réduits, horloges fixes signifie une petite équipe senior qui livre sur une horloge fixe — une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ — plutôt que sur un calendrier ouvert. C'est l'expression commerciale des trois autres principes : ce n'est que parce que les evals, la télémétrie et l'infrastructure possédée éliminent la variance qu'une horloge fixe et un prix fixe peuvent être promis honnêtement.",
-      h1: "Pods réduits, horloges fixes : comment le prix fixe devient possible",
-      intro: [
-        "La plupart des missions d'IA sont vendues à l'heure ou au mois parce que le travail paraît imprévisible. PRIONATION vend un périmètre fixe sur une horloge fixe — et la raison pour laquelle elle le peut n'est pas l'optimisme mais la méthode.",
-        "Ce principe est l'endroit où l'ingénierie rencontre le modèle commercial. Il explique pourquoi le Blueprint Sprint vient en premier et pourquoi une petite équipe est un atout, pas une limite.",
-      ],
-      sections: [
-        {
-          h2: "Ce que signifie ce principe",
-          body: [
-            "Un pod est une petite équipe senior et transversale qui possède un build de bout en bout : Darwin dirige chaque projet, et une équipe senior à Bali le construit. Une horloge fixe est le calendrier sur lequel le pod s'engage : une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ. La combinaison est volontairement contrainte : assez petite pour avancer sans surcoût de coordination, assez bornée dans le temps pour forcer la priorisation.",
-            "La contrainte est l'objectif. Une horloge fixe transforme « que pourrions-nous construire ? » en « quelle est la seule chose la plus précieuse que nous pouvons livrer en six semaines environ ? »",
-          ],
-        },
-        {
-          h2: "L'anti-modèle",
-          body: [
-            "La mission ouverte est l'anti-modèle : une grande équipe, un périmètre vague et un calendrier qui glisse parce que rien ne force la décision sur ce qu'est le « terminé ». Le coût croît avec le temps, et l'incitation du prestataire favorise discrètement plus de temps, pas plus de valeur.",
-            "L'échec inverse est le contractant solo héroïque sans méthode — rapide jusqu'à ce qu'il rencontre la variance que les evals et la télémétrie existent pour absorber, moment où le calendrier devient inconnaissable.",
-          ],
-        },
-        {
-          h2: "Comment PRIONATION l'applique",
-          body: [
-            "L'horloge a une forme. Le Blueprint Sprint de deux semaines vient en premier : la première semaine produit un plan et une feuille de route à partir de vos problèmes et de vos données, la deuxième une démo fonctionnelle à tester. Le MVP Launch d'un mois suit : le système est mis en place, vos outils sont connectés et la première version est mise en ligne. Le pod est assez petit pour que chacun garde tout le système en tête, ce qui maintient une horloge fixe réaliste.",
-            "Surtout, le prix fixe du MVP Launch n'est donné qu'après la démo, à la fin du Blueprint Sprint de deux semaines, car c'est alors que le périmètre est cartographié. PRIONATION ne chiffre pas un prix fixe de MVP Launch sur un problème non cartographié.",
-          ],
-        },
-        {
-          h2: "Comment cela se relie aux trois autres principes",
-          body: [
-            "Ce principe est en aval des trois autres. Les evals bornent le travail en définissant le terminé ; la télémétrie rend l'itération mesurable pour cibler le durcissement ; l'infrastructure possédée élimine les surprises d'intégration qui font exploser les calendriers. Retirez-en un seul et l'horloge fixe cesse d'être honnête.",
-            "Autrement dit, les pods réduits sur horloges fixes ne sont pas une astuce de planning — c'est ce qui devient possible une fois la variance éliminée par les trois premiers principes.",
-          ],
-        },
-        {
-          h2: "Pourquoi c'est le socle structurel de la livraison à prix fixe",
-          body: [
-            "Prix fixe et horloge fixe sont la même promesse vue commercialement et opérationnellement. La promesse n'est sûre à faire que lorsque la méthodologie absorbe la variance — ce que le Blueprint Sprint vérifie précisément avant qu'un chiffre soit donné.",
-            "C'est pourquoi aucun prix fixe honnête n'existe sans la méthode derrière. Les agences qui chiffrent un prix fixe sur de l'IA sans evals, télémétrie et infrastructure possédée absorbent un risque caché, ou basculent discrètement en régie quand cela mord.",
-          ],
-        },
-      ],
-      faq: [
-        {
-          q: "Qu'est-ce qu'un pod PRIONATION ?",
-          a: "Une petite équipe senior qui possède un build de bout en bout sur une horloge fixe : Darwin dirige chaque projet, et une équipe senior à Bali le construit. Petite par conception, pour que l'équipe avance sans surcoût de coordination et garde tout le système en tête.",
-        },
-        {
-          q: "Pourquoi une horloge fixe ?",
-          a: "Une horloge fixe force la priorisation : elle transforme une question ouverte en « quelle est la seule chose la plus précieuse que nous pouvons livrer en six semaines environ ? » La cadence est un Blueprint Sprint de deux semaines qui se termine par une démo fonctionnelle, puis un MVP Launch d'un mois qui met la première version en ligne.",
-        },
-        {
-          q: "Pourquoi le Blueprint Sprint vient-il avant un prix fixe ?",
-          a: "Parce qu'un prix fixe n'est honnête qu'une fois le périmètre cartographié. Le Blueprint Sprint de deux semaines le fait, avec un plan, une feuille de route et une démo fonctionnelle ; PRIONATION ne chiffre pas un prix fixe de MVP Launch sur un problème non cartographié.",
-        },
-        {
-          q: "Une petite équipe n'est-elle pas une limite ?",
-          a: "C'est un atout. Un petit pod senior évite le surcoût de coordination qui ralentit les grandes équipes, et il est viable précisément parce que les evals et la télémétrie automatisent les contrôles qui exigeraient sinon une couche de QA.",
-        },
-        {
-          q: "Comment un prix fixe peut-il fonctionner pour l'IA quand d'autres facturent à l'heure ?",
-          a: "Cela ne fonctionne que parce que les trois autres principes éliminent la variance. Les evals définissent le terminé, la télémétrie rend l'itération mesurable et l'infrastructure possédée prévient les surprises d'intégration. Sans cette méthode, un prix fixe cache le risque au lieu de l'éliminer.",
-        },
-      ],
-    },
-  },
-
   frameworks: {
     "ai-build-vs-buy-calculator": {
       navLabel: "Calculateur build vs buy",
@@ -681,344 +356,290 @@ export const pagesFr: LocalePages = {
   },
 
   guides: {
-    "ai-consulting-cost-mid-market-companies": {
-      navLabel: "Coût du conseil en IA",
-      seoTitle: "Coût du conseil en IA pour le mid-market · PRIONATION",
+    "custom-operations-system-cost": {
+      navLabel: "Le coût d'un système sur mesure",
+      seoTitle: "Combien coûte un système de gestion sur mesure · PRIONATION",
       metaDescription:
-        "Ce que coûtent réellement les missions IA pour les entreprises dirigées par leur propriétaire — Blueprint Sprint, MVP Launch et Development Partner, les trois modèles comparés, et où se cachent les coûts.",
-      badge: "Guide · Tarifs",
-      tldr: "Chez PRIONATION, une mission IA commence par un Blueprint Sprint de deux semaines à 300 € ; le MVP Launch d'un mois est à prix fixe, donné après la démo ; et la phase Development Partner dure de trois à six mois, facturée mensuellement. Le chiffre qui compte plus que le prix affiché est le modèle de tarification, car il détermine qui porte le risque quand le travail s'avère plus difficile que prévu.",
-      h1: "Coût du conseil en IA pour les entreprises mid-market",
+        "Ce qui fait le prix d'un système qui remplace vos tableurs, ce que vous payez après le lancement, et comment obtenir un prix fixe avant de vous engager. Dès 300 €.",
+      badge: "Guide · Coût",
+      tldr: "Il n'existe pas de prix unique et honnête pour un système de gestion sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
+      h1: "Combien coûte un système de gestion sur mesure",
       intro: [
-        "La réponse honnête à « combien coûte le conseil en IA ? » pour une entreprise dirigée par son propriétaire, de 20 à 200 salariés, commence par un petit chiffre fixe — et un avertissement : ce chiffre est la partie la moins importante. La façon dont le travail est facturé compte plus que le chiffre, car elle décide qui absorbe la variance inévitable.",
-        "Ce guide donne les vrais chiffres, compare les trois modèles de tarification et nomme les coûts que les prestataires ont tendance à taire au départ.",
+        "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
+        "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager.",
       ],
       sections: [
         {
-          h2: "Les vrais chiffres",
+          h2: "Les trois choses que vous payez",
           body: [
-            "La structure de PRIONATION est fixe et publique : un Blueprint Sprint à 300 € sur deux semaines produit un plan et une feuille de route à partir de vos problèmes et de vos données la première semaine, et une démo fonctionnelle à tester la deuxième ; un MVP Launch sur un mois, à un prix fixe donné après la démo, met en place le système, connecte vos outils et lance la première version ; une phase Development Partner de trois à six mois, facturée mensuellement, couvre le support, les corrections issues des retours et les nouvelles fonctionnalités.",
-            "Le Blueprint Sprint se paie pour moitié au départ et pour moitié quand la démo est prête. Les 300 € sont déduits du MVP, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez.",
+            "Un système sur mesure a trois coûts, qui arrivent à des moments différents. Le premier est le plan : quelqu'un doit comprendre comment votre entreprise fonctionne aujourd'hui et décider ce que le système doit faire. Le deuxième est la première version : le système est construit, connecté à vos outils et mis entre les mains de votre équipe. Le troisième est le fonctionnement : l'hébergement, les services utilisés par le système et les évolutions à mesure que vous grandissez.",
+            "La plupart des mauvaises surprises viennent d'un mélange entre les trois. Un prix de construction bas peut cacher un plan que personne n'a écrit, ou un abonnement mensuel sans fin. Demandez les trois coûts un par un.",
+            "Chez PRIONATION, ce sont des étapes séparées. Le Blueprint Sprint coûte 300 € pour deux semaines et vous donne un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois, à un prix fixe que vous recevez après la démo. L'étape Development Partner dure trois à six mois et se facture au mois.",
           ],
         },
         {
-          h2: "Les trois modèles de tarification",
+          h2: "Ce qui fait monter ou baisser le prix",
           body: [
-            "Le travail IA se vend de trois façons. L'horaire ou la régie reporte tout le risque d'imprévisibilité sur vous — le compteur tourne, que le travail converge ou non. Le périmètre fixe chiffre un résultat défini, donc le prestataire porte la variance. Le Retainer achète une capacité continue à un tarif mensuel prévisible.",
-            "Le point structurel : la régie récompense le prestataire quand le travail dure plus longtemps. Le périmètre fixe ne fonctionne que si le prestataire a une méthode qui élimine la variance — c'est pourquoi prix fixe et méthodologie sont inséparables.",
+            "Le nombre de processus que le système gère compte le plus. Un système qui suit une commande du premier message jusqu'à la facture gère un processus. Ajoutez le stock, les plannings du personnel et les rapports, et il en gère quatre. Chaque processus a ses écrans, ses règles et ses exceptions.",
+            "Viennent ensuite les outils à connecter. Se connecter à un service de paiement ou à un outil de comptabilité prévu pour cela est en général simple. Se connecter à un vieil outil qui n'a jamais été conçu pour partager ses données prend plus de temps, et personne ne sait combien avant d'avoir essayé.",
+            "L'état de vos données est le troisième facteur. Cinq ans de commandes dans une seule feuille propre se transfèrent facilement. Les mêmes commandes réparties dans de nombreux fichiers, chacun avec ses propres colonnes, doivent d'abord être nettoyées. C'est normal, et c'est un travail qu'il faut compter.",
+            "Enfin, il y a les personnes. Un système utilisé par le dirigeant et deux personnes au bureau est plus simple qu'un système où les livreurs, les responsables et les clients voient chacun des choses différentes sur des appareils différents.",
           ],
         },
         {
-          h2: "Où se cachent les coûts cachés",
+          h2: "Ce que vous continuez à payer après le lancement",
           body: [
-            "Les coûts que les prestataires minimisent sont la montée en compétence, l'intégration et l'enfermement. La montée en compétence, ce sont les semaines facturées pendant qu'une équipe apprend votre domaine. L'intégration, c'est le travail ingrat de connexion à vos vrais systèmes, souvent cadré vaguement et facturé à mesure qu'il s'étend. L'enfermement, c'est le coût différé d'un système que vous ne pouvez ni exploiter ni quitter sans le prestataire.",
-            "Une mission à périmètre fixe avec infrastructure possédée élimine les trois : montée en compétence et intégration sont dans le prix fixe, et il n'y a rien dont s'enfermer puisque vous détenez tout.",
+            "Un système qui vous appartient a quand même des coûts de fonctionnement. Il y a l'hébergement, c'est-à-dire l'ordinateur sur lequel il tourne. Il y a les services qu'il utilise, comme les paiements, les SMS ou l'IA, qui se facturent en général à l'usage. Et il y a le temps de la personne qui le corrige et l'améliore.",
+            "La question importante est de savoir à quel nom sont ces comptes. S'ils sont à votre nom, vous voyez chaque facture et vous pouvez changer de fournisseur. S'ils sont au nom de votre développeur, vous payez ce qu'il décide de facturer, et partir revient à tout recommencer. Avec PRIONATION : votre code, vos comptes, tous les accès remis.",
+            "Le support après le lancement doit rester un choix. Notre étape Development Partner couvre le support, les corrections à partir de vos retours et les nouvelles fonctionnalités, mois après mois. Vous pouvez aussi faire tourner le système avec votre propre équipe.",
           ],
         },
         {
-          h2: "Comment budgéter",
+          h2: "Système sur mesure, logiciel standard ou plus d'administratifs",
           body: [
-            "Budgétez d'abord le Blueprint Sprint — il est petit, et c'est lui qui rend le prix du MVP Launch fiable. Traitez tout prestataire qui chiffre un prix de build fixe sans étape de cadrage comme devinant, ou prévoyant de facturer la différence plus tard.",
-            "Pour le coût total de possession, comptez ce que vous gardez : avec une infrastructure possédée, le build est un actif que votre équipe peut exploiter, pas un abonnement au système d'autrui.",
+            "Ce sont les trois solutions que les dirigeants choisissent le plus souvent, et chacune coûte d'une manière différente. Recruter plus d'administratifs, c'est un salaire chaque mois, et les erreurs dues à la double saisie des mêmes données restent. Un logiciel standard, c'est un abonnement mensuel, souvent par utilisateur, qui grossit avec votre équipe. Un système sur mesure coûte plus cher au départ et moins cher à faire tourner.",
+            "Un logiciel standard est le bon choix quand votre façon de faire est la même que celle de tout le monde. La paie et la comptabilité sont de bons exemples : achetez-les. Un système sur mesure se justifie quand votre façon de travailler est ce qui distingue votre entreprise, et que chaque logiciel tout prêt oblige votre équipe à le contourner. Dans ce cas, l'équipe retourne discrètement sur Excel et vous payez les deux.",
+            "Un système sur mesure n'a pas non plus à tout remplacer. Une bonne première version garde les outils qui marchent, comme votre outil de comptabilité, et s'y connecte.",
           ],
         },
         {
-          h2: "Comparer des devis qui ne sont pas comparables",
+          h2: "Pourquoi un prix sans démo n'est qu'une estimation au hasard",
           body: [
-            "Le plus difficile dans une décision d'achat IA est rarement le chiffre affiché — c'est que deux devis pour le « même » projet décrivent des choses différentes. Les 30 000 € d'un prestataire couvrent un prototype fonctionnel ; ceux d'un autre couvrent un système de production avec evals, télémétrie et passation. Aucun ne ment, mais ils ne sont pas comparables, et un tableau côte à côte de tarifs journaliers masque précisément la différence qui compte. La seule façon de comparer honnêtement est de normaliser sur le livrable, pas sur le prix : ce qui tourne en production à la fin, qui le détient, et comment le « terminé » est défini.",
-            "Une méthode pratique consiste à écrire d'abord votre propre définition du terminé — le flux de travail, le critère de succès mesurable, les systèmes à connecter — et à demander à chaque prestataire de chiffrer face à cette seule spécification. Quand le livrable est fixe, les prix deviennent comparables et les écarts deviennent visibles : un devis très en dessous des autres omet généralement l'intégration, les evals ou la propriété, et cette omission est un coût que vous paierez plus tard plutôt qu'une économie. C'est la même discipline qu'applique un Blueprint Sprint, et c'est pourquoi un prix donné après un Blueprint Sprint est plus fiable qu'un prix donné à froid.",
-            "La limite honnête est qu'aucune spécification n'élimine tout jugement — une équipe moins chère peut simplement être plus efficace, et une plus chère peut gonfler ses chiffres. Mais un livrable fixe transforme un vague « qui est le moins cher ? » en un précis « qu'achète réellement chaque prix ? », et cette question trouve presque toujours sa réponse une fois les livrables posés côte à côte.",
+            "Celui qui vous donne un prix fixe après un seul appel devine. Il n'a pas vu vos données, il n'a pas essayé de se connecter à vos outils, et il ne sait pas encore lesquelles de vos règles ont des exceptions. Soit son chiffre inclut une grosse marge pour tout ce qu'il ignore, soit le prix changera une fois le travail commencé.",
+            "C'est la raison d'être du Blueprint Sprint. La première semaine, nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Le prix fixe du MVP Launch s'appuie sur cela, donc sans surprise.",
+            "Le sprint coûte 300 € : la moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez. Si vous arrêtez, vous gardez le plan, la feuille de route et la démo. Aujourd'hui, 62 % des Blueprint Sprints deviennent un MVP Launch.",
           ],
         },
         {
-          h2: "Le coût du devis bon marché",
+          h2: "Comment comparer deux devis",
           body: [
-            "Le devis le plus bas est fréquemment la mission la plus chère, car l'écart entre lui et les autres est rarement de la marge — c'est du périmètre discrètement laissé de côté. Un prix qui omet l'échafaudage d'evals livre un système dont personne ne peut prouver le bon fonctionnement ; un prix qui omet la télémétrie livre un système que personne ne peut déboguer ; un prix qui omet l'infrastructure possédée livre une dépendance que vous payez indéfiniment via un frais d'hébergement ou de « plateforme ». Le chiffre bon marché achète le build et reporte le reste en coûts qui surgissent après la signature du contrat, quand votre rapport de force est au plus bas.",
-            "Le motif à surveiller est le prix fixe chiffré sans étape de cadrage. Un prestataire qui nomme un chiffre de build avant de cartographier vos données, vos points d'intégration et votre définition du « fonctionnel » absorbe soit un risque caché qu'il renégociera plus tard, soit prévoit de basculer en régie dès que le travail s'avère plus dur que ne le suggérait la démo. Les deux voies aboutissent au même endroit : le chiffre annoncé était un argument marketing, pas un engagement, et le vrai coût se découvre en cours de route.",
-            "Ce que cela ne peut pas corriger, c'est un acheteur qui optimise pour la ligne la plus basse d'un devis sans regarder ce qu'elle contient. La parade est de chiffrer le coût total de possession, pas le build seul — compter les frais récurrents, le travail à refaire et le coût de sortie — et de traiter un devis suspectement bas comme une question à poser plutôt qu'une économie à empocher.",
-          ],
-        },
-        {
-          h2: "Le coût total de possession sur un horizon pluriannuel",
-          body: [
-            "Un build est une ligne unique ; la possession est une ligne récurrente, et les deux se comportent très différemment sur trois à cinq ans. Un système loué — hébergé par le prestataire, avec la logique dans une couche propriétaire — a un prix d'entrée bas et un frais mensuel sans fin, plus un coût de sortie qui croît plus vous restez. Un système possédé a un coût de build visible plus élevé, puis un coût de fonctionnement que vous contrôlez : l'usage du fournisseur de modèle, l'hébergement sur vos propres comptes, et la maintenance que vous choisissez, qu'il s'agisse d'un Development Partner optionnel ou de votre propre équipe. Sur un horizon pluriannuel, la ligne récurrente domine la comparaison, et l'option louée d'apparence moins chère est fréquemment plus coûteuse dès la deuxième année.",
-            "La variable que la plupart des acheteurs sous-estiment est la sortie. Avec un système loué, partir signifie reconstruire, car rien de portable ne vous suit. Avec une infrastructure possédée — code dans votre dépôt, infrastructure définie comme du code, comptes de modèle et télémétrie à vos noms — le coût de sortie est quasiment nul, et cette liberté vaut de l'argent réel même si vous ne l'utilisez jamais. Dans ce modèle, un Development Partner est un choix fait sur la valeur plutôt qu'un frais auquel on ne peut échapper, ce qui garde le coût continu honnête : la phase dure de trois à six mois, est facturée mensuellement, et vous possédez le code, les comptes et tous les identifiants du début à la fin.",
-            "Modéliser correctement le coût total de possession recadre aussi le chiffre du build lui-même. Un build à prix fixe qui produit un actif que votre équipe peut exploiter n'est pas le même type de dépense que la même somme payée pour accéder à un système que vous ne détenez jamais — le premier apparaît une fois au bilan comme quelque chose que vous possédez, le second se répète à jamais comme quelque chose que vous louez.",
-          ],
-        },
-        {
-          h2: "Ce qu'il faut demander à un prestataire avant de vous engager",
-          body: [
-            "Les questions les plus utiles sur le prix ne portent pas du tout sur le chiffre. Demandez qui détient le code, les comptes cloud et les clés de modèle à la fin — si la réponse est « nous l'hébergeons pour vous », le prix affiché est un droit d'entrée à un abonnement, pas le coût d'un actif. Demandez comment le « terminé » est défini et mesuré — s'il n'y a pas de suite d'evals, il n'y a pas de ligne d'arrivée convenue, et tout prix fixe chiffré face à une arrivée indéfinie est une supposition. Demandez ce qui se passe si la qualité de production dérive après le lancement — une vraie garantie nomme un seuil mesurable et une fenêtre ; un vague « nous vous accompagnerons » n'est pas un engagement opposable à qui que ce soit.",
-            "Posez ensuite directement la question des incitations : selon votre modèle, gagnez-vous plus en terminant ou en continuant ? La réponse révèle si l'intérêt du prestataire est aligné avec le vôtre avant qu'une seule ligne ne soit écrite. Associez-la à une demande de voir l'étape de cadrage — un prestataire confiant dans un prix fixe aura un mécanisme, comme un sprint de cadrage payant, qui cartographie la variance avant de s'engager sur un chiffre, et saura expliquer pourquoi le prix tient plutôt que de vous demander de croire qu'il tiendra.",
-            "Un signal d'alarme à nommer clairement : un prestataire qui résiste à chacune de ces questions, ou qui n'y répond que par des assurances plutôt que par un mécanisme. La propriété, les evals et une étape de cadrage ne sont pas des options premium — ce sont la structure qui rend un prix fixe honnête, et leur absence n'est pas une remise mais une facture différée.",
+            "Deux devis pour le même projet décrivent souvent des choses différentes. L'un couvre une première version que votre équipe peut utiliser. L'autre couvre des écrans sans vraies données derrière. Comparer les totaux ne vous apprend rien tant que les deux développeurs ne chiffrent pas la même chose.",
+            "Écrivez une page qui dit ce que le système doit faire, et envoyez la même page à chaque développeur. Vérifiez ensuite ce que chaque prix comprend : le transfert de vos données existantes, la connexion de vos outils, la formation de votre équipe, et la remise du code et des accès.",
+            "Un devis très inférieur aux autres oublie en général l'un de ces points. Demandez lequel avant de signer.",
           ],
         },
       ],
       faq: [
         {
-          q: "Combien coûte le conseil en IA pour une entreprise mid-market ?",
-          a: "Chez PRIONATION : 300 € pour un Blueprint Sprint de deux semaines, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une phase Development Partner de trois à six mois, facturée mensuellement. Chiffré en euros.",
+          q: "Combien coûte un système de gestion sur mesure ?",
+          a: "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo.",
         },
         {
-          q: "Pourquoi le modèle de tarification importe-t-il plus que le prix ?",
-          a: "Parce qu'il décide qui porte le risque quand le travail est plus dur que prévu. La régie met ce risque sur vous et récompense le prestataire qui prend plus de temps ; le périmètre fixe le met sur le prestataire, mais ne fonctionne qu'avec une vraie méthode.",
+          q: "Un système sur mesure coûte-t-il plus cher qu'un logiciel standard ?",
+          a: "Au départ, en général oui. Dans la durée, cela dépend : un logiciel standard facture un abonnement mensuel, souvent par utilisateur, aussi longtemps que vous l'utilisez, alors qu'un système sur mesure coûte plus cher à construire et moins cher à faire tourner. Si un logiciel tout prêt correspond à votre façon de travailler, achetez-le. Construisez le vôtre quand votre équipe continue de contourner le logiciel avec Excel.",
         },
         {
-          q: "Quels sont les coûts cachés des missions IA ?",
-          a: "La montée en compétence (semaines facturées pendant l'apprentissage), l'intégration (travail de connexion cadré vaguement qui s'étend) et l'enfermement (un système que vous ne pouvez exploiter ni quitter). Le périmètre fixe avec infrastructure possédée élimine les trois.",
+          q: "Que payons-nous une fois le système en service ?",
+          a: "L'hébergement, les services que le système utilise, comme les paiements ou les messages, et le temps de la personne qui l'entretient. Avec PRIONATION, ces comptes sont à votre nom, donc vous voyez chaque facture. Le suivi dans la durée correspond à l'étape Development Partner, facturée au mois pendant trois à six mois, et elle est facultative.",
         },
         {
-          q: "Pourquoi commencer par un Blueprint Sprint ?",
-          a: "Parce qu'il rend le prix du MVP Launch fiable. Un prix de build fixe chiffré sans étape de cadrage est une supposition. Le Blueprint Sprint produit le plan, la feuille de route et la démo fonctionnelle sur lesquels le prix repose.",
+          q: "Peut-on commencer petit ?",
+          a: "Oui. Une bonne première version gère un seul processus du début à la fin, par exemple une commande du premier message jusqu'à la facture, et garde les outils qui marchent déjà. Le Blueprint Sprint est la plus petite étape : 300 € et deux semaines pour un plan, une feuille de route et une démo fonctionnelle.",
         },
         {
-          q: "Que peut-on annuler, et que garde-t-on ?",
-          a: "Le Blueprint Sprint n'oblige pas à poursuivre vers un MVP Launch : vous gardez le plan, la feuille de route et la démo même si vous arrêtez, et si vous continuez, les 300 € sont déduits du MVP. La phase Development Partner dure de trois à six mois et est facturée mensuellement.",
+          q: "Que se passe-t-il si nous arrêtons après le Blueprint Sprint ?",
+          a: "Vous gardez le plan, la feuille de route et la démo, et vous ne devez rien de plus. Si vous continuez, les 300 € sont déduits de votre MVP.",
         },
         {
-          q: "Comment comparer équitablement des devis de conseil en IA ?",
-          a: "Normalisez sur le livrable, pas sur le tarif journalier. Écrivez une seule définition du terminé — le flux de travail, un critère de succès mesurable et les systèmes à connecter — et demandez à chaque prestataire de chiffrer face à elle. Quand le livrable est fixe, les prix deviennent comparables, et un devis très en dessous des autres révèle généralement des evals, une intégration ou une propriété manquantes plutôt qu'une vraie économie.",
-        },
-        {
-          q: "Pourquoi le devis le moins cher peut-il coûter le plus ?",
-          a: "Parce que l'écart est généralement du périmètre omis, pas de la marge. Un prix bas qui saute l'échafaudage d'evals, la télémétrie ou l'infrastructure possédée reporte ces coûts au-delà de la signature, là où votre rapport de force est au plus bas. Méfiez-vous surtout d'un prix de build fixe chiffré sans étape de cadrage — soit il cache un risque à renégocier plus tard, soit il prévoit de basculer en régie quand le travail devient dur.",
-        },
-        {
-          q: "Quel est le coût total de possession d'un système IA sur plusieurs années ?",
-          a: "Sur trois à cinq ans, la ligne récurrente domine. Un système loué a un prix d'entrée bas mais un frais mensuel sans fin et un coût de sortie qui croît. Un système possédé coûte plus cher de façon visible au départ, puis tourne sur des coûts que vous contrôlez — usage des modèles, votre propre hébergement, un Development Partner optionnel — avec un coût de sortie quasiment nul. La voie de la possession est fréquemment moins chère dès la deuxième année.",
-        },
-        {
-          q: "Que faut-il demander à un prestataire avant de s'engager sur un prix ?",
-          a: "Demandez qui détient le code, les comptes cloud et les clés de modèle à la fin ; comment le « terminé » est défini et mesuré ; et ce qui se passe si la qualité dérive après le lancement. Puis demandez directement : selon votre modèle, gagnez-vous plus en terminant ou en continuant ? Un prestataire confiant dans son prix fixe montrera une étape de cadrage qui cartographie la variance avant de chiffrer, pas seulement des assurances.",
+          q: "À qui appartient le système à la fin ?",
+          a: "À vous. Votre code, vos comptes, tous les accès remis. Vous pouvez donc le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur.",
         },
       ],
     },
 
-    "scoping-ai-build-engagement": {
-      navLabel: "Cadrer un build IA",
-      seoTitle: "Comment cadrer un build IA · PRIONATION",
+    "scope-system-to-replace-spreadsheets": {
+      navLabel: "Cadrer votre système",
+      seoTitle: "Comment cadrer un système qui remplace vos tableurs · PRIONATION",
       metaDescription:
-        "Les six composants que tout document de périmètre IA doit contenir avant de parler à un prestataire — avec bons et mauvais exemples — et les erreurs de cadrage qui tuent les projets.",
+        "Une page que tout dirigeant peut écrire avant de parler à un développeur : processus, personnes, données, outils, règles et date. Avec un exemple clair et un flou.",
       badge: "Guide · Cadrage",
-      tldr: "Un bon périmètre IA a six composants : la cible de flux de travail, la métrique de succès, un inventaire des données, les points d'intégration, les contraintes et un repère de calendrier. La plupart des projets IA échoués étaient sous-cadrés sur l'un d'eux avant la signature. Ce guide montre à quoi ressemblent le bon et le mauvais pour chacun.",
-      h1: "Comment cadrer un build IA",
+      tldr: "Avant de parler à un développeur, écrivez une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Aucune connaissance technique n'est nécessaire. Une page claire vous donne un démarrage plus rapide, un prix que vous pouvez comparer et une première version que votre équipe utilisera.",
+      h1: "Comment cadrer un système qui remplace vos tableurs",
       intro: [
-        "Le meilleur prédicteur de la réussite d'un build IA est la qualité du périmètre écrit avant son démarrage. Un périmètre vague n'est pas un problème de paperasse — c'est le mécanisme par lequel les budgets doublent et les calendriers dérapent.",
-        "Ce guide décompose le périmètre en six composants, avec un bon et un mauvais exemple pour chacun, afin de tester un périmètre avant de vous engager.",
+        "La plupart des logiciels sur mesure qui déçoivent n'ont jamais été décrits clairement. Le dirigeant a demandé « une application pour gérer l'activité », le développeur a imaginé autre chose, et les deux l'ont découvert à la livraison.",
+        "Vous pouvez l'éviter avec une seule page, écrite avec vos propres mots, avant le premier appel. Ce guide montre ce qu'il faut mettre sur cette page et ce qu'il faut laisser de côté.",
       ],
       sections: [
         {
-          h2: "Pourquoi le périmètre décide du résultat",
+          h2: "Commencez par un seul processus, pas par toute l'entreprise",
           body: [
-            "Le travail IA comporte plus d'incertitude inhérente que le logiciel ordinaire, donc un périmètre flou se compose plus vite. Quand « construire un assistant IA » est le périmètre, chaque partie comble les vides avec une hypothèse différente, et l'écart devient un litige dès l'arrivée de la facture.",
-            "Un bon périmètre n'élimine pas l'incertitude ; il la localise. Il dit exactement ce qui est construit, comment le succès est mesuré, et ce qui est explicitement hors champ — pour que les inconnues restantes soient petites et nommées.",
+            "Le tableur n'est pas devenu un problème partout en même temps. Il fait mal à un endroit d'abord : la commande mal saisie, le stock auquel personne ne se fie, l'intervention que l'équipe a oubliée parce qu'elle n'était notée que dans WhatsApp.",
+            "Choisissez ce processus. Une première version qui règle un seul processus du début à la fin est utilisée dès le premier jour. Une première version qui touche dix processus en surface n'est utilisée par personne.",
+            "Une façon simple de choisir : cherchez l'endroit où les mêmes données sont saisies deux fois, ou celui où une erreur vous coûte de l'argent. C'est en général le même.",
           ],
         },
         {
-          h2: "Les six composants",
+          h2: "Les six parties d'un cahier des charges d'une page",
           body: [
-            "1) Cible de flux — l'opération précise modifiée, pas une capacité. 2) Métrique de succès — une définition mesurable du terminé. 3) Inventaire des données — quelles données existent, où et dans quel état. 4) Points d'intégration — les systèmes exacts à connecter. 5) Contraintes — résidence des données, latence, budget, non-négociables. 6) Repère de calendrier — une date fixe qui rythme le travail.",
-            "Chacun correspond à du concret : la métrique de succès devient la suite d'evals ; l'inventaire des données détermine la faisabilité ; les points d'intégration sont là où se cache l'essentiel du coût caché.",
+            "Le processus. Ce qui se passe aujourd'hui, de la première étape à la dernière, avec des mots simples.",
+            "Les personnes. Qui fait chaque étape, combien elles sont, et quel appareil elles ont en main à ce moment-là.",
+            "Les données. Quels tableurs et quels fichiers le processus utilise, et lequel fait foi quand deux d'entre eux ne disent pas la même chose.",
+            "Les outils. Ceux avec lesquels le système doit continuer de fonctionner, comme votre outil de comptabilité, votre service de paiement ou WhatsApp.",
+            "Les règles. Ce qui ne doit jamais arriver : un prix inférieur au coût, une livraison sans signature, une réservation un jour de fermeture.",
+            "La date. Quand cela compte, et pourquoi. Une période de forte activité est une vraie échéance. « Le plus vite possible » n'en est pas une.",
           ],
         },
         {
-          h2: "Bon périmètre vs mauvais périmètre",
+          h2: "Suivez une commande du début à la fin",
           body: [
-            "Mauvais : « Utiliser l'IA pour améliorer le support client. » Bon : « Rédiger les premières réponses pour les tickets de facturation, notées sur un jeu de référence de 200 tickets, intégrées à notre service d'assistance, sans que les données client ne quittent notre cloud, en production en six semaines. » Le second est constructible et chiffrable ; le premier est une invitation à facturer à l'heure.",
-            "Le test de toute ligne de périmètre : deux prestataires la chiffreraient-ils pareil ? Sinon, la ligne est trop vague pour s'y engager.",
+            "Le plus simple pour décrire le processus est de suivre un exemple réel. Prenez la commande, la réservation ou la livraison d'hier et notez chaque étape par laquelle elle est passée, qui l'a faite et où cette personne l'a notée.",
+            "Relevez chaque fois que quelqu'un a recopié des données d'un endroit à un autre, chaque message envoyé pour demander où en était quelque chose, et chaque fois qu'une personne en a attendu une autre. Ce sont ces points qu'un système supprime.",
+            "N'embellissez pas l'histoire. Si le vrai processus comprend un responsable qui vérifie une liste papier le vendredi, écrivez-le. Le système doit s'adapter à votre façon réelle de travailler.",
           ],
         },
         {
-          h2: "Les erreurs qui tuent les projets",
+          h2: "Listez vos tableurs et ce que chacun sert à décider",
           body: [
-            "Les erreurs de cadrage fatales sont : définir une capacité au lieu d'un flux ; laisser le succès indéfini ; découvrir après signature que les données sont inutilisables ; et traiter l'intégration comme un détail. Chacune transforme une mission fixe en mission ouverte.",
-            "Un Blueprint Sprint existe pour produire exactement ce périmètre — mais vous pouvez en faire une grande part vous-même d'abord, et arriver à la conversation avec les inconnues déjà réduites.",
+            "Pour chaque fichier, notez qui le met à jour, à quelle fréquence, et pour quelle décision il sert. Une feuille de stock qui décide de ce qu'il faut commander demain compte plus qu'un rapport que personne n'ouvre.",
+            "Soyez honnête sur l'état des données. Des colonnes qui ont changé de sens au fil des années, des clients saisis trois fois sous trois orthographes, des totaux corrigés à la main : tout cela est normal. Un développeur doit le savoir, car nettoyer des données est un vrai travail.",
+            "Vous n'avez rien à nettoyer avant de commencer. Il suffit de dire ce qu'il y a.",
           ],
         },
         {
-          h2: "Comment le périmètre se relie aux quatre principes",
+          h2: "Un cahier des charges clair et un cahier des charges flou",
           body: [
-            "Le périmètre n'est pas une formalité d'achat qui précède la vraie ingénierie ; c'est le premier acte d'ingénierie, et chacun de ses six composants alimente directement l'un des quatre principes de la méthodologie. La métrique de succès devient la suite d'evals — les evals avant les fonctionnalités ne fonctionnent que si le périmètre nomme déjà à quoi ressemble le « fonctionnel » en chiffres. L'inventaire des données et les points d'intégration décident où la télémétrie doit être instrumentée, car on ne peut pas enregistrer la qualité sur un chemin que le périmètre n'a jamais tracé. Les contraintes — résidence des données, latence, budget — déterminent la forme de l'infrastructure possédée, puisqu'elles dictent quel cloud, quels comptes de modèle et quel stockage le système doit utiliser.",
-            "Le repère de calendrier est ce qui rend possible une pod légère sur une horloge fixe. Une petite pod senior travaillant sur une horloge fixe ne peut s'engager sur une date que si le périmètre a borné ce sur quoi elle s'engage. Pris dans l'autre sens, c'est un test utile de votre propre périmètre : prenez chaque ligne et demandez quel principe elle sert. Si une ligne ne correspond à aucun d'eux — si elle ne définit pas le terminé, ni ne nomme où mesurer, ni ne façonne ce que vous possédez, ni ne rythme l'horloge — c'est probablement de la décoration, et la décoration dans un périmètre est là où le coût s'accumule en silence.",
-            "C'est aussi pourquoi la méthodologie d'un prestataire et votre périmètre ne peuvent pas être évalués séparément. Un périmètre écrit pour un prestataire sans discipline d'evals dérivera quand même, car il n'y a rien en aval pour tenir la métrique de succès responsable. Le périmètre le plus solide au monde ne peut pas sauver un modèle de livraison qui profite de la poursuite du travail — et la pod la plus légère et la plus disciplinée ne peut pas sauver un périmètre qui n'a jamais dit ce que terminé signifie.",
+            "Voici un exemple de demande floue : « Nous avons besoin d'une application pour gérer notre activité et rendre l'équipe plus efficace. » Deux développeurs la chiffreront différemment, car chacun imaginera un système différent.",
+            "Voici un exemple de demande claire : « Les commandes arrivent par WhatsApp. Le bureau saisit chacune dans la feuille des commandes, puis une deuxième fois dans le planning des livraisons. Nous voulons une seule saisie. Le livreur voit ses livraisons sur son téléphone, et le dirigeant voit les commandes du jour et celles qui sont en retard. Vingt-cinq personnes l'utilisent. Il doit continuer d'envoyer les factures à notre outil de comptabilité. Il nous le faut avant notre période de forte activité, en mars. »",
+            "La seconde est courte, et rien n'y est technique. Un développeur peut la chiffrer, la construire et vous montrer quand c'est terminé.",
           ],
         },
         {
-          h2: "Les questions à poser à un prestataire avant de signer",
+          h2: "Ce qu'il faut laisser hors de la première version",
           body: [
-            "Un périmètre se teste dans la conversation qui le suit, et les questions qu'un prestataire vous renvoie en disent plus que la proposition qu'il envoie. La première chose à sonder est la métrique de succès : demandez comment il compte transformer votre définition du terminé en quelque chose d'automatisé et de reproductible. Un prestataire sérieux parlera d'un jeu de référence, de grilles de notation et de seuils ; un plus faible vous rassurera en disant qu'il « le saura quand il le verra », ce qui est précisément l'ouverture indéfinie que le bon périmètre existe pour empêcher. Demandez aussi ce qu'il refuserait de chiffrer tant qu'il n'a pas vu vos données — un prestataire qui chiffre n'importe quel périmètre sans rien voir gonfle lourdement ou prévoit de facturer la différence plus tard.",
-            "La deuxième série de questions porte sur la variance et sur ce qui se passe quand le build s'avère plus difficile que prévu. Demandez directement : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Demandez ce que produit l'étape de cadrage, si le prix est fixé par rapport à elle, et comment le « terminé » est mesuré. Les réponses honnêtes ici sont précises — un prix fixe chiffré seulement après une étape de cadrage, une définition du terminé mesurée par rapport à des seuils d'evals convenus, un énoncé clair de ce qui est hors périmètre. Le flou dans les réponses est l'annonce d'un flou dans la facture.",
-            "Enfin, demandez ce que vous détiendrez quand la mission se termine. Où vivra le code, quel compte cloud l'exécute, qui possède les clés de modèle et le magasin de télémétrie. Les réponses distinguent un bâtisseur d'un propriétaire bailleur — et la distinction compte le plus précisément quand la relation se passe bien, car c'est là qu'un acheteur est le moins enclin à vérifier. Cadrez la sortie avant de cadrer le build ; il est bien moins coûteux de négocier la propriété à l'entrée que d'en découvrir l'absence à la sortie.",
+            "Écrivez une deuxième liste, plus courte : ce que la première version ne fera pas. Les rapports que vous regardez une fois par an, un espace client, un deuxième site. Ils pourront venir plus tard, et le dire permet de garder une première version assez petite pour être lancée.",
+            "Laissez de côté les outils qui marchent déjà. Si votre outil de comptabilité fait son travail, le nouveau système doit lui envoyer des données, pas le remplacer.",
+            "Laissez aussi de côté la solution. Vous n'avez pas à choisir la technologie ni à dessiner les écrans. Décrivez bien le problème et laissez ceux qui construisent proposer la manière.",
           ],
         },
         {
-          h2: "Séquencer le périmètre : que régler en premier",
+          h2: "Ce que vous ne pouvez pas trancher seul",
           body: [
-            "Les six composants ne sont pas d'égale urgence, et tenter de tous les perfectionner en parallèle est en soi une erreur de cadrage. Il existe un ordre qui dérisque le travail le plus vite. Réglez d'abord l'inventaire des données, car c'est le composant le plus susceptible d'être erroné d'une façon qui invalide tout l'aval — une cible de flux et une métrique de succès bâties sur des données qui s'avèrent incomplètes, inaccessibles ou juridiquement grevées sont des réponses sophistiquées à la mauvaise question. Confirmez que les données existent, que vous pouvez les utiliser légalement et qu'elles sont représentatives de la production avant d'investir un effort ailleurs.",
-            "Les données confirmées, fixez la cible de flux et la métrique de succès ensemble, car elles se contraignent mutuellement : la métrique n'a de sens que face à une opération précise, et l'opération ne vaut la peine d'être changée que si son succès peut être mesuré. Cartographiez ensuite les points d'intégration, là où se cache d'ordinaire le plus gros coût non budgété — le travail ingrat de se connecter à des systèmes qui ne se comportent en rien comme leur documentation. Les contraintes et le repère de calendrier viennent en dernier non parce qu'ils comptent le moins, mais parce qu'ils sont les plus faciles à énoncer une fois la substance réglée ; une date et une règle de résidence sont rapides à écrire et rapides à vérifier.",
-            "La limite honnête de faire cela vous-même est le travail sur les données et l'intégration. Vous pouvez écrire une cible de flux solide, une métrique de succès testable et un ensemble clair de contraintes sans prestataire dans la pièce. Ce que vous ne pouvez généralement pas résoudre seul, c'est de savoir si les données soutiendront vraiment la métrique et si les intégrations sont aussi propres qu'elles en ont l'air — et c'est exactement cette incertitude que le Blueprint Sprint de deux semaines est conçu pour lever avant que le prix du MVP Launch soit donné.",
-          ],
-        },
-        {
-          h2: "Idées reçues courantes sur le cadrage",
-          body: [
-            "L'idée reçue la plus tenace est qu'un périmètre détaillé ralentit un projet — que fixer tout avant le build est une charge bureaucratique qui retarde le travail intéressant. C'est l'inverse pour l'IA en particulier, car l'incertitude qu'un périmètre flou laisse irrésolue ne disparaît pas ; elle est simplement reportée à un moment où il est bien plus coûteux de l'affronter. Une métrique de succès laissée vague à la signature devient un litige à la livraison. Une intégration supposée au cadrage devient quinze jours de travail imprévu au build. Le détail n'est pas le coût ; c'est ce qui empêche le coût.",
-            "Une deuxième idée reçue est qu'un périmètre plus long est un meilleur périmètre. La longueur n'est pas le signal — la testabilité l'est. Une page de lignes constructibles et chiffrables vaut mieux que dix pages d'aspirations, et bourrer un périmètre de capacités dont le projet n'a pas besoin est un moyen sûr de gonfler à la fois le devis et la surface de risque. La discipline est soustractive : un bon périmètre est autant un relevé de ce qui est explicitement hors champ que de ce qui est dedans. Nommer les exclusions clairement est ce qui maintient honnête une horloge fixe.",
-            "La troisième idée reçue est qu'un périmètre est figé une fois signé. En pratique, le périmètre est une contrainte vivante que la télémétrie et les evals maintiennent honnête — la métrique de succès convenue au départ est l'étalon auquel les données de production sont ensuite mesurées, et une régression en dessous se mesure à ce même étalon plutôt que de rouvrir le périmètre. Ce qui ne doit pas bouger, c'est la définition du terminé ; ce qui peut s'apprendre, c'est comment la réalité se compare à elle. Traiter le périmètre comme un document ponctuel plutôt que comme un engagement mesuré, c'est ainsi que des missions bien parties dérivent quand même dans leur seconde moitié.",
+            "Deux choses sont difficiles à savoir de l'intérieur : le travail que demandent vos données, et la facilité avec laquelle vos outils actuels se connectent. Elles pèsent lourd dans le prix, et on ne peut y répondre qu'en regardant.",
+            "C'est le rôle de la première semaine d'un Blueprint Sprint. Nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Vous pouvez ainsi comparer votre page à quelque chose de réel avant de vous engager. Si vous arrivez avec votre page déjà écrite, les deux semaines vont plus loin.",
           ],
         },
       ],
       faq: [
         {
-          q: "Que doit contenir un document de périmètre IA ?",
-          a: "Six composants : la cible de flux, une métrique de succès mesurable, un inventaire des données, les points d'intégration, les contraintes (résidence, latence, budget) et un repère de calendrier. Chacun élimine une classe de litige ultérieur.",
+          q: "Que faut-il préparer avant de parler à un développeur ?",
+          a: "Une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Ajoutez une copie des tableurs concernés si vous pouvez les partager.",
         },
         {
-          q: "À quoi ressemble un bon périmètre IA ?",
-          a: "Précis et testable : le flux exact, une définition mesurable du terminé, les systèmes à intégrer, les contraintes de données et une date fixe. Le test : deux prestataires le chiffreraient-ils à l'identique ?",
+          q: "Quelle longueur doit faire le cahier des charges ?",
+          a: "Une page suffit. Ce qui compte, c'est qu'elle soit précise. Si deux développeurs la lisent et imaginent le même système, elle est assez détaillée.",
         },
         {
-          q: "Quelle est l'erreur de cadrage la plus courante ?",
-          a: "Définir une capacité (« utiliser l'IA pour le support ») au lieu d'un flux (« rédiger les premières réponses des tickets de facturation, notées sur un jeu de référence »). Les capacités ne se chiffrent ni ne se terminent ; les flux, oui.",
+          q: "Faut-il des connaissances techniques pour l'écrire ?",
+          a: "Non. Décrivez ce qui se passe aujourd'hui et ce qui devrait se passer à la place, avec les mots de votre équipe. Choisir la technologie et dessiner les écrans, c'est le travail du développeur.",
         },
         {
-          q: "Quel est le lien entre le périmètre et la suite d'evals ?",
-          a: "La métrique de succès du périmètre devient la suite d'evals. Un périmètre sans critère de succès mesurable ne peut produire d'evals, d'où des projets ouverts et contestés.",
+          q: "Faut-il remplacer tous nos tableurs d'un coup ?",
+          a: "Non. Commencez par le processus où les mêmes données sont saisies deux fois, ou celui où les erreurs coûtent de l'argent. Une première version qui règle un seul processus du début à la fin est vraiment utilisée, et les suivants peuvent s'ajouter quand l'équipe lui fait confiance.",
         },
         {
-          q: "Le Blueprint Sprint peut-il faire le cadrage pour nous ?",
-          a: "Oui — produire ce périmètre est exactement ce que livre le Blueprint Sprint de deux semaines, sous la forme d'un plan et d'une feuille de route, avec une démo fonctionnelle pour les mettre à l'épreuve. Faire le travail préparatoire vous-même d'abord permet au Blueprint Sprint d'aller plus loin en deux semaines.",
+          q: "Et si nos données sont en désordre ?",
+          a: "C'est normal. Des doublons, de vieilles colonnes et des totaux corrigés à la main se trouvent dans presque toutes les entreprises qui travaillent avec des tableurs. Vous n'avez pas à les nettoyer d'abord. Dites ce qu'il y a, pour que le nettoyage soit compté dans le plan et dans le prix.",
         },
         {
-          q: "Qui doit écrire le périmètre — nous ou le prestataire ?",
-          a: "Les deux, dans l'ordre. Vous pouvez écrire la cible de flux, la métrique de succès et les contraintes avant qu'aucun prestataire ne soit impliqué, ce qui affûte toute conversation qui suit. Ce que vous ne pouvez généralement pas finir seul, c'est de confirmer que les données soutiennent la métrique et que les intégrations sont propres — c'est ce que le Blueprint Sprint de deux semaines lève avant qu'un prix de MVP Launch soit donné. Arriver avec les inconnues déjà réduites permet au Blueprint Sprint d'aller plus loin en deux semaines.",
-        },
-        {
-          q: "À quel point un périmètre IA doit-il être détaillé avant de parler à un prestataire ?",
-          a: "Assez détaillé pour que deux prestataires le chiffrent pareil, et pas plus. Le signal est la testabilité, pas la longueur : une seule page de lignes constructibles et chiffrables vaut mieux que dix pages d'aspirations. Fixez le flux, le critère de succès mesurable et ce qui est explicitement hors champ. Laissez la faisabilité des données et la profondeur d'intégration comme inconnues nommées — c'est précisément ce qu'une étape de cadrage existe pour résoudre, et les deviner ne crée qu'une fausse précision.",
-        },
-        {
-          q: "Quels signaux d'alerte de périmètre doivent nous faire renoncer à un prestataire ?",
-          a: "Trois. Un prix de build fixe chiffré sans étape de cadrage est une devinette ou un plan pour facturer la différence plus tard. Un critère de succès que le prestataire décrit comme « on le saura quand on le verra » n'a aucun eval derrière et dérivera. Et un système qui vit dans le cloud, le dépôt ou les comptes de modèle du prestataire est un verrouillage par conception. Chaque signal d'alerte transforme une mission définie en mission ouverte.",
-        },
-        {
-          q: "Le périmètre peut-il changer après le démarrage du MVP Launch ?",
-          a: "La définition du terminé ne le devrait pas. C'est la seule chose dont le prix fixe et la suite d'evals dépendent tous deux — la déplacer en plein lancement et la mission devient ouverte. Ce qui peut changer, c'est votre compréhension de la façon dont la réalité se compare à cette définition, révélée par la télémétrie. Une régression en dessous des seuils convenus se mesure à cette même définition ; ce n'est pas une raison de la renégocier. Un véritable périmètre nouveau est un travail nouveau, chiffré séparément, non absorbé en silence dans l'horloge d'origine.",
+          q: "Le Blueprint Sprint peut-il écrire le cahier des charges pour nous ?",
+          a: "Oui. La première semaine du Blueprint Sprint, nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Il dure deux semaines et coûte 300 €. Une page écrite à l'avance permet au sprint d'aller plus loin.",
         },
       ],
     },
 
-    "fixed-price-vs-hourly-ai-consulting": {
-      navLabel: "Prix fixe vs horaire",
-      seoTitle: "Prix fixe vs horaire en conseil IA · PRIONATION",
+    "fixed-price-vs-hourly-custom-software": {
+      navLabel: "Prix fixe ou à l'heure",
+      seoTitle: "Prix fixe ou facturation à l'heure pour un logiciel sur mesure · PRIONATION",
       metaDescription:
-        "Les quatre modèles de tarification IA, l'incitation que chacun crée pour le prestataire, et pourquoi le prix fixe en IA ne fonctionne que quand la méthodologie élimine la variance.",
-      badge: "Guide · Modèles de prix",
-      tldr: "Il y a quatre façons de payer le travail IA — horaire, périmètre fixe, par jalons et retainer — et chacune crée une incitation différente pour le prestataire. L'horaire récompense la lenteur ; le périmètre fixe récompense l'efficacité mais ne fonctionne qu'avec une vraie méthode. Choisir le modèle, c'est en réalité choisir quel intérêt est aligné avec le fait de terminer.",
-      h1: "Prix fixe vs horaire en conseil IA : quel modèle vous protège",
+        "Qui porte le risque quand le travail dure plus longtemps que prévu, quand la facturation à l'heure est le bon choix, et ce qui rend un prix fixe digne de confiance.",
+      badge: "Guide · Modes de facturation",
+      tldr: "Avec une facturation à l'heure, c'est vous qui payez plus quand le travail dure plus longtemps. Avec un prix fixe, c'est le développeur. Le prix fixe est le choix le plus sûr pour une première version que vous savez décrire, mais seulement s'il est donné après que le développeur a vu vos données et vos outils. La facturation à l'heure ou au mois convient aux petites corrections et aux évolutions dans la durée, quand personne ne peut dire à l'avance ce qu'il faudra.",
+      h1: "Prix fixe ou facturation à l'heure pour un logiciel sur mesure",
       intro: [
-        "La plupart des acheteurs comparent les prestataires IA sur le taux et les compétences. La comparaison la plus importante est le modèle de tarification, car le modèle décide si le prestataire profite de terminer ou de continuer.",
-        "Ce guide expose les quatre modèles, l'incitation que chacun intègre, et pourquoi un prix fixe n'est digne de confiance que lorsqu'il y a une méthodologie derrière.",
+        "Quand vous demandez à un développeur ou à une agence de construire un système pour votre entreprise, ils vous facturent de l'une de ces deux façons : pour le temps passé, ou pour le résultat livré. Les devis se ressemblent. Ce qui se passe quand le travail s'avère plus difficile que prévu est très différent.",
+        "Ce guide explique ce que chaque mode de paiement signifie pour vous, dirigeant, quand chacun est le bon choix, et ce qu'il faut vérifier avant de faire confiance à un prix fixe.",
       ],
       sections: [
         {
-          h2: "Les quatre modèles",
+          h2: "La vraie différence : qui paie quand cela dure plus longtemps",
           body: [
-            "L'horaire / régie facture le temps passé, quel que soit le résultat. Le périmètre fixe chiffre un livrable défini pour un prix fixe. Le modèle par jalons lie le paiement à des livrables échelonnés. Le retainer achète une capacité continue contre un forfait mensuel.",
-            "Chacun est légitime dans le bon contexte. L'erreur est de choisir un modèle sans voir l'incitation qu'il crée — car cette incitation façonne chaque décision du prestataire une fois le travail lancé.",
+            "Un projet logiciel rencontre presque toujours quelque chose que personne n'avait prévu : un outil qui refuse de partager ses données, une règle avec dix exceptions, un fichier qui n'était pas ce qu'il semblait être. Le mode de paiement décide qui en supporte le coût.",
+            "Avec une facturation à l'heure, aussi appelée « en régie », c'est vous. Chaque heure supplémentaire est sur votre facture. Le développeur peut être parfaitement honnête, vous payez quand même chaque surprise.",
+            "Avec un prix fixe, c'est le développeur. Il s'est engagé à livrer un résultat pour un montant convenu, donc les heures supplémentaires sont prises sur sa marge. Cela lui donne une raison de bien préparer le travail et de le terminer.",
           ],
         },
         {
-          h2: "L'incitation que chacun crée",
+          h2: "Quand la facturation à l'heure est le bon choix",
           body: [
-            "L'horaire récompense le prestataire quand le travail dure plus longtemps — non par malhonnêteté, mais parce que le compteur et l'intérêt vont dans le même sens. Le périmètre fixe récompense l'efficacité : le prestataire garde le gain de terminer vite, donc son intérêt s'aligne avec le vôtre. Les jalons alignent le paiement sur l'avancement mais peuvent fragmenter un système en morceaux démontrables. Le retainer récompense une relation stable mais peut dériver sans mesure de valeur.",
-            "La question à poser à tout prestataire est simple : sous votre modèle, gagnez-vous plus en terminant ou en continuant ?",
+            "La facturation à l'heure est juste quand personne ne peut décrire le résultat à l'avance. Les petites corrections sont le cas le plus courant : quelque chose est cassé, personne ne sait encore pourquoi, et le travail consiste justement à le trouver.",
+            "Elle convient aussi aux évolutions dans la durée, une fois le système en service. Votre entreprise demandera des choses que vous ne pouvez pas lister aujourd'hui. Payer du temps, ou un mois de disponibilité d'une équipe, correspond à cette situation.",
+            "C'est le mauvais choix pour une première version que vous savez décrire. Si vous savez ce que le système doit faire, un compteur qui tourne ne fait que reporter le risque sur vous.",
           ],
         },
         {
-          h2: "Pourquoi le prix fixe en IA est différent",
+          h2: "Quand le prix fixe est le bon choix",
           body: [
-            "Le prix fixe est le modèle le plus aligné avec l'acheteur — mais c'est aussi celui que la plupart des prestataires ne peuvent honnêtement offrir en IA, car le travail IA comporte une variance qu'un prix fixe doit absorber. Offert sans méthode, un prix fixe est soit lourdement gonflé, soit discrètement abandonné dès que le travail devient difficile.",
-            "C'est pourquoi PRIONATION couple le prix fixe aux evals, à la télémétrie et à l'infrastructure possédée. La méthodologie élimine la variance qui rendrait sinon un prix fixe imprudent — et le Blueprint Sprint est là où cette variance est mesurée avant qu'un chiffre soit donné.",
+            "Un prix fixe convient à un résultat défini avec une date : une première version qui gère un processus du début à la fin, connectée aux outils que vous nommez, entre les mains de votre équipe à un jour donné.",
+            "Il vous permet de prévoir votre budget. Vous connaissez le montant avant de commencer, vous pouvez le comparer à ce que le problème vous coûte chaque mois, et vous pouvez décider.",
+            "Sa limite : un prix fixe couvre ce qui a été écrit. Tout ce qui n'a pas été écrit n'est pas compris, et c'est pourquoi ce qui est écrit compte autant.",
           ],
         },
         {
-          h2: "Comment choisir",
+          h2: "Ce qui rend un prix fixe digne de confiance",
           body: [
-            "Préférez le périmètre fixe pour un build défini, et exigez de voir la méthode qui le rend sûr — une étape de cadrage et une définition du terminé basée sur les evals. Utilisez un retainer pour un travail réellement continu, cadré sur la télémétrie. Méfiez-vous de l'horaire pour tout ce qui peut être défini, et d'un prix fixe offert sans aucune étape de cadrage.",
-            "Le bon modèle est celui sous lequel le prestataire ne gagne que lorsque vous gagnez.",
+            "Vérifiez quand il a été donné. Un prix fixe annoncé après un seul appel a été donné avant que le développeur ait vu vos données ou essayé de se connecter à vos outils. Soit il est gonflé pour couvrir l'inconnu, soit il sera renégocié plus tard.",
+            "Vérifiez sur quoi il s'appuie. Un prix fixe fiable est accompagné d'une liste écrite de ce que fait la première version, et d'une deuxième liste de ce qu'elle ne fait pas. Si vous ne trouvez pas la deuxième liste, attendez-vous à des discussions.",
+            "Vérifiez ce que vous pouvez voir avant de payer la construction. Une démo fonctionnelle que vous pouvez tester vous en dit plus qu'une proposition écrite. Elle montre que le développeur a compris le processus, et elle donne aux deux parties la même image de ce que « terminé » veut dire.",
           ],
         },
         {
-          h2: "Lire la clause de demande de changement",
+          h2: "Comment les changements doivent être gérés",
           body: [
-            "Le modèle de tarification affiché sur la page de garde n'est pas là où vit la vraie incitation — elle vit dans la façon dont le changement est géré une fois le travail lancé. Un contrat horaire n'a pas de clause de demande de changement parce que tout est un changement : chaque nouvelle idée ajoute simplement des heures. Un contrat à périmètre fixe doit définir ce qui se passe quand le brief évolue, et c'est dans cette définition qu'un prestataire honnête se sépare d'un prestataire opportuniste. La clause à lire est celle qui dit ce qui est dans le périmètre, ce qui en est explicitement exclu, et comment une demande hors périmètre est chiffrée.",
-            "Un prestataire qui a une méthode écrit un périmètre serré précisément parce qu'il compte l'atteindre ; le périmètre est son engagement, pas un piège pour vous. Un prestataire qui n'en a pas écrit un périmètre lâche pour que presque tout puisse être facturé en supplément. Le signe révélateur est la précision : un vrai accord à périmètre fixe nomme les seuils d'evals sur lesquels le build est chiffré, si bien qu'un changement est tout ce qui déplace ces seuils — et non tout ce que le prestataire préférerait facturer à part. PRIONATION fixe cette ligne dans le Blueprint Sprint, avant que le prix du MVP Launch soit donné, et c'est pourquoi le périmètre peut être serré sans être conflictuel.",
-            "La limite honnête est que de vrais changements arrivent bel et bien, et un prix fixe ne peut prétendre le contraire. Ce qu'il peut faire, c'est rendre la frontière lisible : quand une nouvelle exigence apparaît en plein build, elle est chiffrée comme son propre lot de travail délimité, contre un eval révisé, et non absorbée en silence ni débattue à l'échéance. C'est la différence entre un prix fixe qui tient et un prix fixe qui devient discrètement de la régie dès la première fois que le brief change.",
+            "Vous penserez à de nouvelles choses pendant la construction. C'est bon signe : le système devient concret pour vous. La question est de savoir ce qui se passe ensuite.",
+            "Dans un projet à prix fixe sain, une nouvelle demande est notée, chiffrée comme un petit travail à part, puis ajoutée avec votre accord ou reportée à la phase suivante. La date et le prix de la première version ne changent pas sans que vous l'ayez décidé.",
+            "Méfiez-vous de deux extrêmes. Un développeur qui dit oui à tout gratuitement ne suit pas ce qu'il fait, et la date glissera. Un développeur qui facture chaque question comme un changement a volontairement rédigé un périmètre flou.",
           ],
         },
         {
-          h2: "Comment le modèle façonne ce que vous recevez réellement",
+          h2: "Ce que vous avez en main à la fin compte plus que la façon de payer",
           body: [
-            "La tarification n'est pas seulement une question de coût — elle détermine en silence la forme de l'artefact que vous finissez par posséder. Le travail horaire tend à produire ce qui était devant l'ingénieur cette semaine-là, parce qu'aucune pression structurelle ne pousse vers un ensemble cohérent ; le système s'accumule plutôt qu'il n'est conçu. Le travail par jalons tire vers des fragments démontrables, puisque chaque paiement est libéré contre quelque chose qui peut être montré, et les parties qui rendent un système digne de la production — gestion des erreurs, télémétrie, le durcissement peu glorieux — sont les parties que personne ne démontre.",
-            "Un build à périmètre fixe chiffré contre une suite d'evals tire dans l'autre sens. Parce que le prestataire est payé pour que le système franchisse une barre convenue en production, l'incitation est de dépenser exactement sur le travail qui déplace cette barre, parties invisibles comprises. C'est pourquoi les quatre principes ne sont pas une méthodologie séparée greffée sur le modèle commercial — ils sont ce qu'un prix fixe, bien structuré, récompense naturellement. Les evals définissent la barre, la télémétrie prouve qu'elle a été franchie, l'infrastructure possédée signifie que le résultat est à vous, et un pod resserré est la seule forme d'équipe qui puisse être payée ainsi sans rembourrer la facture.",
-            "La conséquence pratique pour un acheteur est que le modèle de tarification est un indicateur raisonnable de la qualité du build avant même d'avoir vu une ligne de code. Demandez non seulement ce que vous paierez, mais ce que le modèle récompense le prestataire de produire — un système qui tourne, instrumenté et possédé, ou une suite de moments impressionnants qui ne forment pas un tout. Les deux peuvent coûter la même chose et vous laisser des actifs très différents.",
+            "Un prix fixe pour un système que vous ne pouvez pas faire tourner sans le développeur n'est pas une bonne affaire. Demandez où le code sera conservé, à quel nom sont les comptes d'hébergement et de services, et qui détient les accès.",
+            "Si la réponse est « nous l'hébergeons pour vous », le prix annoncé est un droit d'entrée, et le vrai coût est une facture mensuelle dont vous ne pouvez pas sortir. Si la réponse est que tout vous est remis, vous pouvez garder la même équipe, recruter la vôtre ou changer de développeur.",
           ],
         },
         {
-          h2: "Le coût total de possession au-delà de la facture",
+          h2: "Comment PRIONATION facture son travail",
           body: [
-            "Le prix affiché est la plus petite part de ce qu'une mission IA vous coûte. Les coûts plus importants arrivent ensuite : les factures d'usage du fournisseur de modèle, l'hébergement, le temps d'ingénierie pour maintenir le système à jour à mesure que les modèles et les dépendances évoluent, et — le plus coûteux — le coût de changer de prestataire si la relation se gâte. Un taux horaire bon marché qui produit un système que vous ne pouvez ni exploiter ni quitter n'est pas bon marché ; c'est une facture différée sans plafond. Un prix fixe qui vous remet un système que votre propre équipe peut faire tourner est l'inverse : un coût connu maintenant en échange d'un coût maîtrisable plus tard.",
-            "C'est là que l'infrastructure possédée change le calcul. Quand le code, l'hébergement, les données et les comptes de modèle se trouvent dans votre environnement dès le premier jour, le coût post-mission est un coût que vous contrôlez et pouvez mettre en concurrence — vous pouvez le faire tourner en interne, garder PRIONATION comme Development Partner, ou passer à une autre équipe. Quand l'un de ces éléments reste chez le prestataire, le coût post-mission est ce qu'il décide de facturer, parce que partir signifie reconstruire. Le modèle de tarification sur la proposition ne vous dit presque rien là-dessus ; les conditions de propriété vous disent tout.",
-            "Pesez l'accompagnement continu dans le même cadre. La phase Development Partner de PRIONATION dure de trois à six mois et est facturée mensuellement ; c'est un véritable engagement, et il doit se mesurer à la télémétrie qui montre ce que chaque itération a changé — et non s'acheter comme une assurance contre un système dont on ne vous a jamais remis les clés. Un accompagnement continu adossé à une infrastructure possédée est un choix que vous faites sur la valeur. Un accompagnement continu adossé à un système que vous ne pouvez pas faire tourner n'est que du verrouillage avec une facture mensuelle.",
+            "Nous utilisons les deux modes, chacun là où il convient. Le Blueprint Sprint est à prix fixe, 300 € pour deux semaines : un plan, une feuille de route et une démo fonctionnelle. Vous payez la moitié au départ, l'autre moitié quand la démo est prête, et vous gardez les trois même si vous arrêtez.",
+            "Le MVP Launch est à prix fixe pour un mois de travail. Vous recevez ce prix après la démo, il s'appuie donc sur vos vraies données et vos vrais outils. Les 300 € en sont déduits.",
+            "L'étape Development Partner se facture au mois pendant trois à six mois, parce que le support, les corrections à partir de vos retours et les nouvelles fonctionnalités ne peuvent pas être listés à l'avance. Votre code, vos comptes, tous les accès remis.",
           ],
         },
       ],
       faq: [
         {
-          q: "Prix fixe ou horaire, lequel est meilleur pour l'IA ?",
-          a: "Le périmètre fixe est plus aligné avec l'acheteur car le prestataire garde le gain de terminer vite. Mais il n'est digne de confiance qu'avec une vraie méthode derrière ; sans elle, un prix fixe est gonflé ou discrètement abandonné quand le travail devient difficile.",
+          q: "Prix fixe ou facturation à l'heure : que choisir pour un logiciel sur mesure ?",
+          a: "Pour une première version que vous savez décrire, le prix fixe est plus sûr pour vous, car c'est le développeur qui paie les surprises. Pour les petites corrections et les évolutions dans la durée, la facturation à l'heure ou au mois est plus juste, car personne ne peut dire à l'avance ce qu'il faudra.",
         },
         {
-          q: "Pourquoi la plupart des prestataires facturent-ils à l'heure en IA ?",
-          a: "Parce que le travail IA comporte de la variance, et l'horaire reporte ce risque sur le client. C'est le choix sûr pour un prestataire sans méthodologie pour éliminer la variance — mais il récompense le prestataire qui prend plus de temps.",
+          q: "Pourquoi beaucoup de développeurs préfèrent-ils facturer à l'heure ?",
+          a: "Parce qu'un projet logiciel réserve des surprises, et qu'avec une facturation à l'heure c'est le client qui les paie. C'est le choix prudent pour un développeur qui n'a pas encore vu vos données et vos outils. Ce n'est pas malhonnête, mais le risque reste chez vous.",
         },
         {
-          q: "Comment un prix fixe peut-il être honnête pour un travail IA imprévisible ?",
-          a: "Seulement si une méthodologie élimine d'abord l'imprévisibilité. Les evals définissent le terminé, la télémétrie rend l'itération mesurable, l'infrastructure possédée prévient les surprises d'intégration, et un Blueprint Sprint cartographie le périmètre avant que le prix soit fixé.",
+          q: "Comment un prix fixe peut-il être fiable si un projet logiciel est imprévisible ?",
+          a: "En faisant d'abord la partie imprévisible. Quand le développeur a cartographié vos données et vos outils et construit une démo fonctionnelle, la plupart des surprises ont déjà été trouvées, et le prix s'appuie sur un travail connu. C'est à cela que sert le Blueprint Sprint de deux semaines.",
         },
         {
-          q: "À quoi sert la tarification par jalons ?",
-          a: "À lier le paiement à une livraison échelonnée sur des programmes plus grands. Le risque est de fragmenter un système en morceaux démontrables qui ne forment pas un résultat de production cohérent ; les jalons doivent donc être définis sur des résultats réels.",
+          q: "Que se passe-t-il si nous voulons des changements pendant un projet à prix fixe ?",
+          a: "Une nouvelle demande doit être notée et chiffrée comme un travail à part, puis ajoutée avec votre accord ou reportée à la phase suivante. Le prix et la date de la première version ne doivent pas changer sans votre décision.",
         },
         {
-          q: "Que dois-je demander à un prestataire sur les prix ?",
-          a: "Une question : sous votre modèle, gagnez-vous plus en terminant ou en continuant ? Puis demandez à voir la méthode — une étape de cadrage et une définition du terminé basée sur les evals — qui rend un prix fixe sûr.",
+          q: "Que faut-il vérifier avant de signer un devis à prix fixe ?",
+          a: "Trois choses : que le prix a été donné après que le développeur a vu vos données et vos outils, qu'il existe une liste écrite de ce qui est compris et de ce qui ne l'est pas, et que le code, les comptes et les accès vous sont remis à la fin.",
         },
         {
-          q: "Pourquoi un petit pod plutôt qu'une grande équipe ?",
-          a: "Parce que le coût de coordination croît plus vite que les effectifs. Une petite équipe senior qui a tout le système en tête livre plus vite qu'une équipe plus large qui passe son temps à se synchroniser. L'horloge fixe est ce qui garde le petit pod honnête sur le périmètre.",
-        },
-        {
-          q: "Que se passe-t-il si le travail ne tient pas dans l'horloge fixe ?",
-          a: "Alors le périmètre était mauvais, et c'est un échec de cadrage à corriger dans le Blueprint Sprint, pas une surprise à absorber en plein lancement. L'horloge fixe force les arbitrages difficiles en amont, là où ils sont peu coûteux, plutôt qu'à l'échéance, où ils ne le sont pas.",
-        },
-        {
-          q: "Un prix fixe ne revient-il pas simplement à payer une prime pour le risque du prestataire ?",
-          a: "Oui, s'il n'y a aucune méthode derrière — un prestataire sans méthode gonfle le chiffre pour couvrir une variance qu'il ne maîtrise pas. Tout l'intérêt des evals, de la télémétrie et de l'infrastructure possédée est d'éliminer cette variance avant que le prix soit fixé, dans le Blueprint Sprint. Un prix fixe bâti sur un périmètre cartographié est chiffré contre un travail connu, pas gonflé contre un risque inconnu.",
-        },
-        {
-          q: "Peut-on commencer à l'heure puis passer au prix fixe ensuite ?",
-          a: "Le Blueprint Sprint est en réalité ce chemin, fait de manière délibérée. C'est une petite mission de deux semaines à 300 € qui produit un plan, une feuille de route et une démo fonctionnelle — le travail de cadrage qu'un arrangement horaire ouvert ferait sans limite. Une fois qu'il existe, un prix fixe de MVP Launch peut être donné honnêtement. L'horaire ouvert qui ne se convertit jamais en un périmètre défini est le schéma à éviter.",
-        },
-        {
-          q: "Comment comparer deux devis à prix fixe très différents ?",
-          a: "Comparez les périmètres, pas les totaux. Un devis plus élevé avec des seuils d'evals nommés et une infrastructure possédée peut coûter moins en coût total de possession qu'un devis plus bas qui les omet. Demandez à chaque prestataire contre quoi son prix est mesuré et ce que vous gardez quand il part. Si l'un ne sait pas répondre en termes concrets, l'écart est un risque que vous absorberiez, pas une économie.",
-        },
-        {
-          q: "Quel modèle de tarification convient à l'amélioration continue après lancement ?",
-          a: "Un arrangement de type retainer, mais uniquement cadré sur la télémétrie pour que l'impact de chaque itération soit visible. La version de PRIONATION est la phase Development Partner : trois à six mois, facturés mensuellement, couvrant le support, les corrections issues des retours et les nouvelles fonctionnalités pour un système que vous possédez déjà. Évitez un arrangement ouvert du type « continuez à l'améliorer » sans aucune mesure de valeur — c'est le retainer qui dérive vers l'anti-schéma horaire sous un autre nom.",
+          q: "Comment PRIONATION facture-t-il ?",
+          a: "Un Blueprint Sprint de deux semaines à prix fixe, 300 €, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une étape Development Partner facultative, facturée au mois pendant trois à six mois.",
         },
       ],
     },
