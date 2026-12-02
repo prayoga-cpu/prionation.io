@@ -7,12 +7,12 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 | Status | Count |
 |---|---|
 | 1. Submitted, in the dashboard | 30 |
-| 2. Scraped and valid, not submitted yet | 67 |
-| 3. Scraped but refused by the gate (need a fix) | 11 |
+| 2. Scraped and valid, not submitted yet | 87 |
+| 3. Scraped but refused by the gate (need a fix) | 15 |
 
-Rules that shape the schedule: the gate accepts 30 leads per day (the day resets at 08:00 WITA, midnight UTC) and 10 per call. So 67 waiting leads take three days: 30 on 3 Dec, 30 on 4 Dec, 7 on 5 Dec.
+Rules that shape the schedule: the gate accepts 30 leads per day (the day resets at 08:00 WITA, midnight UTC) and 10 per call. So 87 waiting leads take three days: 30 on 3 Dec, 30 on 4 Dec, 27 on 5 Dec.
 
-Private files (not in git): `pending-scrape-2026-12-03.json` (first 14 valid leads) and `pending-queue.json` (the other 53), both in `private-assets/outreach/`.
+Private files (not in git): `pending-scrape-2026-12-03.json` and `pending-queue.json` in `private-assets/outreach/` hold the exact payloads.
 
 ## 1. Submitted (in the dashboard): 30
 
@@ -26,9 +26,9 @@ All added on 2026-12-02 through the gate, all "Not contacted".
 | Epidom | D (partners) | Australia | Melbourne Coffee Roasting Co., Coffee for the People Roasting Co, Blume Coffee (3) |
 | Epidom | D (partners) | France | Nexco, Compta Resto (2) |
 
-## 2. Scraped and valid, not submitted yet: 67
+## 2. Scraped and valid, not submitted yet: 87
 
-Each one passed the gate's dry run on 2026-12-02 (the server read the page and found the quote, the company name and the contact). "Planned submit" follows the 30-a-day limit.
+Each one passed the gate's dry run on 2026-12-02 (67 in the first round, 20 in the second) (the server read the page and found the quote, the company name and the contact). "Planned submit" follows the 30-a-day limit.
 
 ### Epidom · restaurant groups · Australia (S12) (9)
 
@@ -141,6 +141,46 @@ Each one passed the gate's dry run on 2026-12-02 (the server read the page and f
 | Better Bite Ventures | https://www.betterbite.vc/ | 5 Dec |
 | Five Seasons Ventures | https://www.fiveseasons.vc/ | 5 Dec |
 | Capagro | https://capagro.fr/ | 5 Dec |
+### PRIONATION · transport · France, second round (8)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Vingeanne Transports | https://www.vingeanne-transports.com/ | 5 Dec |
+| Transports Clot | https://www.transportsclot.fr/ | 5 Dec |
+| Groupe Mazet | https://www.mazet.com/ | 5 Dec |
+| Fatton | https://www.fatton.com/ | 5 Dec |
+| Rautureau | https://www.rautureau.fr/ | 5 Dec |
+| Groupe Cayon | https://www.transport-cayon.fr/ | 5 Dec |
+| Dupessey | https://www.dupessey.com/ | 5 Dec |
+| Alainé | https://alaine.fr/ | 5 Dec |
+
+### PRIONATION · hauliers · Ireland and UK, second round (5)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Nolan Transport | https://www.nolantransport.com/ | 5 Dec |
+| Caffrey International | https://caffreyinternational.com/contact/ | 5 Dec |
+| Hannon Transport | https://hannontransport.com/ | 5 Dec |
+| Perennial Freight | https://www.perennialfreight.com/ | 5 Dec |
+| Brian Yeardley | https://brianyeardley.com/ | 5 Dec |
+
+### Epidom · food investors, second round (3)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| Seventure Partners | https://www.seventure.fr/contact/ | 5 Dec |
+| FrenchFood Capital | https://frenchfoodcapital.com/contact/ | 5 Dec |
+| Unigrains | https://www.unigrains.fr/fr/contact | 5 Dec |
+
+### Epidom · restaurant groups · South-East Asia, second round (4)
+
+| Lead | Source page | Planned submit |
+|---|---|---|
+| The Union Group | https://uniongroupjakarta.com/ | 5 Dec |
+| Unlisted Collection | https://unlistedcollection.com/contact/ | 5 Dec |
+| Jigger & Pony | https://www.jiggerandpony.com/ | 5 Dec |
+| Tung Lok Group | https://www.tunglok.com/en/home | 5 Dec |
+
 
 Notes on this list:
 - Groupe Joulie goes in without an email; the address is on their contact page, to add by hand.
@@ -150,11 +190,11 @@ Notes on this list:
 - Future Food is a hospitality consultancy, not a roaster.
 - Jet Couriers goes in with a phone only (the email on its page uses a .us address that looked wrong).
 
-## 3. Scraped but refused by the gate: 11
+## 3. Scraped but refused by the gate: 15
 
 | Lead | Why it was refused | Fix |
 |---|---|---|
-| Kings Transport | Phone "13 13 22" is too short for the gate | Find an email or a full number |
+| Kings Transport | Only a short national number, too short for the gate | Find an email or a full number |
 | NP Fulfilment | Site redirects to npfulfilment.com, link did not match | Resubmit with the .com link |
 | Moran Logistics (UK) | Page answers 403 to the server | Add by hand |
 | Transports Coué (FR) | Email not on the page the server saw | Find the page that shows it |
@@ -165,6 +205,10 @@ Notes on this list:
 | Three Pound Group (Perth) | No usable sentence on the page | Add by hand |
 | Odd Culture Group (Sydney) | Only a single venue's email on the page | Add by hand |
 | Groupe Bocuse (Lyon) | Only a reservations line on the page | Add by hand |
+| Pedretti (FR) | The server could not load the site | Retry another day |
+| Transports Brun (FR) | Quote not found by the server | Pick another sentence |
+| Mesguen (FR) | No usable sentence on the contact page | Use the home page |
+| Ismaya Group (Jakarta) | Page answers 403 to the server | Add by hand |
 
 Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
 
@@ -177,29 +221,29 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 | Search | Who | Target | Have | Still to find | How |
 |---|---|---|---|---|---|
 | S06 + S07 | PRIONATION, freight / 3PL / wholesale, Australia | 20 | 39 | 0 (done, 19 over) | Stop here for now |
-| S02 (web version) | PRIONATION, haulage and logistics, UK / Ireland | 15 | 13 | 2 | Company sites, Irish hauliers first |
-| S03 (web version) | PRIONATION, transport and wholesale, France | 15 | 2 | 13 | French company sites; many hide the email behind a form, so expect phone-only leads |
+| S02 (web version) | PRIONATION, haulage and logistics, UK / Ireland | 15 | 18 | 0 (done) | |
+| S03 (web version) | PRIONATION, transport and wholesale, France | 15 | 10 | 5 | French company sites; many hide the email behind a form, so expect phone-only leads |
 | S04 (web version) | PRIONATION, logistics and distributors, Indonesia / Singapore / Malaysia | 10 | 0 | 10 | Company sites |
 | S12 | Epidom, restaurant groups, Australia | 10 | 11 | 0 (done) | |
 | S13 | Epidom, restaurant groups, France | 10 | 10 | 0 (done) | |
-| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 0 | 10 | Group websites |
+| S10 (web version) | Epidom, café and restaurant groups, Bali / Jakarta / Singapore / KL | 10 | 4 | 6 | Group websites; Bali groups still at zero |
 | S36 | Epidom, roasters, Australia | 5 | 11 | 0 (done) | |
 | S37 | Epidom, restaurant accountants, France | 5 | 5 | 0 (done) | Two French roasters also found as extras |
 | S38 | Epidom, roasteries, Bali | 5 | 1 | 4 | By hand: the sites block automated reads |
-| S44 | Epidom, food investors | list of 15 | 3 | 12 | Fund websites; check each fund's stage before writing |
+| S44 | Epidom, food investors | list of 15 | 6 | 9 | Fund websites; check each fund's stage before writing |
 | S14 (web version) | PRIONATION, operations heads at 200 to 1,000 staff restaurant groups | 10 | 0 | 10 | Group websites, larger groups set aside above (Trader House, Lucas, Hunter St.) |
 | S15 to S19 | Epidom, single cafés (Canggu, Seminyak, South Jakarta, Fitzroy, Paris 11e) | 10 each, 50 | 0 | 50 | Cafés' own websites only. Google Maps itself is never scraped |
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43).
 
 Next scraping sessions, in order:
-1. France transport (13) and UK top-up (2).
-2. Investors (12).
-3. South-East Asia: logistics (10) and café groups (10).
+1. France transport (5).
+2. Investors (9). General tech funds were left out on purpose: only food-focused funds count.
+3. South-East Asia: logistics (10) and café groups (6).
 4. Single cafés, 10 per area.
 5. Larger restaurant groups for S14 (10).
 
-That is 121 leads still to find. Together with the 67 waiting, at 30 a day the dashboard needs about 7 days to take them all.
+That is 94 leads still to find. Together with the 87 waiting, at 30 a day the dashboard needs about 7 days to take them all.
 
 ## Submit record
 
@@ -208,4 +252,4 @@ That is 121 leads still to find. Together with the 67 waiting, at 30 a day the d
 | 2026-12-02 | 30 | 30 | Daily limit reached. Later attempts the same day were refused for the limit only |
 | 2026-12-03 | planned 30 | | First 14 file, then the first 16 of the queue |
 | 2026-12-04 | planned 30 | | |
-| 2026-12-05 | planned 7 | | Plus whatever is scraped next |
+| 2026-12-05 | planned 27 | | Rest of the first round, then the second round |
