@@ -1,0 +1,142 @@
+import { describe, expect, it } from "vitest";
+import {
+  addDays, afterSend, byChannel, dueFollowUps, fillTemplate, isConnectNote, nextTemplate,
+  placeholders, repliesWaiting, sendOptions, sentThisWeek, sequenceFor, splitSubject, weekStart,
+} from "@/lib/outreach/logic";
+import type { Lead, Template, Touch } from "@/lib/outreach/types";
+
+const lead = (over: Partial<Lead> = {}): Lead => ({
+  id: "l1", name: "Ana Example", role: "Owner", company: "Sample Co", client: "PRIONATION", audience: "G",
+  market: "France", platform: "LinkedIn", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
+  channel: "LinkedIn", lastTemplate: "", step: "", firstTouch: "", nextFollowUp: "", replied: false,
+  optedIn: false, doNotContact: false, outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
+  followupIds: "", notionUrl: "", ...over,
+});
+
+const tpl = (code: string, day: number, order: number, over: Partial<Template> = {}): Template => ({
+  id: code, code, client: "PRIONATION", product: "Sprint", audience: "G", channel: "LinkedIn",
+  step: "Follow-up", day, lang: "EN", message: "", notes: "", active: true, order, ...over,
+});
+
+const templates = [
+  tpl("M01", 0, 1, { step: "Connect note" }),
+  tpl("M02", 3, 2),
+  tpl("M03", 7, 3),
+  tpl("M04", 0, 4, { channel: "Email" }),
+  tpl("M05", 0, 5, { audience: "A" }),
+  tpl("M06", 5, 6, { active: false }),
+];
+
+describe("templates", () => {
+  it("fills what the lead record knows and leaves the rest in brackets", () => {
+    const out = fillTemplate("Hi [Name], saw [company] in [city]. [specific detail]", lead());
+    expect(out).toBe("Hi Ana, saw Sample Co in France. [specific detail]");
+    expect(placeholders(out)).toEqual(["[specific detail]"]);
+  });
+
+  it("keeps the bracket when the lead has no value for it", () => {
+    expect(fillTemplate("[company] / [city]", lead({ company: "", market: "Other" }))).toBe("[company] / [city]");
+  });
+
+  it("splits an email subject from its body", () => {
+    expect(splitSubject("Subject: Quick question\n\nHello there")).toEqual({ subject: "Quick question", body: "Hello there" });
+    expect(splitSubject("Hello there")).toEqual({ subject: "", body: "Hello there" });
+  });
+
+  it("recognises a connection note by its step", () => {
+    expect(isConnectNote({ step: "Connect note" })).toBe(true);
+    expect(isConnectNote({ step: "Follow-up" })).toBe(false);
+  });
+});
+
+describe("sequence", () => {
+  it("keeps the lead's audience and channel, active only, in day order", () => {
+    expect(sequenceFor(templates, lead()).map((t) => t.code)).toEqual(["M01", "M02", "M03"]);
+  });
+
+  it("starts with the first message, then moves on, then stops", () => {
+    expect(nextTemplate(templates, lead())?.code).toBe("M01");
+    expect(nextTemplate(templates, lead({ lastTemplate: "M01" }))?.code).toBe("M02");
+    expect(nextTemplate(templates, lead({ lastTemplate: "M03" }))).toBeUndefined();
+  });
+
+  it("treats same-day messages as alternatives, not as the next step", () => {
+    const withAlt = [...templates, tpl("M09", 0, 9, { step: "Message to existing connection" })];
+    expect(nextTemplate(withAlt, lead({ lastTemplate: "M01" }))?.code).toBe("M02");
+    expect(nextTemplate(withAlt, lead({ lastTemplate: "M09" }))?.code).toBe("M02");
+  });
+
+  it("counts the next follow-up from the first touch", () => {
+    const after = afterSend(lead(), templates[0], templates, "2026-12-01");
+    expect(after).toEqual({ firstTouch: "2026-12-01", lastTemplate: "M01", step: "Connect note", outcome: "Contacted", nextFollowUp: "2026-12-04" });
+  });
+
+  it("never plans a follow-up on or before the day of a late send", () => {
+    const late = afterSend(lead({ firstTouch: "2026-11-01", lastTemplate: "M01", outcome: "Contacted" }), templates[1], templates, "2026-12-01");
+    expect(late.nextFollowUp).toBe("2026-12-02");
+  });
+
+  it("plans nothing after the last message or once they replied", () => {
+    expect(afterSend(lead({ lastTemplate: "M02" }), templates[2], templates, "2026-12-01").nextFollowUp).toBe("");
+    expect(afterSend(lead({ replied: true, outcome: "Replied" }), templates[0], templates, "2026-12-01")).toMatchObject({ nextFollowUp: "", outcome: "Replied" });
+  });
+});
+
+describe("sending options", () => {
+  const allowed = (l: Lead) => sendOptions(l).filter((o) => o.allowed).map((o) => o.via);
+
+  it("offers only copy without an email address", () => {
+    expect(allowed(lead())).toEqual(["Copy"]);
+  });
+
+  it("keeps Resend closed for a cold lead with an email", () => {
+    expect(allowed(lead({ email: "a@example.com" }))).toEqual(["Mailbox", "Copy"]);
+  });
+
+  it("opens Resend once they replied or opted in", () => {
+    expect(allowed(lead({ email: "a@example.com", replied: true }))).toEqual(["Mailbox", "Resend", "Copy"]);
+    expect(allowed(lead({ email: "a@example.com", optedIn: true }))).toContain("Resend");
+  });
+
+  it("blocks everything for do not contact", () => {
+    expect(allowed(lead({ email: "a@example.com", replied: true, doNotContact: true }))).toEqual([]);
+  });
+});
+
+describe("today and metrics", () => {
+  it("lists due follow-ups oldest first and skips replied, refused and blocked leads", () => {
+    const leads = [
+      lead({ id: "a", nextFollowUp: "2026-12-02" }),
+      lead({ id: "b", nextFollowUp: "2026-11-28" }),
+      lead({ id: "c", nextFollowUp: "2026-12-03" }),
+      lead({ id: "d", nextFollowUp: "2026-11-20", replied: true }),
+      lead({ id: "e", nextFollowUp: "2026-11-20", doNotContact: true }),
+      lead({ id: "f", nextFollowUp: "2026-11-20", outcome: "Not interested" }),
+    ];
+    expect(dueFollowUps(leads, "2026-12-02").map((l) => l.id)).toEqual(["b", "a"]);
+  });
+
+  it("shows a reply as waiting until its outcome moves on", () => {
+    const leads = [lead({ id: "a", replied: true, outcome: "Replied" }), lead({ id: "b", replied: true, outcome: "Call booked" })];
+    expect(repliesWaiting(leads).map((l) => l.id)).toEqual(["a"]);
+  });
+
+  it("counts reply rate over contacted leads, and gives none when nobody was contacted", () => {
+    const leads = [
+      lead({ outcome: "Contacted" }), lead({ outcome: "Replied", replied: true }),
+      lead({ outcome: "Call booked", replied: true }), lead(),
+    ];
+    const [linkedin, email] = byChannel(leads, ["LinkedIn", "Email"]);
+    expect(linkedin).toEqual({ key: "LinkedIn", leads: 4, contacted: 3, replied: 2, wins: 1, replyRate: 2 / 3 });
+    expect(email.replyRate).toBeNull();
+  });
+
+  it("counts this week's sent messages from Monday", () => {
+    const t = (date: string, direction: Touch["direction"] = "Sent", channel = "LinkedIn"): Touch =>
+      ({ id: date, summary: "", leadId: "l1", templateId: "", channel, step: "", direction, via: "Copy", date, by: "CEO", body: "" });
+    expect(weekStart("2026-12-02")).toBe("2026-11-30");
+    expect(addDays("2026-12-30", 3)).toBe("2027-01-02");
+    expect(sentThisWeek([t("2026-11-29"), t("2026-11-30"), t("2026-12-01", "Reply"), t("2026-12-02", "Sent", "Email")], "2026-12-02"))
+      .toEqual({ LinkedIn: 1, Email: 1 });
+  });
+});

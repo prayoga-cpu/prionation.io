@@ -12,6 +12,7 @@ import {
 import { sendIntakeToDiscord } from "@/lib/notify/discord";
 import { syncIntakeToSalesPipeline } from "@/lib/notion/sync";
 import { scheduleFollowups } from "@/lib/notify/followup";
+import { recordWebsiteEnquiry } from "@/lib/outreach/service";
 import { sendMetaLead } from "@/lib/analytics/meta-capi";
 import { SITE_URL } from "@/lib/seo/site";
 
@@ -90,10 +91,26 @@ export async function POST(req: NextRequest) {
         notification: sendIntakeNotification(p),
         confirmation: sendIntakeConfirmation(p),
         discord: sendIntakeToDiscord(p),
-        followups: scheduleFollowups(
+        // The request also becomes a lead in the Outreach workspace, with the
+        // ids of its scheduled emails so a reply there can cancel them.
+        outreach: scheduleFollowups(
           { name: p.yourName, company: p.company, email: p.email },
           p.locale ?? p.landingLocale,
-        ),
+        )
+          .catch((e) => {
+            console.error("[intake] followups failed", e);
+            return [] as string[];
+          })
+          .then((followupIds) =>
+            recordWebsiteEnquiry({
+              name: p.yourName,
+              company: p.company,
+              email: p.email,
+              phone: p.whatsapp,
+              notes: `Team size: ${p.teamSize}. ${p.bottleneck}`,
+              followupIds,
+            }),
+          ),
       };
       // Only when the visitor allowed advertising measurement in the browser.
       if (p.adConsent && p.metaEventId) {

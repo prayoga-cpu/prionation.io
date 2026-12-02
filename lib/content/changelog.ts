@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.18.0";
+export const CURRENT_VERSION = "3.19.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.19.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Outreach workspace: leads, messages, posts and a Claude connection",
+    items: [
+      "The internal Outreach area is now a working tool: a Today page with the follow-ups that are due, a list of leads with their full message history, the saved messages and searches from our outreach workbook, a queue of post drafts, and metrics counted from the leads. The data lives in our Notion workspace.",
+      "Messages are written from saved templates filled with the lead's details, then sent by a person: copied into LinkedIn or WhatsApp, or opened in their own mail app. Sending from the site's own address is offered only for someone who wrote to us first or agreed to it. A lead marked do not contact cannot be messaged.",
+      "A Blueprint Sprint request from the website now also appears as a lead in this workspace.",
+      "Team members can connect their own Claude account to the workspace, each with their own sign-in and approval. Claude can read the leads, prepare messages, record what was sent and write post drafts. It cannot send or publish anything, and a connection can be removed at any time.",
+      "The privacy policy has a new section for people we contacted first: what we keep, why, and how to make it stop.",
+    ],
+  },
   {
     version: "3.18.0",
     bump: "minor",

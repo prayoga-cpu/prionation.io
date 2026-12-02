@@ -1,6 +1,6 @@
 {
   "name": "prionation-io",
-  "version": "3.18.0",
+  "version": "3.19.0",
   "private": true,
   "browserslist": [
     "chrome >= 109",
@@ -23,6 +23,7 @@
   },
   "dependencies": {
     "@marsidev/react-turnstile": "^1.5.2",
+    "@modelcontextprotocol/server": "^2.4.0",
     "@notionhq/client": "^5.21.0",
     "@supabase/supabase-js": "^2.105.4",
     "@upstash/ratelimit": "^2.0.8",
@@ -30,6 +31,7 @@
     "@vercel/analytics": "^2.0.1",
     "framer-motion": "^12.38.0",
     "jose": "^6.2.5",
+    "mcp-handler": "^2.5.0",
     "next": "^16.2.6",
     "next-intl": "^4.12.0",
     "react": "^19.0.0",

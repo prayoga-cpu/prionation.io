@@ -62,6 +62,12 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         ],
       },
       {
+        h: "If we contacted you first",
+        blocks: [
+          { p: "We sometimes write first to owners and managers of businesses we think we can help, using contact details that are public (a company website, a professional profile, a business listing) or that someone passed on to us. We keep your name, role, company, the contact details we used and a record of the messages exchanged in our internal workspace (Notion). We do this on the basis of our legitimate interest in presenting our services to businesses. If you tell us to stop, we mark your record as do not contact and write no more; you can also ask us to delete it." },
+        ],
+      },
+      {
         h: "How your data is processed",
         blocks: [
           { p: "We rely on a small set of established service providers (processors):" },
@@ -146,6 +152,12 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         ],
       },
       {
+        h: "Si nous vous avons contacté en premier",
+        blocks: [
+          { p: "Il nous arrive d'écrire en premier à des dirigeants et responsables d'entreprises que nous pensons pouvoir aider, à partir de coordonnées publiques (site de l'entreprise, profil professionnel, annuaire) ou transmises par un tiers. Nous conservons votre nom, votre fonction, votre entreprise, les coordonnées utilisées et l'historique des messages échangés dans notre espace de travail interne (Notion). Nous le faisons sur la base de notre intérêt légitime à présenter nos services à des entreprises. Si vous nous demandez d'arrêter, nous marquons votre fiche « ne pas contacter » et nous n'écrivons plus ; vous pouvez aussi nous demander de la supprimer." },
+        ],
+      },
+      {
         h: "Comment vos données sont traitées",
         blocks: [
           { p: "Nous nous appuyons sur un petit nombre de prestataires établis (sous-traitants) :" },
@@ -227,6 +239,12 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
           { p: "Saat Anda mengirimkan formulir diagnostik, pertemuan, karier, atau daftar tunggu, kami mengumpulkan apa yang Anda masukkan — seperti nama, email, perusahaan, lokasi, peran, dan detail yang Anda uraikan (dan, untuk karier, CV Anda). Kami menggunakannya hanya untuk menanggapi Anda dan mengelola percakapan yang dihasilkan." },
           { p: "Setelah permintaan Blueprint Sprint yang dikirim dengan alamat email, kami dapat mengirim hingga tiga email lanjutan tentang permintaan itu dalam beberapa hari berikutnya. Setiap email memiliki tautan yang langsung menghentikan email berikutnya, dan Anda juga cukup membalas untuk meminta kami berhenti." },
           { p: "Jika Anda mengirim pesan WhatsApp kepada kami, kontak penjualan kami (Evan Cao) menerima nomor Anda, nama profil WhatsApp Anda, dan pesan Anda melalui WhatsApp (Meta); kami menggunakannya hanya untuk membalas Anda." },
+        ],
+      },
+      {
+        h: "Jika kami yang menghubungi Anda lebih dulu",
+        blocks: [
+          { p: "Kadang kami menghubungi lebih dulu pemilik dan pengelola usaha yang menurut kami dapat kami bantu, dengan kontak yang tersedia untuk umum (situs perusahaan, profil profesional, direktori usaha) atau yang diteruskan kepada kami. Kami menyimpan nama, jabatan, perusahaan, kontak yang kami gunakan, dan riwayat pesan di ruang kerja internal kami (Notion). Dasar kami adalah kepentingan sah untuk memperkenalkan layanan kami kepada pelaku usaha. Jika Anda meminta kami berhenti, kami menandai data Anda sebagai jangan dihubungi dan tidak menulis lagi; Anda juga dapat meminta kami menghapusnya." },
         ],
       },
       {
