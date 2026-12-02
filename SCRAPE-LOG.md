@@ -6,17 +6,17 @@ Last updated: 2026-12-02. Public version: company names, counts and the plan onl
 
 | Status | Count |
 |---|---|
-| 1. Submitted, in the dashboard | 228 |
+| 1. Submitted, in the dashboard | 243 |
 | 2. Scraped and valid, not submitted yet | 0 |
-| 3. Scraped but refused by the gate (need a fix) | 20 |
+| 3. Scraped but refused by the gate (need a fix) | 5 |
 
 Limits: the 30-a-day and 10-a-call caps were removed in v3.22.3 (2026-12-02). The gate still reads every source page and checks the quote, the company name and the contact. Leads it has no time to check within about 45 seconds come back as not processed and are sent again.
 
 Private files (not in git): `pending-queue.json` in `private-assets/outreach/` holds the exact payloads of leads waiting for a submit (empty now).
 
-## 1. Submitted (in the dashboard): 228
+## 1. Submitted (in the dashboard): 243
 
-All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") and 17 from a seventh (under "1e").
+All added on 2026-12-02 through the gate, all "Not contacted": 30 in the first pass (table below), then 137 in a second pass after the caps were removed (listed by group under "1b"), then 18 more from a fifth scrape round (under "1c") 26 from a sixth (under "1d") 17 from a seventh (under "1e") and 15 earlier refusals that were fixed (under "1f").
 
 | Client | Audience | Market | Leads |
 |---|---|---|---|
@@ -424,6 +424,36 @@ Found and submitted on 2026-12-02. This round started from web searches for real
 |---|---|---|
 | Branded Hospitality | https://branded.nyc/ | 2 Dec |
 
+## 1f. Earlier refusals, fixed and submitted: 15
+
+Re-read on 2026-12-02 with another page, another sentence or a third-party page, then submitted. 15 of the 20 refused leads were accepted.
+
+| Lead | Source page | Submitted |
+|---|---|---|
+| Kings Transport (PRIONATION, Australia) | https://kingstransport.com.au/ | 2 Dec |
+| NPFulfilment (PRIONATION, Australia) | https://npfulfilment.com/contact/ | 2 Dec |
+| Transports Coué (PRIONATION, France) | https://www.transports-coue.fr/fr/contact/ | 2 Dec |
+| Transports Jourdan (PRIONATION, France) | https://www.jourdantrans.com/contact/ | 2 Dec |
+| Transports Brun (PRIONATION, France) | https://www.transports-brun.fr/contact | 2 Dec |
+| JH Mesguen (PRIONATION, France) | https://www.mesguen.fr/ | 2 Dec |
+| Moran Logistics (PRIONATION, UK) | https://racklify.com/warehouses/moran-logistics-in-derby-england/ | 2 Dec |
+| Siba Surya (PRIONATION, Indonesia) | https://lokanesia.com/pt-siba-surya-jl-terboyo-semarang/ | 2 Dec |
+| Seagrass Boutique Hospitality Group (PRIONATION, larger groups, Australia) | https://westan.group/case-studies/seagrass-boutique-hospitality-group | 2 Dec |
+| Anyday (Epidom, groups, Australia) | https://anyday.com.au/contact | 2 Dec |
+| Three Blue Ducks (Epidom, groups, Australia) | https://www.threeblueducks.com/ | 2 Dec |
+| Three Pound Group (Epidom, groups, Australia) | https://threepoundgroup.com.au/contact | 2 Dec |
+| Odd Culture Group (Epidom, groups, Australia) | https://www.oddculture.group/contact-us | 2 Dec |
+| Bistro Régent (Epidom, groups, France) | https://bistro-regent.fr/ | 2 Dec |
+| Made's Warung (Epidom, cafés, Bali) | https://madeswarung.com/contact-new/ | 2 Dec |
+
+Leads from this group that went in without an email or phone, to complete by hand:
+- Kings Transport: its site shows only a six-digit national number, which the gate does not accept as a phone.
+- JH Mesguen: the email and phone are on its contact page, but that page has no sentence naming the company, so the home page was used.
+- Three Blue Ducks: the gate cannot see the contact page's content.
+- Moran Logistics and Seagrass Boutique Hospitality Group: their own sites refuse the gate, so a third-party page was used (a warehouse directory, and a supplier's case study).
+
+Other points: Siba Surya's phone comes from a local business directory, not its own site, and it is based in Semarang, not Jakarta. Bistro Régent's site shows only a named person's address, so it went in with the phone. Odd Culture Group's number is the one shared by all its venues. Ribs & Burgers, added earlier as its own lead, is a Seagrass brand: treat the two as one company.
+
 Notes on these lists:
 - Groupe Joulie went in without an email; the address is on their contact page, to add by hand.
 - Two leads show a named person's address on their own page, not a general inbox.
@@ -438,30 +468,17 @@ Notes on these lists:
 - Seventh round: ten of the Jakarta cafés come from one directory page (Wanderlog, updated 23 July 2026, which marks closed places), not from the cafés' own sites. They have a phone number only, and the numbers come from public business listings, so confirm before a call. The directory describes Koultoura Coffee as being in west Jakarta although its address is in Kebayoran Baru. 1/15 Coffee and Kopikalyan have several outlets. Bali Coffee Factory is an exporter with a Gmail address; Lawang Coffee Roasters belongs to a larger group.
 - Jet Couriers went in with a phone only (the email on its page uses a .us address that looked wrong).
 
-## 3. Scraped but refused by the gate: 20
+## 3. Scraped but refused by the gate: 5
 
-| Lead | Why it was refused | Fix |
+These five could not be fixed by scraping. Add them by hand if wanted.
+
+| Lead | Why it cannot go through the gate | Contact on its own site |
 |---|---|---|
-| Kings Transport | Only a short national number, too short for the gate | Find an email or a full number |
-| NP Fulfilment | Site redirects to npfulfilment.com, link did not match | Resubmit with the .com link |
-| Moran Logistics (UK) | Page answers 403 to the server | Add by hand |
-| Transports Coué (FR) | Email not on the page the server saw | Find the page that shows it |
-| Jourdan Transport et Solutions (FR) | Quote not found by the server | Pick another sentence |
-| Anyday (Brisbane group) | Quote not found by the server | Pick another sentence |
-| Bistro Régent (FR) | Quote not found by the server | Pick another sentence |
-| Three Blue Ducks | Contact page is drawn by JavaScript | Add by hand |
-| Three Pound Group (Perth) | No usable sentence on the page | Add by hand |
-| Odd Culture Group (Sydney) | Only a single venue's email on the page | Add by hand |
-| Groupe Bocuse (Lyon) | Only a reservations line on the page | Add by hand |
-| Pedretti (FR) | The server could not load the site, twice | Add by hand |
-| Transports Brun (FR) | Quote not found by the server | Pick another sentence |
-| Mesguen (FR) | No usable sentence on the contact page | Use the home page |
-| Ismaya Group (Jakarta) | Page answers 403 to the server | Add by hand |
-| Made's Warung (Bali) | Contact page answers 404 to the server | Use the home page |
-| Poh Tiong Choon Logistics (Singapore) | Site answered 500 to the server, twice | Add by hand |
-| Hup Soon Cheong (Singapore) | Contact page only says "HSC", not the full name | Use the home page |
-| Siba Surya (Indonesia) | Page answers 403 to the server | Add by hand |
-| Seagrass Boutique Hospitality Group (Australia) | Page answers 403 to the server | Add by hand |
+| Ismaya Group (Jakarta) | Every page answers 403 to the server | a general address |
+| Poh Tiong Choon Logistics (Singapore) | The site answers 500 to anything that is not a browser | a sales address |
+| Pedretti (FR) | The server cannot open the site over https (three tries); http is not accepted | a general address |
+| Groupe Bocuse / Maisons Bocuse (Lyon) | The group site answers 403; the other site is one restaurant with a reservations line | none for the group |
+| Hup Soon Cheong (Singapore) | The site found (hsc.com.sg) never shows the full name, so it cannot be confirmed as this company | not confirmed |
 
 Dropped as wrong fit: Wallara Logistics (a social enterprise), Nolan's (the site is a textile company), The Point Group (not hospitality), Di Bella Coffee (part of a large franchisor), Eutopia and Founders Future (not food investors), Numbr and Extencia (no restaurant focus shown), Ausvenueco (200+ venues), Goldbell (vehicle leasing), Tiong Nam, Tasco, Kiat Ananda and Cipta Krida Bahari (1,000+ staff), Groupe Brangeon (2,000+ staff), Chasen (only a shareholder address), Transports Lecamus (heating firm), Transports Martin (crane hire), The Mulberry Group (carpentry), Melitas, Experienced Capital, Imbiba, Piper and TriSpan (no restaurant focus shown), Finns and Zouk (no head-office contact), Kopi Kenangan (a national chain), Jeantet (a law firm), Extendam (hotels only), &vest (no restaurant focus), Pandu Logistics, Risk Capital Partners and Lomi (only a named person's address), Roll'd (only a listings address), Munduk Moding Plantation (a resort), Space Roastery (in Yogyakarta), Royal Hindia (only an agency Gmail), 1800 We Store It (self-storage).
 
@@ -492,7 +509,7 @@ Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebo
 What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it.
 
 Next steps that are not scraping:
-1. The 20 refused leads in section 3 can be added by hand where the fix says so.
+1. The 5 refused leads left in section 3 can only be added by hand.
 2. The LinkedIn, Instagram and Facebook searches stay with a person.
 3. A new scrape round is only worth it when the weekly targets reset or a new search is added.
 
@@ -505,3 +522,4 @@ Next steps that are not scraping:
 | 2026-12-02 | 18 | 18 | Third pass: fifth scrape round (107 sites tried, plus 21 hits left from the round before). 24 dry-run, 6 refused there |
 | 2026-12-02 | 26 | 26 | Fourth pass: sixth scrape round (165 sites tried). 23 dry-run, 2 quotes fixed, then all accepted |
 | 2026-12-02 | 17 | 17 | Fifth pass: seventh scrape round (Bali roasters, Jakarta cafés, one investor) |
+| 2026-12-02 | 20 (earlier refusals) | 15 | Sixth pass: fixes. 5 remain refused, see section 3 |
