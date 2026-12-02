@@ -4,26 +4,32 @@ import type { ReactNode } from "react";
 // looks the same.
 
 export const inputCls =
-  "w-full bg-transparent border border-line rounded-lg px-3 py-2 text-[14px] text-white placeholder:text-muted outline-none focus:border-accent transition-colors";
+  // 16px on a phone: below that, iOS Safari zooms the page in when a field is focused.
+  "w-full bg-transparent border border-line rounded-lg px-3 py-2.5 sm:py-2 min-h-[44px] sm:min-h-0 text-[16px] sm:text-[14px] text-white placeholder:text-muted outline-none focus:border-accent transition-colors";
 export const btnCls =
-  "inline-flex items-center justify-center gap-1.5 font-sans font-semibold text-[13px] text-bg bg-white rounded-full px-4 py-2 hover:opacity-90 transition-opacity disabled:opacity-40 cursor-pointer";
+  "inline-flex items-center justify-center gap-1.5 font-sans font-semibold text-[14px] sm:text-[13px] text-bg bg-white rounded-full px-5 sm:px-4 py-2 min-h-[44px] sm:min-h-0 hover:opacity-90 transition-opacity disabled:opacity-40 cursor-pointer";
 export const btnGhostCls =
-  "inline-flex items-center justify-center gap-1.5 font-sans text-[13px] text-soft border border-line rounded-full px-4 py-2 hover:border-accent-30 hover:text-white transition-colors disabled:opacity-40 cursor-pointer";
-export const thCls = "text-left font-pixel text-[7px] tracking-[0.12em] uppercase text-muted font-normal px-3 py-3 whitespace-nowrap";
+  "inline-flex items-center justify-center gap-1.5 font-sans text-[14px] sm:text-[13px] text-soft border border-line rounded-full px-5 sm:px-4 py-2 min-h-[44px] sm:min-h-0 hover:border-accent-30 hover:text-white transition-colors disabled:opacity-40 cursor-pointer";
+export const thCls = "text-left font-pixel text-[8px] tracking-[0.1em] uppercase text-muted font-normal px-3 py-3 whitespace-nowrap";
 export const tdCls = "px-3 py-3 text-[13px] text-soft align-top";
+/** A table that becomes one card per row on a phone (see .stack in globals.css). Give every cell a data-label. */
+export const stackCls = "stack w-full border-collapse";
+export const tableWrapCls = "stack-wrap overflow-x-auto rounded-2xl border border-line";
+/** Checkbox sized for a finger. */
+export const checkCls = "h-5 w-5 shrink-0 accent-[#5865f2]";
 
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <div className={`rounded-2xl border border-line bg-card p-5 ${className}`}>{children}</div>;
 }
 
 export function Eyebrow({ children }: { children: ReactNode }) {
-  return <p className="font-pixel text-[8px] tracking-[0.12em] uppercase text-muted">{children}</p>;
+  return <p className="font-pixel text-[8px] leading-[1.5] tracking-[0.1em] uppercase text-muted">{children}</p>;
 }
 
 export function Field({ label, children, hint }: { label: string; children: ReactNode; hint?: string }) {
   return (
     <label className="flex flex-col gap-1.5">
-      <span className="font-pixel text-[7px] tracking-[0.12em] uppercase text-muted">{label}</span>
+      <span className="font-pixel text-[8px] leading-[1.5] tracking-[0.1em] uppercase text-muted">{label}</span>
       {children}
       {hint && <span className="text-[12px] text-muted">{hint}</span>}
     </label>
@@ -53,7 +59,7 @@ const TONE: Record<string, string> = {
 
 export function Badge({ children, tone = "plain" }: { children: ReactNode; tone?: keyof typeof TONE }) {
   return (
-    <span className={`inline-block rounded-full border px-2 py-0.5 text-[11px] whitespace-nowrap ${TONE[tone]}`}>{children}</span>
+    <span className={`inline-block max-w-full rounded-full border px-2 py-0.5 text-[11px] break-words sm:whitespace-nowrap ${TONE[tone]}`}>{children}</span>
   );
 }
 

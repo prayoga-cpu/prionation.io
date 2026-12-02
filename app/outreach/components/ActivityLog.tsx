@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { listActivity, listLeads } from "@/lib/outreach/notion";
 import { isFromClaude } from "@/lib/outreach/types";
-import { Badge, Select, btnGhostCls, tdCls, thCls } from "./ui";
+import { Badge, Select, btnGhostCls, stackCls, tableWrapCls, tdCls, thCls } from "./ui";
 
 const RESULTS = ["Accepted", "Rejected", "Done", "Error"] as const;
 const TONE = { Accepted: "good", Done: "plain", Rejected: "warn", Error: "bad" } as const;
@@ -23,9 +23,9 @@ export async function ActivityLog({ result, action }: { result?: string; action?
       <p className="mb-4 max-w-[75ch] text-[13px] leading-[1.6] text-soft">
         Every change a connected Claude made here, newest first. {claudeLeads.length} of {leads.length} leads came from Claude ({scraped} found on the web and checked by the scraping gate). Leads the gate refused are listed too, with the reason.
       </p>
-      <form method="get" action="/outreach/claude#activity" className="mb-4 grid gap-3 sm:grid-cols-[1fr_1fr_auto_auto]">
-        <Select name="result" options={RESULTS} defaultValue={result} blank="All results" />
-        <Select name="action" options={actions.length ? actions : []} defaultValue={action} blank="All actions" />
+      <form method="get" action="/outreach/claude#activity" className="mb-4 grid grid-cols-2 gap-3 md:flex md:flex-wrap md:items-center">
+        <div className="md:w-[200px]"><Select name="result" options={RESULTS} defaultValue={result} blank="All results" /></div>
+        <div className="md:w-[220px]"><Select name="action" options={actions.length ? actions : []} defaultValue={action} blank="All actions" /></div>
         <button type="submit" className={btnGhostCls}>Filter</button>
         <Link href="/outreach/leads?via=Claude" className={btnGhostCls}>Leads from Claude →</Link>
       </form>
@@ -33,18 +33,18 @@ export async function ActivityLog({ result, action }: { result?: string; action?
       {entries.length === 0 ? (
         <p className="py-8 text-[14px] text-muted">Nothing here yet. Changes made through the Claude connection appear as they happen.</p>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full border-collapse">
+        <div className={tableWrapCls}>
+          <table className={stackCls}>
             <thead><tr className="border-b border-line">
               <th className={thCls}>When</th><th className={thCls}>Result</th><th className={thCls}>Action</th><th className={thCls}>What</th><th className={thCls}>By</th><th className={thCls}>Source</th>
             </tr></thead>
             <tbody>
               {entries.map((e) => (
-                <tr key={e.id} className="border-b border-line/50 align-top last:border-0">
-                  <td className={`${tdCls} whitespace-nowrap`}>{e.when.slice(0, 16).replace("T", " ")}</td>
-                  <td className={tdCls}><Badge tone={TONE[e.result as keyof typeof TONE] ?? "plain"}>{e.result || "–"}</Badge></td>
-                  <td className={`${tdCls} whitespace-nowrap`}>{e.action}</td>
-                  <td className={tdCls}>
+                <tr key={e.id} className="border-b border-line align-top last:border-0">
+                  <td data-label="When" className={`${tdCls} md:whitespace-nowrap`}>{e.when.slice(0, 16).replace("T", " ")}</td>
+                  <td data-label="Result" className={tdCls}><span><Badge tone={TONE[e.result as keyof typeof TONE] ?? "plain"}>{e.result || "–"}</Badge></span></td>
+                  <td data-wide data-label="Action" className={`${tdCls} md:whitespace-nowrap`}>{e.action}</td>
+                  <td data-wide data-label="What" className={tdCls}>
                     {e.leadId && names.has(e.leadId)
                       ? <Link href={`/outreach/leads/${e.leadId}`} className="font-medium text-white hover:text-accent">{e.summary}</Link>
                       : <span className="text-white">{e.summary}</span>}
@@ -55,8 +55,8 @@ export async function ActivityLog({ result, action }: { result?: string; action?
                       </details>
                     )}
                   </td>
-                  <td className={tdCls}>{e.by}</td>
-                  <td className={tdCls}>
+                  <td data-label="By" className={tdCls}>{e.by}</td>
+                  <td data-label="Source" className={tdCls}>
                     {e.sourceUrl ? <a href={e.sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all text-accent">{new URL(e.sourceUrl).hostname.replace(/^www\./, "")}</a> : "–"}
                   </td>
                 </tr>

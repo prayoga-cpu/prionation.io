@@ -24,7 +24,7 @@ export function AreaSwitch({
   const cls =
     variant === "menu"
       ? "block w-full text-left px-4 py-3 font-sans text-[13px] text-soft hover:bg-accent/10 hover:text-white transition-colors border-b border-line/50"
-      : "inline-flex items-center gap-1.5 font-sans text-[12px] text-soft border border-line rounded-full px-4 py-2 hover:border-accent-30 hover:text-white transition-colors whitespace-nowrap";
+      : "inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-0 font-sans text-[12px] text-soft border border-line rounded-full px-4 py-2 hover:border-accent-30 hover:text-white transition-colors whitespace-nowrap";
   return (
     // A plain link on purpose (see the note at the top of this file).
     <a href={area.href} className={cls}>

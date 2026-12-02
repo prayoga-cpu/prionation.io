@@ -583,3 +583,53 @@ select option {
     animation: none;
   }
 }
+
+/* ============================================================
+   Internal dashboards (/outreach): phone-first helpers
+   ============================================================ */
+
+/* A visible keyboard focus: the inputs hide the browser outline on purpose. */
+.internal-ui a:focus-visible,
+.internal-ui button:focus-visible,
+.internal-ui summary:focus-visible,
+.internal-ui select:focus-visible,
+.internal-ui input:focus-visible,
+.internal-ui textarea:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
+
+/* Tables turn into one card per row below 768px: each cell carries its own
+   label (data-label), so nothing scrolls sideways on a phone. */
+@media (max-width: 767px) {
+  .stack-wrap { border: 0 !important; overflow: visible !important; border-radius: 0 !important; }
+  table.stack, table.stack tbody { display: block; width: 100%; }
+  table.stack thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  table.stack tbody { display: flex; flex-direction: column; gap: 0.75rem; }
+  table.stack tr {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1rem;
+    border: 1px solid var(--c-line) !important; border-radius: 1rem; padding: 1rem;
+    background: var(--c-card);
+  }
+  table.stack td {
+    display: flex; flex-direction: column; align-items: flex-start; gap: 0.2rem; min-width: 0; padding: 0 !important;
+    overflow-wrap: anywhere; font-size: 14px;
+  }
+  table.stack td::before {
+    content: attr(data-label);
+    font-family: var(--font-pixel); font-size: 8px; line-height: 1.4; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--c-muted);
+  }
+  table.stack td[data-primary] { grid-column: 1 / -1; font-size: 16px; }
+  table.stack td[data-wide] { grid-column: 1 / -1; }
+  table.stack td[data-primary]::before,
+  table.stack td[data-nolabel]::before { display: none; }
+  table.stack td:empty { display: none; }
+  /* Detail that matters on a desktop table but not on a phone card. */
+  table.stack td[data-desktop] { display: none; }
+  /* Number tables (metrics): three small figures to a row. */
+  table.stack.stack-3 tr { grid-template-columns: repeat(3, 1fr); }
+  table.stack.stack-3 td[data-wide] { grid-column: 1 / -1; }
+}

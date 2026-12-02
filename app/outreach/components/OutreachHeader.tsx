@@ -17,7 +17,7 @@ export function OutreachHeader({ role }: { role: string }) {
   }
 
   return (
-    <header className="py-5 sm:py-8 border-b border-line">
+    <header className="py-3 sm:py-8 border-b border-line">
       <div className="flex items-center justify-between gap-3">
         <div className="min-w-0">
           <PillLogo compact />
@@ -30,7 +30,7 @@ export function OutreachHeader({ role }: { role: string }) {
           <button
             onClick={handleSignOut}
             disabled={signingOut}
-            className="font-sans text-[12px] text-muted hover:text-white transition-colors disabled:opacity-50"
+            className="min-h-[44px] px-2 font-sans text-[13px] text-muted hover:text-white transition-colors disabled:opacity-50 cursor-pointer"
           >
             Sign out
           </button>

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.20.2";
+export const CURRENT_VERSION = "3.21.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.21.0",
+    bump: "minor",
+    date: "2026-12-02",
+    title: "Outreach on a phone: bottom navigation, cards instead of tables, one-tap contact",
+    items: [
+      "On a phone the Outreach sections now sit in a bar at the bottom of the screen, within thumb reach, with the rest under \"More\". On a desktop the tabs stay under the header and now stay in view while you scroll.",
+      "Tables (follow-ups, leads, searches, metrics, connections, Claude activity) become one card per row on a phone, so nothing scrolls sideways any more.",
+      "A lead's page now starts with one-tap Call, WhatsApp, Email and Profile buttons for the contact details that lead really has.",
+      "Fields use 16px text and 44px-high controls on a phone (iPhones stop zooming in when a field is selected), and phone, email and link fields open the right keyboard.",
+      "Buttons that save, record or send show that they are working and cannot be pressed twice. Keyboard focus is now visible.",
+      "The activity filters no longer overflow, and the thin dividers between table rows are no longer bright white.",
+    ],
+  },
   {
     version: "3.20.2",
     bump: "patch",

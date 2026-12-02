@@ -5,7 +5,8 @@ import { revokeClaudeAction } from "../actions";
 import { Shell } from "../components/Shell";
 import { CopyButton } from "../components/CopyButton";
 import { ActivityLog } from "../components/ActivityLog";
-import { Card, Eyebrow, Notice, PageTitle, btnGhostCls, tdCls, thCls } from "../components/ui";
+import { Card, Eyebrow, Notice, PageTitle, btnGhostCls, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
+import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
@@ -30,7 +31,7 @@ export default async function ClaudePage({ searchParams }: { searchParams: Promi
       <Notice text={sp.msg} />
       <Notice text={sp.error} tone="bad" />
 
-      <div className="grid gap-6 lg:grid-cols-2">
+      <div className="grid gap-4 sm:gap-6 lg:grid-cols-2">
         <Card>
           <Eyebrow>Connect in claude.ai or the desktop app</Eyebrow>
           <ol className="mt-4 list-decimal pl-5 text-[14px] text-soft leading-[1.7]">
@@ -68,20 +69,20 @@ export default async function ClaudePage({ searchParams }: { searchParams: Promi
       {grants.length === 0 ? (
         <p className="text-[14px] text-muted">No Claude account is connected yet.</p>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full border-collapse">
+        <div className={tableWrapCls}>
+          <table className={stackCls}>
             <thead><tr className="border-b border-line">
               <th className={thCls}>App</th><th className={thCls}>Signed in as</th><th className={thCls}>Connected</th><th className={thCls}>Last used</th><th className={thCls}></th>
             </tr></thead>
             <tbody>
               {grants.map((g) => (
-                <tr key={g.id} className="border-b border-line/50 last:border-0">
-                  <td className={`${tdCls} text-white`}>{g.client_name}</td>
-                  <td className={tdCls}>{g.email} ({g.role.toUpperCase()})</td>
-                  <td className={tdCls}>{g.createdAt.slice(0, 10)}</td>
-                  <td className={tdCls}>{g.lastUsed.slice(0, 10)}</td>
-                  <td className={tdCls}>
-                    <form action={revokeClaudeAction}><input type="hidden" name="id" value={g.id} /><button type="submit" className={btnGhostCls}>Remove</button></form>
+                <tr key={g.id} className="border-b border-line last:border-0">
+                  <td data-primary className={`${tdCls} text-white`}>{g.client_name}</td>
+                  <td data-wide data-label="Signed in as" className={tdCls}>{g.email} ({g.role.toUpperCase()})</td>
+                  <td data-label="Connected" className={tdCls}>{g.createdAt.slice(0, 10)}</td>
+                  <td data-label="Last used" className={tdCls}>{g.lastUsed.slice(0, 10)}</td>
+                  <td data-nolabel data-wide className={tdCls}>
+                    <form action={revokeClaudeAction}><input type="hidden" name="id" value={g.id} /><SubmitButton className={btnGhostCls} pending="Removing…">Remove</SubmitButton></form>
                   </td>
                 </tr>
               ))}

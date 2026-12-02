@@ -5,11 +5,16 @@ import { ADDED_VIA, AUDIENCES, CLIENTS, OUTCOMES, isFromClaude } from "@/lib/out
 import { addLeadAction } from "../actions";
 import { Shell } from "../components/Shell";
 import { LeadFields } from "../components/LeadFields";
-import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, inputCls, outcomeTone, tdCls, thCls } from "../components/ui";
+import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
+import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
 type Search = { via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
+
+// The line under the name: role and company, without repeating the name when the lead is a business.
+const sub = (l: { name: string; role: string; company: string }) =>
+  [l.role, l.company.toLowerCase() === l.name.toLowerCase() ? "" : l.company].filter(Boolean).join(" · ");
 
 export default async function LeadsPage({ searchParams }: { searchParams: Promise<Search> }) {
   const user = await requireInternal("/outreach/leads");
@@ -31,46 +36,46 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
       <Notice text={sp.error} tone="bad" />
 
       <details className="mb-6 rounded-2xl border border-line bg-card">
-        <summary className="cursor-pointer px-5 py-4 font-sans font-semibold text-[14px]">+ Add a lead</summary>
+        <summary className="flex min-h-[52px] cursor-pointer items-center px-5 font-sans font-semibold text-[14px]">+ Add a lead</summary>
         <form action={addLeadAction} className="px-5 pb-5">
           <LeadFields />
-          <button type="submit" className={`${btnCls} mt-5`}>Add lead</button>
+          <SubmitButton className={`${btnCls} mt-5 w-full sm:w-auto`} pending="Adding…">Add lead</SubmitButton>
         </form>
       </details>
 
-      <form method="get" className="mb-4 grid gap-3 sm:grid-cols-[2fr_1fr_1fr_1fr_1fr_auto]">
-        <input name="q" defaultValue={sp.q} placeholder="Search name, company or email" className={inputCls} />
+      <form method="get" className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-[2fr_1fr_1fr_1fr_1fr_auto]">
+        <input name="q" type="search" defaultValue={sp.q} placeholder="Search name, company or email" className={`${inputCls} col-span-2 md:col-span-1`} />
         <Select name="client" options={CLIENTS} defaultValue={sp.client} blank="All clients" />
         <Select name="audience" options={AUDIENCES} defaultValue={sp.audience} blank="All audiences" />
         <Select name="outcome" options={OUTCOMES} defaultValue={sp.outcome} blank="All outcomes" />
         <Select name="via" options={["Claude", ...ADDED_VIA]} defaultValue={sp.via} blank="All sources" />
-        <button type="submit" className={btnGhostCls}>Filter</button>
+        <button type="submit" className={`${btnGhostCls} col-span-2 md:col-span-1`}>Filter</button>
       </form>
 
       {leads.length === 0 ? (
         <p className="text-muted text-[14px] py-8">No lead matches. Add one above, or ask Claude to add the ones you found.</p>
       ) : (
-        <div className="overflow-x-auto rounded-2xl border border-line">
-          <table className="w-full border-collapse">
+        <div className={tableWrapCls}>
+          <table className={stackCls}>
             <thead><tr className="border-b border-line">
               <th className={thCls}>Lead</th><th className={thCls}>Client</th><th className={thCls}>Aud.</th><th className={thCls}>Market</th><th className={thCls}>Added via</th>
               <th className={thCls}>Channel</th><th className={thCls}>Step</th><th className={thCls}>Next follow-up</th><th className={thCls}>Outcome</th>
             </tr></thead>
             <tbody>
               {leads.map((l) => (
-                <tr key={l.id} className="border-b border-line/50 last:border-0 hover:bg-white/[0.02]">
-                  <td className={tdCls}>
-                    <Link href={`/outreach/leads/${l.id}`} className="text-white font-medium hover:text-accent">{l.name}</Link>
-                    <br />{[l.role, l.company].filter(Boolean).join(" · ")}
+                <tr key={l.id} className="border-b border-line last:border-0 hover:bg-white/[0.02]">
+                  <td data-primary className={tdCls}>
+                    <Link href={`/outreach/leads/${l.id}`} className="inline-block py-2.5 sm:py-1 text-white font-medium hover:text-accent">{l.name}</Link>
+                    {sub(l) && <span className="block text-muted">{sub(l)}</span>}
                   </td>
-                  <td className={tdCls}>{l.client}</td>
-                  <td className={tdCls}>{l.audience}</td>
-                  <td className={tdCls}>{l.market}</td>
-                  <td className={tdCls}>{l.addedVia ? <Badge tone={isFromClaude(l.addedVia) ? "accent" : "plain"}>{l.addedVia}</Badge> : "–"}</td>
-                  <td className={tdCls}>{l.channel}</td>
-                  <td className={tdCls}>{l.step || "–"}</td>
-                  <td className={tdCls}>{l.nextFollowUp || "–"}</td>
-                  <td className={tdCls}>
+                  <td data-label="Client" className={tdCls}>{l.client}</td>
+                  <td data-desktop data-label="Audience" className={tdCls}>{l.audience}</td>
+                  <td data-label="Market" className={tdCls}>{l.market || "–"}</td>
+                  <td data-label="Added via" className={tdCls}>{l.addedVia ? <span><Badge tone={isFromClaude(l.addedVia) ? "accent" : "plain"}>{l.addedVia}</Badge></span> : "–"}</td>
+                  <td data-desktop data-label="Channel" className={tdCls}>{l.channel}</td>
+                  <td data-desktop data-label="Step" className={tdCls}>{l.step || "–"}</td>
+                  <td data-label="Next follow-up" className={tdCls}>{l.nextFollowUp || "–"}</td>
+                  <td data-label="Outcome" className={tdCls}>
                     {l.doNotContact ? <Badge tone="bad">Do not contact</Badge> : <Badge tone={outcomeTone(l.outcome)}>{l.outcome || "Not contacted"}</Badge>}
                   </td>
                 </tr>

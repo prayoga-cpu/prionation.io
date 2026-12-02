@@ -17,10 +17,10 @@ export function LeadFields({ lead }: { lead?: Lead }) {
       <Field label="Market"><Select name="market" options={MARKETS} defaultValue={lead?.market} blank="–" /></Field>
       <Field label="Found on"><Select name="platform" options={PLATFORMS} defaultValue={lead?.platform} blank="–" /></Field>
       <Field label="Channel"><Select name="channel" options={CHANNELS} defaultValue={lead?.channel ?? "LinkedIn"} /></Field>
-      <Field label="Profile link"><input name="profileUrl" type="url" defaultValue={lead?.profileUrl} className={inputCls} placeholder="https://" /></Field>
-      <Field label="Email"><input name="email" type="email" defaultValue={lead?.email} className={inputCls} /></Field>
-      <Field label="Phone / WhatsApp"><input name="phone" defaultValue={lead?.phone} className={inputCls} /></Field>
-      <Field label="Other contact"><input name="otherContact" defaultValue={lead?.otherContact} className={inputCls} placeholder="@instagram" /></Field>
+      <Field label="Profile link"><input name="profileUrl" type="url" inputMode="url" autoCapitalize="off" autoCorrect="off" defaultValue={lead?.profileUrl} className={inputCls} placeholder="https://" /></Field>
+      <Field label="Email"><input name="email" type="email" inputMode="email" autoCapitalize="off" autoCorrect="off" defaultValue={lead?.email} className={inputCls} /></Field>
+      <Field label="Phone / WhatsApp"><input name="phone" type="tel" inputMode="tel" defaultValue={lead?.phone} className={inputCls} /></Field>
+      <Field label="Other contact"><input name="otherContact" autoCapitalize="off" autoCorrect="off" defaultValue={lead?.otherContact} className={inputCls} placeholder="@instagram" /></Field>
       <div className="sm:col-span-2 lg:col-span-3">
         <Field label="Personal detail" hint="A real detail from their profile, post or website. It replaces the [brackets] you fill by hand.">
           <input name="detail" defaultValue={lead?.detail} className={inputCls} placeholder="Opened a 3rd venue in Fitzroy, Oct 2026" />

@@ -4,24 +4,24 @@ import { byAudience, byChannel, byClient, dueFollowUps, type Row } from "@/lib/o
 import { BENCHMARKS, CHANNEL_BENCHMARK } from "@/lib/outreach/benchmarks";
 import { AUDIENCES, AUDIENCE_LABEL, CHANNELS, CLIENTS } from "@/lib/outreach/types";
 import { Shell } from "../components/Shell";
-import { Badge, PageTitle, pct, tdCls, thCls } from "../components/ui";
+import { Badge, PageTitle, pct, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
 
 export const dynamic = "force-dynamic";
 
 function Table({ first, rows, extra }: { first: string; rows: Row[]; extra?: { head: string; cell: (r: Row) => React.ReactNode } }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-line">
-      <table className="w-full border-collapse">
+    <div className={tableWrapCls}>
+      <table className={`${stackCls} stack-3`}>
         <thead><tr className="border-b border-line">
           <th className={thCls}>{first}</th><th className={thCls}>Leads</th><th className={thCls}>Contacted</th><th className={thCls}>Replied</th>
           <th className={thCls}>Reply rate</th><th className={thCls}>Calls, trials, sprints</th>{extra && <th className={thCls}>{extra.head}</th>}
         </tr></thead>
         <tbody>
           {rows.map((r) => (
-            <tr key={r.key} className="border-b border-line/50 last:border-0">
-              <td className={`${tdCls} text-white`}>{r.key}</td><td className={tdCls}>{r.leads}</td><td className={tdCls}>{r.contacted}</td>
-              <td className={tdCls}>{r.replied}</td><td className={tdCls}>{pct(r.replyRate)}</td><td className={tdCls}>{r.wins}</td>
-              {extra && <td className={tdCls}>{extra.cell(r)}</td>}
+            <tr key={r.key} className="border-b border-line last:border-0">
+              <td data-primary className={`${tdCls} text-white`}>{r.key}</td><td data-label="Leads" className={tdCls}>{r.leads}</td><td data-label="Contacted" className={tdCls}>{r.contacted}</td>
+              <td data-label="Replied" className={tdCls}>{r.replied}</td><td data-label="Reply rate" className={tdCls}>{pct(r.replyRate)}</td><td data-label="Calls, trials, sprints" className={tdCls}>{r.wins}</td>
+              {extra && <td data-label={extra.head} className={tdCls}>{extra.cell(r)}</td>}
             </tr>
           ))}
         </tbody>
@@ -59,15 +59,15 @@ export default async function MetricsPage() {
 
       <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">Reference numbers</h2>
       <p className="mb-3 max-w-[75ch] text-[13px] text-muted">Other companies&apos; averages from published studies, kept from the outreach workbook. They are not targets. &quot;Estimated&quot; rows have no study behind them.</p>
-      <div className="overflow-x-auto rounded-2xl border border-line">
-        <table className="w-full border-collapse">
+      <div className={tableWrapCls}>
+        <table className={`${stackCls} stack-3`}>
           <thead><tr className="border-b border-line"><th className={thCls}>Channel</th><th className={thCls}>What</th><th className={thCls}>Value</th><th className={thCls}>Kind</th><th className={thCls}>Source</th></tr></thead>
           <tbody>
             {BENCHMARKS.map((b) => (
-              <tr key={b.metric} className="border-b border-line/50 last:border-0">
-                <td className={tdCls}>{b.channel}</td><td className={tdCls}>{b.metric}</td><td className={`${tdCls} text-white`}>{pct(b.value)}</td>
-                <td className={tdCls}><Badge tone={b.type === "Sourced" ? "plain" : "warn"}>{b.type}</Badge></td>
-                <td className={tdCls}>{b.url ? <a href={b.url} target="_blank" rel="noopener noreferrer" className="text-accent">{b.source}</a> : b.source}</td>
+              <tr key={b.metric} className="border-b border-line last:border-0">
+                <td data-primary className={tdCls}>{b.channel}</td><td data-wide data-label="What" className={tdCls}>{b.metric}</td><td data-label="Value" className={`${tdCls} text-white`}>{pct(b.value)}</td>
+                <td data-label="Kind" className={tdCls}><span><Badge tone={b.type === "Sourced" ? "plain" : "warn"}>{b.type}</Badge></span></td>
+                <td data-wide data-label="Source" className={tdCls}>{b.url ? <a href={b.url} target="_blank" rel="noopener noreferrer" className="text-accent">{b.source}</a> : b.source}</td>
               </tr>
             ))}
           </tbody>

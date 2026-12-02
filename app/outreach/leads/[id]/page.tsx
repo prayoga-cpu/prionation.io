@@ -8,7 +8,9 @@ import { leadCommandAction, replyAction, updateLeadAction } from "../../actions"
 import { Shell } from "../../components/Shell";
 import { Composer } from "../../components/Composer";
 import { LeadFields } from "../../components/LeadFields";
-import { Badge, Card, Eyebrow, Field, Notice, Select, btnCls, btnGhostCls, inputCls, outcomeTone } from "../../components/ui";
+import { Badge, Card, Eyebrow, Field, Notice, Select, btnCls, btnGhostCls, checkCls, inputCls, outcomeTone } from "../../components/ui";
+import { SubmitButton } from "../../components/SubmitButton";
+import { telHref, whatsappHref } from "@/lib/outreach/contact";
 
 export const dynamic = "force-dynamic";
 
@@ -17,7 +19,7 @@ function Command({ id, command, label, danger }: { id: string; command: string; 
     <form action={leadCommandAction}>
       <input type="hidden" name="id" value={id} />
       <input type="hidden" name="command" value={command} />
-      <button type="submit" className={`${btnGhostCls} ${danger ? "hover:!border-[#ff8f8f]/50 hover:!text-[#ff8f8f]" : ""}`}>{label}</button>
+      <SubmitButton className={`${btnGhostCls} ${danger ? "hover:!border-[#ff8f8f]/50 hover:!text-[#ff8f8f]" : ""}`} pending="One moment…">{label}</SubmitButton>
     </form>
   );
 }
@@ -42,9 +44,9 @@ export default async function LeadPage({
   return (
     <Shell role={user.role}>
       <div className="pt-8 pb-6">
-        <Link href="/outreach/leads" className="text-[13px] text-muted hover:text-white">← Leads</Link>
+        <Link href="/outreach/leads" className="inline-flex min-h-[44px] items-center text-[14px] text-muted hover:text-white">← Leads</Link>
         <div className="mt-3 flex flex-wrap items-center gap-3">
-          <h1 className="font-sans font-extrabold text-[26px] tracking-[-0.02em]">{lead.name}</h1>
+          <h1 className="font-sans font-extrabold text-[24px] sm:text-[26px] tracking-[-0.02em] break-words">{lead.name}</h1>
           {lead.doNotContact ? <Badge tone="bad">Do not contact</Badge> : <Badge tone={outcomeTone(lead.outcome)}>{lead.outcome || "Not contacted"}</Badge>}
           {lead.replied && <Badge tone="accent">Replied</Badge>}
           {lead.optedIn && <Badge tone="good">Opted in</Badge>}
@@ -55,6 +57,15 @@ export default async function LeadPage({
       </div>
       <Notice text={sp.msg} />
       <Notice text={sp.error} tone="bad" />
+
+      {!lead.doNotContact && (lead.phone || lead.email || lead.profileUrl) && (
+        <div className="mb-6 flex flex-wrap gap-2" aria-label="Reach this lead">
+          {telHref(lead.phone) && <a href={telHref(lead.phone)} className={btnGhostCls}>Call</a>}
+          {whatsappHref(lead.phone) && <a href={whatsappHref(lead.phone)} target="_blank" rel="noopener noreferrer" className={btnGhostCls}>WhatsApp ↗</a>}
+          {lead.email && <a href={`mailto:${lead.email}`} className={btnGhostCls}>Email</a>}
+          {lead.profileUrl && <a href={lead.profileUrl} target="_blank" rel="noopener noreferrer" className={btnGhostCls}>Profile ↗</a>}
+        </div>
+      )}
 
       <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
         <div className="flex flex-col gap-6">
@@ -74,24 +85,24 @@ export default async function LeadPage({
             <form action={replyAction} className="mt-4 flex flex-col gap-3">
               <input type="hidden" name="id" value={lead.id} />
               <textarea name="body" rows={3} required placeholder="Paste or summarise what they wrote" className={inputCls} />
-              <div><button type="submit" className={btnCls}>Log reply</button></div>
+              <div><SubmitButton className={`${btnCls} w-full sm:w-auto`} pending="Recording…">Log reply</SubmitButton></div>
               <p className="text-[12px] text-muted">Logging a reply stops the follow-ups and allows Resend for this lead.</p>
             </form>
           </Card>
 
           <details className="rounded-2xl border border-line bg-card">
-            <summary className="cursor-pointer px-5 py-4 font-sans font-semibold text-[14px]">Edit details</summary>
+            <summary className="flex min-h-[52px] cursor-pointer items-center px-5 font-sans font-semibold text-[14px]">Edit details</summary>
             <form action={updateLeadAction} className="px-5 pb-5">
               <input type="hidden" name="id" value={lead.id} />
               <LeadFields lead={lead} />
               <div className="mt-4 grid gap-4 sm:grid-cols-3">
                 <Field label="Outcome"><Select name="outcome" options={OUTCOMES} defaultValue={lead.outcome || "Not contacted"} /></Field>
                 <Field label="Next follow-up"><input type="date" name="nextFollowUp" defaultValue={lead.nextFollowUp} className={`${inputCls} [color-scheme:dark]`} /></Field>
-                <label className="flex items-center gap-2 text-[13px] text-soft sm:pt-6">
-                  <input type="checkbox" name="optedIn" defaultChecked={lead.optedIn} /> Opted in to emails
+                <label className="flex min-h-[44px] items-center gap-3 text-[14px] sm:text-[13px] text-soft sm:pt-6">
+                  <input type="checkbox" name="optedIn" defaultChecked={lead.optedIn} className={checkCls} /> Opted in to emails
                 </label>
               </div>
-              <button type="submit" className={`${btnCls} mt-5`}>Save</button>
+              <SubmitButton className={`${btnCls} mt-5 w-full sm:w-auto`}>Save</SubmitButton>
             </form>
           </details>
         </div>
@@ -113,7 +124,7 @@ export default async function LeadPage({
                 </div>
               ))}
             </dl>
-            <div className="mt-5 flex flex-wrap gap-2">
+            <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
               {lead.pipelineUrl
                 ? <a href={lead.pipelineUrl} target="_blank" rel="noopener noreferrer" className={btnGhostCls}>In the Sales Pipeline ↗</a>
                 : <Command id={lead.id} command="pipeline" label="Add to Sales Pipeline" />}

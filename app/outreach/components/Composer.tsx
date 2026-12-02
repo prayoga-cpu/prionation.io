@@ -5,6 +5,7 @@ import { CONNECT_NOTE_LIMIT, fillTemplate, isConnectNote, placeholders, splitSub
 import type { Lead, Template } from "@/lib/outreach/types";
 import { sendAction } from "../actions";
 import { btnCls, btnGhostCls, inputCls } from "./ui";
+import { SubmitButton } from "./SubmitButton";
 
 // Writes the next message for a lead: pick a message, the lead's details fill
 // the [brackets] they can, you fix the rest, then send it your way and log it.
@@ -42,7 +43,7 @@ export function Composer({
       <input type="hidden" name="id" value={lead.id} />
       <input type="hidden" name="channel" value={lead.channel} />
       <label className="flex flex-col gap-1.5">
-        <span className="font-pixel text-[7px] tracking-[0.12em] uppercase text-muted">Message</span>
+        <span className="font-pixel text-[8px] leading-[1.5] tracking-[0.1em] uppercase text-muted">Message</span>
         <select name="templateCode" value={code} onChange={(e) => pick(e.target.value)} className={`${inputCls} [color-scheme:dark]`}>
           <option value="">Free text (no saved message)</option>
           {templates.map((t) => (
@@ -63,7 +64,7 @@ export function Composer({
         {left.length > 0 && <span className="text-[#f5c26b]">Still to fill: {left.join(" ")}</span>}
       </div>
 
-      <div className="flex flex-wrap gap-2">
+      <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
         <button type="button" onClick={copy} className={btnGhostCls}>{copied ? "Copied" : "Copy text"}</button>
         {lead.profileUrl && <a href={lead.profileUrl} target="_blank" rel="noopener noreferrer" className={btnGhostCls}>Open profile ↗</a>}
         {opt("Mailbox")?.allowed && <a href={mailto} className={btnGhostCls}>Open in my mail app ↗</a>}
@@ -71,10 +72,10 @@ export function Composer({
 
       <div className="border-t border-line pt-4">
         <p className="mb-3 text-[13px] text-soft">After you sent it, record it. The next follow-up date is set for you.</p>
-        <div className="flex flex-wrap gap-2">
-          <button type="submit" name="via" value="Copy" disabled={!opt("Copy")?.allowed || !text.trim()} className={btnCls}>I sent it by hand</button>
-          <button type="submit" name="via" value="Mailbox" disabled={!opt("Mailbox")?.allowed || !text.trim()} className={btnGhostCls}>I sent it from my mailbox</button>
-          <button type="submit" name="via" value="Resend" disabled={!opt("Resend")?.allowed || !text.trim()} className={btnGhostCls}>Send now with Resend</button>
+        <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+          <SubmitButton name="via" value="Copy" disabled={!opt("Copy")?.allowed || !text.trim()} className={btnCls} pending="Recording…">I sent it by hand</SubmitButton>
+          <SubmitButton name="via" value="Mailbox" disabled={!opt("Mailbox")?.allowed || !text.trim()} className={btnGhostCls} pending="Recording…">I sent it from my mailbox</SubmitButton>
+          <SubmitButton name="via" value="Resend" disabled={!opt("Resend")?.allowed || !text.trim()} className={btnGhostCls} pending="Sending…">Send now with Resend</SubmitButton>
         </div>
         <ul className="mt-3 text-[12px] text-muted leading-[1.6]">
           {options.filter((o) => !o.allowed).map((o) => (

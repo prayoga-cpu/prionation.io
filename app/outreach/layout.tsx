@@ -40,7 +40,8 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { width: "device-width", initialScale: 1 };
+// viewportFit "cover" lets the bottom bar sit above the iPhone home indicator (safe-area insets).
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#08090d" };
 
 export default function OutreachRootLayout({ children }: { children: React.ReactNode }) {
   return (

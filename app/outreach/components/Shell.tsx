@@ -6,7 +6,7 @@ import { NavTabs } from "./NavTabs";
 // section tabs, then the page.
 export function Shell({ role, children }: { role: string; children: ReactNode }) {
   return (
-    <main className="max-w-[1200px] mx-auto px-5 sm:px-8 pb-24">
+    <main className="internal-ui max-w-[1200px] mx-auto px-4 sm:px-8 pb-28 md:pb-24">
       <OutreachHeader role={role} />
       <NavTabs />
       {children}

@@ -4,7 +4,8 @@ import { CONNECT_NOTE_LIMIT, isConnectNote, placeholders } from "@/lib/outreach/
 import { AUDIENCES, AUDIENCE_LABEL } from "@/lib/outreach/types";
 import { saveTemplateAction } from "../actions";
 import { Shell } from "../components/Shell";
-import { Badge, Notice, PageTitle, btnGhostCls, inputCls } from "../components/ui";
+import { Badge, Notice, PageTitle, btnGhostCls, checkCls, inputCls } from "../components/ui";
+import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
@@ -30,7 +31,7 @@ export default async function TemplatesPage({ searchParams }: { searchParams: Pr
                 const open = placeholders(t.message).filter((p) => !["[name]", "[company]", "[group]", "[venue]", "[city]"].includes(p.toLowerCase()));
                 return (
                   <details key={t.id} className="rounded-2xl border border-line bg-card">
-                    <summary className="cursor-pointer px-5 py-3 flex flex-wrap items-center gap-2 text-[13px]">
+                    <summary className="cursor-pointer px-4 sm:px-5 py-3 min-h-[48px] flex flex-wrap items-center gap-2 text-[13px]">
                       <span className="font-semibold text-white">{t.code}</span>
                       <span className="text-soft">{t.step}</span>
                       <Badge>{t.channel}</Badge><Badge>day {t.day}</Badge><Badge>{t.lang}</Badge><Badge>{t.product}</Badge>
@@ -38,13 +39,13 @@ export default async function TemplatesPage({ searchParams }: { searchParams: Pr
                       {over && <Badge tone="bad">{t.message.length} of {CONNECT_NOTE_LIMIT} characters</Badge>}
                       {open.length > 0 && <Badge tone="warn">fill by hand: {open.join(" ")}</Badge>}
                     </summary>
-                    <form action={saveTemplateAction} className="px-5 pb-5 flex flex-col gap-3">
+                    <form action={saveTemplateAction} className="px-4 sm:px-5 pb-5 flex flex-col gap-3">
                       <input type="hidden" name="id" value={t.id} />
                       <textarea name="message" rows={Math.min(14, Math.max(4, Math.ceil(t.message.length / 70)))} defaultValue={t.message} className={`${inputCls} leading-[1.55]`} aria-label={`${t.code} message`} />
                       <input name="notes" defaultValue={t.notes} placeholder="Note for whoever sends it" className={inputCls} />
-                      <div className="flex items-center gap-4">
-                        <button type="submit" className={btnGhostCls}>Save {t.code}</button>
-                        <label className="flex items-center gap-2 text-[13px] text-soft"><input type="checkbox" name="active" defaultChecked={t.active} /> In use</label>
+                      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                        <SubmitButton className={btnGhostCls}>Save {t.code}</SubmitButton>
+                        <label className="flex min-h-[44px] items-center gap-3 text-[14px] sm:text-[13px] text-soft"><input type="checkbox" name="active" defaultChecked={t.active} className={checkCls} /> In use</label>
                         <span className="text-[12px] text-muted">{t.message.length} characters</span>
                       </div>
                     </form>
