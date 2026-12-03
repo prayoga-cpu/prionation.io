@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.23.0";
+export const CURRENT_VERSION = "3.24.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,28 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.24.0",
+    bump: "minor",
+    date: "2026-12-03",
+    title: "Two new guides, and titles that match how owners search",
+    items: [
+      "New guide, in English, French and Indonesian: moving off Airtable. The signs you have outgrown it, the options besides building your own system, and how to move one job at a time. It draws on the Expeditop case.",
+      "New guide, in all three languages: custom software for a business of 20 to 200 people, written for the searches \"logiciel sur mesure PME\" and \"jasa pembuatan software custom\" as well as the English ones.",
+      "The cost guide and the scoping guide now use the words people type (custom software cost, software project brief, cahier des charges logiciel, biaya pembuatan aplikasi custom). The Blueprint Sprint page now names it a discovery sprint in English.",
+      "Both new guides are listed in llms.txt and the sitemap.",
+    ],
+  },
+  {
+    version: "3.23.1",
+    bump: "patch",
+    date: "2026-12-03",
+    title: "Alt text on the last images without one",
+    items: [
+      "Tool logos in the home page marquee, the Lab app icon, the country flags in the phone field and the repeated first frame of each showcase slideshow now carry alt text. Bing Webmaster Tools had flagged them as images with a missing alt attribute.",
+      "These images stay hidden from screen readers, because the name is already written next to each one.",
+    ],
+  },
   {
     version: "3.23.0",
     bump: "minor",
