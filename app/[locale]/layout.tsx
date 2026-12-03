@@ -11,6 +11,7 @@ import Clarity from "@/components/Clarity";
 import GA4 from "@/components/GA4";
 import ConsentBanner from "@/components/ConsentBanner";
 import { MotionProvider } from "@/components/MotionProvider";
+import { ScrollChrome } from "@/hooks/useScrollChrome";
 import { SITE_URL, SITE_NAME } from "@/lib/seo/site";
 import { OrganizationSchema, ServiceSchema, WebSiteSchema } from "@/components/JsonLd";
 import "../globals.css";
@@ -172,6 +173,7 @@ export default async function RootLayout({
         <ServiceSchema />
         <WebSiteSchema />
         <NextIntlClientProvider messages={messages}>
+          <ScrollChrome />
           <MotionProvider>{children}</MotionProvider>
           <ConsentBanner />
         </NextIntlClientProvider>

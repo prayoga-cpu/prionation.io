@@ -253,7 +253,7 @@ export function AnchorPage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
 
-      <div className="px-page-x pt-[130px] pb-[120px]">
+      <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
         <div className="max-w-[900px] mx-auto">
 
           {/* ── Top bar: breadcrumb + search toggle ── */}
@@ -337,18 +337,18 @@ export function AnchorPage() {
           <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-5">
             {t("badge")}
           </div>
-          <h1 className="font-sans font-extrabold text-[clamp(34px,4.8vw,66px)] leading-[1.02] tracking-[-0.035em] text-white mb-6 max-w-[20ch]">
+          <h1 className="font-sans font-extrabold text-[26px] sm:text-[clamp(34px,4.8vw,66px)] leading-[1.02] tracking-[-0.035em] text-white mb-6 max-w-[20ch]">
             {t("h1")}
           </h1>
 
           {/* TL;DR */}
-          <div role="note" aria-label="Summary" className="bg-card border border-line-soft rounded-[20px] p-6 md:p-8 mb-12">
+          <div role="note" aria-label="Summary" className="bg-card border border-line-soft rounded-[20px] p-4 sm:p-6 md:p-8 mb-8 sm:mb-12">
             <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">TL;DR</div>
             <p className="text-soft text-[16px] md:text-[17px] leading-[1.75]">{t("tldr")}</p>
           </div>
 
           {/* Table of contents */}
-          <nav className="border border-line-soft rounded-2xl p-5 mb-14 bg-card/40" aria-label="On this page">
+          <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-14 bg-card/40" aria-label="On this page">
             <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-4">On this page</div>
             <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
               {sections.map((s, i) => (
@@ -368,9 +368,9 @@ export function AnchorPage() {
           </nav>
 
           {/* Intro */}
-          <div className="flex flex-col gap-5 mb-14">
+          <div className="flex flex-col gap-4 sm:gap-5 mb-10 sm:mb-14">
             {intro.map((p, i) => (
-              <p key={i} className="text-soft text-[16px] leading-[1.8]">{p}</p>
+              <p key={i} className="text-soft text-[15px] sm:text-[16px] leading-[1.7] sm:leading-[1.8]">{p}</p>
             ))}
           </div>
 
@@ -378,12 +378,12 @@ export function AnchorPage() {
           <div className="flex flex-col gap-14">
             {sections.map((s) => (
               <section key={s.id} id={s.id} className="scroll-mt-[110px]">
-                <h2 className="font-sans font-bold text-white text-[clamp(20px,2.6vw,30px)] tracking-[-0.02em] leading-[1.15] mb-5">
+                <h2 className="font-sans font-bold text-white text-[18px] sm:text-[clamp(20px,2.6vw,30px)] tracking-[-0.02em] leading-[1.15] mb-3 sm:mb-5">
                   {s.h2}
                 </h2>
                 <div className="flex flex-col gap-4">
                   {s.body.map((p, i) => (
-                    <p key={i} className="text-soft text-[16px] leading-[1.8]">{p}</p>
+                    <p key={i} className="text-soft text-[15px] sm:text-[16px] leading-[1.7] sm:leading-[1.8]">{p}</p>
                   ))}
                 </div>
                 {getDiagram(s.id)}
@@ -392,17 +392,17 @@ export function AnchorPage() {
           </div>
 
           {/* ── Manifesto CTA ── */}
-          <div className="mt-20 pt-16 border-t border-line-soft">
+          <div className="mt-12 sm:mt-20 pt-8 sm:pt-16 border-t border-line-soft">
             <div className="bg-card border border-accent/20 rounded-[24px] p-8 md:p-12 relative overflow-hidden group">
               <div className="absolute inset-0 bg-gradient-to-br from-accent/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
               <div className="relative z-10">
                 <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
                   {t("manifestoLabel")}
                 </div>
-                <h2 className="font-sans font-extrabold text-white text-[clamp(24px,3vw,36px)] tracking-[-0.02em] mb-4 max-w-[20ch]">
+                <h2 className="font-sans font-extrabold text-white text-[20px] sm:text-[clamp(24px,3vw,36px)] tracking-[-0.02em] mb-4 max-w-[20ch]">
                   {t("manifestoTitle")}
                 </h2>
-                <p className="text-soft text-[16px] leading-[1.8] max-w-[60ch] mb-8">
+                <p className="text-soft text-[15px] sm:text-[16px] leading-[1.7] sm:leading-[1.8] max-w-[60ch] mb-8">
                   {t("manifestoBody")}
                 </p>
                 <Link
@@ -439,8 +439,8 @@ export function AnchorPage() {
           </div>
 
           {/* ── FAQ ── */}
-          <div className="mt-20 pt-16 border-t border-line-soft">
-            <h2 className="font-sans font-extrabold text-white text-[clamp(24px,3vw,36px)] tracking-[-0.02em] mb-10">
+          <div className="mt-12 sm:mt-20 pt-8 sm:pt-16 border-t border-line-soft">
+            <h2 className="font-sans font-extrabold text-white text-[20px] sm:text-[clamp(24px,3vw,36px)] tracking-[-0.02em] mb-10">
               {t("faqTitle")}
             </h2>
             <div className="flex flex-col gap-3">
@@ -457,7 +457,7 @@ export function AnchorPage() {
           </div>
 
           {/* ── Categories ── */}
-          <div className="mt-20 pt-16 border-t border-line-soft">
+          <div className="mt-12 sm:mt-20 pt-8 sm:pt-16 border-t border-line-soft">
             <div className="font-pixel text-[9px] tracking-[0.18em] text-muted uppercase mb-6">
               Explore by category
             </div>

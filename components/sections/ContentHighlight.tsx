@@ -35,14 +35,14 @@ export function ContentHighlight() {
   const featured = getFeatured();
 
   return (
-    <section className="relative px-page-x py-[100px] md:py-[120px]">
+    <section className="relative px-page-x py-14 sm:py-[100px] md:py-[120px]">
       <div className="max-w-max-w mx-auto">
         <m.div
           variants={fadeUp}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-60px" }}
-          className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14"
+          className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-14"
         >
           <div>
             <div className="text-muted font-pixel text-[10px] tracking-[0.15em] mb-4 flex items-center gap-2.5 uppercase">

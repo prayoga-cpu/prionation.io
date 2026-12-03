@@ -11,7 +11,7 @@ export function ContentHeader() {
   const t = useTranslations("Header");
 
   return (
-    <header className="fixed top-0 w-full z-50 flex items-center justify-between px-page-x py-[14px] backdrop-blur-[8px] bg-[linear-gradient(180deg,rgba(8,9,13,0.9),rgba(8,9,13,0.6)_40%,transparent)] shadow-md">
+    <header className="pn-chrome-top fixed top-0 w-full z-50 flex items-center justify-between px-page-x py-[14px] backdrop-blur-[8px] bg-[linear-gradient(180deg,rgba(8,9,13,0.9),rgba(8,9,13,0.6)_40%,transparent)] shadow-md">
       <Link
         href="/"
         aria-label="PRIONATION.io"

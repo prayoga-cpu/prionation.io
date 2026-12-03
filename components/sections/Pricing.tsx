@@ -23,7 +23,7 @@ export function Pricing() {
   const plansWithFeatured = plans.map((p, i) => ({ ...p, featured: i === 0 }));
 
   return (
-    <section id="pricing" className="px-page-x py-[140px] relative overflow-hidden">
+    <section id="pricing" className="px-page-x py-14 sm:py-[140px] relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none z-0 bg-[radial-gradient(circle_at_20%_80%,rgba(88,101,242,0.03)_0%,transparent_60%)]" />
       <div className="max-w-max-w mx-auto relative z-20">
 
@@ -33,13 +33,13 @@ export function Pricing() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-60px" }}
-          className="flex flex-col mb-16"
+          className="flex flex-col mb-8 sm:mb-16"
         >
           <div className="text-muted font-pixel text-[10px] tracking-[0.15em] mb-4 flex items-center gap-2.5 uppercase">
             <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
             {t("eyebrow")}
           </div>
-          <h2 className="font-sans font-extrabold text-[clamp(32px,4.2vw,54px)] leading-[1.02] tracking-[-0.03em] m-0 text-white uppercase max-w-[15ch]">
+          <h2 className="font-sans font-extrabold text-[24px] sm:text-[clamp(32px,4.2vw,54px)] leading-[1.02] tracking-[-0.03em] m-0 text-white uppercase max-w-[15ch]">
             {t("title")}
           </h2>
         </m.div>

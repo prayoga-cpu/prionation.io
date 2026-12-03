@@ -132,7 +132,7 @@ export function Foundation() {
   return (
     <section
       id="foundation"
-      className="relative px-page-x py-[110px] max-w-max-w mx-auto"
+      className="relative px-page-x py-14 sm:py-[110px] max-w-max-w mx-auto"
     >
       <div className="relative">
         <SectionHead n="06" label={t("label")} title={t("title")} />

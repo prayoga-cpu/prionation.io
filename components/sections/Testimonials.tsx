@@ -35,7 +35,7 @@ function initials(name: string) {
 function TestimonialCard({ t }: { t: Testimonial }) {
   const [imgOk, setImgOk] = useState(Boolean(t.avatar));
   return (
-    <figure className="bg-card border border-line rounded-[24px] p-6 md:p-8 flex flex-col gap-5 h-full">
+    <figure className="bg-card border border-line rounded-[24px] p-4 sm:p-6 md:p-8 flex flex-col gap-3 sm:gap-5 h-full">
       <div className="flex items-center gap-2.5">
         <Stars rating={t.rating} />
         <span className="font-sans text-[13px] font-semibold leading-none text-[#f6c453]">
@@ -78,7 +78,7 @@ export function Testimonials() {
   if (TESTIMONIALS.length === 0) return null;
 
   return (
-    <section className="max-w-max-w mx-auto px-page-x pb-[100px]" aria-label={t("heading")}>
+    <section className="max-w-max-w mx-auto px-page-x pb-14 sm:pb-[100px]" aria-label={t("heading")}>
       <h2 className="text-center font-pixel text-[10px] tracking-[0.2em] text-muted uppercase mb-10">
         {t("heading")}
       </h2>

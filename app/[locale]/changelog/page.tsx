@@ -66,7 +66,7 @@ export default async function ChangelogPage({
   setRequestLocale(locale);
 
   return (
-    <div className="px-page-x pt-[130px] pb-[120px]">
+    <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-[820px] mx-auto">
         <nav
           className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-10 font-sans"

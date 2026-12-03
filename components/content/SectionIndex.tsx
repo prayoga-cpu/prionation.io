@@ -25,7 +25,7 @@ function FeaturedCard({ page, section }: { page: PageMeta; section: PageSection 
   return (
     <Link
       href={`/${section}/${page.slug}`}
-      className="group bg-card border border-line-soft rounded-[24px] p-7 md:p-10 flex flex-col md:flex-row gap-6 md:gap-10 transition-colors duration-fast hover:bg-card-soft hover:border-soft hover:shadow-[0_16px_48px_rgba(0,0,0,0.4)]"
+      className="group bg-card border border-line-soft rounded-[24px] p-4 sm:p-7 md:p-10 flex flex-col md:flex-row gap-6 md:gap-10 transition-colors duration-fast hover:bg-card-soft hover:border-soft hover:shadow-[0_16px_48px_rgba(0,0,0,0.4)]"
     >
       <div className="flex flex-col gap-4 flex-1 min-w-0">
         <div className="flex items-center gap-3">
@@ -64,7 +64,7 @@ function PostCard({ page, section }: { page: PageMeta; section: PageSection }) {
   return (
     <Link
       href={`/${section}/${page.slug}`}
-      className="group bg-card border border-line-soft rounded-[20px] p-6 flex flex-col gap-4 transition-colors duration-fast hover:bg-card-soft hover:border-soft hover:shadow-[0_16px_40px_rgba(0,0,0,0.4)]"
+      className="group bg-card border border-line-soft rounded-[20px] p-4 sm:p-6 flex flex-col gap-3 sm:gap-4 transition-colors duration-fast hover:bg-card-soft hover:border-soft hover:shadow-[0_16px_40px_rgba(0,0,0,0.4)]"
     >
       <div className="flex items-center justify-between gap-2">
         <span className={`font-pixel text-[8px] tracking-[0.14em] uppercase px-2.5 py-1 rounded-full border ${badgeCls}`}>
@@ -100,7 +100,7 @@ export function SectionIndex({
   const otherSections = ALL_SECTIONS.filter((s) => s !== section);
 
   return (
-    <main className="relative px-page-x pt-[130px] pb-[120px]">
+    <main className="relative px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-max-w mx-auto">
 
         {/* Breadcrumb: Home / AI Product Engineering / Section */}
@@ -183,7 +183,7 @@ export function SectionIndex({
         </div>
 
         {/* CTA */}
-        <div className="mt-20 bg-card border border-accent/30 rounded-[24px] p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
+        <div className="mt-12 sm:mt-20 bg-card border border-accent/30 rounded-[24px] p-5 sm:p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
           <h2 className="font-sans font-extrabold text-white text-[clamp(20px,2.5vw,28px)] tracking-[-0.02em] mb-3">
             {common("ctaTitle")}
           </h2>

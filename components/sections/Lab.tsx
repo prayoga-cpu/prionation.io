@@ -26,7 +26,7 @@ export function Lab() {
   };
 
   return (
-    <section id="lab" className="relative px-page-x py-[120px] max-w-max-w mx-auto">
+    <section id="lab" className="relative px-page-x py-14 sm:py-[120px] max-w-max-w mx-auto">
       <SectionHead n="09" label={t("label")} title={t("title")} />
       <p className="text-soft text-[15px] md:text-[17px] leading-[1.7] max-w-[60ch] -mt-6 mb-10">{t("intro")}</p>
 

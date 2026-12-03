@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
+import { useScrollChrome } from "@/hooks/useScrollChrome";
 
 type Tab = { href: string; label: string; icon: ReactNode };
 
@@ -29,6 +30,7 @@ const PRIMARY = ["/outreach", "/outreach/leads", "/outreach/templates", "/outrea
 const isActive = (pathname: string, href: string) => (href === "/outreach" ? pathname === href : pathname.startsWith(href));
 
 export function NavTabs() {
+  useScrollChrome();
   const pathname = usePathname();
   const [more, setMore] = useState(false);
   const primary = TABS.filter((t) => PRIMARY.includes(t.href));
@@ -64,7 +66,7 @@ export function NavTabs() {
       {/* Phone: bar at the bottom edge, clear of the home indicator. */}
       <nav
         aria-label="Outreach sections"
-        className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 backdrop-blur md:hidden"
+        className="pn-chrome-bottom fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 backdrop-blur md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         <ul className="mx-auto grid max-w-[520px] grid-cols-5">

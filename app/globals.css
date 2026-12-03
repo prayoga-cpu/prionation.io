@@ -633,3 +633,28 @@ select option {
   table.stack.stack-3 tr { grid-template-columns: repeat(3, 1fr); }
   table.stack.stack-3 td[data-wide] { grid-column: 1 / -1; }
 }
+
+/* ============================================================
+   Phone chrome that gives way to the page (hooks/useScrollChrome.ts):
+   below lg, scrolling down slides the fixed top bar / bottom tab bar out of
+   view and the smallest scroll up brings it back. `translate` (not
+   `transform`) so Framer Motion's own transform on the header is untouched.
+   ============================================================ */
+@media (max-width: 1023.98px) {
+  .pn-chrome-top,
+  .pn-chrome-bottom {
+    transition: translate 300ms ease-out;
+  }
+  html[data-chrome="hidden"] .pn-chrome-top {
+    translate: 0 -100%;
+  }
+  html[data-chrome="hidden"] .pn-chrome-bottom {
+    translate: 0 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pn-chrome-top,
+  .pn-chrome-bottom {
+    transition: none;
+  }
+}

@@ -33,7 +33,7 @@ export function BlueprintSprintPage() {
   return (
     <>
       <ContentHeader />
-      <main className="px-page-x pt-[130px] pb-[120px]">
+      <main className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
         <div className="max-w-[1080px] mx-auto">
           {/* Hero */}
           <div className={`${PIXEL_LABEL} flex items-center gap-2.5 mb-5`}>

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.9";
+export const CURRENT_VERSION = "3.23.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.23.0",
+    bump: "minor",
+    date: "2026-12-03",
+    title: "Phone proportions follow the apps people use daily, and the bars give way on scroll",
+    items: [
+      "On a phone, the top bar and the bottom tab bar now slide out of the way when you scroll down and come back on the smallest scroll up, as in a feed app. They always show at the top of the page, on short pages, and while the menu is open. Desktop is unchanged.",
+      "Section headings, section spacing, cards, FAQ rows and article text are tighter below 640 px, so a phone screen shows more content. From 640 px up, nothing changed.",
+    ],
+  },
   {
     version: "3.22.9",
     bump: "patch",

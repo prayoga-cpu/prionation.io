@@ -154,7 +154,7 @@ export function DiscordPageClient() {
   };
 
   return (
-    <main className="relative overflow-hidden px-page-x pt-[100px] pb-[100px] min-h-screen flex flex-col justify-center bg-[#08090d] text-white font-sans">
+    <main className="relative overflow-hidden px-page-x pt-24 sm:pt-[100px] pb-14 sm:pb-[100px] min-h-screen flex flex-col justify-center bg-[#08090d] text-white font-sans">
       {/* Background radial gradient layers matching Hero style */}
       <div className="absolute inset-0 pointer-events-none z-0 bg-[radial-gradient(60%_50%_at_12%_18%,var(--c-accent-glow)_0%,transparent_60%),radial-gradient(45%_40%_at_92%_80%,rgba(235,69,159,0.15)_0%,transparent_65%),linear-gradient(180deg,#0c0e1a_0%,#08090d_70%)]" />
 

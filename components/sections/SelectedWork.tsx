@@ -181,7 +181,7 @@ export function SelectedWork() {
   };
 
   return (
-    <section id="selected-work" className="relative px-page-x py-[140px] max-w-max-w mx-auto">
+    <section id="selected-work" className="relative px-page-x py-14 sm:py-[140px] max-w-max-w mx-auto">
       <SectionHead n="04" label={t("label")} title={t("title")} link={t("link")} linkHref="/showcases" />
 
       {/* Lead cases, with quotes */}

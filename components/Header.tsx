@@ -155,7 +155,7 @@ export function Header() {
         variants={slideDown}
         initial="hidden"
         animate="visible"
-        className={`fixed top-0 w-full z-50 flex items-center justify-between px-page-x py-[14px] backdrop-blur-[8px] transition-colors duration-normal shadow-md ${navScrollClasses}`}
+        className={`pn-chrome-top fixed top-0 w-full z-50 flex items-center justify-between px-page-x py-[14px] backdrop-blur-[8px] transition-colors duration-normal shadow-md ${navScrollClasses}`}
       >
         {/* Left: Wordmark */}
         <div className="flex items-center min-w-[140px]">

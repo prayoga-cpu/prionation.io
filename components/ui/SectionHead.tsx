@@ -21,13 +21,13 @@ export function SectionHead({
   linkHref?: string;
 }) {
   return (
-    <div className="flex justify-between items-end gap-8 mb-14 flex-wrap">
+    <div className="flex justify-between items-end gap-4 sm:gap-8 mb-8 sm:mb-14 flex-wrap">
       <div className="max-w-3xl">
         <div className="text-muted font-pixel text-[10px] tracking-[0.15em] mb-4 flex items-center gap-2.5 uppercase">
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {n} · {label}
         </div>
-        <h2 className="font-sans font-extrabold text-[clamp(32px,4.2vw,54px)] leading-[1.02] tracking-[-0.03em] m-0 max-w-[22ch] text-balance text-white">{title}</h2>
+        <h2 className="font-sans font-extrabold text-[24px] sm:text-[clamp(32px,4.2vw,54px)] leading-[1.02] tracking-[-0.03em] m-0 max-w-[22ch] text-balance text-white">{title}</h2>
       </div>
       {link && (
         linkHref ? (

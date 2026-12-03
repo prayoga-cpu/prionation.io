@@ -57,7 +57,7 @@ export function Engage() {
 
   if (submitted) {
     return (
-      <section id="engage" className="relative px-page-x pt-[110px] pb-[140px] max-w-max-w mx-auto">
+      <section id="engage" className="relative px-page-x pt-24 sm:pt-[110px] pb-14 sm:pb-[140px] max-w-max-w mx-auto">
         <m.div variants={fadeUp} initial="hidden" animate="visible"
           className="max-w-[720px] mx-auto bg-card rounded-[28px] p-[64px_48px] text-center bg-[radial-gradient(hsla(0,0%,100%,0.04)_1.2px,transparent_0)] bg-[size:22px_22px] pn-ring-wrap"
         >
@@ -101,7 +101,7 @@ export function Engage() {
   const mobileCta   = activeTab === "Careers" ? t("mobile_ctas.careers")   : activeTab === "Meet Us" ? t("mobile_ctas.meet")   : t("mobile_ctas.diagnostic");
 
   return (
-    <section id="engage" className="relative px-page-x pt-[110px] pb-[140px] max-w-max-w mx-auto">
+    <section id="engage" className="relative px-page-x pt-24 sm:pt-[110px] pb-14 sm:pb-[140px] max-w-max-w mx-auto">
       <SectionHead n="07" label={t("label")} title={t("title")} />
       <p className="text-soft text-[16px] md:text-[18px] leading-[1.6] max-w-[60ch] -mt-6 mb-10">{t("desc")}</p>
 
