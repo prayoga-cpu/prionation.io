@@ -40,6 +40,9 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Fixed price vs hourly for custom software](https://www.prionation.io/en/guides/fixed-price-vs-hourly-custom-software): Who carries the risk when work takes longer, and what makes a fixed price one you can trust
 - [Moving off Airtable](https://www.prionation.io/en/guides/move-off-airtable-to-your-own-system): The signs you have outgrown Airtable, your options besides building your own, and how to move one job at a time
 - [Custom software for a business of 20 to 200 people](https://www.prionation.io/en/guides/custom-software-for-small-business): What it means, when it is worth it, what you should receive and what to ask any developer
+- [Turn an Excel spreadsheet into a web app](https://www.prionation.io/en/guides/turn-excel-spreadsheet-into-web-app): Three ways to do it, where the line is between a spreadsheet and a database, and what to move first
+- [What an MVP is, and what to put in yours](https://www.prionation.io/en/guides/mvp-first-version-of-your-system): MVP vs prototype vs proof of concept, and what belongs in the first version of a business system
+- [Do you need an ERP? ERP vs a custom system](https://www.prionation.io/en/guides/erp-or-custom-software-for-small-business): When a ready-made ERP fits, when it does not, and how your own system can sit beside the tools you keep
 
 ## Intelligence (research)
 

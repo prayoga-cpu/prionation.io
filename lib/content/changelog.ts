@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.24.0";
+export const CURRENT_VERSION = "3.25.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.25.0",
+    bump: "minor",
+    date: "2026-12-03",
+    title: "Three more guides on what owners search for: Excel to web app, MVP, ERP",
+    items: [
+      "New guide, in English, French and Indonesian: turning an Excel spreadsheet into a web app. Three ways to do it, where the line is between a spreadsheet and a database, and what to move first.",
+      "New guide, in all three languages: what an MVP is, how it differs from a prototype and a proof of concept, and what belongs in the first version of a business system.",
+      "New guide, in all three languages: do you need an ERP, and how a custom system can sit beside the tools you keep. It cites Eurostat's 2025 figure for ERP use in small EU enterprises.",
+      "The three guides are listed in llms.txt and the sitemap, and the custom, no-code and off-the-shelf guide now links to two of them.",
+    ],
+  },
   {
     version: "3.24.0",
     bump: "minor",

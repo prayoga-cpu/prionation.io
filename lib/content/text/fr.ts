@@ -814,6 +814,224 @@ export const pagesFr: LocalePages = {
     },
 
 
+    "turn-excel-spreadsheet-into-web-app": {
+      navLabel: "Excel vers application web",
+      seoTitle: "Transformer Excel en application web · PRIONATION",
+      metaDescription:
+        "Ce qui change quand un tableur devient une application web, les trois façons de le faire et quoi déplacer d'abord. Dès 300 €.",
+      badge: "Guide · Excel vers appli",
+      tldr: "Vous pouvez transformer un tableur en application web de trois façons : un convertisseur qui pose des écrans sur votre fichier, une base de données no-code, ou un système construit autour du processus que le fichier porte. Les deux premières sont rapides et conviennent aux listes d'une personne. La troisième convient quand plusieurs personnes, des règles et des outils dépendent du fichier. Quel que soit votre choix, ne recopiez pas les colonnes écran par écran. Écrivez le processus que le fichier porte, déplacez-le avec ses règles, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
+      h1: "Transformer votre fichier Excel en application web : trois façons, et quoi déplacer d'abord",
+      intro: [
+        "Si vous cherchez comment transformer un fichier Excel en application web, vous trouverez des convertisseurs, des outils no-code et des développeurs, et ils ne résolvent pas les mêmes problèmes. Ce guide vous aide à choisir celui qui convient au fichier que vous avez vraiment.",
+        "Il s'adresse aux dirigeants d'entreprises de 20 à 200 personnes, où le tableur est devenu l'endroit où vivent les commandes, le stock ou les interventions et où plusieurs personnes le modifient.",
+      ],
+      sections: [
+        {
+          h2: "Ce qui change quand un tableur devient une application",
+          body: [
+            "Un tableur est une grille que tout le monde peut modifier. Une application donne à chacun un écran pour son travail, refuse les saisies qui enfreignent vos règles, garde une seule version de la vérité et enregistre qui a changé quoi. Elle fonctionne aussi sur un téléphone, ce qu'un gros fichier Excel fait rarement.",
+            "Le gain n'est pas l'apparence. Les règles que votre équipe garde en tête, ou dans des formules, sont appliquées par le système.",
+          ],
+        },
+        {
+          h2: "Trois façons de le faire",
+          body: [
+            "Un convertisseur ou un outil qui se pose sur votre fichier est le plus rapide. Vous obtenez des écrans et des formulaires en un après-midi. Le fichier reste la base de données en dessous, donc ses limites restent : lent quand il grossit, fragile quand deux personnes le modifient en même temps.",
+            "Une base de données no-code comme Airtable donne de vraies tables, des formulaires et des vues. Elle convient bien aux listes d'une équipe. Les règles vivent encore dans des formules et des automatisations, et notre guide pour quitter Airtable explique le moment où cela ne suffit plus.",
+            "Un système construit autour du processus donne vos propres écrans, règles et rôles, relié aux outils que vous gardez. Il coûte plus cher au départ et moins à faire tourner, et c'est le bon choix quand votre façon de travailler est ce qui vous distingue. Notre guide sur le sur mesure, le no-code et le logiciel standard explique comment choisir.",
+          ],
+        },
+        {
+          h2: "Tableur ou base de données : où est la limite",
+          body: [
+            "Un tableur est bon pour calculer et pour la liste d'une personne. Une base de données est meilleure quand beaucoup de personnes saisissent en même temps, quand les enregistrements se relient entre eux (un client avec plusieurs commandes) et quand des règles doivent toujours tenir, comme ne jamais vendre un stock que vous n'avez pas.",
+            "Un test simple : si la même information est saisie à deux endroits, il vous faut une base de données.",
+          ],
+        },
+        {
+          h2: "Quoi déplacer d'abord",
+          body: [
+            "Choisissez le processus qui vous pèse le plus, pas tout le fichier. Écrivez ce qu'il fait : qui s'en sert, quelles données, quels outils, quelles règles. Une page suffit, et notre guide sur le cahier des charges logiciel montre comment l'écrire.",
+            "Regardez dans vos formules. C'est souvent là que se cachent les règles de l'entreprise, comme une remise au-delà d'une certaine quantité. Listez-les et décidez ce que chacune doit devenir.",
+            "Nettoyez les données avant de les déplacer : un seul format de date, une seule orthographe par client, pas de cellules fusionnées. Copiez-les ensuite, vérifiez les totaux par rapport au fichier, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
+          ],
+        },
+        {
+          h2: "Comment nous faisons chez PRIONATION",
+          body: [
+            "La première étape est le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle construite sur votre propre tableur. Les 300 € sont déduits de votre MVP si vous continuez, et si vous vous arrêtez vous gardez ce qui a été fait. Votre code, vos comptes et tous les accès vous sont remis.",
+            "Epidom en est un exemple. Il est parti d'un café et d'un tableur qui n'arrêtait pas de casser, et aujourd'hui 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Un fichier Excel peut-il devenir une application web automatiquement ?",
+          a: "Un convertisseur peut poser rapidement des écrans et des formulaires sur un fichier, ce qui convient pour une liste simple utilisée par une ou deux personnes. Le fichier reste la base de données, donc ses limites aussi. Quand plusieurs personnes et des règles dépendent du fichier, il vaut mieux déplacer le processus dans un vrai système.",
+        },
+        {
+          q: "Perd-on ses formules en migrant ?",
+          a: "Non. Les formules sont listées d'abord, parce que les règles de l'entreprise s'y cachent souvent, et chacune est reconstruite comme règle du nouveau système. Les totaux sont ensuite vérifiés par rapport à l'ancien fichier avant que quiconque s'appuie dessus.",
+        },
+        {
+          q: "Le personnel peut-il garder Excel pour les rapports ?",
+          a: "Oui. Un bon système exporte vers Excel, donc ceux qui l'aiment pour leurs rapports peuvent continuer à l'utiliser. La différence est que les données sont saisies et contrôlées à un seul endroit.",
+        },
+        {
+          q: "Comment commencer ?",
+          a: "Choisissez le processus qui vous pèse le plus et écrivez une page : qui s'en sert, quelles données, quels outils, quelles règles. Un Blueprint Sprint transforme ensuite cette page en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €.",
+        },
+      ],
+    },
+
+
+    "mvp-first-version-of-your-system": {
+      navLabel: "MVP ou prototype",
+      seoTitle: "Qu'est-ce qu'un MVP, et que mettre dans le vôtre · PRIONATION",
+      metaDescription:
+        "Ce que veut dire produit minimum viable pour un système qui remplace vos tableurs, en quoi il diffère d'un prototype, et ce qui doit figurer dans la première version.",
+      badge: "Guide · Première version",
+      tldr: "Un MVP, ou produit minimum viable, est la première version d'un système que de vraies personnes utilisent pour un vrai travail. Un prototype montre seulement comment le système pourrait se présenter et se comporter. Pour un dirigeant qui remplace ses tableurs, le bon MVP gère de bout en bout le processus qui pèse le plus, garde les outils qui fonctionnent et laisse le reste pour plus tard. Chez PRIONATION, le prototype est la démo fonctionnelle de fin de Blueprint Sprint à 300 €, et le MVP est le MVP Launch d'un mois, à un prix fixe donné après cette démo.",
+      h1: "Qu'est-ce qu'un MVP pour un logiciel métier, et en quoi diffère-t-il d'un prototype",
+      intro: [
+        "MVP est l'un des mots les plus utilisés et les moins expliqués du logiciel. Pour un dirigeant qui veut remplacer ses tableurs, il répond simplement à une question : quelle est la plus petite version du système que votre équipe peut vraiment utiliser ?",
+        "Ce guide explique ce qu'est un MVP, en quoi il diffère d'un prototype et d'une preuve de concept, et ce qui doit figurer dans la première version.",
+      ],
+      sections: [
+        {
+          h2: "Ce qu'est un MVP, en mots simples",
+          body: [
+            "MVP veut dire produit minimum viable. Minimum, car il n'essaie pas de tout faire. Viable, car il fonctionne assez bien pour que de vraies personnes l'utilisent pour un vrai travail, avec de vraies données.",
+            "L'intérêt est d'apprendre tôt de l'usage réel, au lieu de construire un grand système sur des suppositions. Après quelques semaines d'usage, votre équipe sait ce qui manque, et c'est un meilleur guide que n'importe quel plan écrit avant.",
+          ],
+        },
+        {
+          h2: "MVP, prototype et preuve de concept",
+          body: [
+            "Un prototype montre comment le système pourrait se présenter et se comporter. On peut cliquer dedans, mais les données sont inventées et rien ne sert à un vrai travail.",
+            "Une preuve de concept répond à une question technique, par exemple si le système peut se connecter à un outil que vous utilisez. Elle n'est pas faite pour être utilisée par votre équipe.",
+            "Un MVP est utilisé. Il gère un processus du premier au dernier pas, avec vos données et vos équipes.",
+          ],
+        },
+        {
+          h2: "Ce qui doit figurer dans la première version",
+          body: [
+            "Un processus de bout en bout, par exemple une commande du premier message à la facture. Vos vraies données, déplacées et vérifiées. Les personnes qui font ce travail chaque jour. Et les connexions aux outils dont ce processus a besoin, comme la comptabilité ou les paiements.",
+          ],
+        },
+        {
+          h2: "Ce qui n'y a pas sa place",
+          body: [
+            "Un deuxième processus, des rapports que personne n'a demandés, un écran de réglages pour chaque option, et des cas particuliers qui arrivent une fois par an. Ils peuvent être traités à la main tant que la première version n'a pas fait ses preuves.",
+            "C'est difficile pour un dirigeant, car tout paraît important. Une règle utile : si l'équipe peut le faire à la main pendant un mois sans dommage, cela peut attendre.",
+          ],
+        },
+        {
+          h2: "Comment savoir que le MVP a fonctionné",
+          body: [
+            "Une vraie semaine de travail s'est déroulée dedans. Les gens ont arrêté de tenir l'ancien tableur. Les chiffres correspondent à ce que donnait l'ancienne méthode. Vous passez alors au processus suivant.",
+          ],
+        },
+        {
+          h2: "Comment cela se passe chez PRIONATION",
+          body: [
+            "Le prototype est la démo fonctionnelle obtenue après deux semaines de Blueprint Sprint, pour 300 €. Le MVP Launch dure un mois à un prix fixe que vous obtenez après cette démo. Les 300 € sont déduits du MVP si vous continuez, et si vous vous arrêtez vous gardez le plan, la feuille de route et la démo.",
+            "Après le lancement, l'étape Development Partner couvre le support et les nouvelles fonctions, mois par mois, pendant trois à six mois. Votre code, vos comptes et tous les accès vous sont remis.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Que veut dire MVP en informatique ?",
+          a: "Produit minimum viable : la première version d'un système que de vraies personnes utilisent pour un vrai travail. Elle fait bien un processus de bout en bout et laisse le reste pour plus tard.",
+        },
+        {
+          q: "Quelle est la différence entre un MVP et un prototype ?",
+          a: "Un prototype montre comment le système pourrait se présenter et se comporter, avec des données inventées. Un MVP est utilisé pour un vrai travail avec de vraies données.",
+        },
+        {
+          q: "Que doit contenir la première version de notre système ?",
+          a: "Un processus de bout en bout, vos vraies données, les personnes qui font ce travail et les connexions aux outils dont il a besoin. Tout le reste peut attendre.",
+        },
+        {
+          q: "Combien de temps prend un MVP ?",
+          a: "Chez PRIONATION, le MVP Launch dure un mois, à un prix fixe donné après la démo fonctionnelle du Blueprint Sprint.",
+        },
+      ],
+    },
+
+
+    "erp-or-custom-software-for-small-business": {
+      navLabel: "ERP ou sur mesure",
+      seoTitle: "ERP pour PME : faut-il un ERP ou du sur mesure ? · PRIONATION",
+      metaDescription:
+        "Ce qu'est un ERP, quand une entreprise de 20 à 200 personnes en a besoin, quand il ne colle pas à votre façon de travailler, et comment un système sur mesure peut s'ajouter aux outils que vous gardez.",
+      badge: "Guide · ERP",
+      tldr: "Un ERP est un système tout fait qui gère ensemble plusieurs tâches de gestion, comme la comptabilité, le stock, les achats et les commandes. Il convient quand votre façon de travailler est proche de la façon standard pour laquelle il a été conçu. Il convient mal quand votre équipe le contourne avec des tableurs. Dans ce cas, un système construit pour votre propre processus, relié à l'outil de comptabilité que vous utilisez déjà, peut être un meilleur choix que de plier votre entreprise à un gros ERP. Selon Eurostat, 41 % des petites entreprises de l'UE utilisaient un ERP en 2025, contre 89 % des grandes.",
+      h1: "Faut-il un ERP ? ERP ou logiciel sur mesure pour une entreprise de 20 à 200 personnes",
+      intro: [
+        "Beaucoup de dirigeants qui dépassent leurs tableurs s'entendent dire qu'il leur faut un ERP. Parfois c'est vrai. Parfois il leur faut quelque chose de plus petit, construit autour de leur façon de travailler. Ce guide vous aide à distinguer.",
+        "Nous construisons des systèmes sur mesure, et nous disons clairement quand un ERP standard est la meilleure réponse.",
+      ],
+      sections: [
+        {
+          h2: "Ce qu'est un ERP",
+          body: [
+            "ERP veut dire progiciel de gestion intégré. En pratique, c'est un système tout fait qui réunit plusieurs tâches de gestion : comptabilité, stock, achats, commandes, parfois le personnel et la paie. L'idée est que tout le monde travaille avec les mêmes données.",
+            "Il est conçu pour la façon dont la plupart des entreprises d'un secteur travaillent. C'est sa force et sa limite.",
+          ],
+        },
+        {
+          h2: "Les signes qu'il vous en faut un",
+          body: [
+            "Plusieurs services saisissent les mêmes données deux fois. La clôture du mois prend des jours parce que des chiffres de plusieurs endroits doivent être rapprochés à la main. Vous avez plusieurs sites qui doivent suivre le même processus standard. Ou votre processus est proche de ce que l'ERP fait déjà, donc vous changeriez peu de choses.",
+            "Dans ces cas, un ERP tout fait est souvent la bonne réponse. Achetez-le plutôt que de le construire.",
+          ],
+        },
+        {
+          h2: "Les signes qu'il ne conviendra pas",
+          body: [
+            "Votre équipe garde un tableur à côté de l'ERP parce qu'il ne fait pas ce dont elle a besoin. Chaque changement de l'ERP demande un consultant. Votre façon de travailler est ce qui distingue votre entreprise, et l'ERP veut qu'elle soit faite à la façon standard.",
+            "Quand cela arrive, vous payez l'ERP et les tableurs.",
+          ],
+        },
+        {
+          h2: "Une troisième voie : votre propre système à côté des outils que vous gardez",
+          body: [
+            "Un système sur mesure n'a pas à tout remplacer. Une bonne première version gère les tâches propres à votre entreprise, comme les commandes, les interventions, le stock ou le planning, et se connecte à l'outil de comptabilité ou au service de paiement que vous utilisez déjà.",
+            "Il coûte plus cher au départ et moins à faire tourner, et vous possédez le code, les comptes et les accès.",
+          ],
+        },
+        {
+          h2: "Les questions à poser avant d'acheter un ERP",
+          body: [
+            "Qui le personnalise, et combien coûte un changement ? Peut-on exporter toutes nos données si nous partons ? Au nom de qui sont les comptes ? Combien de temps avant que l'équipe l'utilise vraiment ? Et lesquels de nos tableurs resteraient nécessaires après le lancement ?",
+            "Si la réponse à la dernière question est « presque tous », l'ERP n'est probablement pas le bon choix.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Une petite entreprise a-t-elle besoin d'un ERP ?",
+          a: "Pas toujours. Une entreprise dont le processus est proche du standard s'en sort souvent bien avec un ERP ou un outil de comptabilité tout fait. Une entreprise dont la façon de travailler est son atout, et dont l'équipe contourne les outils avec des tableurs, sera peut-être mieux servie par un système construit pour elle.",
+        },
+        {
+          q: "Un système sur mesure coûte-t-il moins cher qu'un ERP ?",
+          a: "Il coûte en général plus cher au départ et moins à faire tourner, car vous ne payez pas par utilisateur ou par module des fonctions dont vous ne vous servez pas. Si un ERP standard convient à votre façon de travailler, l'acheter est le choix raisonnable.",
+        },
+        {
+          q: "Un système sur mesure peut-il fonctionner avec notre outil de comptabilité ?",
+          a: "Oui. Une bonne première version garde les outils qui fonctionnent, comme la comptabilité ou les paiements, et s'y connecte.",
+        },
+        {
+          q: "Comment commencer ?",
+          a: "Avec un Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Il montre à quoi ressemblerait votre propre système à côté des outils que vous gardez, avant de vous engager.",
+        },
+      ],
+    },
+
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Sur mesure, no-code ou standard",
       seoTitle: "Logiciel métier sur mesure, no-code ou logiciel standard · PRIONATION",

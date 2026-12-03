@@ -814,6 +814,224 @@ export const pagesEn: LocalePages = {
     },
 
 
+    "turn-excel-spreadsheet-into-web-app": {
+      navLabel: "Excel to web app",
+      seoTitle: "Turn an Excel spreadsheet into a web app · PRIONATION",
+      metaDescription:
+        "What changes when a spreadsheet becomes a web app, the three ways to do it, and what to move first. Starts with a €300 sprint.",
+      badge: "Guide · Excel to app",
+      tldr: "You can turn a spreadsheet into a web app in three ways: a converter that puts screens on your existing sheet, a no-code database, or a system built around the job the sheet does. The first two are quick and fit one person's lists. The third fits when several people, rules and tools depend on the sheet. Whichever you choose, do not copy the columns screen by screen. Write down the job the sheet does, move that job with its rules, and keep the old sheet read-only until the numbers match.",
+      h1: "Turn your Excel spreadsheet into a web app: three ways, and what to move first",
+      intro: [
+        "If you search for how to turn an Excel file into a web app, you will find converters, no-code builders and developers, and they solve different problems. This guide helps you pick the one that fits the sheet you actually have.",
+        "It is written for owners of businesses with 20 to 200 people, where the spreadsheet has become the place where orders, stock or jobs live and several people edit it.",
+      ],
+      sections: [
+        {
+          h2: "What changes when a spreadsheet becomes an app",
+          body: [
+            "A spreadsheet is a grid that anyone can edit. An app gives each person a screen for their own job, refuses entries that break your rules, keeps one version of the truth and records who changed what. It also works on a phone, which a large Excel file rarely does.",
+            "The gain is not the look. It is that the rules your team keeps in their heads, or in formulas, are enforced by the system instead.",
+          ],
+        },
+        {
+          h2: "Three ways to do it",
+          body: [
+            "A converter or an app builder that sits on top of your sheet is the quickest. You get screens and forms in an afternoon. The sheet is still the database underneath, so its limits stay: slow when it grows, fragile when two people edit at once.",
+            "A no-code database such as Airtable gives you real tables, forms and views. It suits a team's lists well. The rules still live in formulas and automations, and our guide on moving off Airtable covers the point where that stops being enough.",
+            "A system built around the job gives you your own screens, rules and roles, connected to the tools you keep. It costs more at the start and less to run, and it is the right choice when your way of working is what makes your business different. Our guide on custom, no-code and off-the-shelf options explains how to decide.",
+          ],
+        },
+        {
+          h2: "Spreadsheet or database: where the line is",
+          body: [
+            "A spreadsheet is good for calculating and for one person's list. A database is better when many people enter data at the same time, when records link to each other (one customer with many orders), and when rules must always hold, such as never selling stock you do not have.",
+            "A simple test: if the same fact is typed in two places, you need a database.",
+          ],
+        },
+        {
+          h2: "What to move first",
+          body: [
+            "Choose the one job that hurts most, not the whole file. Write down what it does: who uses it, which data, which tools, which rules. A one-page brief is enough, and our guide on writing a software project brief shows how.",
+            "Look inside your formulas. They are often where the business rules are hiding, such as a discount that applies above a certain quantity. List them and decide what each one should become.",
+            "Clean the data before you move it: one format for dates, one spelling per customer, no merged cells. Then copy it across, check the totals against the sheet, and keep the old sheet read-only until the numbers match.",
+          ],
+        },
+        {
+          h2: "How we do it at PRIONATION",
+          body: [
+            "The first step is the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo built on your own spreadsheet. The €300 counts toward your MVP if you continue, and if you stop you keep what was made. Your code, your accounts and all logins are handed over.",
+            "Epidom is an example. It started with one café and a spreadsheet that kept breaking, and today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Can an Excel file become a web app automatically?",
+          a: "A converter can put screens and forms on top of a sheet quickly, which is fine for a simple list used by one or two people. The sheet stays the database, so its limits stay too. When several people and rules depend on the file, the job is better moved into a proper system.",
+        },
+        {
+          q: "Do we lose our formulas when we move?",
+          a: "No. The formulas are listed first, because the business rules often hide in them, and each one is rebuilt as a rule in the new system. The totals are then checked against the old sheet before anyone relies on it.",
+        },
+        {
+          q: "Can staff keep using Excel for reports?",
+          a: "Yes. A good system exports to Excel, so people who like it for reports can keep using it there. The difference is that the data is entered and checked in one place.",
+        },
+        {
+          q: "How do we start?",
+          a: "Pick the one job that hurts most and write one page about it: who uses it, what data, which tools, which rules. A Blueprint Sprint then turns that page into a blueprint, a roadmap and a working demo in two weeks, for €300.",
+        },
+      ],
+    },
+
+
+    "mvp-first-version-of-your-system": {
+      navLabel: "MVP vs prototype",
+      seoTitle: "What an MVP is, and what to put in yours · PRIONATION",
+      metaDescription:
+        "What a minimum viable product means for a system that replaces your spreadsheets, how it differs from a prototype, and what belongs in the first version.",
+      badge: "Guide · First version",
+      tldr: "An MVP, or minimum viable product, is the first version of a system that real people use for real work. A prototype only shows how the system could look and behave. For an owner replacing spreadsheets, the right MVP handles the one job that hurts most from start to finish, keeps the tools that already work, and leaves everything else for later. At PRIONATION the prototype is the working demo at the end of the €300 Blueprint Sprint, and the MVP is the one-month MVP Launch, at a fixed price given after that demo.",
+      h1: "What an MVP is for a business system, and how it differs from a prototype",
+      intro: [
+        "MVP is one of the most used and least explained words in software. For an owner who wants to replace spreadsheets, it simply answers one question: what is the smallest version of the system that your team can really use?",
+        "This guide explains what an MVP is, how it differs from a prototype and a proof of concept, and what belongs in the first version.",
+      ],
+      sections: [
+        {
+          h2: "What an MVP is, in plain words",
+          body: [
+            "MVP stands for minimum viable product. Minimum means it does not try to do everything. Viable means it works well enough that real people use it for real work, with real data.",
+            "The point is to learn from real use early, instead of building a large system on guesses. After a few weeks of use, your team knows what is missing, and that is a better guide than any plan written before.",
+          ],
+        },
+        {
+          h2: "MVP, prototype and proof of concept",
+          body: [
+            "A prototype shows how the system could look and behave. You can click through it, but the data is made up and nothing is used for real work.",
+            "A proof of concept answers one technical question, such as whether the system can connect to a tool you use. It is not meant to be used by your team.",
+            "An MVP is used. It handles one job from the first step to the last, with your data and your people.",
+          ],
+        },
+        {
+          h2: "What belongs in the first version",
+          body: [
+            "One job from start to finish, such as an order from the first message to the invoice. Your real data, moved in and checked. The people who do that job every day. And the connections to the tools that job needs, such as accounting or payments.",
+          ],
+        },
+        {
+          h2: "What does not belong",
+          body: [
+            "A second job, reports nobody has asked for, a settings screen for every option, and special cases that happen once a year. Those can be handled by hand until the first version has proved itself.",
+            "This is hard for owners, because everything feels important. A useful rule: if the team can do it by hand for a month without harm, it can wait.",
+          ],
+        },
+        {
+          h2: "How to know the MVP worked",
+          body: [
+            "A real week of work was done in it. People stopped keeping the old spreadsheet. The numbers match what the old way gave you. Then you move the next job.",
+          ],
+        },
+        {
+          h2: "How it works at PRIONATION",
+          body: [
+            "The prototype is the working demo you get after two weeks in the Blueprint Sprint, for €300. The MVP Launch takes one month at a fixed price that you get after that demo. The €300 counts toward the MVP if you continue, and if you stop you keep the blueprint, the roadmap and the demo.",
+            "After launch, the Development Partner step covers support and new features, month by month, for three to six months. Your code, your accounts and all logins are handed over.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "What does MVP mean in software?",
+          a: "Minimum viable product: the first version of a system that real people use for real work. It does one job well from start to finish and leaves the rest for later.",
+        },
+        {
+          q: "What is the difference between an MVP and a prototype?",
+          a: "A prototype shows how the system could look and behave, with made-up data. An MVP is used for real work with real data.",
+        },
+        {
+          q: "What should the first version of our system include?",
+          a: "One job from start to finish, your real data, the people who do that job, and the connections to the tools it needs. Everything else can wait.",
+        },
+        {
+          q: "How long does an MVP take?",
+          a: "At PRIONATION the MVP Launch takes one month, at a fixed price given after the working demo from the Blueprint Sprint.",
+        },
+      ],
+    },
+
+
+    "erp-or-custom-software-for-small-business": {
+      navLabel: "ERP or custom system",
+      seoTitle: "Do you need an ERP? ERP vs a custom system · PRIONATION",
+      metaDescription:
+        "What an ERP is, when a business of 20 to 200 people needs one, when it will not fit how you work, and how a custom system can sit beside the tools you keep.",
+      badge: "Guide · ERP",
+      tldr: "An ERP is one packaged system that runs several back-office jobs together, such as accounting, stock, purchasing and orders. It fits when your way of working is close to the standard one it was built for. It fits badly when your team keeps working around it in spreadsheets. In that case a system built for your own workflow, connected to the accounting tool you already use, can be a better choice than bending your business to a large ERP. According to Eurostat, 41% of small EU enterprises used ERP software in 2025, against 89% of large ones.",
+      h1: "Do you need an ERP? ERP or custom software for a business of 20 to 200 people",
+      intro: [
+        "Many owners who outgrow spreadsheets are told they need an ERP. Sometimes they do. Sometimes they need something smaller, built around how their business works. This guide helps you tell which.",
+        "We build custom systems, so we say plainly when a standard ERP is the better answer.",
+      ],
+      sections: [
+        {
+          h2: "What an ERP is",
+          body: [
+            "ERP stands for enterprise resource planning. In practice it is one packaged system that holds several back-office jobs together: accounting, stock, purchasing, orders, sometimes staff and payroll. The idea is that everyone works from the same data.",
+            "It is built for the way most businesses in a sector work. That is its strength and its limit.",
+          ],
+        },
+        {
+          h2: "Signs you need one",
+          body: [
+            "Several departments enter the same data twice. Month-end takes days because numbers from different places must be matched by hand. You run several sites that must follow the same standard process. Or your process is close to what the ERP already does, so you would change little.",
+            "In those cases a ready-made ERP is often the right answer. Buy it rather than build it.",
+          ],
+        },
+        {
+          h2: "Signs it will not fit",
+          body: [
+            "Your team keeps a spreadsheet next to the ERP because it cannot do what they need. Every change to the ERP needs a consultant. Your way of working is what makes your business different, and the ERP wants it done the standard way.",
+            "When that happens you end up paying for the ERP and for the spreadsheets.",
+          ],
+        },
+        {
+          h2: "A third way: your own system beside the tools you keep",
+          body: [
+            "A custom system does not have to replace everything. A good first version handles the jobs that are specific to you, such as orders, jobs, stock or scheduling, and connects to the accounting tool or payment service you already use.",
+            "It costs more at the start and less to run, and you own the code, the accounts and the logins.",
+          ],
+        },
+        {
+          h2: "Questions to ask before you buy an ERP",
+          body: [
+            "Who customises it, and what does a change cost? Can we export all our data if we leave? In whose name are the accounts? How long until the team really uses it? And which of our spreadsheets would still be needed after launch?",
+            "If the answer to the last one is most of them, the ERP is probably not the right fit.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Do small businesses need an ERP?",
+          a: "Not always. A business whose process is close to the standard one often does well with a ready-made ERP or accounting tool. A business whose way of working is its edge, and whose team keeps working around the tools in spreadsheets, may be better served by a system built for it.",
+        },
+        {
+          q: "Is a custom system cheaper than an ERP?",
+          a: "It usually costs more at the start and less to run, because you do not pay per user or per module for features you do not use. If a standard ERP fits how you work, buying it is the sensible choice.",
+        },
+        {
+          q: "Can a custom system work with our accounting tool?",
+          a: "Yes. A good first version keeps the tools that work, such as accounting or payments, and connects to them.",
+        },
+        {
+          q: "How do we start?",
+          a: "With a Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. It shows what your own system would look like next to the tools you keep, before you commit.",
+        },
+      ],
+    },
+
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code or off-the-shelf",
       seoTitle: "Custom system, no-code tool or off-the-shelf app · PRIONATION",

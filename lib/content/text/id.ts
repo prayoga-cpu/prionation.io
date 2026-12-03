@@ -814,6 +814,224 @@ export const pagesId: LocalePages = {
     },
 
 
+    "turn-excel-spreadsheet-into-web-app": {
+      navLabel: "Excel jadi aplikasi",
+      seoTitle: "Ubah Excel menjadi aplikasi web · PRIONATION",
+      metaDescription:
+        "Apa yang berubah saat spreadsheet menjadi aplikasi web, tiga caranya, dan apa yang dipindahkan lebih dulu. Mulai dari sprint €300.",
+      badge: "Panduan · Excel ke aplikasi",
+      tldr: "Anda bisa mengubah spreadsheet menjadi aplikasi web dengan tiga cara: konverter yang memasang layar di atas file Anda, database no-code, atau sistem yang dibangun di sekitar pekerjaan yang ditangani file itu. Dua yang pertama cepat dan cocok untuk daftar satu orang. Yang ketiga cocok ketika beberapa orang, aturan, dan tool bergantung pada file tersebut. Apa pun pilihan Anda, jangan menyalin kolom layar demi layar. Tuliskan pekerjaan yang ditangani file itu, pindahkan pekerjaan itu beserta aturannya, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
+      h1: "Ubah file Excel menjadi aplikasi web: tiga cara, dan apa yang dipindahkan dulu",
+      intro: [
+        "Jika Anda mencari cara mengubah file Excel menjadi aplikasi web, Anda akan menemukan konverter, tool no-code, dan developer, dan semuanya menyelesaikan masalah yang berbeda. Panduan ini membantu Anda memilih yang cocok untuk file yang benar-benar Anda miliki.",
+        "Panduan ini ditulis untuk pemilik bisnis dengan 20 sampai 200 orang, di mana spreadsheet sudah menjadi tempat pesanan, stok, atau pekerjaan disimpan dan beberapa orang mengeditnya.",
+      ],
+      sections: [
+        {
+          h2: "Apa yang berubah saat spreadsheet menjadi aplikasi",
+          body: [
+            "Spreadsheet adalah kisi yang bisa diedit siapa saja. Aplikasi memberi setiap orang layar untuk pekerjaannya, menolak isian yang melanggar aturan Anda, menjaga satu versi kebenaran, dan mencatat siapa mengubah apa. Aplikasi juga berjalan di ponsel, hal yang jarang bisa dilakukan file Excel besar.",
+            "Keuntungannya bukan tampilan. Aturan yang selama ini ada di kepala tim atau di formula kini ditegakkan oleh sistem.",
+          ],
+        },
+        {
+          h2: "Tiga cara melakukannya",
+          body: [
+            "Konverter atau pembuat aplikasi yang dipasang di atas file Anda adalah yang tercepat. Anda mendapat layar dan formulir dalam satu sore. File tetap menjadi database di bawahnya, jadi batasannya tetap ada: lambat saat membesar, rapuh saat dua orang mengedit bersamaan.",
+            "Database no-code seperti Airtable memberi tabel, formulir, dan tampilan yang sesungguhnya. Cocok untuk daftar milik tim. Aturannya masih hidup di formula dan otomatisasi, dan panduan kami tentang pindah dari Airtable menjelaskan titik ketika itu tidak lagi cukup.",
+            "Sistem yang dibangun di sekitar pekerjaan memberi Anda layar, aturan, dan peran sendiri, terhubung dengan tool yang Anda pertahankan. Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, dan ini pilihan yang tepat saat cara kerja Anda adalah yang membedakan bisnis Anda. Panduan kami tentang sistem custom, no-code, dan aplikasi siap pakai menjelaskan cara memutuskannya.",
+          ],
+        },
+        {
+          h2: "Spreadsheet atau database: di mana batasnya",
+          body: [
+            "Spreadsheet bagus untuk menghitung dan untuk daftar satu orang. Database lebih baik ketika banyak orang mengisi data bersamaan, ketika catatan saling terhubung (satu pelanggan dengan banyak pesanan), dan ketika aturan harus selalu berlaku, misalnya tidak pernah menjual stok yang tidak ada.",
+            "Uji sederhana: jika fakta yang sama diketik di dua tempat, Anda butuh database.",
+          ],
+        },
+        {
+          h2: "Apa yang dipindahkan lebih dulu",
+          body: [
+            "Pilih satu pekerjaan yang paling merepotkan, bukan seluruh file. Tuliskan apa yang dilakukannya: siapa yang memakai, data apa, tool apa, aturan apa. Satu halaman cukup, dan panduan kami tentang menulis brief proyek software menunjukkan caranya.",
+            "Lihat isi formula Anda. Di sanalah aturan bisnis sering bersembunyi, misalnya diskon yang berlaku di atas jumlah tertentu. Daftar semuanya dan putuskan akan menjadi apa masing-masing.",
+            "Bersihkan data sebelum dipindahkan: satu format tanggal, satu ejaan per pelanggan, tanpa sel yang digabung. Lalu salin, periksa totalnya terhadap file, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
+          ],
+        },
+        {
+          h2: "Cara kami melakukannya di PRIONATION",
+          body: [
+            "Langkah pertamanya adalah Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi berdasarkan spreadsheet Anda sendiri. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan, dan jika berhenti Anda tetap memegang hasilnya. Kode, akun, dan semua login diserahkan kepada Anda.",
+            "Epidom adalah contohnya. Epidom bermula dari satu kafe dan spreadsheet yang terus rusak, dan kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Bisakah file Excel menjadi aplikasi web secara otomatis?",
+          a: "Konverter bisa memasang layar dan formulir di atas file dengan cepat, cukup untuk daftar sederhana yang dipakai satu atau dua orang. File tetap menjadi database, jadi batasannya ikut tetap. Ketika beberapa orang dan aturan bergantung pada file itu, pekerjaannya lebih baik dipindahkan ke sistem yang sesungguhnya.",
+        },
+        {
+          q: "Apakah formula kami hilang saat pindah?",
+          a: "Tidak. Formula didaftar lebih dulu, karena aturan bisnis sering bersembunyi di dalamnya, dan masing-masing dibangun ulang sebagai aturan di sistem baru. Totalnya lalu diperiksa terhadap file lama sebelum ada yang mengandalkannya.",
+        },
+        {
+          q: "Bisakah staf tetap memakai Excel untuk laporan?",
+          a: "Bisa. Sistem yang baik mengekspor ke Excel, jadi mereka yang menyukainya untuk laporan tetap bisa memakainya. Bedanya, data diisi dan diperiksa di satu tempat.",
+        },
+        {
+          q: "Bagaimana cara memulai?",
+          a: "Pilih satu pekerjaan yang paling merepotkan dan tulis satu halaman: siapa yang memakai, data apa, tool apa, aturan apa. Lalu Blueprint Sprint mengubah halaman itu menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300.",
+        },
+      ],
+    },
+
+
+    "mvp-first-version-of-your-system": {
+      navLabel: "MVP vs prototipe",
+      seoTitle: "Apa itu MVP dan apa isi MVP Anda · PRIONATION",
+      metaDescription:
+        "Apa arti produk minimum yang layak untuk sistem pengganti spreadsheet, bedanya dengan prototipe, dan apa yang masuk ke versi pertama.",
+      badge: "Panduan · Versi pertama",
+      tldr: "MVP, atau minimum viable product, adalah versi pertama sebuah sistem yang dipakai orang sungguhan untuk pekerjaan sungguhan. Prototipe hanya menunjukkan bagaimana sistem bisa terlihat dan berperilaku. Bagi pemilik bisnis yang mengganti spreadsheet, MVP yang tepat menangani satu pekerjaan yang paling merepotkan dari awal sampai akhir, mempertahankan tool yang sudah berfungsi, dan menunda sisanya. Di PRIONATION prototipenya adalah demo yang berfungsi di akhir Blueprint Sprint seharga €300, dan MVP-nya adalah MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo itu.",
+      h1: "Apa itu MVP untuk sistem bisnis, dan apa bedanya dengan prototipe",
+      intro: [
+        "MVP adalah salah satu kata yang paling sering dipakai dan paling jarang dijelaskan di dunia software. Bagi pemilik bisnis yang ingin mengganti spreadsheet, artinya sederhana: seperti apa versi terkecil sistem yang benar-benar bisa dipakai tim Anda?",
+        "Panduan ini menjelaskan apa itu MVP, bedanya dengan prototipe dan proof of concept, dan apa yang masuk ke versi pertama.",
+      ],
+      sections: [
+        {
+          h2: "Apa itu MVP, dengan kata sederhana",
+          body: [
+            "MVP singkatan dari minimum viable product. Minimum, karena tidak berusaha melakukan segalanya. Viable, karena cukup baik untuk dipakai orang sungguhan untuk pekerjaan sungguhan, dengan data sungguhan.",
+            "Tujuannya belajar dari pemakaian nyata sejak awal, bukan membangun sistem besar berdasarkan dugaan. Setelah beberapa minggu dipakai, tim Anda tahu apa yang kurang, dan itu panduan yang lebih baik daripada rencana apa pun yang ditulis sebelumnya.",
+          ],
+        },
+        {
+          h2: "MVP, prototipe, dan proof of concept",
+          body: [
+            "Prototipe menunjukkan bagaimana sistem bisa terlihat dan berperilaku. Anda bisa mengkliknya, tetapi datanya karangan dan tidak ada yang dipakai untuk pekerjaan sungguhan.",
+            "Proof of concept menjawab satu pertanyaan teknis, misalnya apakah sistem bisa terhubung ke tool yang Anda pakai. Ia tidak dimaksudkan untuk dipakai tim Anda.",
+            "MVP dipakai. Ia menangani satu pekerjaan dari langkah pertama sampai terakhir, dengan data dan orang-orang Anda.",
+          ],
+        },
+        {
+          h2: "Apa yang masuk ke versi pertama",
+          body: [
+            "Satu pekerjaan dari awal sampai akhir, misalnya pesanan dari pesan pertama sampai faktur. Data asli Anda, dipindahkan dan diperiksa. Orang-orang yang mengerjakannya setiap hari. Dan koneksi ke tool yang dibutuhkan pekerjaan itu, seperti akuntansi atau pembayaran.",
+          ],
+        },
+        {
+          h2: "Apa yang tidak masuk",
+          body: [
+            "Pekerjaan kedua, laporan yang tidak diminta siapa pun, layar pengaturan untuk setiap opsi, dan kasus khusus yang terjadi setahun sekali. Semua itu bisa ditangani manual sampai versi pertama terbukti.",
+            "Ini sulit bagi pemilik bisnis, karena semuanya terasa penting. Aturan yang berguna: jika tim bisa mengerjakannya manual selama sebulan tanpa kerugian, itu bisa menunggu.",
+          ],
+        },
+        {
+          h2: "Cara tahu MVP berhasil",
+          body: [
+            "Satu minggu kerja sungguhan berjalan di dalamnya. Orang berhenti memelihara spreadsheet lama. Angkanya cocok dengan hasil cara lama. Setelah itu Anda memindahkan pekerjaan berikutnya.",
+          ],
+        },
+        {
+          h2: "Cara kerjanya di PRIONATION",
+          body: [
+            "Prototipenya adalah demo yang berfungsi yang Anda dapat setelah dua minggu Blueprint Sprint, seharga €300. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo itu. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan, dan jika berhenti Anda tetap memegang blueprint, roadmap, dan demo.",
+            "Setelah rilis, tahap Development Partner mencakup dukungan dan fitur baru, bulan demi bulan, selama tiga sampai enam bulan. Kode, akun, dan semua login diserahkan kepada Anda.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apa arti MVP dalam software?",
+          a: "Minimum viable product: versi pertama sebuah sistem yang dipakai orang sungguhan untuk pekerjaan sungguhan. Ia mengerjakan satu pekerjaan dengan baik dari awal sampai akhir dan menunda sisanya.",
+        },
+        {
+          q: "Apa bedanya MVP dengan prototipe?",
+          a: "Prototipe menunjukkan bagaimana sistem bisa terlihat dan berperilaku, dengan data karangan. MVP dipakai untuk pekerjaan sungguhan dengan data sungguhan.",
+        },
+        {
+          q: "Apa yang harus ada di versi pertama sistem kami?",
+          a: "Satu pekerjaan dari awal sampai akhir, data asli Anda, orang-orang yang mengerjakannya, dan koneksi ke tool yang dibutuhkan. Sisanya bisa menunggu.",
+        },
+        {
+          q: "Berapa lama MVP dikerjakan?",
+          a: "Di PRIONATION, MVP Launch berlangsung satu bulan, dengan harga tetap yang diberikan setelah demo yang berfungsi dari Blueprint Sprint.",
+        },
+      ],
+    },
+
+
+    "erp-or-custom-software-for-small-business": {
+      navLabel: "ERP atau custom",
+      seoTitle: "ERP untuk UMKM: perlu ERP atau software custom? · PRIONATION",
+      metaDescription:
+        "Apa itu ERP, kapan bisnis 20 sampai 200 orang membutuhkannya, kapan ia tidak cocok dengan cara kerja Anda, dan bagaimana sistem custom bisa berdampingan dengan tool yang Anda pertahankan.",
+      badge: "Panduan · ERP",
+      tldr: "ERP adalah satu sistem jadi yang menjalankan beberapa pekerjaan back-office sekaligus, seperti akuntansi, stok, pembelian, dan pesanan. ERP cocok ketika cara kerja Anda mendekati cara standar yang menjadi dasar rancangannya. ERP kurang cocok ketika tim Anda terus mengakalinya dengan spreadsheet. Dalam kasus itu, sistem yang dibangun untuk alur kerja Anda sendiri, terhubung dengan tool akuntansi yang sudah Anda pakai, bisa menjadi pilihan yang lebih baik daripada memaksa bisnis Anda mengikuti ERP besar. Menurut Eurostat, 41% perusahaan kecil di UE memakai ERP pada 2025, dibanding 89% perusahaan besar.",
+      h1: "Perlukah ERP? ERP atau software custom untuk bisnis 20 sampai 200 orang",
+      intro: [
+        "Banyak pemilik bisnis yang sudah melampaui spreadsheet diberi tahu bahwa mereka butuh ERP. Kadang benar. Kadang mereka butuh sesuatu yang lebih kecil, dibangun di sekitar cara bisnis mereka bekerja. Panduan ini membantu Anda membedakannya.",
+        "Kami membangun sistem custom, dan kami berterus terang kapan ERP standar adalah jawaban yang lebih baik.",
+      ],
+      sections: [
+        {
+          h2: "Apa itu ERP",
+          body: [
+            "ERP singkatan dari enterprise resource planning. Dalam praktiknya, ini satu sistem jadi yang menyatukan beberapa pekerjaan back-office: akuntansi, stok, pembelian, pesanan, kadang staf dan penggajian. Idenya, semua orang bekerja dari data yang sama.",
+            "ERP dirancang untuk cara kerja kebanyakan bisnis di suatu sektor. Itu kekuatan sekaligus batasnya.",
+          ],
+        },
+        {
+          h2: "Tanda-tanda Anda membutuhkannya",
+          body: [
+            "Beberapa departemen mengisi data yang sama dua kali. Tutup buku bulanan memakan berhari-hari karena angka dari berbagai tempat harus dicocokkan manual. Anda punya beberapa lokasi yang harus mengikuti proses standar yang sama. Atau proses Anda mendekati apa yang sudah dilakukan ERP, sehingga Anda hanya perlu mengubah sedikit.",
+            "Dalam kasus itu, ERP jadi sering kali jawaban yang tepat. Beli, jangan bangun.",
+          ],
+        },
+        {
+          h2: "Tanda-tanda ia tidak akan cocok",
+          body: [
+            "Tim Anda menyimpan spreadsheet di samping ERP karena ERP tidak bisa melakukan yang mereka butuhkan. Setiap perubahan pada ERP membutuhkan konsultan. Cara kerja Anda adalah yang membedakan bisnis Anda, dan ERP menginginkannya dilakukan dengan cara standar.",
+            "Ketika itu terjadi, Anda membayar ERP sekaligus spreadsheet.",
+          ],
+        },
+        {
+          h2: "Jalan ketiga: sistem sendiri di samping tool yang Anda pertahankan",
+          body: [
+            "Sistem custom tidak harus menggantikan segalanya. Versi pertama yang baik menangani pekerjaan yang khusus untuk Anda, seperti pesanan, pekerjaan lapangan, stok, atau jadwal, dan terhubung dengan tool akuntansi atau layanan pembayaran yang sudah Anda pakai.",
+            "Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, dan Anda memiliki kode, akun, dan loginnya.",
+          ],
+        },
+        {
+          h2: "Pertanyaan sebelum membeli ERP",
+          body: [
+            "Siapa yang menyesuaikannya, dan berapa biaya satu perubahan? Bisakah kami mengekspor semua data jika pergi? Atas nama siapa akun-akunnya? Berapa lama sampai tim benar-benar memakainya? Dan spreadsheet kami yang mana yang masih dibutuhkan setelah peluncuran?",
+            "Jika jawaban untuk pertanyaan terakhir adalah \"hampir semuanya\", ERP kemungkinan bukan pilihan yang tepat.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apakah bisnis kecil membutuhkan ERP?",
+          a: "Tidak selalu. Bisnis yang prosesnya mendekati standar sering berhasil dengan ERP jadi atau tool akuntansi. Bisnis yang cara kerjanya menjadi keunggulan, dan timnya mengakali tool dengan spreadsheet, mungkin lebih terbantu oleh sistem yang dibangun untuknya.",
+        },
+        {
+          q: "Apakah sistem custom lebih murah daripada ERP?",
+          a: "Biasanya lebih mahal di awal dan lebih murah untuk dijalankan, karena Anda tidak membayar per pengguna atau per modul untuk fitur yang tidak dipakai. Jika ERP standar cocok dengan cara kerja Anda, membelinya adalah pilihan yang masuk akal.",
+        },
+        {
+          q: "Bisakah sistem custom bekerja dengan tool akuntansi kami?",
+          a: "Bisa. Versi pertama yang baik mempertahankan tool yang berfungsi, seperti akuntansi atau pembayaran, dan terhubung dengannya.",
+        },
+        {
+          q: "Bagaimana cara memulai?",
+          a: "Dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Ia menunjukkan seperti apa sistem Anda sendiri di samping tool yang Anda pertahankan, sebelum Anda berkomitmen.",
+        },
+      ],
+    },
+
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code, atau siap pakai",
       seoTitle: "Sistem custom, tool no-code, atau aplikasi siap pakai · PRIONATION",
