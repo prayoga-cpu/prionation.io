@@ -28,7 +28,7 @@ export function BudgetVsActual({ lines }: { lines: BudgetLines }) {
   return (
     <div>
       {chartData.length > 0 && (
-        <div className="bg-card border border-line rounded-xl p-5 mb-4">
+        <div className="bg-card border border-line rounded-xl p-3 sm:p-5 mb-4">
           <p className="font-pixel text-[8px] tracking-[0.1em] text-muted uppercase mb-4">
             Variance (actual − budgeted)
           </p>
@@ -59,7 +59,7 @@ export function BudgetVsActual({ lines }: { lines: BudgetLines }) {
       {/* Mobile: stacked cards */}
       <div className="sm:hidden space-y-2">
         {lines.map((l, i) => (
-          <div key={`${l.name}-${i}`} className="bg-card-soft border border-line rounded-xl p-3.5">
+          <div key={`${l.name}-${i}`} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
             <div className="flex items-start justify-between gap-3 mb-1.5">
               <p className="font-sans text-[13px] text-white leading-snug min-w-0">
                 <ExpandableText text={l.name} maxChars={26} />

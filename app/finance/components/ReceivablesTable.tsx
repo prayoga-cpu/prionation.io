@@ -27,20 +27,20 @@ export function ReceivablesTable({
         <button
           type="button"
           onClick={() => setShowOutstanding(true)}
-          className="text-left bg-card border border-line rounded-xl p-4 sm:p-5 hover:border-accent-30 transition-colors"
+          className="text-left bg-card border border-line rounded-xl p-3 sm:p-5 hover:border-accent-30 transition-colors"
         >
           <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mb-1.5 sm:mb-2">
             Outstanding (potential inflow)
           </p>
-          <p className="font-sans text-lg sm:text-2xl font-bold text-white break-words">
+          <p className="font-sans text-base sm:text-2xl font-bold text-white break-words">
             {format(receivables.totalPotentialInflow)}
           </p>
         </button>
-        <div className="bg-card border border-line rounded-xl p-4 sm:p-5">
+        <div className="bg-card border border-line rounded-xl p-3 sm:p-5">
           <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mb-1.5 sm:mb-2">
             Avg. % paid
           </p>
-          <p className="font-sans text-lg sm:text-2xl font-bold text-white">
+          <p className="font-sans text-base sm:text-2xl font-bold text-white">
             {formatPercent(receivables.avgPercentPaid)}
           </p>
         </div>
@@ -56,7 +56,7 @@ export function ReceivablesTable({
           {/* Mobile: stacked cards */}
           <div className="sm:hidden space-y-2">
             {receivables.overdue.map((t) => (
-              <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3.5">
+              <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
                 <div className="flex items-start justify-between gap-3 mb-1.5">
                   <p className="font-sans text-[13px] text-white leading-snug min-w-0">
                     <ExpandableText text={t.name} maxChars={26} />

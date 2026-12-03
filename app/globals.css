@@ -408,6 +408,15 @@ select option {
 .pio-input:focus {
   outline: none;
 }
+/* The hero's text fields drop the browser outline, so their frame shows focus
+   instead (Tab used to land on them with nothing to show where). Text fields
+   match :focus-visible however they are focused, so a tap shows it too. */
+.pio-field-box:focus-within,
+.pio-composer:focus-within,
+.pio-custom:focus {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+}
 
 /* Diagnostic card → fullscreen modal */
 .pio-diag {
@@ -618,8 +627,72 @@ select option {
     margin-top: 32px !important;
   }
   .pio-hero-cta {
-    margin-top: 20px !important;
+    margin-top: 14px !important;
     gap: 8px 20px !important;
+  }
+  /* The two text links under the stats are tap targets: 36px tall, not 21. */
+  .pio-hero-link {
+    min-height: 36px;
+  }
+  /* The badge and the proof stats sit in <ScaleToFit>, which shrank their
+     one-line labels to 5-8px on screen. Here the labels wrap instead, so the
+     blocks fit at full size and the 12px labels (.pn-meta) stay 12px. */
+  .pio-badge {
+    max-width: calc(100vw - 2 * var(--page-x));
+    padding: 8px 14px !important;
+    border-radius: 16px !important;
+  }
+  .pio-badge .pn-meta {
+    white-space: normal !important;
+    text-align: center;
+    line-height: 1.4;
+  }
+  .pio-stat {
+    padding: 14px !important;
+  }
+  .pio-stat .pn-meta {
+    max-width: 120px;
+    text-align: center;
+    line-height: 1.35;
+  }
+  /* Preview header: at 12px the file name and the status no longer share a
+     line on every phone; the status drops below rather than breaking a word. */
+  .pio-preview-head {
+    flex-wrap: wrap;
+    row-gap: 2px !important;
+  }
+  .pio-preview-head > * {
+    white-space: nowrap;
+  }
+}
+
+/* ============================================================
+   Phone meta size (below 640px). The phone standard sets labels, dates,
+   refs and hints at 12px in the body font. The pixel-font labels (Press
+   Start 2P at 5-11px) are a desk look that a phone held at arm's length
+   cannot read, so below 640px they turn into 12px Rubik, semibold and
+   lightly tracked, as the hero's form labels do. A pixel label set inline
+   (the hero) opts in with .pn-meta. Larger pixel text (the logo, figures,
+   buttons) and everything from 640px up keep the pixel font.
+   ============================================================ */
+@media (max-width: 639.98px) {
+  .font-pixel:is([class~="text-[5px]"], [class~="text-[6px]"], [class~="text-[7px]"], [class~="text-[8px]"], [class~="text-[9px]"], [class~="text-[10px]"], [class~="text-[11px]"]) {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+  .pn-meta {
+    font-family: var(--font-sans) !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    letter-spacing: 0.06em !important;
+  }
+  /* Breadcrumb links are 18px-tall words: padding offset by an equal negative
+     margin gives each a 34px tap area without moving the line. */
+  nav[aria-label="Breadcrumb"] a {
+    padding: 8px;
+    margin: -8px;
   }
 }
 
@@ -772,6 +845,8 @@ select option {
   table.stack tbody { gap: 0.5rem; }
   table.stack tr { gap: 0.5rem 0.75rem; padding: 0.75rem; }
   table.stack td[data-primary] .text-muted { font-size: 14px; }
+  /* Cell labels are meta: 12px in the body font (see "Phone meta size"). */
+  table.stack td::before { font-family: var(--font-sans); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; }
 }
 
 /* ============================================================
@@ -779,8 +854,8 @@ select option {
    below lg, scrolling down slides the fixed top bar / bottom tab bar out of
    view and the smallest scroll up brings it back. `translate` (not
    `transform`) so Framer Motion's own transform on the header is untouched.
-   A bottom bar that does not sit on the screen's edge (the /start WhatsApp bar
-   above the consent banner) sets --pn-chrome-offset to its distance from it.
+   The /start WhatsApp bar is not one of them: it is the page's one way to act
+   (components/sales/StickyCta.tsx).
    ============================================================ */
 @media (max-width: 1023.98px) {
   .pn-chrome-top,
@@ -791,7 +866,7 @@ select option {
     translate: 0 -100%;
   }
   html[data-chrome="hidden"] .pn-chrome-bottom {
-    translate: 0 calc(100% + var(--pn-chrome-offset, 0px));
+    translate: 0 100%;
   }
 }
 @media (prefers-reduced-motion: reduce) {

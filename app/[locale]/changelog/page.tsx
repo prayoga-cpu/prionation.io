@@ -66,10 +66,11 @@ export default async function ChangelogPage({
   setRequestLocale(locale);
 
   return (
-    <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
+    // No header on this page: on a phone it starts 32px down, not 96px.
+    <div className="px-page-x pt-8 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-[820px] mx-auto">
         <nav
-          className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-10 font-sans"
+          className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-6 sm:mb-10 font-sans"
           aria-label="Breadcrumb"
         >
           <Link href="/" className="hover:text-white transition-colors">
@@ -82,13 +83,13 @@ export default async function ChangelogPage({
         <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
           Dev log
         </div>
-        <h1 className="font-sans font-extrabold text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-4">
+        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
           Changelog
         </h1>
-        <p className="text-soft text-[15px] leading-[1.7] mb-6 max-w-[62ch]">
-          {DESCRIPTION} Dates are the actual commit dates from this repository&apos;s history — nothing here is invented.
+        <p className="text-soft text-[14px] sm:text-[15px] leading-[1.7] mb-6 max-w-[62ch]">
+          {DESCRIPTION}{" "}Dates are the actual commit dates from this repository&apos;s history — nothing here is invented.
         </p>
-        <p className="text-muted text-[13px] leading-[1.7] mb-14 max-w-[62ch]">
+        <p className="text-muted text-[13px] leading-[1.7] mb-8 sm:mb-14 max-w-[62ch]">
           Version numbers follow semver: <span className="text-soft">minor</span> bumps ship a new page or capability, <span className="text-soft">patch</span> bumps are fixes, performance, or tooling. Major stays 3 for the life of this codebase.
         </p>
 

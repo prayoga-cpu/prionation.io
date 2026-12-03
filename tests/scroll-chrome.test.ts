@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { initialChromeState, nextChromeState, type ChromeState } from "@/lib/ui/scroll-chrome";
+import { CHROME_BARS, initialChromeState, keyboardFocusInBar, nextChromeState, type ChromeState } from "@/lib/ui/scroll-chrome";
 
 const page = { scrollHeight: 3000, clientHeight: 800, compact: true };
 const at = (s: ChromeState, scrollTop: number, extra = {}) => nextChromeState(s, { ...page, scrollTop, ...extra });
@@ -39,5 +39,30 @@ describe("scroll chrome", () => {
     let s = run([100, 200, 300]);
     s = at(at(at(s, 304), 300), 304);
     expect(s.hidden).toBe(true);
+  });
+});
+
+describe("keyboard focus in a bar", () => {
+  // A stand-in for document.activeElement: inside a bar or not, focused by
+  // keyboard (:focus-visible) or by a tap.
+  const el = (inBar: boolean, focusVisible: boolean) => ({
+    closest: (s: string) => (inBar && s === CHROME_BARS ? {} : null),
+    matches: (s: string) => s === ":focus-visible" && focusVisible,
+  });
+
+  it("covers both kinds of bar", () => {
+    expect(CHROME_BARS).toBe(".pn-chrome-top, .pn-chrome-bottom");
+  });
+
+  it("pins the bars only for keyboard focus inside one", () => {
+    expect(keyboardFocusInBar(el(true, true))).toBe(true);
+    expect(keyboardFocusInBar(el(true, false))).toBe(false); // a tap does not pin a bar
+    expect(keyboardFocusInBar(el(false, true))).toBe(false); // focus in the page
+    expect(keyboardFocusInBar(null)).toBe(false);
+  });
+
+  it("keeps the bars shown while pinned, like a locked page", () => {
+    const pinned = keyboardFocusInBar(el(true, true));
+    expect(run([100, 200, 300], { locked: pinned }).hidden).toBe(false);
   });
 });

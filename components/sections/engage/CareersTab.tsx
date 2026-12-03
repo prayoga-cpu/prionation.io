@@ -61,7 +61,7 @@ function FInput({ value, onChange, placeholder, error, type = "text" }: {
   const format = type === "email" ? formatEmail : type === "url" ? formatUrlForce : type === "tel" ? formatPhone : undefined;
   return (
     <input type={type} value={value} placeholder={placeholder} aria-label={placeholder} onChange={(e) => onChange(format ? format(e.target.value) : e.target.value)}
-      className={`w-full bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast placeholder:text-muted focus:border-accent relative z-20 ${error ? "border-accent" : "border-line-soft"}`}
+      className={`w-full bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast placeholder:text-muted focus:border-accent relative z-20 ${error ? "border-accent" : "border-line-soft"}`}
     />
   );
 }
@@ -72,7 +72,7 @@ function FSelect({ value, onChange, options, error, placeholder }: {
   return (
     <div className="relative z-20">
       <select value={value} onChange={(e) => onChange(e.target.value)} aria-label={placeholder}
-        className={`w-full bg-transparent font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent appearance-none pr-[30px] cursor-pointer ${error ? "border-accent" : "border-line-soft"} ${!value ? "text-muted" : "text-white"}`}
+        className={`w-full bg-transparent font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent appearance-none pr-[30px] cursor-pointer ${error ? "border-accent" : "border-line-soft"} ${!value ? "text-muted" : "text-white"}`}
       >
         <option value="" disabled className="bg-card text-white">{placeholder}</option>
         {options.map((o) => (<option key={o} value={o} className="bg-card text-white">{o}</option>))}

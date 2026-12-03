@@ -121,7 +121,7 @@ export function LoginClient() {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center px-6 py-16 overflow-hidden">
+    <div className="min-h-screen flex items-center justify-center px-4 sm:px-6 py-10 sm:py-16 overflow-hidden">
       <div className="w-full max-w-[420px] flex flex-col items-center">
         <AnimatePresence mode="wait">
           {step === "picking" && (

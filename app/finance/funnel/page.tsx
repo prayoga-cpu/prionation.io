@@ -85,9 +85,9 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
 
   return (
     <div className="max-w-[1100px] mx-auto px-4 sm:px-6 pb-16">
-      <header className="flex flex-wrap items-center justify-between gap-3 py-6 border-b border-line">
+      <header className="flex flex-wrap items-center justify-between gap-3 py-4 sm:py-6 border-b border-line">
         <div className="flex flex-col gap-1">
-          <h1 className="m-0 font-sans font-extrabold text-[22px]">/start funnel{isQa ? " · QA bucket" : ""}</h1>
+          <h1 className="m-0 font-sans font-extrabold text-[20px] sm:text-[22px]">/start funnel{isQa ? " · QA bucket" : ""}</h1>
           <p className="m-0 text-muted text-[13px]">
             Consent-free counters, last 14 days (Paris time). WhatsApp chats are counted in Evan&apos;s inbox by ref code.
           </p>
@@ -117,9 +117,9 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
             ["Phone taps", `${total.tel} · ${pct(total.tel, total.views)}`],
             ["Call-backs sent", `${total.cb} (form opened ${total.cbOpen})`],
           ].map(([label, value]) => (
-            <div key={label} className="bg-card px-4 py-3 flex flex-col gap-1">
+            <div key={label} className="bg-card px-3 sm:px-4 py-3 flex flex-col gap-1">
               <span className="text-muted text-[12px]">{label}</span>
-              <span className="font-sans font-bold text-[18px] tabular-nums">{value}</span>
+              <span className="font-sans font-bold text-[16px] sm:text-[18px] tabular-nums">{value}</span>
             </div>
           ))}
         </div>

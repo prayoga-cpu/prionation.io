@@ -80,14 +80,14 @@ function Block({ block }: { block: PrivacyBlock }) {
     return (
       <ul className="list-disc pl-5 flex flex-col gap-2 mb-4">
         {block.list.map((item, i) => (
-          <li key={i} className="text-soft text-[15px] leading-[1.7]">
+          <li key={i} className="text-soft text-[14px] sm:text-[15px] leading-[1.7]">
             {renderText(item)}
           </li>
         ))}
       </ul>
     );
   }
-  return <p className="text-soft text-[15px] leading-[1.7] sm:leading-[1.75] mb-4">{renderText(block.p)}</p>;
+  return <p className="text-soft text-[14px] sm:text-[15px] leading-[1.7] sm:leading-[1.75] mb-4">{renderText(block.p)}</p>;
 }
 
 export default async function PrivacyPage({
@@ -100,7 +100,8 @@ export default async function PrivacyPage({
   const doc = PRIVACY[pickLocale(locale)];
 
   return (
-    <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
+    // No header on this page: on a phone it starts 32px down, not 96px.
+    <div className="px-page-x pt-8 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-[820px] mx-auto">
         <nav
           className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-6 sm:mb-10 font-sans"

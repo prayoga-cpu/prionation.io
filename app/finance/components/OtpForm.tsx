@@ -20,7 +20,7 @@ export function OtpForm({ inboxLabel, busy, error, onSubmit, onResend, onBack }:
         e.preventDefault();
         if (code.length === 6) onSubmit(code);
       }}
-      className="bg-card border border-line rounded-2xl px-6 py-8"
+      className="bg-card border border-line rounded-2xl px-3 py-5 sm:px-6 sm:py-8"
     >
       <p className="font-pixel text-[9px] tracking-[0.15em] text-muted uppercase mb-2">
         Access code sent

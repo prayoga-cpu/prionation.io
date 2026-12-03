@@ -99,7 +99,7 @@ function DiagramPrinciples() {
             </div>
             <div>
               <div className="font-sans font-semibold text-white text-[13px] leading-snug mb-1">{p.title}</div>
-              <div className="text-muted text-[11px] leading-[1.5]">{p.desc}</div>
+              <div className="text-muted text-[11px] max-sm:text-[12px] leading-[1.5]">{p.desc}</div>
             </div>
           </div>
         ))}
@@ -277,7 +277,7 @@ export function AnchorPage() {
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="Search all articles..."
-                    className="bg-transparent text-[13px] text-white placeholder:text-muted outline-none w-[200px] sm:w-[260px]"
+                    className="bg-transparent text-[16px] sm:text-[13px] text-white placeholder:text-muted outline-none w-[200px] sm:w-[260px]"
                   />
                   <button onClick={() => { setSearchOpen(false); setQuery(""); }} className="w-6 h-6 rounded-full flex items-center justify-center text-muted hover:text-white hover:bg-white/10 transition-all" aria-label="Close search">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
@@ -323,7 +323,7 @@ export function AnchorPage() {
                           <h3 className="font-sans font-semibold text-white text-[13px] leading-snug group-hover:text-accent transition-colors truncate">
                             {p.seoTitle.split("·")[0].trim()}
                           </h3>
-                          <p className="text-muted text-[11px] leading-[1.5] line-clamp-2">{p.metaDescription}</p>
+                          <p className="text-muted text-[11px] max-sm:text-[12px] leading-[1.5] line-clamp-2">{p.metaDescription}</p>
                         </div>
                       </Link>
                     ))}
@@ -483,7 +483,7 @@ export function AnchorPage() {
                     {recent.length > 0 && (
                       <div className="flex flex-col gap-1 border-t border-line-soft pt-3">
                         {recent.map((p) => (
-                          <span key={p.slug} className="text-muted text-[11px] leading-snug truncate">
+                          <span key={p.slug} className="text-muted text-[11px] max-sm:text-[12px] leading-snug truncate">
                             — {p.seoTitle.split("·")[0].trim()}
                           </span>
                         ))}

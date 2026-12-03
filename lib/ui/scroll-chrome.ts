@@ -18,6 +18,18 @@ export const HIDE_TRAVEL = 10;
 export const SHOW_TRAVEL = 8;
 export const MIN_SCROLLABLE = 200;
 
+/** The bars that give way: a bar opts in with one of these classes (globals.css). */
+export const CHROME_BARS = ".pn-chrome-top, .pn-chrome-bottom";
+
+/**
+ * Keyboard focus inside a bar keeps the bars shown: hiding that bar would make
+ * the focused control inert and drop focus on the page. A tap focuses without
+ * :focus-visible, so it does not pin a bar.
+ */
+export function keyboardFocusInBar(active: { closest(selector: string): unknown; matches(selector: string): boolean } | null): boolean {
+  return !!active && active.closest(CHROME_BARS) !== null && active.matches(":focus-visible");
+}
+
 export type ChromeState = { last: number; anchor: number; direction: 0 | 1 | -1; hidden: boolean };
 
 export const initialChromeState = (top = 0): ChromeState => ({

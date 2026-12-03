@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { useScrollChrome } from "@/hooks/useScrollChrome";
+import { holdPageForSheet } from "@/lib/ui/sheet-lock";
 
 type Tab = { href: string; label: string; icon: ReactNode };
 
@@ -43,20 +44,26 @@ export function NavTabs() {
     window.addEventListener("keydown", onKey);
     // The sheet holds the page still: scrolling behind it used to slide the bar
     // it opens from out of view and leave the sheet floating. A locked page also
-    // keeps the bars shown (hooks/useScrollChrome.ts).
-    const { body } = document;
-    const overflow = body.style.overflow;
-    body.style.overflow = "hidden";
+    // keeps the bars shown (hooks/useScrollChrome.ts). Reaching md (a phone
+    // turned to landscape) closes the sheet, which is hidden from there, so the
+    // page is never left locked with nothing on screen to unlock it.
+    const release = holdPageForSheet(
+      { matchMedia: (q) => window.matchMedia(q), innerWidth: window.innerWidth, root: document.documentElement, body: document.body },
+      () => setMore(false),
+    );
     return () => {
       window.removeEventListener("keydown", onKey);
-      body.style.overflow = overflow;
+      release();
     };
   }, [more]);
 
   return (
     <>
-      {/* Desktop: tabs under the header, kept in view while the page scrolls. */}
-      <nav aria-label="Outreach sections" className="sticky top-0 z-30 -mx-1 hidden gap-1 border-b border-line bg-bg/90 py-3 backdrop-blur md:flex">
+      {/* Desktop: tabs under the header, kept in view while the page scrolls.
+          The backgrounds are written out: the theme colours are bare var()s, on
+          which Tailwind 3 cannot apply an opacity, so `bg-bg/90` produced no CSS
+          and the rows scrolled visibly under the tabs and the phone bar. */}
+      <nav aria-label="Outreach sections" className="sticky top-0 z-30 -mx-1 hidden gap-1 border-b border-line bg-[rgba(8,9,13,0.9)] py-3 backdrop-blur md:flex">
         {TABS.map((t) => {
           const active = isActive(pathname, t.href);
           return (
@@ -75,7 +82,7 @@ export function NavTabs() {
       {/* Phone: bar at the bottom edge, clear of the home indicator. */}
       <nav
         aria-label="Outreach sections"
-        className="pn-chrome-bottom fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 backdrop-blur md:hidden"
+        className="pn-chrome-bottom fixed inset-x-0 bottom-0 z-40 border-t border-line bg-[rgba(8,9,13,0.95)] backdrop-blur md:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom)" }}
       >
         <ul className="mx-auto grid max-w-[520px] grid-cols-5">

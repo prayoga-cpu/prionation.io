@@ -30,7 +30,7 @@ function NumField({
         step={step}
         value={value}
         onChange={(e) => onChange(Math.max(min, Number(e.target.value) || 0))}
-        className="bg-transparent text-white font-sans text-[15px] py-2 px-3 border border-line-soft rounded-lg outline-none focus:border-accent transition-colors"
+        className="bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-2 px-3 border border-line-soft rounded-lg outline-none focus:border-accent transition-colors"
       />
     </label>
   );
@@ -145,14 +145,14 @@ export function PodVsHireCalculator({
           {verdictLine}
         </p>
         <p className="text-soft text-[13px] leading-[1.6] mb-3">{t.note}</p>
-        <p className="text-muted text-[11px] leading-[1.55] mb-5 italic">
+        <p className="text-muted text-[11px] max-sm:text-[12px] leading-[1.55] mb-5 italic">
           {t.disclaimer}
         </p>
         <Link
           href="/#engage"
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent text-white font-sans font-semibold text-[13px] hover:bg-accent/90 transition-colors"
         >
-          {t.cta} <span className="text-[11px] opacity-80">→</span>
+          {t.cta} <span aria-hidden="true" className="text-[11px] opacity-80">→</span>
         </Link>
       </div>
     </div>

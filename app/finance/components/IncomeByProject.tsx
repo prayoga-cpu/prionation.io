@@ -23,7 +23,7 @@ const truncateTick = (value: string) => (value.length > 12 ? `${value.slice(0, 1
 
 function BarPanel({ label, data, xKey }: { label: string; data: { amountEur: number }[]; xKey: string }) {
   return (
-    <div className="bg-card border border-line rounded-xl p-4 sm:p-5">
+    <div className="bg-card border border-line rounded-xl p-3 sm:p-5">
       <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mb-3 sm:mb-4">
         {label}
       </p>
@@ -67,7 +67,7 @@ export function IncomeByProject({
     <div className="space-y-4">
       <BarPanel label="By project" data={byProject} xKey="project" />
       <BarPanel label="By category" data={byCategory} xKey="category" />
-      <div className="bg-card border border-line rounded-xl p-4 sm:p-5">
+      <div className="bg-card border border-line rounded-xl p-3 sm:p-5">
         <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mb-3 sm:mb-4">
           By month
         </p>

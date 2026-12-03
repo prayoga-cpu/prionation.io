@@ -527,7 +527,8 @@ export function Hero() {
   const firstUser = chat.find((m) => m.role === "user")?.text || t("chat_fallback");
   const chatGenerating = phase === "loading" || aiThinking;
 
-  type Line = { text: string; style: CSSProperties };
+  // `meta` marks a pixel-font label, which turns 12px Rubik on a phone (.pn-meta).
+  type Line = { text: string; style: CSSProperties; meta?: boolean };
   let lines: Line[];
   if (phase === "idle") {
     const idle = t.raw("preview_idle") as string[];
@@ -539,18 +540,18 @@ export function Hero() {
     lines = []; // the streamed terminal feed is rendered separately (see preview panel)
   } else if (path === "intake") {
     lines = [
-      { text: t("result_disclaimer"), style: { ...monoStyle, color: GREEN } },
-      { text: t("result_bottleneck_label"), style: eyebrowStyle },
+      { text: t("result_disclaimer"), style: { ...monoStyle, color: GREEN }, meta: true },
+      { text: t("result_bottleneck_label"), style: eyebrowStyle, meta: true },
       { text: t("result_bottleneck_intake", { bn: effBn }), style: bodyStyle },
-      { text: t("result_path_label"), style: eyebrowStyle },
+      { text: t("result_path_label"), style: eyebrowStyle, meta: true },
       { text: t("result_path_intake", { industry: industryLabel }), style: bodyStyle },
     ];
   } else {
     lines = [
-      { text: t("result_disclaimer"), style: { ...monoStyle, color: GREEN } },
-      { text: t("result_bottleneck_label"), style: eyebrowStyle },
+      { text: t("result_disclaimer"), style: { ...monoStyle, color: GREEN }, meta: true },
+      { text: t("result_bottleneck_label"), style: eyebrowStyle, meta: true },
       { text: t("result_bottleneck_chat", { q: firstUser }), style: bodyStyle },
-      { text: t("result_path_label"), style: eyebrowStyle },
+      { text: t("result_path_label"), style: eyebrowStyle, meta: true },
       { text: t("result_path_chat"), style: bodyStyle },
     ];
   }
@@ -621,11 +622,11 @@ export function Hero() {
         <ScaleToFit>
           <m.div
             variants={riseIn}
-            className="inline-flex items-center mb-5 sm:mb-[30px]"
+            className="pio-badge inline-flex items-center mb-5 sm:mb-[30px]"
             style={{ gap: 11, background: "rgba(13,22,40,0.72)", border: `1px solid ${LINE_STRONG}`, padding: "10px 20px", borderRadius: 9999, backdropFilter: "blur(2px)" }}
           >
             <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--c-accent)", boxShadow: "0 0 9px var(--c-accent)", flex: "none" }} />
-            <span style={{ fontFamily: "var(--font-pixel)", fontSize: 10, letterSpacing: "0.17em", color: "var(--c-soft)", textTransform: "uppercase", whiteSpace: "nowrap" }}>{t("badge")}</span>
+            <span className="pn-meta" style={{ fontFamily: "var(--font-pixel)", fontSize: 10, letterSpacing: "0.17em", color: "var(--c-soft)", textTransform: "uppercase", whiteSpace: "nowrap" }}>{t("badge")}</span>
           </m.div>
         </ScaleToFit>
 
@@ -737,7 +738,7 @@ export function Hero() {
             </div>
 
             {/* annotation label + expand/close */}
-            <div style={{ position: "absolute", top: -28, left: 2, fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.1em", color: "var(--c-muted)" }}>{t("input_label")}</div>
+            <div className="pn-meta" style={{ position: "absolute", top: -28, left: 2, fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.1em", color: "var(--c-muted)" }}>{t("input_label")}</div>
             <button
               className="pio-toggle"
               onClick={() => setModalOpen((o) => !o)}
@@ -791,7 +792,7 @@ export function Hero() {
                             <option key={i} value={i}>{opt}</option>
                           ))}
                         </select>
-                        <span style={{ position: "absolute", right: 12, top: "50%", transform: "translateY(-50%)", color: "var(--c-muted)", fontSize: 10, pointerEvents: "none" }}>▾</span>
+                        <span aria-hidden="true" style={{ position: "absolute", right: 12, top: "50%", transform: "translateY(-50%)", color: "var(--c-muted)", fontSize: 10, pointerEvents: "none" }}>▾</span>
                       </div>
                     </div>
                     <div className="pio-field" style={{ flex: 1, display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
@@ -802,7 +803,7 @@ export function Hero() {
                             <option key={i} value={i}>{st}</option>
                           ))}
                         </select>
-                        <span style={{ position: "absolute", right: 12, top: "50%", transform: "translateY(-50%)", color: "var(--c-muted)", fontSize: 10, pointerEvents: "none" }}>▾</span>
+                        <span aria-hidden="true" style={{ position: "absolute", right: 12, top: "50%", transform: "translateY(-50%)", color: "var(--c-muted)", fontSize: 10, pointerEvents: "none" }}>▾</span>
                       </div>
                     </div>
                   </div>
@@ -908,7 +909,7 @@ export function Hero() {
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: "#ed4245" }} />
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: "#f7de52" }} />
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: GREEN }} />
-              <span style={{ fontFamily: "var(--font-pixel)", fontSize: 9, letterSpacing: "0.06em", color: "var(--c-muted)", marginLeft: 8 }}>{fileName}</span>
+              <span className="pn-meta" style={{ fontFamily: "var(--font-pixel)", fontSize: 9, letterSpacing: "0.06em", color: "var(--c-muted)", marginLeft: 8 }}>{fileName}</span>
               <span className="pio-preview-status" style={{ marginLeft: "auto", fontSize: 11, fontWeight: 600, color: "var(--c-muted)" }}>{statusLabel}</span>
             </div>
             <div className="pio-preview-body" style={{ position: "relative", padding: 20, minHeight: 184 }}>
@@ -918,9 +919,9 @@ export function Hero() {
               {phase === "loading" ? (
                 <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
                   {feed.map((ln, i) => (
-                    <div key={i} style={{ ...monoStyle, color: i === 0 ? "var(--c-accent)" : "var(--c-muted)" }}>{`> ${ln.replace(/^>\s*/, "")}`}</div>
+                    <div key={i} className="pn-meta" style={{ ...monoStyle, color: i === 0 ? "var(--c-accent)" : "var(--c-muted)" }}>{`> ${ln.replace(/^>\s*/, "")}`}</div>
                   ))}
-                  <div style={{ ...monoStyle, color: "var(--c-soft)", display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" }}>
+                  <div className="pn-meta" style={{ ...monoStyle, color: "var(--c-soft)", display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" }}>
                     <svg viewBox="0 0 24 24" width="9" height="9" style={{ color: "var(--c-accent)", overflow: "visible", transformOrigin: "center", animationName: "aiSpark", animationDuration: "2.6s", animationTimingFunction: "ease-in-out", animationIterationCount: "infinite", flex: "none" }}>
                       <g stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
                         <line x1="12" y1="1.5" x2="12" y2="22.5" />
@@ -936,7 +937,7 @@ export function Hero() {
                 </div>
               ) : (
                 lines.map((ln, i) => (
-                  <div key={i} style={ln.style}>{ln.text}</div>
+                  <div key={i} className={ln.meta ? "pn-meta" : undefined} style={ln.style}>{ln.text}</div>
                 ))
               )}
             </div>
@@ -950,14 +951,14 @@ export function Hero() {
           className="pio-stats"
           style={{ marginTop: 54, display: "flex", alignItems: "stretch", border: "1px solid rgba(150,180,255,0.2)", borderRadius: 14, overflow: "hidden", background: "rgba(13,22,40,0.7)", backdropFilter: "blur(2px)" }}
         >
-          <div style={{ display: "flex", flexDirection: "column", gap: 7, padding: "18px 30px", alignItems: "center" }}>
+          <div className="pio-stat" style={{ display: "flex", flexDirection: "column", gap: 7, padding: "18px 30px", alignItems: "center" }}>
             <span style={{ fontFamily: "var(--font-pixel)", fontSize: 20, letterSpacing: "0.02em", color: "var(--c-fg)" }}>{t("stat_deliverable_value")}</span>
-            <span style={{ fontFamily: "var(--font-pixel)", fontSize: 7, letterSpacing: "0.12em", color: "var(--c-muted)", textTransform: "uppercase" }}>{t("stat_deliverable_label")}</span>
+            <span className="pn-meta" style={{ fontFamily: "var(--font-pixel)", fontSize: 7, letterSpacing: "0.12em", color: "var(--c-muted)", textTransform: "uppercase" }}>{t("stat_deliverable_label")}</span>
           </div>
           <div style={{ width: 1, background: "rgba(150,180,255,0.18)" }} />
-          <div style={{ display: "flex", flexDirection: "column", gap: 7, padding: "18px 30px", alignItems: "center" }}>
+          <div className="pio-stat" style={{ display: "flex", flexDirection: "column", gap: 7, padding: "18px 30px", alignItems: "center" }}>
             <span style={{ fontFamily: "var(--font-pixel)", fontSize: 20, letterSpacing: "0.02em", color: "var(--c-fg)" }}>{t("stat_production_value")}</span>
-            <span style={{ fontFamily: "var(--font-pixel)", fontSize: 7, letterSpacing: "0.12em", color: "var(--c-muted)", textTransform: "uppercase" }}>{t("stat_production_label")}</span>
+            <span className="pn-meta" style={{ fontFamily: "var(--font-pixel)", fontSize: 7, letterSpacing: "0.12em", color: "var(--c-muted)", textTransform: "uppercase" }}>{t("stat_production_label")}</span>
           </div>
         </m.div>
         </ScaleToFit>

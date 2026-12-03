@@ -83,8 +83,9 @@ function Flag({ iso, name }: { iso: string; name: string }) {
 
 type Item = Country & { name: string; search: string };
 
+// 16px on a phone: below that, iOS Safari zooms the page in when a field is focused.
 const FIELD_CLS =
-  "bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast";
+  "bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast";
 
 export function PhoneField({
   value,
@@ -348,7 +349,7 @@ export function PhoneField({
                 setActive(0);
               }}
               onKeyDown={onSearchKeyDown}
-              className="w-full bg-transparent py-3 font-sans text-[14px] text-white outline-none placeholder:text-muted"
+              className="w-full bg-transparent py-3 font-sans text-[16px] sm:text-[14px] text-white outline-none placeholder:text-muted"
             />
           </div>
           <ul

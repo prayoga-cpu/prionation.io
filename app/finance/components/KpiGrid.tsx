@@ -83,18 +83,18 @@ export function KpiGrid({ kpis, transactions }: { kpis: Kpis; transactions: Tran
             type="button"
             disabled={!t.clickable}
             onClick={() => t.clickable && setOpen(t.key as TileKey)}
-            className={`text-left bg-card border border-line rounded-xl p-4 sm:p-5 transition-colors ${
+            className={`text-left bg-card border border-line rounded-xl p-3 sm:p-5 transition-colors ${
               t.clickable ? "hover:border-accent-30 cursor-pointer" : "cursor-default"
             }`}
           >
             <p className="font-pixel text-[7px] sm:text-[8px] tracking-[0.1em] text-muted uppercase mb-1.5 sm:mb-2">
               {t.label}
             </p>
-            <p className="font-sans text-lg sm:text-2xl font-bold text-white break-words">{t.value}</p>
+            <p className="font-sans text-base sm:text-2xl font-bold text-white break-words">{t.value}</p>
           </button>
         ))}
       </div>
-      <p className="font-sans text-[11px] text-muted italic mt-4">
+      <p className="font-sans text-[12px] sm:text-[11px] text-muted italic mt-4">
         {currency === "EUR"
           ? "EUR figures are converted estimates from native-currency ledger entries, not booked FX rates."
           : `Converted from native-currency ledger entries to EUR, then to ${currency} at a live rate — two layers of estimate, not booked FX.`}

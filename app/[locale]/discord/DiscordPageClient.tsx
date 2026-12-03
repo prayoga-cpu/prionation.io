@@ -154,7 +154,8 @@ export function DiscordPageClient() {
   };
 
   return (
-    <main className="relative overflow-hidden px-page-x pt-24 sm:pt-[100px] pb-14 sm:pb-[100px] min-h-screen flex flex-col justify-center bg-[#08090d] text-white font-sans">
+    // No header on this page: on a phone it starts 32px down, not 96px.
+    <main className="relative overflow-hidden px-page-x pt-8 sm:pt-[100px] pb-14 sm:pb-[100px] min-h-screen flex flex-col justify-center bg-[#08090d] text-white font-sans">
       {/* Background radial gradient layers matching Hero style */}
       <div className="absolute inset-0 pointer-events-none z-0 bg-[radial-gradient(60%_50%_at_12%_18%,var(--c-accent-glow)_0%,transparent_60%),radial-gradient(45%_40%_at_92%_80%,rgba(235,69,159,0.15)_0%,transparent_65%),linear-gradient(180deg,#0c0e1a_0%,#08090d_70%)]" />
 
@@ -230,46 +231,46 @@ export function DiscordPageClient() {
         {/* Feature/Posters Grid */}
         <m.div
           variants={staggerFast}
-          className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-sm:gap-4 w-full max-w-[1200px] mx-auto text-left items-stretch"
+          className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-sm:gap-2 w-full max-w-[1200px] mx-auto text-left items-stretch"
         >
           {/* Card 1: Mid-Year Bug Hunt */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#39e17b] hover:shadow-[0_16px_40px_rgba(57,225,123,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] max-sm:rounded-2xl p-8 max-sm:p-3 hover:bg-[#11131a]/80 hover:border-[#39e17b] hover:shadow-[0_16px_40px_rgba(57,225,123,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-3">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#39e17b] shadow-[0_0_10px_#39e17b]" />
                 {t("bugHunt.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider">
+              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
                 BUG-01
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("bugHunt.title", { span: "" })}
               <br />
               <span className="text-[#39e17b]">{t("bugHunt.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4 flex-grow">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3 flex-grow">
               {t("bugHunt.description")}
             </p>
 
             {/* Prize block */}
-            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] max-w-xs">
+            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-3 bg-[#11131a] max-w-xs">
               <div className="bg-[#39e17b] text-[#08090d] font-pixel text-[9px] tracking-wider font-extrabold px-4 flex items-center justify-center uppercase select-none">
                 {t("bugHunt.prizeLabel")}
               </div>
               <div className="p-3 pl-4 flex flex-col justify-center">
                 <div className="font-bold text-sm text-white">{t("bugHunt.prizeVal")}</div>
-                <div className="text-[10px] text-muted">{t("bugHunt.prizeSub")}</div>
+                <div className="text-[10px] max-sm:text-[12px] text-muted">{t("bugHunt.prizeSub")}</div>
               </div>
             </div>
 
             {/* Role Badges */}
-            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-5">
+            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-3">
               <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
                 {t("bugHunt.role1")}
               </span>
@@ -290,41 +291,41 @@ export function DiscordPageClient() {
           {/* Card 2: Motion Graphics Competition */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#eb459f] hover:shadow-[0_16px_40px_rgba(235,69,159,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] max-sm:rounded-2xl p-8 max-sm:p-3 hover:bg-[#11131a]/80 hover:border-[#eb459f] hover:shadow-[0_16px_40px_rgba(235,69,159,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-3">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#eb459f] shadow-[0_0_10px_#eb459f]" />
                 {t("motion.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider">
+              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
                 MOTION-02
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("motion.title", { span: "" })}
               <br />
               <span className="text-[#eb459f]">{t("motion.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4 flex-grow">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3 flex-grow">
               {t("motion.description")}
             </p>
 
             {/* Prize block */}
-            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] max-w-xs">
+            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-3 bg-[#11131a] max-w-xs">
               <div className="bg-[#eb459f] text-white font-pixel text-[8px] tracking-wider font-extrabold px-3 flex items-center justify-center uppercase select-none text-center leading-none">
                 {t("motion.prizeLabel")}
               </div>
               <div className="p-3 pl-4 flex flex-col justify-center">
                 <div className="font-bold text-sm text-white">{t("motion.prizeVal")}</div>
-                <div className="text-[10px] text-muted">{t("motion.prizeSub")}</div>
+                <div className="text-[10px] max-sm:text-[12px] text-muted">{t("motion.prizeSub")}</div>
               </div>
             </div>
 
             {/* Role Badges */}
-            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-5">
+            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-3">
               <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
                 {t("motion.role1")}
               </span>
@@ -345,48 +346,48 @@ export function DiscordPageClient() {
           {/* Card 3: AI Talent Pool */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#e2b714] hover:shadow-[0_16px_40px_rgba(226,183,20,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] max-sm:rounded-2xl p-8 max-sm:p-3 hover:bg-[#11131a]/80 hover:border-[#e2b714] hover:shadow-[0_16px_40px_rgba(226,183,20,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-3">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#e2b714] shadow-[0_0_10px_#e2b714]" />
                 {t("pool.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider">
+              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
                 POOL-03
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("pool.title", { span: "" })}
               <br />
               <span className="text-[#e2b714]">{t("pool.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3">
               {t("pool.description")}
             </p>
 
             {/* Custom mapping roles table */}
-            <div className="border border-line-soft rounded-xl overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] text-[11px] leading-relaxed flex-grow">
-              <div className="grid grid-cols-2 bg-[#0c0d12] px-4 py-2 border-b border-line-soft font-pixel text-[7px] text-[#73767d] uppercase tracking-wider">
+            <div className="border border-line-soft rounded-xl overflow-hidden mb-6 max-sm:mb-3 bg-[#11131a] text-[11px] max-sm:text-[14px] leading-relaxed max-sm:leading-snug flex-grow">
+              <div className="grid grid-cols-2 max-sm:gap-3 bg-[#0c0d12] px-4 max-sm:px-3 py-2 border-b border-line-soft font-pixel text-[7px] text-[#73767d] uppercase tracking-wider">
                 <div>{t("pool.tableCol1")}</div>
                 <div>{t("pool.tableCol2")}</div>
               </div>
-              <div className="divide-y divide-[#1c1d22]/50 max-h-[160px] overflow-y-auto">
+              <div className="divide-y divide-[#1c1d22]/50 max-h-[160px] overflow-y-auto max-sm:max-h-none max-sm:overflow-visible">
                 {[...Array(6)].map((_, idx) => {
                   const num = idx + 1;
                   return (
                     <div
                       key={idx}
-                      className="grid grid-cols-2 px-4 py-2 hover:bg-white/5 transition-colors items-center"
+                      className="grid grid-cols-2 max-sm:gap-3 px-4 max-sm:px-3 py-2 hover:bg-white/5 transition-colors items-center"
                     >
-                      <div className="text-[#73767d] line-through decoration-[#73767d]/40 truncate">
+                      <div className="text-[#73767d] max-sm:text-[12px] line-through decoration-[#73767d]/40 truncate max-sm:whitespace-normal">
                         {t(`pool.trad${num}`)}
                       </div>
-                      <div className="text-[#e2b714] font-medium flex items-center justify-between gap-1 pl-1 truncate">
-                        <span className="truncate">{t(`pool.ai${num}`)}</span>
-                        <span className="font-pixel text-[5px] px-1 py-0.5 rounded bg-[#e2b714]/10 border border-[#e2b714]/20 text-[#e2b714] uppercase shrink-0">
+                      <div className="text-[#e2b714] font-medium flex items-center justify-between gap-1 pl-1 max-sm:pl-0 truncate max-sm:whitespace-normal">
+                        <span className="truncate max-sm:whitespace-normal">{t(`pool.ai${num}`)}</span>
+                        <span className="font-pixel text-[5px] px-1 py-0.5 rounded bg-[#e2b714]/10 border border-[#e2b714]/20 text-[#e2b714] uppercase shrink-0 max-sm:hidden">
                           AI
                         </span>
                       </div>

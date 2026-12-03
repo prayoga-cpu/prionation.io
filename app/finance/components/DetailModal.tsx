@@ -46,7 +46,7 @@ export function DetailModal({
           transition={{ duration: 0.4, ease: [0.4, 0, 0.2, 1] }}
           className="w-full sm:max-w-[440px] max-h-[82vh] bg-card border border-line rounded-t-[24px] sm:rounded-[20px] overflow-hidden flex flex-col"
         >
-          <div className="flex items-start justify-between gap-3 p-5 border-b border-line shrink-0">
+          <div className="flex items-start justify-between gap-3 p-3 sm:p-5 border-b border-line shrink-0">
             <div className="min-w-0">
               <h3 className="font-sans font-bold text-white text-[15px]">{title}</h3>
               {subtitle && <p className="font-sans text-[12px] text-muted mt-0.5">{subtitle}</p>}
@@ -63,7 +63,7 @@ export function DetailModal({
             </button>
           </div>
 
-          <div className="overflow-y-auto p-5 flex-1">
+          <div className="overflow-y-auto p-3 sm:p-5 flex-1">
             {rows.length === 0 ? (
               <p className="font-sans text-[13px] text-muted">No contributing transactions.</p>
             ) : (
@@ -88,7 +88,7 @@ export function DetailModal({
           </div>
 
           {rows.length > 0 && (
-            <div className="flex items-center justify-between p-5 border-t border-line shrink-0">
+            <div className="flex items-center justify-between p-3 sm:p-5 border-t border-line shrink-0">
               <p className="font-pixel text-[8px] tracking-[0.1em] text-muted uppercase">
                 Total ({rows.length})
               </p>

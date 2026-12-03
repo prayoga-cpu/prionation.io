@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { initialChromeState, nextChromeState } from "@/lib/ui/scroll-chrome";
+import { CHROME_BARS as BARS, initialChromeState, keyboardFocusInBar, nextChromeState } from "@/lib/ui/scroll-chrome";
 
 /**
  * Hides the phone chrome on scroll down and shows it on the smallest scroll up.
@@ -18,12 +18,6 @@ import { initialChromeState, nextChromeState } from "@/lib/ui/scroll-chrome";
  * on the page. A tap focuses without :focus-visible, so it does not pin a bar.
  */
 const COMPACT = "(max-width: 1023.98px)";
-const BARS = ".pn-chrome-top, .pn-chrome-bottom";
-
-const keyboardFocusInBar = () => {
-  const el = document.activeElement;
-  return el instanceof HTMLElement && el.closest(BARS) !== null && el.matches(":focus-visible");
-};
 
 export function useScrollChrome() {
   useEffect(() => {
@@ -45,7 +39,7 @@ export function useScrollChrome() {
         scrollHeight: scroller.scrollHeight,
         clientHeight: window.innerHeight,
         compact: query.matches,
-        locked: getComputedStyle(document.body).overflow === "hidden" || keyboardFocusInBar(),
+        locked: getComputedStyle(document.body).overflow === "hidden" || keyboardFocusInBar(document.activeElement),
       });
       if (next.hidden !== state.hidden) apply(next.hidden);
       state = next;

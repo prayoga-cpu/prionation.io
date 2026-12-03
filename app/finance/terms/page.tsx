@@ -16,11 +16,11 @@ export const metadata: Metadata = {
 
 function Section({ n, title, children }: { n: number; title: string; children: React.ReactNode }) {
   return (
-    <section className="py-8 border-b border-line">
+    <section className="py-6 sm:py-8 border-b border-line">
       <p className="font-pixel text-[8px] tracking-[0.1em] text-accent uppercase mb-2">
         {String(n).padStart(2, "0")}
       </p>
-      <h2 className="font-sans text-lg font-bold text-white mb-3">{title}</h2>
+      <h2 className="font-sans text-base sm:text-lg font-bold text-white mb-2 sm:mb-3">{title}</h2>
       <div className="font-sans text-[14px] text-soft leading-relaxed space-y-3">{children}</div>
     </section>
   );
@@ -59,7 +59,7 @@ export default async function FinanceTermsPage() {
           Outreach →
         </a>
       </div>
-      <h1 className="font-sans text-2xl font-bold text-white mt-6 mb-1">
+      <h1 className="font-sans text-xl sm:text-2xl font-bold text-white mt-6 mb-1">
         Finance terms &amp; conditions
       </h1>
       <p className="font-pixel text-[8px] tracking-[0.1em] text-muted uppercase mb-4">

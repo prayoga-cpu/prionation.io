@@ -68,7 +68,7 @@ function CaseTile({
       </div>
       <p className="text-soft text-[13px] md:text-[14px] leading-[1.5] md:leading-[1.6] line-clamp-3 md:line-clamp-none mb-2 md:mb-0">{c.body}</p>
       <div className="mt-auto pt-2 md:pt-4 flex items-center justify-between gap-3">
-        <span className="inline-flex items-center gap-2 text-[11px] md:text-[12px] font-bold text-accent">
+        <span className="inline-flex items-center gap-2 text-[11px] max-sm:text-[12px] md:text-[12px] font-bold text-accent">
           {viewLabel}{" "}
           <span aria-hidden="true" className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
         </span>
@@ -78,7 +78,7 @@ function CaseTile({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${c.name} — ${demoLabel}`}
-            className="relative z-30 inline-flex items-center gap-1 text-[10px] md:text-[11px] font-semibold text-muted hover:text-white transition-colors"
+            className="relative z-30 inline-flex items-center gap-1 text-[10px] max-sm:text-[12px] md:text-[11px] font-semibold text-muted hover:text-white transition-colors max-sm:p-2 max-sm:-m-2"
           >
             {demoLabel} <span aria-hidden="true">↗</span>
           </a>
@@ -144,7 +144,7 @@ function FeaturedCase({
         <figcaption className="mt-3 text-[12px] md:text-[13px] text-muted font-semibold">{f.by}</figcaption>
       </figure>
       <div className="mt-auto pt-2 flex items-center justify-between gap-3">
-        <Link href={`/showcases/${slug}`} className="group inline-flex items-center gap-2 text-[12px] font-bold text-accent">
+        <Link href={`/showcases/${slug}`} className="group inline-flex items-center gap-2 text-[12px] font-bold text-accent max-sm:p-2 max-sm:-m-2">
           {viewLabel}{" "}
           <span aria-hidden="true" className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
         </Link>
@@ -154,7 +154,7 @@ function FeaturedCase({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${c.name} — ${demoLabel}`}
-            className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted hover:text-white transition-colors"
+            className="inline-flex items-center gap-1 text-[11px] max-sm:text-[12px] font-semibold text-muted hover:text-white transition-colors max-sm:p-2 max-sm:-m-2"
           >
             {demoLabel} <span aria-hidden="true">↗</span>
           </a>

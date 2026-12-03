@@ -62,7 +62,7 @@ function PersonCard({
         <p className="mb-4 md:mb-8 text-soft text-[13px] md:text-[14px] leading-[1.5] md:leading-[1.6] line-clamp-3 md:line-clamp-none">
           {member.bio}
         </p>
-        <div className="mt-auto flex items-center gap-2 text-[9px] md:text-[10px] text-muted font-sans font-medium uppercase tracking-wider opacity-60">
+        <div className="mt-auto flex items-center gap-2 text-[9px] max-sm:text-[12px] md:text-[10px] text-muted font-sans font-medium uppercase tracking-wider opacity-60">
           <Icon name="linkedin" size={12} className="text-muted" />
           {poweredBy}
         </div>

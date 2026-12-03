@@ -499,7 +499,7 @@ export function MeetUsTab() {
                       setErrors({ ...errors, fullName: false });
                   }}
                   placeholder="e.g. John Doe"
-                  className={`w-full bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none focus:border-accent transition-colors ${errors.fullName ? "border-accent" : "border-line-soft"}`}
+                  className={`w-full bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none focus:border-accent transition-colors ${errors.fullName ? "border-accent" : "border-line-soft"}`}
                 />
                 {errors.fullName && (
                   <div className="mt-2 font-pixel text-[9px] tracking-[0.14em] text-accent uppercase">
@@ -520,7 +520,7 @@ export function MeetUsTab() {
                     if (errors.email) setErrors({ ...errors, email: false });
                   }}
                   placeholder="john@example.com"
-                  className={`w-full bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none focus:border-accent transition-colors ${errors.email ? "border-accent" : "border-line-soft"}`}
+                  className={`w-full bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none focus:border-accent transition-colors ${errors.email ? "border-accent" : "border-line-soft"}`}
                 />
                 {errors.email && (
                   <div className="mt-2 font-pixel text-[9px] tracking-[0.14em] text-accent uppercase">
@@ -591,7 +591,7 @@ export function MeetUsTab() {
                 if (step === "details") setStep("calendar");
               }}
               aria-label="Timezone"
-              className="bg-transparent text-muted text-[11px] font-sans outline-none border-0 cursor-pointer hover:text-white transition-colors"
+              className="bg-transparent text-muted text-[16px] sm:text-[11px] font-sans outline-none border-0 cursor-pointer hover:text-white transition-colors"
             >
               {timezones.map((tz) => (
                 <option

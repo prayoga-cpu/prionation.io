@@ -60,7 +60,7 @@ const TONE: Record<string, string> = {
 
 export function Badge({ children, tone = "plain" }: { children: ReactNode; tone?: keyof typeof TONE }) {
   return (
-    <span className={`inline-block max-w-full rounded-full border px-2 py-0.5 text-[11px] break-words sm:whitespace-nowrap ${TONE[tone]}`}>{children}</span>
+    <span className={`inline-block max-w-full rounded-full border px-2 py-0.5 text-[12px] sm:text-[11px] break-words sm:whitespace-nowrap ${TONE[tone]}`}>{children}</span>
   );
 }
 

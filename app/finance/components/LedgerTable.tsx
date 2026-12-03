@@ -53,12 +53,12 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
           placeholder="Search name…"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="flex-1 min-w-[140px] bg-card border border-line rounded-lg px-3 py-2 text-[13px] font-sans text-white placeholder:text-muted focus:outline-none focus:border-accent-30"
+          className="flex-1 min-w-[140px] bg-card border border-line rounded-lg px-3 py-2 text-[16px] sm:text-[13px] font-sans text-white placeholder:text-muted focus:outline-none focus:border-accent-30"
         />
         <select
           value={typeFilter}
           onChange={(e) => setTypeFilter(e.target.value)}
-          className="bg-card border border-line rounded-lg px-3 py-2 text-[13px] font-sans text-white focus:outline-none focus:border-accent-30"
+          className="bg-card border border-line rounded-lg px-3 py-2 text-[16px] sm:text-[13px] font-sans text-white focus:outline-none focus:border-accent-30"
         >
           {types.map((t) => (
             <option key={t} value={t}>
@@ -72,7 +72,7 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
             <button
               key={key}
               onClick={() => toggleSort(key)}
-              className={`font-sans text-[11px] px-2.5 py-1 rounded-full border transition-colors ${
+              className={`font-sans text-[12px] min-h-8 px-3 py-1 rounded-full border transition-colors ${
                 sortKey === key
                   ? "border-accent-30 text-accent bg-accent-10"
                   : "border-line text-muted hover:text-white"
@@ -95,7 +95,7 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
           {/* Mobile: stacked cards */}
           <div className="sm:hidden space-y-2">
             {rows.map((t) => (
-              <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3.5">
+              <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
                 <div className="flex items-start justify-between gap-3 mb-2">
                   <p className="font-sans text-[13px] text-white leading-snug min-w-0">
                     <ExpandableText text={t.name} maxChars={30} />
@@ -104,7 +104,7 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
                     {format(t.amountEur)}
                   </p>
                 </div>
-                <div className="flex items-center justify-between text-[11px] font-sans text-muted">
+                <div className="flex items-center justify-between text-[12px] font-sans text-muted">
                   <span>
                     {formatDate(t.date)} · {t.type ?? "—"}
                     {t.category ? ` · ${t.category}` : ""}

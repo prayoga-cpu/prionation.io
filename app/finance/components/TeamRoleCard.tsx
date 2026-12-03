@@ -61,10 +61,10 @@ export function TeamRoleCard({
           </span>
         </div>
       </div>
-      <div className={large ? "p-6 flex flex-col flex-1 min-h-0" : "p-4 flex flex-col flex-1 min-h-0"}>
+      <div className={large ? "p-3 sm:p-6 flex flex-col flex-1 min-h-0" : "p-3 sm:p-4 flex flex-col flex-1 min-h-0"}>
         <h3
           className={`font-sans font-extrabold tracking-[-0.01em] text-white leading-tight mb-1 ${
-            large ? "text-[26px]" : "text-[17px] mb-0.5"
+            large ? "text-[20px] sm:text-[26px]" : "text-[16px] sm:text-[17px] mb-0.5"
           }`}
         >
           {member.name}
@@ -78,7 +78,7 @@ export function TeamRoleCard({
         </div>
         <p
           className={`text-soft leading-[1.6] ${
-            large ? "text-[14px]" : "text-[11.5px] line-clamp-3"
+            large ? "text-[14px]" : "text-[12px] sm:text-[11.5px] line-clamp-3"
           }`}
         >
           {member.bio}

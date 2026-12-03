@@ -34,8 +34,9 @@ const EMPTY_FORM: FormState = {
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const BOTTLENECK_MIN = 10;
 
+// 16px on a phone: below that, iOS Safari zooms the page in when a field is focused.
 const INPUT_CLS =
-  "w-full bg-transparent text-white font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast placeholder:text-muted focus:border-accent relative z-20";
+  "w-full bg-transparent text-white font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast placeholder:text-muted focus:border-accent relative z-20";
 
 function FLabel({ n, htmlFor, children }: { n: string; htmlFor?: string; children: React.ReactNode }) {
   return (
@@ -240,7 +241,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
               <select
                 value={form.teamSize} onChange={(e) => u("teamSize", e.target.value)}
                 aria-label={t("placeholders.team_size")} aria-invalid={!!errors.teamSize}
-                className={`w-full bg-transparent font-sans text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent appearance-none pr-[30px] cursor-pointer ${border(errors.teamSize)} ${form.teamSize ? "text-white" : "text-muted"}`}
+                className={`w-full bg-transparent font-sans text-[16px] sm:text-[15px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent appearance-none pr-[30px] cursor-pointer ${border(errors.teamSize)} ${form.teamSize ? "text-white" : "text-muted"}`}
               >
                 <option value="" disabled className="bg-card text-white">{t("placeholders.team_size")}</option>
                 {TEAM_SIZES.map((value, i) => (
