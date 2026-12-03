@@ -358,12 +358,12 @@ export const pagesId: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Biaya sistem custom",
-      seoTitle: "Berapa biaya sistem operasional custom · PRIONATION",
+      seoTitle: "Biaya pembuatan aplikasi custom untuk bisnis · PRIONATION",
       metaDescription:
         "Apa yang menentukan harga sistem pengganti spreadsheet, biaya setelah rilis, dan cara mendapat harga tetap sebelum berkomitmen. Mulai dari sprint €300.",
       badge: "Panduan · Biaya",
       tldr: "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
-      h1: "Berapa biaya sistem operasional custom",
+      h1: "Biaya pembuatan aplikasi custom: berapa harga sistem operasional pengganti spreadsheet",
       intro: [
         "Jika pesanan, stok, atau pekerjaan Anda masih ada di Excel, WhatsApp, dan beberapa aplikasi lain, Anda mungkin pernah bertanya berapa biaya untuk menggantinya dengan satu sistem yang dibangun khusus untuk bisnis Anda. Kebanyakan jawaban yang Anda temukan berupa rentang harga yang terlalu lebar untuk dijadikan dasar rencana, atau angka dari orang yang belum melihat cara kerja Anda.",
         "Panduan ini menjelaskan apa yang Anda bayar, apa yang membuat harga naik atau turun, apa yang terus Anda bayar setelah rilis, dan cara mendapat angka yang bisa diandalkan sebelum Anda berkomitmen membangun.",
@@ -643,6 +643,176 @@ export const pagesId: LocalePages = {
         },
       ],
     },
+
+    "move-off-airtable-to-your-own-system": {
+      navLabel: "Pindah dari Airtable",
+      seoTitle: "Alternatif Airtable: kapan pindah ke sistem sendiri · PRIONATION",
+      metaDescription:
+        "Tanda Anda sudah melampaui Airtable, pilihan selain membangun sistem sendiri, dan cara pindah satu pekerjaan demi satu tanpa menghentikan bisnis. Mulai dari sprint €300.",
+      badge: "Panduan · Migrasi",
+      tldr: "Tetaplah di Airtable selama satu orang masih bisa menjelaskan setiap tabel dan otomatisasi Anda jarang rusak. Mulailah merencanakan perpindahan ketika tidak ada yang berani menyentuh base, ketika tim Anda mengakali tool-nya, ketika pelanggan atau mitra perlu memakainya, atau ketika aturannya sudah terlalu rumit untuk formula. Pindahkan satu pekerjaan demi satu, biarkan base lama tetap berjalan sampai angkanya cocok, dan pertahankan tool yang masih berfungsi. Blueprint Sprint PRIONATION berlangsung dua minggu dan berbiaya €300, sehingga Anda bisa melihat seperti apa sistem sendiri sebelum berkomitmen.",
+      h1: "Pindah dari Airtable: kapan pergi, apa yang dipindahkan, dan apa yang dipertahankan",
+      intro: [
+        "Airtable adalah titik awal yang bagus. Pemilik bisnis atau manajer operasional bisa membangun sistem yang berfungsi tanpa developer, dan bagi banyak bisnis itu tetap jawaban yang tepat selama bertahun-tahun. Panduan ini untuk saat hal itu tidak lagi berlaku.",
+        "Isinya: tanda-tanda Anda sudah melampauinya, pilihan selain membangun sistem sendiri, dan cara pindah tanpa menghentikan bisnis. Panduan ini bersumber dari pekerjaan kami dengan Expeditop, marketplace transportasi di Prancis yang pindah dari Airtable dan n8n ke platformnya sendiri.",
+      ],
+      sections: [
+        {
+          h2: "Tanda-tanda Anda mulai melampaui Airtable",
+          body: [
+            "Tidak ada yang berani menyentuh base. Mengubah satu kolom atau formula bisa merusak otomatisasi di tempat lain, jadi perubahan menunggu sampai ada yang sempat memeriksa semuanya.",
+            "Tim Anda mengakalinya. Mereka menyimpan lembar kedua, mengirim detail lewat WhatsApp, atau mengetik ulang data antar tool karena base tidak bisa melakukan yang mereka butuhkan.",
+            "Orang lain perlu memakainya. Pelanggan, pengemudi, atau mitra harus melihat atau mengisi informasi, dan Anda akhirnya mengirim hasil ekspor atau membuat formulir yang tidak pernah benar-benar pas.",
+            "Aturannya sudah rumit. Harga, persetujuan, atau pembayaran mengikuti aturan dengan banyak pengecualian, dan aturan itu hidup di formula dan otomatisasi yang hanya dipahami satu orang.",
+            "Tidak satu pun dari ini berarti Anda harus pergi. Satu tanda adalah alasan untuk melihat pilihan. Beberapa sekaligus adalah alasan untuk merencanakan perpindahan.",
+          ],
+        },
+        {
+          h2: "Pilihan Anda selain membangun sistem sendiri",
+          body: [
+            "Bertahan dan merapikan. Ganti nama yang membingungkan, hapus tabel yang tidak dipakai, dan tuliskan apa yang dilakukan setiap otomatisasi. Biayanya kecil dan ini pilihan yang tepat jika base masih menjalankan tugasnya.",
+            "Pindah ke tool no-code lain atau yang Anda host sendiri. Ini membantu jika masalahnya adalah harga atau tempat data Anda disimpan. Sifat tool-nya tidak berubah, jadi jika masalahnya adalah pekerjaan yang dilakukan tim di sekitar tool, masalah itu akan ikut pindah.",
+            "Membangun sistem sendiri. Ini layak jika aturan dan layarnya yang jadi masalah: cara kerja Anda adalah yang membedakan bisnis Anda, dan tool umum terus memaksa tim menyesuaikan diri. Panduan kami tentang sistem custom, no-code, dan aplikasi siap pakai menjelaskan cara memutuskannya.",
+          ],
+        },
+        {
+          h2: "Apa yang dipindahkan dan apa yang dipertahankan",
+          body: [
+            "Pindahkan data dan aturan Anda. Itulah bagian dari base yang benar-benar milik Anda.",
+            "Pertahankan tool yang sudah berfungsi. Tool akuntansi, layanan pembayaran, dan aplikasi pesan Anda tidak perlu diganti hanya karena base-nya diganti. Versi pertama yang baik terhubung dengan semuanya.",
+            "Periksa otomatisasi dengan teliti sebelum mulai. Di sanalah aturan bisnis sering bersembunyi. Daftar satu per satu dan putuskan: apakah masih dibutuhkan, apakah harus menjadi aturan di sistem baru, atau dibiarkan seperti sekarang?",
+          ],
+        },
+        {
+          h2: "Cara pindah tanpa menghentikan bisnis",
+          body: [
+            "Tuliskan apa yang dilakukan base hari ini: tabelnya, siapa yang memakai, dan apa yang dilakukan setiap otomatisasi. Satu halaman cukup, dan panduan menentukan lingkup kami menunjukkan cara menulisnya.",
+            "Pilih satu pekerjaan yang paling merepotkan dan pindahkan hanya itu. Sistem yang menangani satu pekerjaan dari awal sampai akhir mengajarkan lebih banyak daripada rencana memindahkan semuanya sekaligus.",
+            "Salin datanya dan periksa totalnya terhadap base sebelum ada yang mengandalkan sistem baru.",
+            "Jalankan keduanya berdampingan sebentar, lalu beralih pada hari yang tenang. Biarkan base lama dalam mode baca saja untuk sementara agar tidak ada yang hilang.",
+            "Setelah itu, pindahkan pekerjaan berikutnya.",
+          ],
+        },
+        {
+          h2: "Apa yang dilakukan Expeditop",
+          body: [
+            "Expeditop adalah marketplace transportasi di Prancis: orang memposting barang atau pindahan rumah dan pengangkut terverifikasi mengirim harganya. Awalnya berjalan di Airtable dan n8n. Itu berfungsi, tetapi lambat diubah dan sulit dikembangkan.",
+            "PRIONATION membangun platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI, dan merilis sekitar 70 pembaruan antara 23 September dan 26 November 2026. Kisah lengkapnya, termasuk apa yang sengaja ditinggalkan, ada di halaman studi kasus Expeditop.",
+          ],
+        },
+        {
+          h2: "Cara memulai",
+          body: [
+            "Sebelum bicara dengan siapa pun, ekspor setiap tabel ke file CSV dan ambil tangkapan layar otomatisasi Anda. Butuh satu sore dan membuat penawaran apa pun lebih akurat.",
+            "Di PRIONATION langkah pertamanya adalah Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi berdasarkan alur kerja Anda sendiri. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan. Jika berhenti, Anda tetap memegang blueprint, roadmap, dan demo. Jika melanjutkan, kode, akun, dan semua login diserahkan kepada Anda.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Kapan sebaiknya meninggalkan Airtable?",
+          a: "Ketika tidak ada yang berani menyentuh base, tim mengakalinya, pelanggan atau mitra perlu memakainya, atau aturannya terlalu rumit untuk formula. Satu tanda adalah alasan untuk melihat pilihan. Beberapa sekaligus adalah alasan untuk merencanakan perpindahan.",
+        },
+        {
+          q: "Apakah data kami hilang saat pindah?",
+          a: "Tidak. Data disalin dan totalnya diperiksa terhadap base sebelum ada yang mengandalkan sistem baru. Base lama dibiarkan dalam mode baca saja untuk sementara, jadi tidak ada yang hilang.",
+        },
+        {
+          q: "Bolehkah kami tetap memakai Airtable untuk sebagian hal?",
+          a: "Boleh. Versi pertama yang baik memindahkan pekerjaan yang paling merepotkan dan terhubung dengan tool yang masih berfungsi. Sebagian tim tetap memakai Airtable untuk daftar internal yang ringan.",
+        },
+        {
+          q: "Apakah pindah ke tool no-code lain sudah cukup?",
+          a: "Bisa, jika masalahnya adalah harga atau tempat data disimpan. Jika masalahnya adalah pekerjaan yang dilakukan tim di sekitar tool, tool no-code lain hanya mengubah batasannya, bukan bentuk masalahnya.",
+        },
+        {
+          q: "Bagaimana cara memulai?",
+          a: "Ekspor tabel Anda ke CSV, daftar otomatisasi Anda, dan tulis satu halaman tentang apa yang dilakukan base hari ini. Lalu Blueprint Sprint mengubah halaman itu menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300.",
+        },
+      ],
+    },
+
+
+    "custom-software-for-small-business": {
+      navLabel: "Software custom untuk bisnis",
+      seoTitle: "Jasa pembuatan software custom untuk bisnis · PRIONATION",
+      metaDescription:
+        "Apa arti software custom untuk bisnis 20 sampai 200 orang, kapan layak dibuat, apa yang harus Anda terima, dan pertanyaan untuk developer mana pun. Mulai dari sprint €300.",
+      badge: "Panduan · Memulai",
+      tldr: "Software custom untuk bisnis 20 sampai 200 orang adalah sistem yang dibangun di sekitar cara Anda sudah bekerja: satu tempat untuk pesanan, stok, pekerjaan, staf, dan laporan, sebagai pengganti spreadsheet dan terlalu banyak tool. Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda. Pengerjaannya harus bertahap sehingga Anda bisa berhenti kapan saja, dengan kode dan akun diserahkan kepada Anda. Di PRIONATION tahapannya adalah Blueprint Sprint dua minggu seharga €300, MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, dan tahap Development Partner yang opsional.",
+      h1: "Software custom untuk bisnis 20 sampai 200 orang: apa yang Anda dapat dan bagaimana cara kerjanya",
+      intro: [
+        "Jika Anda menjalankan bisnis dengan 20 sampai 200 orang, pesanan, stok, pekerjaan, atau staf Anda kemungkinan tersebar di Excel, WhatsApp, dan beberapa aplikasi. Software custom berarti satu sistem yang dibangun di sekitar cara bisnis Anda benar-benar bekerja. Panduan ini menjelaskan artinya, kapan layak dibuat, dan apa yang perlu ditanyakan sebelum menyewa siapa pun.",
+        "Kami membangun sistem seperti ini, dan kami berterus terang kapan Anda tidak membutuhkannya.",
+      ],
+      sections: [
+        {
+          h2: "Arti software custom untuk bisnis seukuran Anda",
+          body: [
+            "Ini bukan versi lebih besar dari sebuah aplikasi. Ini sistem dengan layar, aturan, dan data Anda sendiri: pesanan berjalan dari pesan pertama sampai faktur, stok diperbarui sendiri, dan setiap orang melihat apa yang mereka butuhkan di perangkatnya sendiri.",
+            "Yang memakainya setiap hari biasanya staf Anda, dan kadang pelanggan atau mitra. Karena itu sistemnya dibangun di sekitar cara mereka bekerja, bukan sebaliknya.",
+          ],
+        },
+        {
+          h2: "Kapan layak dibuat, dan kapan tidak",
+          body: [
+            "Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim mengakalinya. Tanda yang umum: orang diam-diam kembali ke Excel dan Anda membayar keduanya.",
+            "Tidak layak ketika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi contoh yang baik: beli saja. Terlalu dini juga jika proses Anda masih berubah setiap bulan.",
+            "Banyak bisnis akhirnya memakai campuran: sistem sendiri untuk inti bisnis, terhubung dengan tool standar untuk sisanya.",
+          ],
+        },
+        {
+          h2: "Apa yang harus Anda terima",
+          body: [
+            "Rencana tertulis tentang apa yang dilakukan sistem dan urutan pembangunannya. Sistem yang berfungsi dan bisa dipakai tim Anda, bukan hanya tampilan layar. Dan semua yang membuatnya menjadi milik Anda: kode, akun tempat sistem berjalan, dan semua login.",
+            "Jika salah satunya tidak ada, Anda menyewa sistem, bukan memilikinya.",
+          ],
+        },
+        {
+          h2: "Cara kerjanya dengan PRIONATION",
+          body: [
+            "Pekerjaan berjalan dalam tiga tahap, dan Anda bisa berhenti setelah tahap mana pun. Blueprint Sprint berlangsung dua minggu dan berbiaya €300: blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Tahap Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan, untuk dukungan dan fitur baru.",
+            "Darwin Prayoga memimpin setiap proyek dan tim senior di Bali yang membangunnya. Otomatisasi dan AI mengerjakan pekerjaan yang berulang.",
+          ],
+        },
+        {
+          h2: "Pertanyaan untuk developer mana pun",
+          body: [
+            "Siapa yang memiliki kode dan akun di akhir? Apa yang akan saya lihat dalam dua minggu pertama? Harga tetap setelah apa: sekali telepon, atau demo yang berfungsi? Siapa yang merawat sistem setelah rilis, dan bolehkah saya berhenti setelah tahap pertama?",
+            "Jawabannya lebih banyak memberi tahu daripada harganya. Harga tetap yang diberikan setelah satu kali telepon hanyalah tebakan, dan sistem yang akunnya atas nama developer sulit ditinggalkan.",
+          ],
+        },
+        {
+          h2: "Contoh",
+          body: [
+            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari. Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri. Keduanya punya halaman lengkap di studi kasus kami.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Apa itu software custom untuk bisnis kecil dan menengah?",
+          a: "Sistem yang dibangun di sekitar cara bisnis Anda sudah bekerja, sebagai pengganti spreadsheet dan beberapa aplikasi. Sistem ini menangani pesanan, stok, pekerjaan, staf, dan laporan di satu tempat, dengan layar dan aturan yang mengikuti proses Anda.",
+        },
+        {
+          q: "Apakah software custom hanya untuk perusahaan besar?",
+          a: "Tidak. Bisnis dengan 20 sampai 200 orang sering kali yang paling merasakan biaya spreadsheet, karena sudah melampauinya tetapi belum cukup besar untuk ERP besar. Kami bekerja dengan bisnis yang dipimpin pemiliknya pada ukuran tersebut.",
+        },
+        {
+          q: "Bagaimana memulai tanpa komitmen besar?",
+          a: "Dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan. Jika berhenti, Anda tetap memegang hasilnya.",
+        },
+        {
+          q: "Apakah software-nya menjadi milik kami?",
+          a: "Ya. Kode, akun, dan semua login diserahkan kepada Anda, sehingga Anda bisa menjalankannya dengan tim sendiri, tetap memakai kami sebagai Development Partner, atau pindah ke developer lain.",
+        },
+        {
+          q: "Bisakah terhubung dengan tool yang sudah kami pakai?",
+          a: "Bisa. Versi pertama yang baik mempertahankan tool yang berfungsi, seperti akuntansi atau pembayaran, dan terhubung dengannya. Tool yang tidak pernah dirancang untuk berbagi data memakan waktu lebih lama, itulah sebabnya demo datang sebelum harga tetap.",
+        },
+      ],
+    },
+
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code, atau siap pakai",

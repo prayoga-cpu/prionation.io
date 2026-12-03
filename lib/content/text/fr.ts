@@ -358,12 +358,12 @@ export const pagesFr: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Le coût d'un système sur mesure",
-      seoTitle: "Combien coûte un logiciel métier sur mesure · PRIONATION",
+      seoTitle: "Combien coûte un logiciel sur mesure pour une PME · PRIONATION",
       metaDescription:
         "Ce qui fait le prix d'un système qui remplace vos tableurs, ce que vous payez après le lancement, et comment obtenir un prix fixe avant de vous engager. Dès 300 €.",
       badge: "Guide · Coût",
       tldr: "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
-      h1: "Combien coûte un logiciel métier sur mesure",
+      h1: "Combien coûte un logiciel sur mesure (logiciel métier) pour une PME",
       intro: [
         "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
         "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager.",
@@ -449,12 +449,12 @@ export const pagesFr: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Cadrer votre système",
-      seoTitle: "Comment cadrer le logiciel métier qui remplace vos fichiers Excel · PRIONATION",
+      seoTitle: "Cahier des charges logiciel : l'écrire en une page · PRIONATION",
       metaDescription:
         "Une page que tout dirigeant peut écrire avant de parler à un développeur : processus, personnes, données, outils, règles et date. Avec un exemple clair et un flou.",
       badge: "Guide · Cadrage",
       tldr: "Avant de parler à un développeur, écrivez une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Aucune connaissance technique n'est nécessaire. Une page claire vous donne un démarrage plus rapide, un prix que vous pouvez comparer et une première version que votre équipe utilisera.",
-      h1: "Comment cadrer le logiciel métier qui remplace vos fichiers Excel",
+      h1: "Cahier des charges logiciel : comment cadrer le système qui remplace vos fichiers Excel",
       intro: [
         "La plupart des logiciels sur mesure qui déçoivent n'ont jamais été décrits clairement. Le dirigeant a demandé « une application pour gérer l'activité », le développeur a imaginé autre chose, et les deux l'ont découvert à la livraison.",
         "Vous pouvez l'éviter avec une seule page, écrite avec vos propres mots, avant le premier appel. Ce guide montre ce qu'il faut mettre sur cette page et ce qu'il faut laisser de côté.",
@@ -643,6 +643,176 @@ export const pagesFr: LocalePages = {
         },
       ],
     },
+
+    "move-off-airtable-to-your-own-system": {
+      navLabel: "Quitter Airtable",
+      seoTitle: "Alternative à Airtable : quand passer au sur mesure · PRIONATION",
+      metaDescription:
+        "Les signes que vous avez dépassé Airtable, les options autres que le sur mesure, et comment migrer un processus à la fois sans arrêter l'activité. Dès 300 €.",
+      badge: "Guide · Migration",
+      tldr: "Restez sur Airtable tant qu'une seule personne peut expliquer chaque table et que vos automatisations tombent rarement en panne. Préparez le départ quand plus personne n'ose toucher à la base, quand votre équipe la contourne, quand des clients ou des partenaires doivent s'en servir, ou quand les règles sont devenues trop compliquées pour des formules. Migrez un processus à la fois, laissez l'ancienne base tourner jusqu'à ce que les chiffres concordent, et gardez les outils qui fonctionnent. Un Blueprint Sprint PRIONATION dure deux semaines et coûte 300 € : vous voyez à quoi ressemblerait votre propre système avant de vous engager.",
+      h1: "Quitter Airtable : quand partir, quoi déplacer et quoi garder",
+      intro: [
+        "Airtable est un bon point de départ. Un dirigeant ou un responsable des opérations peut y construire un système qui fonctionne sans développeur, et pour beaucoup d'entreprises cela reste la bonne réponse pendant des années. Ce guide parle du moment où ce n'est plus le cas.",
+        "Il présente les signes que vous l'avez dépassé, les options autres que le logiciel sur mesure, et la façon de migrer sans arrêter l'activité. Il s'appuie sur notre travail avec Expeditop, une place de marché française de transport qui a quitté Airtable et n8n pour sa propre plateforme.",
+      ],
+      sections: [
+        {
+          h2: "Les signes que vous dépassez Airtable",
+          body: [
+            "Plus personne n'ose toucher à la base. Modifier un champ ou une formule peut casser une automatisation ailleurs, donc les changements attendent que quelqu'un ait le temps de tout vérifier.",
+            "Votre équipe la contourne. Elle tient un deuxième tableau, envoie des détails par WhatsApp ou ressaisit des données entre deux outils parce que la base ne fait pas ce dont elle a besoin.",
+            "D'autres personnes doivent s'en servir. Des clients, des chauffeurs ou des partenaires doivent voir ou saisir des informations, et vous finissez par envoyer des exports ou par construire des formulaires qui ne conviennent jamais tout à fait.",
+            "Les règles sont devenues compliquées. Les prix, les validations ou les paiements suivent des règles pleines d'exceptions, et ces règles vivent dans des formules et des automatisations que seule une personne comprend.",
+            "Aucun de ces signes n'oblige à partir. L'un d'eux est une raison de regarder les options. Plusieurs en même temps sont une raison de préparer la migration.",
+          ],
+        },
+        {
+          h2: "Vos options autres que le logiciel sur mesure",
+          body: [
+            "Rester et faire le ménage. Renommer ce qui prête à confusion, supprimer les tables que personne n'utilise et noter ce que fait chaque automatisation. Cela coûte peu et c'est le bon choix si la base fait encore son travail.",
+            "Passer à un autre outil no-code, ou à un outil que vous hébergez vous-même. Cela aide quand le problème est le prix ou l'endroit où vivent vos données. Cela ne change pas la nature de l'outil : si le problème est le travail que votre équipe fait autour de l'outil, il vous suivra.",
+            "Faire construire votre propre système. C'est justifié quand les règles et les écrans sont le problème : votre façon de travailler est ce qui vous distingue, et un outil généraliste oblige sans cesse votre équipe à s'adapter. Notre guide sur le sur mesure, le no-code et le logiciel standard explique comment choisir.",
+          ],
+        },
+        {
+          h2: "Ce qu'il faut déplacer et ce qu'il faut garder",
+          body: [
+            "Déplacez vos données et vos règles. Ce sont les parties de la base qui vous appartiennent vraiment.",
+            "Gardez les outils qui fonctionnent déjà. Votre outil de comptabilité, votre service de paiement et votre messagerie n'ont pas besoin d'être remplacés parce que la base l'est. Une bonne première version s'y connecte.",
+            "Regardez les automatisations de près avant de commencer. C'est souvent là que se cachent les règles de l'entreprise. Listez-les une par une et décidez : est-elle encore utile, doit-elle devenir une règle du nouveau système, ou doit-elle rester telle quelle ?",
+          ],
+        },
+        {
+          h2: "Comment migrer sans arrêter l'activité",
+          body: [
+            "Écrivez ce que fait la base aujourd'hui : les tables, qui s'en sert et ce que fait chaque automatisation. Une page suffit, et notre guide de cadrage montre comment l'écrire.",
+            "Choisissez le processus qui vous pèse le plus et ne déplacez que celui-là. Un système qui gère un processus de bout en bout vous apprend plus qu'un plan pour tout migrer d'un coup.",
+            "Copiez les données et vérifiez les totaux par rapport à la base avant que quiconque s'appuie sur le nouveau système.",
+            "Faites tourner les deux côte à côte un court moment, puis basculez un jour calme. Gardez l'ancienne base en lecture seule quelque temps pour ne rien perdre.",
+            "Passez ensuite au processus suivant.",
+          ],
+        },
+        {
+          h2: "Ce qu'a fait Expeditop",
+          body: [
+            "Expeditop est une place de marché française de transport : on y publie un objet ou un déménagement et des transporteurs vérifiés envoient leur prix. Elle tournait sur Airtable et n8n. Cela fonctionnait, mais c'était lent à faire évoluer et difficile à faire grandir.",
+            "PRIONATION a construit sa propre plateforme, avec des paiements Stripe et un formulaire de demande assisté par IA, et a livré environ 70 mises à jour entre le 23 septembre et le 26 novembre 2026. Toute l'histoire, y compris ce qui a été volontairement laissé de côté, est sur la page d'étude de cas Expeditop.",
+          ],
+        },
+        {
+          h2: "Comment commencer",
+          body: [
+            "Avant de parler à qui que ce soit, exportez chaque table en fichier CSV et faites des captures d'écran de vos automatisations. Cela prend un après-midi et rend tout devis plus précis.",
+            "Chez PRIONATION, la première étape est le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle construite sur votre propre processus. Les 300 € sont déduits de votre MVP si vous continuez. Si vous vous arrêtez, vous gardez le plan, la feuille de route et la démo. Si vous continuez, votre code, vos comptes et tous les accès vous sont remis.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Quand faut-il quitter Airtable ?",
+          a: "Quand plus personne n'ose toucher à la base, que votre équipe la contourne, que des clients ou des partenaires doivent s'en servir, ou que les règles sont trop compliquées pour des formules. Un seul de ces signes est une raison de regarder les options. Plusieurs en même temps sont une raison de préparer la migration.",
+        },
+        {
+          q: "Perd-on ses données en migrant ?",
+          a: "Non. Vos données sont copiées et les totaux sont vérifiés par rapport à la base avant que quiconque s'appuie sur le nouveau système. L'ancienne base reste en lecture seule quelque temps, donc rien n'est perdu.",
+        },
+        {
+          q: "Peut-on garder Airtable pour certains usages ?",
+          a: "Oui. Une bonne première version déplace le processus qui pèse le plus et se connecte aux outils qui fonctionnent. Certaines équipes gardent Airtable pour des listes internes simples.",
+        },
+        {
+          q: "Passer à un autre outil no-code suffit-il ?",
+          a: "Cela peut suffire si le problème est le prix ou l'endroit où vivent vos données. Si le problème est le travail que votre équipe fait autour de l'outil, un autre outil no-code change les limites mais pas la forme du problème.",
+        },
+        {
+          q: "Comment commencer ?",
+          a: "Exportez vos tables en CSV, listez vos automatisations et écrivez une page sur ce que fait la base aujourd'hui. Un Blueprint Sprint transforme ensuite cette page en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €.",
+        },
+      ],
+    },
+
+
+    "custom-software-for-small-business": {
+      navLabel: "Logiciel sur mesure pour PME",
+      seoTitle: "Logiciel sur mesure pour PME : comment ça marche · PRIONATION",
+      metaDescription:
+        "Ce que signifie un logiciel sur mesure pour une entreprise de 20 à 200 personnes, quand il vaut le coup, ce que vous devez recevoir et les questions à poser. Dès 300 €.",
+      badge: "Guide · Démarrer",
+      tldr: "Un logiciel sur mesure pour une entreprise de 20 à 200 personnes est un système construit autour de votre façon de travailler : un seul endroit pour les commandes, le stock, les chantiers, le personnel et les rapports, à la place des tableurs et de trop d'outils. Il vaut le coup quand votre façon de travailler est ce qui vous distingue. Il doit arriver par étapes où vous pouvez vous arrêter, avec votre code et vos comptes remis. Chez PRIONATION, les étapes sont un Blueprint Sprint de deux semaines pour 300 €, un MVP Launch d'un mois à prix fixe donné après la démo, et une étape Development Partner facultative.",
+      h1: "Logiciel sur mesure pour une entreprise de 20 à 200 personnes : ce que vous obtenez et comment ça marche",
+      intro: [
+        "Si vous dirigez une entreprise de 20 à 200 personnes, vos commandes, votre stock, vos interventions ou votre personnel sont sans doute répartis entre Excel, WhatsApp et quelques applications. Un logiciel sur mesure, c'est un système unique construit autour de la façon dont votre entreprise travaille vraiment. Ce guide explique ce que cela veut dire, quand cela vaut le coup et quoi demander avant d'engager qui que ce soit.",
+        "Nous construisons ces systèmes, et nous disons clairement quand vous n'en avez pas besoin.",
+      ],
+      sections: [
+        {
+          h2: "Ce que signifie le sur mesure à votre taille",
+          body: [
+            "Ce n'est pas une version agrandie d'une application. C'est un système avec vos écrans, vos règles et vos données : une commande va du premier message à la facture, le stock se met à jour tout seul, et chacun voit ce dont il a besoin sur son propre appareil.",
+            "Les personnes qui s'en servent chaque jour sont en général vos équipes, et parfois vos clients ou vos partenaires. C'est pourquoi il est construit autour de leur façon de travailler, et non l'inverse.",
+          ],
+        },
+        {
+          h2: "Quand cela vaut le coup, et quand non",
+          body: [
+            "Cela vaut le coup quand votre façon de travailler est ce qui distingue votre entreprise et que chaque application toute faite oblige votre équipe à la contourner. Un signe fréquent : les gens reviennent discrètement à Excel et vous payez les deux.",
+            "Cela ne vaut pas le coup quand votre processus est le même que celui de tout le monde. La paie et la comptabilité en sont de bons exemples : achetez-les. C'est aussi trop tôt si votre processus change encore chaque mois.",
+            "Beaucoup d'entreprises finissent avec un mélange : leur propre système pour le cœur du métier, relié à des outils standard pour le reste.",
+          ],
+        },
+        {
+          h2: "Ce que vous devez recevoir",
+          body: [
+            "Un plan écrit de ce que fait le système et de l'ordre dans lequel il sera construit. Un système qui fonctionne et que votre équipe peut utiliser, pas seulement des écrans. Et tout ce qui le rend vôtre : le code, les comptes sur lesquels il tourne et tous les accès.",
+            "S'il en manque un, vous louez un système, vous n'en êtes pas propriétaire.",
+          ],
+        },
+        {
+          h2: "Comment cela se passe avec PRIONATION",
+          body: [
+            "Le travail se fait en trois étapes, et vous pouvez vous arrêter après chacune. Le Blueprint Sprint dure deux semaines et coûte 300 € : un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois à un prix fixe que vous obtenez après la démo. L'étape Development Partner dure de trois à six mois, facturée au mois, pour le support et les nouvelles fonctions.",
+            "Darwin Prayoga dirige chaque projet et une équipe senior à Bali le construit. L'automatisation et l'IA font le travail répétitif.",
+          ],
+        },
+        {
+          h2: "Les questions à poser à tout développeur",
+          body: [
+            "À qui appartiennent le code et les comptes à la fin ? Que verrai-je dans les deux premières semaines ? Un prix fixe après quoi : un appel, ou une démo fonctionnelle ? Qui maintient le système après le lancement, et puis-je m'arrêter après la première étape ?",
+            "Les réponses en disent plus que le prix. Un prix fixe donné après un seul appel est une estimation au hasard, et un système dont les comptes sont au nom du développeur est difficile à quitter.",
+          ],
+        },
+        {
+          h2: "Exemples",
+          body: [
+            "Epidom est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour. Expeditop, une place de marché française de transport, a quitté Airtable et n8n pour sa propre plateforme. Les deux ont une page complète dans nos études de cas.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "Qu'est-ce qu'un logiciel sur mesure pour une PME ?",
+          a: "Un système construit autour de la façon dont votre entreprise travaille déjà, à la place des tableurs et de plusieurs applications. Il gère vos commandes, votre stock, vos interventions, votre personnel et vos rapports au même endroit, avec des écrans et des règles qui suivent votre processus.",
+        },
+        {
+          q: "Le sur mesure est-il réservé aux grandes entreprises ?",
+          a: "Non. Les entreprises de 20 à 200 personnes sont souvent celles qui ressentent le plus le coût des tableurs, parce qu'elles les ont dépassés sans être assez grandes pour un gros ERP. Nous travaillons avec des entreprises dirigées par leur propriétaire de cette taille.",
+        },
+        {
+          q: "Comment démarrer sans gros engagement ?",
+          a: "Avec le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Les 300 € sont déduits de votre MVP si vous continuez. Si vous vous arrêtez, vous gardez ce qui a été fait.",
+        },
+        {
+          q: "Le logiciel nous appartient-il ?",
+          a: "Oui. Votre code, vos comptes et tous les accès vous sont remis : vous pouvez le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur.",
+        },
+        {
+          q: "Peut-il se connecter aux outils que nous utilisons déjà ?",
+          a: "Oui. Une bonne première version garde les outils qui fonctionnent, comme la comptabilité ou les paiements, et s'y connecte. Les outils qui n'ont jamais été conçus pour partager leurs données prennent plus de temps, c'est pourquoi la démo vient avant le prix fixe.",
+        },
+      ],
+    },
+
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Sur mesure, no-code ou standard",

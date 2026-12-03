@@ -358,12 +358,12 @@ export const pagesEn: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "What a custom system costs",
-      seoTitle: "What a custom operations system costs · PRIONATION",
+      seoTitle: "Custom software cost: what you really pay · PRIONATION",
       metaDescription:
         "What decides the price of a system that replaces your spreadsheets, what you keep paying after launch, and how to get a fixed price before you commit. Starts with a €300 sprint.",
       badge: "Guide · Cost",
       tldr: "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before.",
-      h1: "What a custom operations system costs",
+      h1: "What custom software costs: a custom operations system, explained",
       intro: [
         "If your orders, stock or jobs live in Excel, WhatsApp and a handful of apps, you have probably asked what it would cost to replace them with one system built for your business. Most answers you find are either a range too wide to plan with, or a number from someone who has not seen how you work.",
         "This guide explains what you are paying for, what makes the price go up or down, what you keep paying after launch, and how to get a number you can rely on before you commit to a build.",
@@ -449,12 +449,12 @@ export const pagesEn: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Scoping your system",
-      seoTitle: "How to scope a system that replaces your spreadsheets · PRIONATION",
+      seoTitle: "How to write a software project brief · PRIONATION",
       metaDescription:
         "A one-page brief any owner can write before talking to a developer: the job, the people, the data, the tools, the rules and the date. With a good and a vague example.",
       badge: "Guide · Scoping",
       tldr: "Before you talk to a developer, write one page with six parts: the job you want to fix, the people who do it, the data it uses, the tools it must keep working with, the rules that cannot break, and the date it matters. You do not need technical knowledge to write it. A clear page gets you a faster start, a price you can compare, and a first version your team will use.",
-      h1: "How to scope a system that replaces your spreadsheets",
+      h1: "How to write a software project brief for a system that replaces your spreadsheets",
       intro: [
         "Most custom software that disappoints was never described clearly. The owner asked for 'an app to manage operations', the developer imagined something else, and both found out at delivery.",
         "You can avoid this with one page, written in your own words, before the first call. This guide shows what goes on that page and what to leave off.",
@@ -643,6 +643,176 @@ export const pagesEn: LocalePages = {
         },
       ],
     },
+
+    "move-off-airtable-to-your-own-system": {
+      navLabel: "Moving off Airtable",
+      seoTitle: "Airtable alternative: when to move to your own system · PRIONATION",
+      metaDescription:
+        "The signs you have outgrown Airtable, your options besides building your own, and how to move one job at a time without stopping the business. Starts with a €300 sprint.",
+      badge: "Guide · Migration",
+      tldr: "Stay on Airtable while one person can still explain every table and your automations rarely break. Start planning a move when nobody wants to touch the base, when your team works around it, when customers or partners need to use it, or when the rules have become too complicated for formulas. Move one job at a time, keep the old base running until the numbers match, and keep the tools that still work. A PRIONATION Blueprint Sprint is a two-week, €300 way to see what your own system would look like before you commit.",
+      h1: "Moving off Airtable: when to leave, what to move and what to keep",
+      intro: [
+        "Airtable is a good place to start. It lets an owner or an operations manager build a working system without a developer, and for many businesses it stays the right answer for years. This guide is for the moment it stops being one.",
+        "It covers the signs that you have outgrown it, the options besides building your own system, and how to move without stopping the business. It draws on our work with Expeditop, a French transport marketplace that moved off Airtable and n8n to its own platform.",
+      ],
+      sections: [
+        {
+          h2: "Signs you are outgrowing Airtable",
+          body: [
+            "Nobody wants to touch the base. Changing a field or a formula might break an automation somewhere else, so changes wait until someone has time to check everything.",
+            "Your team works around it. They keep a second sheet, send details by WhatsApp, or retype data between tools because the base cannot do what they need.",
+            "Other people need to use it. Customers, drivers or partners have to see or enter information, and you end up sending exports or building forms that never quite fit.",
+            "The rules have become complicated. Pricing, approvals or payments follow rules with many exceptions, and those rules live in formulas and automations that only one person understands.",
+            "None of these means you must leave. One of them is a reason to look. Several at once are a reason to plan.",
+          ],
+        },
+        {
+          h2: "Your options besides building your own system",
+          body: [
+            "Stay and tidy up. Rename what is confusing, delete tables nobody uses and write down what each automation does. This costs little and is the right move if the base still does its job.",
+            "Move to another no-code tool or a self-hosted one. This helps when the problem is the price or where your data lives. It does not change the nature of the tool, so if the work your team does around the tool is the problem, expect it to follow you.",
+            "Build your own system. This is worth it when the rules and the screens are the problem: your way of working is what makes your business different, and a general tool keeps forcing your team to adapt. Our guide on custom, no-code and off-the-shelf options goes through how to decide.",
+          ],
+        },
+        {
+          h2: "What to move and what to keep",
+          body: [
+            "Move your data and your rules. Those are the parts of the base that are really yours.",
+            "Keep the tools that already work. Your accounting tool, your payment service and your messaging do not need replacing just because the base is. A good first version connects to them.",
+            "Look closely at the automations before you start. They are often where the business rules are hiding. List each one and decide: is it still needed, should it be replaced by a rule in the new system, or should it stay as it is?",
+          ],
+        },
+        {
+          h2: "How to move without stopping the business",
+          body: [
+            "Write down what the base does today: the tables, who uses them and what each automation does. One page is enough, and our scoping guide shows how to write it.",
+            "Choose the one job that hurts most and move only that. A system that handles one job from start to finish teaches you more than a plan to move everything at once.",
+            "Copy the data across and check the totals against the base before anyone relies on the new system.",
+            "Run both side by side for a short time, then switch on a quiet day. Keep the old base read-only for a while so nothing is lost.",
+            "Then move the next job.",
+          ],
+        },
+        {
+          h2: "What Expeditop did",
+          body: [
+            "Expeditop is a French transport marketplace where people post an item or a home move and vetted carriers send their price. It ran on Airtable and n8n. That worked, but it was slow to change and hard to grow.",
+            "PRIONATION built its own platform, with Stripe payments and an AI request form, and shipped about 70 updates between 23 September and 26 November 2026. The full story, including what was deliberately left out, is on the Expeditop showcase page.",
+          ],
+        },
+        {
+          h2: "How to start",
+          body: [
+            "Before you talk to anyone, export every table to a CSV file and take screenshots of your automations. It takes an afternoon and makes any quote more accurate.",
+            "At PRIONATION the first step is the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo built on your own workflow. The €300 counts toward your MVP if you continue. If you stop, you keep the blueprint, the roadmap and the demo. If you continue, your code, your accounts and all logins are handed over.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "When should we leave Airtable?",
+          a: "When nobody wants to touch the base, your team works around it, customers or partners need to use it, or the rules have become too complicated for formulas. One of these is a reason to look at the options. Several at once is a reason to plan a move.",
+        },
+        {
+          q: "Do we lose our data when we move?",
+          a: "No. Your data is copied across and the totals are checked against the base before anyone relies on the new system. The old base is kept read-only for a while, so nothing is lost.",
+        },
+        {
+          q: "Can we keep using Airtable for some things?",
+          a: "Yes. A good first version moves the job that hurts most and connects to the tools that still work. Some teams keep Airtable for light, internal lists.",
+        },
+        {
+          q: "Is moving to another no-code tool enough?",
+          a: "It can be, if the problem is price or where your data lives. If the problem is the work your team does around the tool, another no-code tool changes the limits but not the shape of the problem.",
+        },
+        {
+          q: "How do we start?",
+          a: "Export your tables to CSV, list your automations, and write one page on what the base does today. Then a Blueprint Sprint turns that page into a blueprint, a roadmap and a working demo in two weeks, for €300.",
+        },
+      ],
+    },
+
+
+    "custom-software-for-small-business": {
+      navLabel: "Custom software for small business",
+      seoTitle: "Custom software for small business: how it works · PRIONATION",
+      metaDescription:
+        "What custom software means for a business of 20 to 200 people, when it is worth it, what you should receive and the questions to ask any developer. Starts with a €300 sprint.",
+      badge: "Guide · Getting started",
+      tldr: "Custom software for a business of 20 to 200 people is a system built around how you already work: one place for orders, stock, jobs, staff and reports, instead of spreadsheets and too many tools. It is worth it when your way of working is what makes you different. It should come in steps you can stop at, with your code and accounts handed over. At PRIONATION the steps are a two-week Blueprint Sprint for €300, a one-month MVP Launch at a fixed price given after the demo, and an optional Development Partner step.",
+      h1: "Custom software for a business of 20 to 200 people: what you get and how it works",
+      intro: [
+        "If you run a business of 20 to 200 people, you probably have orders, stock, jobs or staff spread across Excel, WhatsApp and a handful of apps. Custom software means one system built around how your business really works. This guide explains what that means, when it is worth it and what to ask before you hire anyone.",
+        "We build these systems, so we say plainly when you do not need one.",
+      ],
+      sections: [
+        {
+          h2: "What custom software means at your size",
+          body: [
+            "It is not a bigger version of an app. It is a system with your screens, your rules and your data: an order goes from the first message to the invoice, stock updates by itself, and each person sees what they need on their own device.",
+            "The people who use it every day are usually your staff, and sometimes your customers or partners. That is why it is built around how they work, not the other way round.",
+          ],
+        },
+        {
+          h2: "When it is worth it, and when it is not",
+          body: [
+            "It is worth it when your way of working is what makes your business different, and every ready-made app forces your team to work around it. A common sign is that people quietly go back to Excel and you pay for both.",
+            "It is not worth it when your process is the same as everyone else's. Payroll and accounting are good examples: buy them. It is also too early if your process still changes every month.",
+            "Many businesses end up with a mix: their own system for the core of the business, connected to standard tools for the rest.",
+          ],
+        },
+        {
+          h2: "What you should receive",
+          body: [
+            "A written plan of what the system does and in what order it will be built. A working system your team can use, not only screens. And everything that makes it yours: the code, the accounts it runs on and all logins.",
+            "If any of these is missing, you are renting a system, not owning one.",
+          ],
+        },
+        {
+          h2: "How it works with PRIONATION",
+          body: [
+            "Work comes in three steps, and you can stop after any of them. The Blueprint Sprint takes two weeks and costs €300: a blueprint, a roadmap and a working demo. The MVP Launch takes one month at a fixed price that you get after the demo. The Development Partner step runs three to six months and is billed monthly, for support and new features.",
+            "Darwin Prayoga leads every project and a senior team in Bali builds it. Automation and AI do the repetitive work.",
+          ],
+        },
+        {
+          h2: "Questions to ask any developer",
+          body: [
+            "Who owns the code and the accounts at the end? What will I see in the first two weeks? A fixed price after what: a call, or a working demo? Who maintains the system after launch, and can I stop after the first step?",
+            "The answers tell you more than the price does. A fixed price given after one call is a guess, and a system whose accounts are in the developer's name is hard to leave.",
+          ],
+        },
+        {
+          h2: "Examples",
+          body: [
+            "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day. Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform. Both have a full page in our showcases.",
+          ],
+        },
+      ],
+      faq: [
+        {
+          q: "What is custom software for a small business?",
+          a: "A system built around how your business already works, instead of spreadsheets and several apps. It handles your orders, stock, jobs, staff and reports in one place, with screens and rules that match your process.",
+        },
+        {
+          q: "Is custom software only for large companies?",
+          a: "No. Businesses of 20 to 200 people are often the ones that feel the cost of spreadsheets most, because they have outgrown them but are too small for a large ERP. We work with owner-led businesses of that size.",
+        },
+        {
+          q: "How do we get started without a big commitment?",
+          a: "With the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. The €300 counts toward your MVP if you continue. If you stop, you keep what was made.",
+        },
+        {
+          q: "Do we own the software?",
+          a: "Yes. Your code, your accounts and all logins are handed over, so you can run it with your own team, keep us as your Development Partner, or move to another developer.",
+        },
+        {
+          q: "Can it connect to the tools we already use?",
+          a: "Yes. A good first version keeps the tools that work, such as accounting or payments, and connects to them. Tools that were never built to share data take longer, which is why the demo comes before the fixed price.",
+        },
+      ],
+    },
+
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code or off-the-shelf",
