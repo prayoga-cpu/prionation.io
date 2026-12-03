@@ -1,16 +1,16 @@
 # Graph Report - prionation.io  (2026-12-03)
 
 ## Corpus Check
-- 286 files · ~628,627 words
+- 289 files · ~629,748 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1588 nodes · 3553 edges · 83 communities (70 shown, 13 thin omitted)
+- 1588 nodes · 3553 edges · 82 communities (69 shown, 13 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 67 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9e2e62a8`
+- Built from commit: `cfce3194`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -77,7 +77,6 @@
 - [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
 - [[_COMMUNITY_Community 62|Community 62]]
-- [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
 - [[_COMMUNITY_Community 65|Community 65]]
 - [[_COMMUNITY_Community 66|Community 66]]
@@ -143,7 +142,7 @@
 - **Prionation Portfolio Work Items** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.85]
 - **SaaS Landing Page Designs** — work_epidom_product, work_expeditoo_product, work_lead_agent_product [INFERRED 0.75]
 
-## Communities (83 total, 13 thin omitted)
+## Communities (82 total, 13 thin omitted)
 
 ### Community 0 - "Community 0"
 Cohesion: 0.09
@@ -218,8 +217,8 @@ Cohesion: 0.24
 Nodes (23): cancelFollowups(), today(), createLead(), createTouch(), findLeadByEmail(), getLead(), leadProps(), toLead() (+15 more)
 
 ### Community 18 - "Community 18"
-Cohesion: 0.17
-Nodes (12): Consent, getConsent(), isConsentRequired(), resetConsent(), setConsent(), trackingAllowed(), usePixelAllowed(), useTrackingAllowed() (+4 more)
+Cohesion: 0.16
+Nodes (13): Consent, getConsent(), isConsentRequired(), resetConsent(), setConsent(), trackingAllowed(), usePixelAllowed(), useTrackingAllowed() (+5 more)
 
 ### Community 19 - "Community 19"
 Cohesion: 0.22
@@ -251,7 +250,7 @@ Nodes (3): pad(), run(), THRESHOLDS
 
 ### Community 27 - "Founders & Foundation"
 Cohesion: 0.17
-Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.23.0, Project structure (+3 more)
+Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.24.0, Project structure (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.07
@@ -314,8 +313,8 @@ Cohesion: 0.20
 Nodes (6): iconSize(), LogoMarquee(), Mark, SHIPPED, ToolItem(), WORKS_WITH
 
 ### Community 51 - "Community 51"
-Cohesion: 0.09
-Nodes (40): ASKS, ClaudePage(), ActivityLog(), RESULTS, TONE, BulkForm(), CopyButton(), LeadFields() (+32 more)
+Cohesion: 0.08
+Nodes (47): ASKS, ClaudePage(), ActivityLog(), RESULTS, TONE, BulkForm(), CopyButton(), LeadFields() (+39 more)
 
 ### Community 52 - "Community 52"
 Cohesion: 0.11
@@ -326,16 +325,16 @@ Cohesion: 0.32
 Nodes (5): initials(), Testimonial, TestimonialCard(), TESTIMONIALS, Stars()
 
 ### Community 54 - "Community 54"
-Cohesion: 0.67
-Nodes (3): useShowConsentBanner(), ConsentBanner(), StickyCta()
+Cohesion: 0.38
+Nodes (4): useShowConsentBanner(), CallbackButton(), TelLink(), StickyCta()
 
 ### Community 55 - "Community 55"
-Cohesion: 0.12
-Nodes (28): Composer(), LeadsPage(), MetricsPage(), addDays(), afterSend(), byAudience(), byChannel(), byClient() (+20 more)
+Cohesion: 0.15
+Nodes (23): Composer(), LeadsPage(), addDays(), afterSend(), byName(), fillTemplate(), inView(), isConnectNote() (+15 more)
 
 ### Community 56 - "Community 56"
-Cohesion: 0.18
-Nodes (13): adRef(), beaconTap(), qaSuffix(), TapChannel, tapUrl(), CallbackButton(), TelLink(), ContactSheet() (+5 more)
+Cohesion: 0.23
+Nodes (11): adRef(), beaconTap(), qaSuffix(), TapChannel, tapUrl(), ContactSheet(), SLOTS, Status (+3 more)
 
 ### Community 57 - "Community 57"
 Cohesion: 0.17
@@ -360,10 +359,6 @@ Nodes (8): outcomeTone(), LeadPage(), telHref(), whatsappHref(), whatsappNumber(
 ### Community 62 - "Community 62"
 Cohesion: 0.40
 Nodes (3): FooterColumns(), LINK_LABELS, publishedLinks()
-
-### Community 63 - "Community 63"
-Cohesion: 0.38
-Nodes (5): Card(), Eyebrow(), getAuthRequest(), ApproveButtons(), ConnectPage()
 
 ### Community 64 - "Community 64"
 Cohesion: 0.15
@@ -399,7 +394,7 @@ Nodes (13): VALID_BASE, VALID_BASE, VALID_BASE, VALID_BASE, bookingSchema, CALLB
 
 ### Community 73 - "Community 73"
 Cohesion: 0.15
-Nodes (17): OutreachHeader(), Benchmark, BENCHMARKS, CHANNEL_BENCHMARK, WEEKLY_TARGETS, dueFollowUps(), repliesWaiting(), listLeads() (+9 more)
+Nodes (20): OutreachHeader(), MetricsPage(), Benchmark, BENCHMARKS, CHANNEL_BENCHMARK, WEEKLY_TARGETS, byAudience(), byChannel() (+12 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.50
@@ -422,7 +417,7 @@ Cohesion: 0.07
 Nodes (29): DashboardHeader(), ROLE_LABEL, OtpForm(), Props, ROLE_LABEL, PillLogo(), FINANCE_TEAM, TeamMember (+21 more)
 
 ## Knowledge Gaps
-- **479 isolated node(s):** `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE` (+474 more)
+- **479 isolated node(s):** `Features`, `Tech stack`, `Project structure`, `Environment variables`, `Analytics & consent` (+474 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **13 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -430,16 +425,16 @@ Nodes (29): DashboardHeader(), ROLE_LABEL, OtpForm(), Props, ROLE_LABEL, PillLog
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `getFinanceSession()` connect `Community 33` to `Community 66`, `Community 71`, `Community 73`, `Community 43`, `Community 48`, `Community 51`, `Community 52`?**
-  _High betweenness centrality (0.042) - this node is a cross-community bridge._
-- **Why does `T` connect `Community 44` to `Community 65`, `Start Page & Discord Page`, `Community 35`, `Community 6`, `Header, Modal & Motion Library`, `Community 40`, `Community 12`, `Community 46`, `Community 15`, `Community 80`, `Community 50`, `Hero Section & Animations`, `Community 54`, `Community 23`, `Community 56`, `Community 53`, `Community 62`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+- **Why does `T` connect `Community 44` to `Community 65`, `Start Page & Discord Page`, `Community 35`, `Community 6`, `Header, Modal & Motion Library`, `Community 40`, `Community 12`, `Community 46`, `Community 15`, `Community 80`, `Community 18`, `Community 50`, `Hero Section & Animations`, `Community 53`, `Community 23`, `Community 56`, `Community 62`?**
+  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **Why does `getPublishedPages()` connect `Community 12` to `Community 64`, `Community 65`, `Community 34`, `Community 4`, `Community 6`, `Community 42`, `Community 46`, `Community 58`, `Community 62`?**
-  _High betweenness centrality (0.030) - this node is a cross-community bridge._
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `T` (e.g. with `generateMetadata()` and `BlueprintSprintPage()`) actually correct?**
   _`T` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 4 inferred relationships involving `getPublishedPages()` (e.g. with `generateStaticParams()` and `generateStaticParams()`) actually correct?**
   _`getPublishedPages()` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `OG_LOCALE`, `OG_LOCALE`, `OG_LOCALE` to the rest of the system?**
+- **What connects `Features`, `Tech stack`, `Project structure` to the rest of the system?**
   _479 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
