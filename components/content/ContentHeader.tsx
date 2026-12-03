@@ -15,7 +15,7 @@ export function ContentHeader() {
       <Link
         href="/"
         aria-label="PRIONATION.io"
-        className="inline-flex items-center transition-transform duration-fast hover:scale-[1.03]"
+        className="inline-flex items-center max-sm:min-h-8 transition-transform duration-fast hover:scale-[1.03]"
       >
         <span className="flex items-center border-2 border-white rounded-full pl-[14px] pr-1 py-0.5 gap-1.5 text-white font-sans font-extrabold leading-none tracking-[-0.025em] text-[19px]">
           PRIONATION

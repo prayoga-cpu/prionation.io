@@ -5,7 +5,9 @@ import { Link, usePathname } from "@/i18n/routing";
 import { Dot } from "../../ui/Atoms";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
 
-const LINK_CLS = "text-[13px] text-muted hover:text-white transition-colors";
+// Below 640px a link is a 32px-tall tap target and the list drops its 8px gap.
+const LINK_CLS = "text-[13px] text-muted hover:text-white transition-colors max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8";
+const LIST_CLS = "list-none p-0 m-0 flex flex-col gap-2 max-sm:gap-0";
 
 function SectionLink({
   isHome,
@@ -97,7 +99,7 @@ export function FooterColumns() {
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {t("labels.product")}
         </h4>
-        <ul className="list-none p-0 m-0 flex flex-col gap-2">
+        <ul className={LIST_CLS}>
           <li>
             <Link href="/blueprint-sprint" className={LINK_CLS}>
               Blueprint Sprint
@@ -122,7 +124,7 @@ export function FooterColumns() {
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {t("labels.resources")}
         </h4>
-        <ul className="list-none p-0 m-0 flex flex-col gap-2">
+        <ul className={LIST_CLS}>
           <li>
             <SectionLink isHome={isHome} id="problem">
               {t("nav.how_we_work")}
@@ -157,7 +159,7 @@ export function FooterColumns() {
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {t("labels.connect")}
         </h4>
-        <ul className="list-none p-0 m-0 flex flex-col gap-2">
+        <ul className={LIST_CLS}>
           <li>
             <EngageLink isHome={isHome} tab="meet">
               {t("nav.meet_us")}
@@ -202,7 +204,7 @@ export function FooterColumns() {
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {t("labels.use_cases")}
         </h4>
-        <ul className="list-none p-0 m-0 flex flex-col gap-2">
+        <ul className={LIST_CLS}>
           <li>
             <Link
               href="/ai-product-engineering-for-mid-market-companies"
@@ -242,7 +244,7 @@ export function FooterColumns() {
           <Dot className="shadow-[0_0_10px_var(--c-accent)]" />
           {t("labels.delivered")}
         </h4>
-        <ul className="list-none p-0 m-0 flex flex-col gap-2">
+        <ul className={LIST_CLS}>
           {showcaseLinks.length > 0 ? (
             showcaseLinks
           ) : (

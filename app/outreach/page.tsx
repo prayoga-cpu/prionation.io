@@ -30,12 +30,12 @@ export default async function OutreachToday() {
         ].map(([label, value]) => (
           <Card key={label}>
             <Eyebrow>{label}</Eyebrow>
-            <p className="mt-3 font-sans font-extrabold text-[32px] leading-none">{value}</p>
+            <p className="mt-2 sm:mt-3 font-sans font-extrabold text-[16px] sm:text-[32px] leading-none">{value}</p>
           </Card>
         ))}
       </div>
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">Follow-ups due</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">Follow-ups due</h2>
       {due.length === 0 ? (
         <p className="text-muted text-[14px]">Nothing is due. New leads come from the <Link href="/outreach/searches" className="text-accent">saved searches</Link>.</p>
       ) : (
@@ -63,7 +63,7 @@ export default async function OutreachToday() {
         </div>
       )}
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">Replies waiting for you</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">Replies waiting for you</h2>
       {replies.length === 0 ? (
         <p className="text-muted text-[14px]">No unanswered replies.</p>
       ) : (
@@ -78,12 +78,12 @@ export default async function OutreachToday() {
         </ul>
       )}
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">This week</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">This week</h2>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
         {WEEKLY_TARGETS.map((w) => (
           <Card key={w.channel}>
             <Eyebrow>{w.channel}</Eyebrow>
-            <p className="mt-3 font-sans font-extrabold text-[24px] leading-none">{sent[w.channel] ?? 0}</p>
+            <p className="mt-2 sm:mt-3 font-sans font-extrabold text-[16px] sm:text-[24px] leading-none">{sent[w.channel] ?? 0}</p>
             <p className="mt-2 text-[12px] text-muted leading-[1.4]">sent since Monday. Plan: {w.target}.</p>
           </Card>
         ))}

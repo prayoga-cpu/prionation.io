@@ -8,6 +8,11 @@ import { Eyebrow } from "../ui/Atoms";
 import { FooterColumns } from "./site-footer/FooterColumns";
 import { CURRENT_VERSION } from "@/lib/content/changelog";
 
+// Below 640px each bottom-row link is a 32px-tall tap target (13px text plus
+// 6px above and below); the wrapped rows lose their 8px gap to keep the pitch.
+const BOTTOM_LINK =
+  "text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white max-sm:py-1.5 max-sm:min-h-8";
+
 function ChevSvg() {
   return (
     <svg
@@ -159,44 +164,44 @@ export function SiteFooter() {
       <div className="pt-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-center font-pixel text-[9px] tracking-[0.15em] text-line-soft text-left md:text-center">
         <div className="text-left">{t("copyright")}</div>
         <div className="text-left md:text-center">{t("managed")}</div>
-        <div className="flex flex-wrap justify-start md:justify-end gap-x-4 gap-y-2 text-left md:text-right">
+        <div className="flex flex-wrap justify-start md:justify-end gap-x-4 gap-y-2 max-sm:gap-y-0 text-left md:text-right">
           <a
             href="https://www.instagram.com/prionation.io/"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             Instagram
           </a>
           <a
             href="https://www.linkedin.com/company/prionation-io/"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             LinkedIn
           </a>
           <a
             href="https://github.com/prayoga-cpu"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             GitHub
           </a>
           <Link
             href="/discord"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             Discord
           </Link>
           <Link
             href="/privacy"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             Privacy
           </Link>
           <Link
             href="/mentions-legales"
-            className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white"
+            className={BOTTOM_LINK}
           >
             {t("legal")}
           </Link>
-          <ConsentSettingsLink className="text-muted text-[13px] font-sans tracking-normal normal-case transition-colors duration-fast hover:text-white" />
+          <ConsentSettingsLink className={BOTTOM_LINK} />
         </div>
       </div>
     </footer>

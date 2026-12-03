@@ -142,7 +142,7 @@ export function Foundation() {
             (a real 404, see proxy.ts). */}
         <NextLink
           href="/finance"
-          className="inline-flex items-center gap-2 text-[13px] text-soft border-b border-line-soft pb-1 transition-colors duration-fast hover:text-white hover:border-white mt-4 md:mt-0 md:absolute md:top-0 md:right-0"
+          className="inline-flex items-center gap-2 text-[13px] text-soft border-b border-line-soft pb-1 transition-colors duration-fast hover:text-white hover:border-white mt-4 max-sm:mt-2 max-sm:pt-2 md:mt-0 md:absolute md:top-0 md:right-0"
         >
           Internal Finance <Icon name="lock" size={13} />
         </NextLink>

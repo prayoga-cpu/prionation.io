@@ -46,7 +46,7 @@ export default async function FinanceTermsPage() {
       <div className="flex items-center justify-between gap-4">
         <Link
           href="/finance"
-          className="font-sans text-[13px] text-muted hover:text-white transition-colors"
+          className="font-sans text-[13px] text-muted hover:text-white transition-colors max-sm:py-1.5 max-sm:min-h-8"
         >
           ← Dashboard
         </Link>
@@ -54,7 +54,7 @@ export default async function FinanceTermsPage() {
         {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
         <a
           href="/outreach"
-          className="font-sans text-[13px] text-muted hover:text-white transition-colors"
+          className="font-sans text-[13px] text-muted hover:text-white transition-colors max-sm:py-1.5 max-sm:min-h-8"
         >
           Outreach →
         </a>

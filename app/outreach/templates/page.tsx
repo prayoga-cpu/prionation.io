@@ -24,7 +24,7 @@ export default async function TemplatesPage({ searchParams }: { searchParams: Pr
         if (mine.length === 0) return null;
         return (
           <section key={a} className="mb-10">
-            <h2 className="mb-3 font-sans font-bold text-[18px]">{a} · {AUDIENCE_LABEL[a]}</h2>
+            <h2 className="mb-3 font-sans font-bold text-[16px] sm:text-[18px]">{a} · {AUDIENCE_LABEL[a]}</h2>
             <div className="flex flex-col gap-3">
               {mine.map((t) => {
                 const over = isConnectNote(t) && t.message.length > CONNECT_NOTE_LIMIT;

@@ -87,12 +87,12 @@ export default async function LegalNoticePage({
         </nav>
 
         <div className="font-sans text-[12px] font-semibold tracking-[0.12em] text-accent uppercase mb-4">{doc.badge}</div>
-        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-8 sm:mb-12">
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-8 sm:mb-12">
           {doc.title}
         </h1>
 
         <section>
-          <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.publisher}</h2>
+          <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.publisher}</h2>
           <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.name}>{LEGAL_ENTITY.name} ({SITE_NAME})</Row>
             {LEGAL_ENTITY.legalForm && <Row label={l.legalForm}>{LEGAL_ENTITY.legalForm}</Row>}
@@ -103,7 +103,7 @@ export default async function LegalNoticePage({
         </section>
 
         <section>
-          <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.contact}</h2>
+          <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.contact}</h2>
           <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.email}>
               <a href={`mailto:${CONTACT_EMAIL}`} className={linkCls}>
@@ -120,7 +120,7 @@ export default async function LegalNoticePage({
         </section>
 
         <section>
-          <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.host}</h2>
+          <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.host}</h2>
           <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.name}>
               {HOSTING_PROVIDER.name}, {HOSTING_PROVIDER.address} ·{" "}
@@ -132,7 +132,7 @@ export default async function LegalNoticePage({
         </section>
 
         <section>
-          <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.privacy}</h2>
+          <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.privacy}</h2>
           <p className="text-soft text-[14px] sm:text-[15px] leading-[1.7] sm:leading-[1.75] mb-4">
             {doc.privacyText}{" "}
             <Link href="/privacy" className={linkCls}>
@@ -145,7 +145,7 @@ export default async function LegalNoticePage({
         <div className="mt-10 sm:mt-14 pt-6 sm:pt-8 border-t border-line-soft">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
+            className="inline-flex items-center gap-2 max-sm:min-h-8 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
           >
             <span aria-hidden="true">←</span> {doc.back}
           </Link>

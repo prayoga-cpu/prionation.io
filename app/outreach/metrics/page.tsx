@@ -39,7 +39,7 @@ export default async function MetricsPage() {
     <Shell role={user.role}>
       <PageTitle title="Metrics" sub="Counted from the Leads list. Reply rate is replies divided by leads contacted. With few leads these rates swing a lot: read them as counts first." />
 
-      <h2 className="mb-3 font-sans font-bold text-[18px]">By channel</h2>
+      <h2 className="mb-3 font-sans font-bold text-[16px] sm:text-[18px]">By channel</h2>
       <Table first="Channel" rows={byChannel(leads, CHANNELS)} extra={{
         head: "Others' average",
         cell: (r) => {
@@ -48,16 +48,16 @@ export default async function MetricsPage() {
         },
       }} />
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">By audience</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">By audience</h2>
       <Table first="Audience" rows={byAudience(leads, AUDIENCES).map((r) => ({ ...r, key: `${r.key} · ${AUDIENCE_LABEL[r.key]}` }))} extra={{
         head: "Follow-ups due",
         cell: (r) => due.filter((l) => r.key.startsWith(`${l.audience} `)).length,
       }} />
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">By client</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">By client</h2>
       <Table first="Client" rows={byClient(leads, CLIENTS)} />
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">Reference numbers</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">Reference numbers</h2>
       <p className="mb-3 max-w-[75ch] text-[13px] text-muted">Other companies&apos; averages from published studies, kept from the outreach workbook. They are not targets. &quot;Estimated&quot; rows have no study behind them.</p>
       <div className={tableWrapCls}>
         <table className={`${stackCls} stack-3`}>
@@ -67,7 +67,7 @@ export default async function MetricsPage() {
               <tr key={b.metric} className="border-b border-line last:border-0">
                 <td data-primary className={tdCls}>{b.channel}</td><td data-wide data-label="What" className={tdCls}>{b.metric}</td><td data-label="Value" className={`${tdCls} text-white`}>{pct(b.value)}</td>
                 <td data-label="Kind" className={tdCls}><span><Badge tone={b.type === "Sourced" ? "plain" : "warn"}>{b.type}</Badge></span></td>
-                <td data-wide data-label="Source" className={tdCls}>{b.url ? <a href={b.url} target="_blank" rel="noopener noreferrer" className="text-accent">{b.source}</a> : b.source}</td>
+                <td data-wide data-label="Source" className={tdCls}>{b.url ? <a href={b.url} target="_blank" rel="noopener noreferrer" className="text-accent max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8">{b.source}</a> : b.source}</td>
               </tr>
             ))}
           </tbody>

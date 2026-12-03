@@ -228,7 +228,7 @@ export function ContentArticle({
               {t("badge")}
             </div>
 
-            <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-6">
+            <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-6">
               {h1}
             </h1>
 
@@ -245,10 +245,10 @@ export function ContentArticle({
             {sections.length > 2 && (
               <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-12 bg-card/40" aria-label="On this page">
                 <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">On this page</div>
-                <ol className="flex flex-col gap-2">
+                <ol className="flex flex-col gap-2 max-sm:gap-0">
                   {sections.map((s, i) => (
                     <li key={i}>
-                      <a href={`#${slugify(s.h2)}`} className="flex items-center gap-2 text-[13px] text-soft hover:text-white transition-colors group">
+                      <a href={`#${slugify(s.h2)}`} className="flex items-center gap-2 max-sm:py-1.5 max-sm:min-h-8 text-[13px] text-soft hover:text-white transition-colors group">
                         <span className="font-pixel text-[8px] text-muted group-hover:text-accent transition-colors">
                           {String(i + 1).padStart(2, "0")}
                         </span>
@@ -285,7 +285,7 @@ export function ContentArticle({
             <div className="flex flex-col gap-8 sm:gap-12">
               {sections.map((s, si) => (
                 <section key={si} id={slugify(s.h2)} className="scroll-mt-[110px]">
-                  <h2 className="font-sans font-bold text-white text-[18px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] leading-[1.15] mb-3 sm:mb-4">
+                  <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] leading-[1.15] mb-3 sm:mb-4">
                     {s.h2}
                   </h2>
                   <div className="flex flex-col gap-4">
@@ -310,13 +310,13 @@ export function ContentArticle({
 
             {/* FAQ */}
             <div className="mt-12 sm:mt-20">
-              <h2 className="font-sans font-extrabold text-white text-[18px] sm:text-[clamp(22px,2.8vw,32px)] tracking-[-0.02em] mb-4 sm:mb-8">
+              <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(22px,2.8vw,32px)] tracking-[-0.02em] mb-4 sm:mb-8">
                 {common("faqTitle")}
               </h2>
               <div className="flex flex-col gap-2 sm:gap-3">
                 {faq.map((f, i) => (
                   <details key={i} className="group bg-card border border-line-soft rounded-2xl px-4 py-3 sm:px-6 sm:py-5 transition-colors duration-fast hover:border-soft open:border-accent/40">
-                    <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[16px] leading-snug">
+                    <summary className="flex items-center justify-between gap-4 max-sm:py-3 max-sm:-my-3 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[16px] leading-snug">
                       {f.q}
                       <Icon name="chevron-down" size={18} className="shrink-0 text-muted transition-transform duration-fast group-open:rotate-180 group-open:text-accent" />
                     </summary>
@@ -328,7 +328,7 @@ export function ContentArticle({
 
             {/* CTA */}
             <div className="mt-12 sm:mt-20 bg-card border border-accent/30 rounded-[24px] p-5 sm:p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
-              <h2 className="font-sans font-extrabold text-white text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] mb-3">
+              <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] mb-3">
                 {common("ctaTitle")}
               </h2>
               <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">

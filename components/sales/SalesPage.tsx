@@ -199,7 +199,7 @@ export async function SalesPage() {
       {/* ============ NAV ============ */}
       <header className="relative z-10 border-b border-line">
         <div className={`${CONTAINER} py-3 sm:py-4 flex items-center justify-between gap-2 sm:gap-4`}>
-          <a href="#top" aria-label={t("nav.home")} className="flex items-center shrink-0">
+          <a href="#top" aria-label={t("nav.home")} className="flex items-center shrink-0 max-sm:min-h-8">
             <span className="sm:hidden">
               <PillLogo compact />
             </span>
@@ -284,7 +284,7 @@ export async function SalesPage() {
 
               {altLine("hero")}
 
-              <a href="#work" className="self-start text-[14px] text-[#b7c0ff] hover:text-white">
+              <a href="#work" className="self-start max-sm:py-1.5 max-sm:min-h-8 max-sm:-my-1.5 text-[14px] text-[#b7c0ff] hover:text-white">
                 {t("hero.secondary")} <span aria-hidden="true">↓</span>
               </a>
             </div>
@@ -563,18 +563,18 @@ export async function SalesPage() {
             <PillLogo compact />
             <span>{t("footer.location")}</span>
           </div>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#b7c0ff] hover:text-white">
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 max-sm:gap-y-0">
+            <a href={`mailto:${CONTACT_EMAIL}`} className="max-sm:py-1.5 max-sm:min-h-8 text-[#b7c0ff] hover:text-white">
               {CONTACT_EMAIL}
             </a>
             <span>{phone}</span>
-            <Link href="/mentions-legales" className="hover:text-white">
+            <Link href="/mentions-legales" className="max-sm:py-1.5 max-sm:min-h-8 hover:text-white">
               {t("footer.legal")}
             </Link>
-            <Link href="/privacy" className="hover:text-white">
+            <Link href="/privacy" className="max-sm:py-1.5 max-sm:min-h-8 hover:text-white">
               {t("footer.privacy")}
             </Link>
-            <ConsentSettingsLink className="text-soft text-[14px] font-sans hover:text-white" />
+            <ConsentSettingsLink className="text-soft text-[14px] font-sans hover:text-white max-sm:py-1.5 max-sm:min-h-8" />
             <span className="text-muted">{tf("copyright")}</span>
           </div>
         </div>

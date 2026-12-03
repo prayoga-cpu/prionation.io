@@ -61,18 +61,18 @@ export function BudgetVsActual({ lines }: { lines: BudgetLines }) {
         {lines.map((l, i) => (
           <div key={`${l.name}-${i}`} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
             <div className="flex items-start justify-between gap-3 mb-1.5">
-              <p className="font-sans text-[13px] text-white leading-snug min-w-0">
+              <p className="font-sans text-[14px] text-white leading-snug min-w-0">
                 <ExpandableText text={l.name} maxChars={26} />
               </p>
               <p
-                className={`font-sans text-[13px] shrink-0 whitespace-nowrap ${
+                className={`font-sans text-[14px] shrink-0 whitespace-nowrap ${
                   l.variance === null ? "text-muted" : l.variance >= 0 ? "text-green-400" : "text-red-400"
                 }`}
               >
                 {formatSigned(l.variance)}
               </p>
             </div>
-            <p className="font-sans text-[11px] text-muted">
+            <p className="font-sans text-[12px] text-muted">
               {l.category ?? "Uncategorized"} · Budgeted {format(l.budgeted)} · Actual{" "}
               {format(l.actual)}
             </p>

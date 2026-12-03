@@ -25,7 +25,7 @@ export default async function ConnectPage({ params }: { params: Promise<{ reqId:
         ) : (
           <Card>
             <Eyebrow>Connect Claude</Eyebrow>
-            <h1 className="mt-4 font-sans font-extrabold text-[24px] tracking-[-0.02em]">Let {request.client_name} work in Outreach?</h1>
+            <h1 className="mt-4 font-sans font-extrabold text-[20px] sm:text-[24px] tracking-[-0.02em]">Let {request.client_name} work in Outreach?</h1>
             <p className="mt-3 text-[14px] text-soft leading-[1.6]">
               You are signed in as <span className="text-white">{user.email}</span> ({user.owner}). What Claude adds or records will be marked as yours.
             </p>

@@ -5,7 +5,7 @@ import { Link } from '@/i18n/routing';
 import { Dot } from './Typography';
 
 const LINK_CLS =
-  'text-[13px] text-soft inline-flex items-center gap-2 border-b border-line-soft pb-1 transition-colors duration-fast hover:text-white hover:border-white';
+  'text-[13px] text-soft inline-flex items-center gap-2 border-b border-line-soft pb-1 max-sm:pt-2 max-sm:-mt-2 transition-colors duration-fast hover:text-white hover:border-white';
 
 export function SectionHead({
   n,

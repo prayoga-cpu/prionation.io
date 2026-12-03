@@ -32,7 +32,7 @@ export function BuildVsBuyCalculator({ t }: { t: BuildVsBuyText }) {
       <div className="font-pixel text-[8px] tracking-[0.15em] text-accent uppercase mb-2">
         Interactive
       </div>
-      <h3 className="font-sans font-bold text-white text-[18px] md:text-[20px] mb-2">
+      <h3 className="font-sans font-bold text-white text-[16px] sm:text-[18px] md:text-[20px] mb-2">
         {t.title}
       </h3>
       <p className="text-soft text-[14px] leading-[1.6] mb-6">{t.intro}</p>

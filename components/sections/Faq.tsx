@@ -55,7 +55,7 @@ export function Faq() {
             key={i}
             className="group bg-card border border-line-soft rounded-2xl px-4 py-3 sm:px-6 sm:py-5 transition-colors duration-fast hover:border-soft open:border-accent/40"
           >
-            <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[17px] leading-snug">
+            <summary className="flex items-center justify-between gap-4 max-sm:py-3 max-sm:-my-3 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[17px] leading-snug">
               {it.q}
               <Icon
                 name="chevron-down"

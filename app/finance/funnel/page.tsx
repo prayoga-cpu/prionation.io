@@ -93,15 +93,15 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
           </p>
         </div>
         <nav className="flex flex-wrap gap-4 text-[13px]">
-          <Link href={isQa ? "/finance/funnel" : "/finance/funnel?qa=1"} className="text-accent hover:underline">
+          <Link href={isQa ? "/finance/funnel" : "/finance/funnel?qa=1"} className="text-accent hover:underline max-sm:py-1.5 max-sm:min-h-8">
             {isQa ? "Live traffic" : "QA bucket"}
           </Link>
-          <Link href="/finance" className="text-soft hover:text-white">
+          <Link href="/finance" className="text-soft hover:text-white max-sm:py-1.5 max-sm:min-h-8">
             ← Finance
           </Link>
           {/* Full page load: Outreach has its own root layout. */}
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a href="/outreach" className="text-soft hover:text-white">
+          <a href="/outreach" className="text-soft hover:text-white max-sm:py-1.5 max-sm:min-h-8">
             Outreach →
           </a>
         </nav>

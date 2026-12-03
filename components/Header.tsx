@@ -25,7 +25,7 @@ function Wordmark() {
         e.preventDefault();
         scrollTo("top");
       }}
-      className="inline-flex items-center transition-transform duration-fast hover:scale-[1.03]"
+      className="inline-flex items-center max-sm:min-w-8 transition-transform duration-fast hover:scale-[1.03]"
       aria-label="PRIONATION.io"
     >
       <div className="lg:hidden h-9">

@@ -87,7 +87,7 @@ export function Lab() {
             >
               {t("open")} <span aria-hidden="true">↗</span>
             </a>
-            <Link href={`/showcases/${app.showcaseSlug}`} className="group inline-flex items-center gap-2 text-[12px] font-bold text-accent whitespace-nowrap">
+            <Link href={`/showcases/${app.showcaseSlug}`} className="group inline-flex items-center gap-2 max-sm:min-h-8 text-[12px] font-bold text-accent whitespace-nowrap">
               {t("story")}{" "}
               <span aria-hidden="true" className="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
             </Link>

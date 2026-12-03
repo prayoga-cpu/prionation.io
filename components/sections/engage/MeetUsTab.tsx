@@ -372,7 +372,7 @@ export function MeetUsTab() {
                             setSelectedTime(null); // a slot belongs to one day
                           }}
                           disabled={!d.active}
-                          className={`aspect-square rounded-lg sm:rounded-xl flex items-center justify-center font-sans text-[11px] sm:text-[13px] font-medium transition-all duration-fast ${
+                          className={`aspect-square rounded-lg sm:rounded-xl flex items-center justify-center font-sans text-[12px] sm:text-[13px] font-medium transition-all duration-fast ${
                             !d.active
                               ? "text-muted opacity-20 cursor-not-allowed bg-white/[0.02]"
                               : isSelected

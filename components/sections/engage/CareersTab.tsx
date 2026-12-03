@@ -87,7 +87,7 @@ function FSelect({ value, onChange, options, error, placeholder }: {
 function FFile({ onChange, error }: { onChange: (f: File | null) => void; error?: boolean }) {
   return (
     <input type="file" accept="application/pdf" aria-label="Upload your CV (PDF)" onChange={(e) => onChange(e.target.files?.[0] || null)}
-      className={`w-full bg-transparent text-muted font-sans text-[13px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent relative z-20 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-[11px] file:font-semibold file:bg-white/10 file:text-white hover:file:bg-white/20 cursor-pointer ${error ? "border-accent" : "border-line-soft"}`}
+      className={`w-full bg-transparent text-muted font-sans text-[13px] py-3 border-0 border-b rounded-none outline-none transition-colors duration-fast focus:border-accent relative z-20 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-[11px] max-sm:file:text-[12px] file:font-semibold file:bg-white/10 file:text-white hover:file:bg-white/20 cursor-pointer ${error ? "border-accent" : "border-line-soft"}`}
     />
   );
 }
@@ -240,7 +240,7 @@ export function CareersTab() {
         <h3 className="font-sans font-extrabold text-[20px] md:text-[clamp(22px,2.8vw,32px)] tracking-[-0.02em] leading-[1.1] text-white mb-2 md:mb-4">
           AI Transformation Roles
         </h3>
-        <p className="text-soft text-[13px] md:text-[15px] leading-[1.6] max-w-[48ch] mb-6 md:mb-10">
+        <p className="text-soft text-[13px] max-sm:text-[14px] md:text-[15px] leading-[1.6] max-w-[48ch] mb-6 md:mb-10">
           In this foundation we do AI transformation on the talent role and wider position. We don&apos;t hire for traditional roles. We convert domain experts into AI-native operators.
         </p>
 
@@ -270,8 +270,8 @@ export function CareersTab() {
                   </tr>
                   {roles.map((pos) => (
                     <tr key={pos.role} className={`border-b border-line-soft/30 last:border-0 ${!pos.open ? "opacity-50" : ""}`}>
-                      <td className="p-2 md:p-4 text-[10px] md:text-[13px] text-soft line-through">{pos.traditional}</td>
-                      <td className="p-2 md:p-4 text-[11px] md:text-[14px] text-white font-medium">{pos.role}</td>
+                      <td className="p-2 md:p-4 text-[10px] max-sm:text-[12px] md:text-[13px] text-soft line-through">{pos.traditional}</td>
+                      <td className="p-2 md:p-4 text-[11px] max-sm:text-[14px] md:text-[14px] text-white font-medium">{pos.role}</td>
                       <td className="p-2 md:p-4 text-[7px] md:text-[8px] font-pixel tracking-[0.1em] uppercase whitespace-nowrap text-right">
                         {pos.open ? (
                           <span className="text-accent">● OPEN</span>

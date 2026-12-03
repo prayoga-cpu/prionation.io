@@ -65,20 +65,20 @@ export function DetailModal({
 
           <div className="overflow-y-auto p-3 sm:p-5 flex-1">
             {rows.length === 0 ? (
-              <p className="font-sans text-[13px] text-muted">No contributing transactions.</p>
+              <p className="font-sans text-[14px] sm:text-[13px] text-muted">No contributing transactions.</p>
             ) : (
               <div className="space-y-4">
                 {rows.map((r) => (
                   <div key={r.id} className="flex items-start justify-between gap-3">
                     <div className="min-w-0">
-                      <p className="font-sans text-[13px] text-white leading-snug">{r.name || "—"}</p>
-                      <p className="font-sans text-[11px] text-muted mt-0.5">
+                      <p className="font-sans text-[14px] sm:text-[13px] text-white leading-snug">{r.name || "—"}</p>
+                      <p className="font-sans text-[12px] sm:text-[11px] text-muted mt-0.5">
                         {r.date ? formatDate(r.date) : null}
                         {r.date && r.note ? " · " : null}
                         {r.note}
                       </p>
                     </div>
-                    <p className="font-sans text-[13px] text-soft shrink-0 whitespace-nowrap">
+                    <p className="font-sans text-[14px] sm:text-[13px] text-soft shrink-0 whitespace-nowrap">
                       {format(r.amount)}
                     </p>
                   </div>

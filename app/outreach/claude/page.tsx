@@ -66,7 +66,7 @@ export default async function ClaudePage({ searchParams }: { searchParams: Promi
         </Card>
       </div>
 
-      <h2 className="mt-10 mb-3 font-sans font-bold text-[18px]">Connected</h2>
+      <h2 className="mt-10 mb-3 font-sans font-bold text-[16px] sm:text-[18px]">Connected</h2>
       {grants.length === 0 ? (
         <p className="text-[14px] text-muted">No Claude account is connected yet.</p>
       ) : (

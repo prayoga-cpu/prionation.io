@@ -71,7 +71,7 @@ export function GlossaryPage() {
           <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
             {t("badge")}
           </div>
-          <h1 className="font-sans font-extrabold text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-6">
+          <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-6">
             {h1}
           </h1>
 
@@ -87,10 +87,10 @@ export function GlossaryPage() {
             <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">
               {terms.length} terms
             </div>
-            <ul className="flex flex-wrap gap-x-4 gap-y-2 list-none p-0 m-0">
+            <ul className="flex flex-wrap gap-x-4 gap-y-2 max-sm:gap-y-0 list-none p-0 m-0">
               {terms.map((x) => (
                 <li key={x.term}>
-                  <a href={`#${slugify(x.term)}`} className="text-[13px] text-soft hover:text-white transition-colors">
+                  <a href={`#${slugify(x.term)}`} className="max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8 text-[13px] text-soft hover:text-white transition-colors">
                     {x.term}
                   </a>
                 </li>
@@ -118,7 +118,7 @@ export function GlossaryPage() {
 
           {/* CTA */}
           <div className="mt-16 bg-card border border-accent/30 rounded-[24px] p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
-            <h2 className="font-sans font-extrabold text-white text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] mb-3">
+            <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] mb-3">
               {t("ctaTitle")}
             </h2>
             <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">

@@ -20,7 +20,7 @@ export async function ActivityLog({ result, action }: { result?: string; action?
 
   return (
     <section id="activity" className="mt-12">
-      <h2 className="mb-1 font-sans font-bold text-[18px]">What Claude changed</h2>
+      <h2 className="mb-1 font-sans font-bold text-[16px] sm:text-[18px]">What Claude changed</h2>
       <p className="mb-4 max-w-[75ch] text-[13px] leading-[1.6] text-soft">
         Every change a connected Claude made here, newest first. {claudeLeads.length} of {leads.length} leads came from Claude ({scraped} found on the web and checked by the scraping gate). Leads the gate refused are listed too, with the reason.
       </p>

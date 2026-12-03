@@ -55,7 +55,7 @@ export function ContentHighlight() {
           </div>
           <Link
             href="/ai-product-engineering-for-mid-market-companies"
-            className="shrink-0 inline-flex items-center gap-2 text-[13px] text-soft border-b border-line-soft pb-1 hover:text-white hover:border-white transition-colors"
+            className="shrink-0 inline-flex items-center gap-2 text-[13px] text-soft border-b border-line-soft pb-1 max-sm:pt-2 max-sm:-mt-2 hover:text-white hover:border-white transition-colors"
           >
             {tr("link")} <span aria-hidden="true">→</span>
           </Link>

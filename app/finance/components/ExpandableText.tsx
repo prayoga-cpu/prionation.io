@@ -18,7 +18,7 @@ export function ExpandableText({ text, maxChars = 20 }: { text: string; maxChars
         e.stopPropagation();
         setExpanded((v) => !v);
       }}
-      className="text-left underline decoration-dotted decoration-line-soft underline-offset-2 hover:decoration-white"
+      className="text-left underline decoration-dotted decoration-line-soft underline-offset-2 hover:decoration-white max-sm:py-[7px] max-sm:-my-[7px]"
     >
       {expanded ? text : `${text.slice(0, maxChars)}…`}
     </button>

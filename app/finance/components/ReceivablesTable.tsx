@@ -50,7 +50,7 @@ export function ReceivablesTable({
         Overdue ({receivables.overdue.length})
       </p>
       {receivables.overdue.length === 0 ? (
-        <p className="font-sans text-[13px] text-muted">Nothing overdue.</p>
+        <p className="font-sans text-[14px] sm:text-[13px] text-muted">Nothing overdue.</p>
       ) : (
         <>
           {/* Mobile: stacked cards */}
@@ -58,14 +58,14 @@ export function ReceivablesTable({
             {receivables.overdue.map((t) => (
               <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
                 <div className="flex items-start justify-between gap-3 mb-1.5">
-                  <p className="font-sans text-[13px] text-white leading-snug min-w-0">
+                  <p className="font-sans text-[14px] text-white leading-snug min-w-0">
                     <ExpandableText text={t.name} maxChars={26} />
                   </p>
-                  <p className="font-sans text-[13px] text-white shrink-0 whitespace-nowrap">
+                  <p className="font-sans text-[14px] text-white shrink-0 whitespace-nowrap">
                     {format(t.potentialInflowEur)}
                   </p>
                 </div>
-                <div className="flex items-center justify-between text-[11px] font-sans">
+                <div className="flex items-center justify-between text-[12px] font-sans">
                   <span className="text-muted">
                     {formatDate(t.date)} · {formatPercent(t.percentPaid)} paid
                   </span>

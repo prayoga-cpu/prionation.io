@@ -89,7 +89,7 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
       </div>
 
       {rows.length === 0 ? (
-        <p className="font-sans text-[13px] text-muted py-6 text-center">No matching transactions.</p>
+        <p className="font-sans text-[14px] sm:text-[13px] text-muted py-6 text-center">No matching transactions.</p>
       ) : (
         <>
           {/* Mobile: stacked cards */}
@@ -97,10 +97,10 @@ export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
             {rows.map((t) => (
               <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
                 <div className="flex items-start justify-between gap-3 mb-2">
-                  <p className="font-sans text-[13px] text-white leading-snug min-w-0">
+                  <p className="font-sans text-[14px] text-white leading-snug min-w-0">
                     <ExpandableText text={t.name} maxChars={30} />
                   </p>
-                  <p className="font-sans text-[13px] text-white shrink-0 whitespace-nowrap">
+                  <p className="font-sans text-[14px] text-white shrink-0 whitespace-nowrap">
                     {format(t.amountEur)}
                   </p>
                 </div>

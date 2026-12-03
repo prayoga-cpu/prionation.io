@@ -80,7 +80,7 @@ export default async function FinanceDashboardPage() {
         <footer className="py-8 sm:py-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <Link
             href="/finance/terms"
-            className="font-sans text-[12px] text-accent hover:text-white transition-colors"
+            className="font-sans text-[12px] text-accent hover:text-white transition-colors max-sm:inline-flex max-sm:items-center max-sm:min-h-8"
           >
             Terms & conditions
           </Link>

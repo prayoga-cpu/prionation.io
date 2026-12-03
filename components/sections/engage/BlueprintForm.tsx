@@ -295,13 +295,13 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
       <div className="mt-14 pt-8 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-6 relative z-20">
         <div>
           <div className="font-pixel text-[9px] tracking-[0.16em] text-muted uppercase mb-1.5">{t("call_label")}</div>
-          <a href={`/${locale}#engage?tab=meet`} className="text-accent hover:opacity-85 text-[14px] transition-opacity">
+          <a href={`/${locale}#engage?tab=meet`} className="max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8 text-accent hover:opacity-85 text-[14px] transition-opacity">
             {t("call_cta")} <span aria-hidden="true">→</span>
           </a>
         </div>
         <div className="text-left sm:text-right">
           <div className="font-pixel text-[9px] tracking-[0.16em] text-muted uppercase mb-1.5">{t("email_us")}</div>
-          <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:opacity-85 text-[14px] transition-opacity">
+          <a href={`mailto:${CONTACT_EMAIL}`} className="max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8 text-accent hover:opacity-85 text-[14px] transition-opacity">
             {CONTACT_EMAIL}
           </a>
         </div>

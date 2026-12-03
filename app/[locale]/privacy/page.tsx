@@ -117,7 +117,7 @@ export default async function PrivacyPage({
         <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
           {doc.badge}
         </div>
-        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
           {doc.title}
         </h1>
         <p className="text-muted text-[12px] sm:text-[13px] font-sans mb-8 sm:mb-12">
@@ -130,7 +130,7 @@ export default async function PrivacyPage({
 
         {doc.sections.map((section, si) => (
           <section key={si}>
-            <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mt-8 sm:mt-12 mb-3">
+            <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mt-8 sm:mt-12 mb-3">
               {section.h}
             </h2>
             {section.blocks.map((block, bi) => (
@@ -142,7 +142,7 @@ export default async function PrivacyPage({
         <div className="mt-10 sm:mt-14 pt-6 sm:pt-8 border-t border-line-soft">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
+            className="inline-flex items-center gap-2 max-sm:min-h-8 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
           >
             <span aria-hidden="true">←</span> {doc.back}
           </Link>

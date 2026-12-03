@@ -21,11 +21,11 @@ export function ManifestoPage() {
           {t("badge")}
         </div>
         
-        <h1 className="font-sans font-extrabold text-[clamp(32px,4vw,56px)] leading-[1.05] tracking-[-0.03em] text-white mb-10">
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(32px,4vw,56px)] leading-[1.05] tracking-[-0.03em] text-white mb-10">
           {t("h1")}
         </h1>
 
-        <div className="prose-like text-soft text-[17px] md:text-[19px] leading-[1.7] space-y-6">
+        <div className="prose-like text-soft text-[15px] sm:text-[17px] md:text-[19px] leading-[1.7] space-y-6">
           <p>
             {t("p1")}
           </p>
@@ -51,7 +51,7 @@ export function ManifestoPage() {
           </svg>
         </div>
 
-        <h2 className="font-sans font-bold text-[clamp(24px,3vw,32px)] text-white tracking-[-0.02em] mb-10">
+        <h2 className="font-sans font-bold text-[16px] sm:text-[clamp(24px,3vw,32px)] text-white tracking-[-0.02em] mb-10">
           {t("askThree")}
         </h2>
 
@@ -60,8 +60,8 @@ export function ManifestoPage() {
             <div className="flex items-start gap-4 md:gap-6">
               <div className="w-10 h-10 rounded-full bg-accent-10 border border-accent-30 flex items-center justify-center shrink-0 font-pixel text-[14px] text-accent mt-0.5">1</div>
               <div>
-                <h3 className="text-white font-bold text-[20px] mb-3">{t("q1Title")}</h3>
-                <p className="text-soft text-[16px] leading-[1.7] mb-5">
+                <h3 className="text-white font-bold text-[16px] sm:text-[20px] mb-3">{t("q1Title")}</h3>
+                <p className="text-soft text-[15px] sm:text-[16px] leading-[1.7] mb-5">
                   {t("q1Body")}
                 </p>
                 <div className="text-[12px] font-pixel tracking-[0.05em] text-accent uppercase">{t("q1Footer")}</div>
@@ -73,8 +73,8 @@ export function ManifestoPage() {
             <div className="flex items-start gap-4 md:gap-6">
               <div className="w-10 h-10 rounded-full bg-blue-500/10 border border-blue-500/20 flex items-center justify-center shrink-0 font-pixel text-[14px] text-blue-400 mt-0.5">2</div>
               <div>
-                <h3 className="text-white font-bold text-[20px] mb-3">{t("q2Title")}</h3>
-                <p className="text-soft text-[16px] leading-[1.7] mb-5">
+                <h3 className="text-white font-bold text-[16px] sm:text-[20px] mb-3">{t("q2Title")}</h3>
+                <p className="text-soft text-[15px] sm:text-[16px] leading-[1.7] mb-5">
                   {t("q2Body")}
                 </p>
                 <div className="text-[12px] font-pixel tracking-[0.05em] text-blue-400 uppercase">{t("q2Footer")}</div>
@@ -86,8 +86,8 @@ export function ManifestoPage() {
             <div className="flex items-start gap-4 md:gap-6">
               <div className="w-10 h-10 rounded-full bg-green-500/10 border border-green-500/20 flex items-center justify-center shrink-0 font-pixel text-[14px] text-green-400 mt-0.5">3</div>
               <div>
-                <h3 className="text-white font-bold text-[20px] mb-3">{t("q3Title")}</h3>
-                <p className="text-soft text-[16px] leading-[1.7] mb-5">
+                <h3 className="text-white font-bold text-[16px] sm:text-[20px] mb-3">{t("q3Title")}</h3>
+                <p className="text-soft text-[15px] sm:text-[16px] leading-[1.7] mb-5">
                   {t("q3Body")}
                 </p>
                 <div className="text-[12px] font-pixel tracking-[0.05em] text-green-400 uppercase">{t("q3Footer")}</div>
@@ -104,21 +104,21 @@ export function ManifestoPage() {
           </svg>
         </div>
 
-        <div className="prose-like text-soft text-[17px] md:text-[19px] leading-[1.7] space-y-6">
+        <div className="prose-like text-soft text-[15px] sm:text-[17px] md:text-[19px] leading-[1.7] space-y-6">
           <p>
             {t("p5")}
           </p>
-          <p className="font-bold text-white text-[22px] leading-snug pt-4">
+          <p className="font-bold text-white text-[16px] sm:text-[22px] leading-snug pt-4">
             {t("p6Lead")}<br/>
             <span className="text-accent">{t("p6Accent")}</span>
           </p>
         </div>
 
         <div className="my-16 border-t border-line-soft pt-16">
-          <h2 className="font-sans font-extrabold text-[clamp(28px,3.5vw,40px)] text-white tracking-[-0.02em] mb-8">
+          <h2 className="font-sans font-extrabold text-[16px] sm:text-[clamp(28px,3.5vw,40px)] text-white tracking-[-0.02em] mb-8">
             {t("gapTitle")}
           </h2>
-          <div className="space-y-4 text-soft text-[17px] leading-[1.7] mb-10">
+          <div className="space-y-4 text-soft text-[15px] sm:text-[17px] leading-[1.7] mb-10">
             <p><strong className="text-white">{t("gap1Bold")}</strong>{t("gap1Normal")}</p>
             <p><strong className="text-white">{t("gap2Bold")}</strong>{t("gap2Normal")}</p>
             <p><strong className="text-white">{t("gap3Bold")}</strong>{t("gap3Normal")}</p>
@@ -163,7 +163,7 @@ export function ManifestoPage() {
           </svg>
         </div>
 
-        <div className="prose-like text-soft text-[17px] md:text-[19px] leading-[1.7] space-y-6 text-center">
+        <div className="prose-like text-soft text-[15px] sm:text-[17px] md:text-[19px] leading-[1.7] space-y-6 text-center">
           <p>{t("p7")}</p>
           <p>{t("p8")}</p>
           <p>
@@ -173,7 +173,7 @@ export function ManifestoPage() {
           <p>{t("p10")}</p>
           
           <div className="pt-8 pb-4">
-            <p className="font-bold text-white text-[20px] md:text-[26px] max-w-[28ch] mx-auto leading-snug">
+            <p className="font-bold text-white text-[16px] sm:text-[20px] md:text-[26px] max-w-[28ch] mx-auto leading-snug">
               {t("qualification")}
             </p>
           </div>
@@ -183,7 +183,7 @@ export function ManifestoPage() {
           <div className="bg-card border border-accent/30 rounded-[32px] p-8 md:p-12 text-center shadow-[0_0_50px_rgba(88,101,242,0.1)] relative overflow-hidden group w-full max-w-[500px]">
              <div className="absolute inset-0 bg-gradient-to-t from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
             <div className="relative z-10">
-              <h3 className="font-sans font-extrabold text-[28px] text-white mb-3">{t("ctaTitle")}</h3>
+              <h3 className="font-sans font-extrabold text-[16px] sm:text-[28px] text-white mb-3">{t("ctaTitle")}</h3>
               <p className="text-muted text-[15px] mb-8">{t("ctaBody")}</p>
               <Link
                 href="/#engage"

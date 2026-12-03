@@ -350,12 +350,12 @@ export function AnchorPage() {
           {/* Table of contents */}
           <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-14 bg-card/40" aria-label="On this page">
             <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-4">On this page</div>
-            <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2">
+            <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 max-sm:gap-y-0">
               {sections.map((s, i) => (
                 <li key={s.id}>
                   <a
                     href={`#${s.id}`}
-                    className="flex items-start gap-2 text-[13px] text-soft hover:text-white transition-colors group"
+                    className="flex items-start gap-2 max-sm:py-1.5 max-sm:min-h-8 text-[13px] text-soft hover:text-white transition-colors group"
                   >
                     <span className="font-pixel text-[8px] text-muted group-hover:text-accent transition-colors mt-0.5 shrink-0">
                       {String(i + 1).padStart(2, "0")}
@@ -430,7 +430,7 @@ export function AnchorPage() {
                 </p>
                 <Link
                   href="/ai-product-engineering-for-mid-market-companies/glossary"
-                  className="inline-flex items-center gap-2 text-white font-sans font-semibold text-[14px] group-hover:text-accent transition-colors"
+                  className="inline-flex items-center gap-2 max-sm:min-h-8 text-white font-sans font-semibold text-[14px] group-hover:text-accent transition-colors"
                 >
                   {t("glossaryButton")} <span className="text-[12px] opacity-80 group-hover:translate-x-1 transition-transform">→</span>
                 </Link>
@@ -446,7 +446,7 @@ export function AnchorPage() {
             <div className="flex flex-col gap-3">
               {faq.map((f, i) => (
                 <details key={i} className="group bg-card border border-line-soft rounded-2xl px-6 py-5 transition-colors duration-fast hover:border-soft open:border-accent/40">
-                  <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[16px] leading-snug">
+                  <summary className="flex items-center justify-between gap-4 max-sm:py-3 max-sm:-my-3 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[16px] leading-snug">
                     {f.q}
                     <Icon name="chevron-down" size={18} className="shrink-0 text-muted transition-transform duration-fast group-open:rotate-180 group-open:text-accent" />
                   </summary>

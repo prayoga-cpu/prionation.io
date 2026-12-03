@@ -36,7 +36,7 @@ function FeaturedCard({ page, section }: { page: PageMeta; section: PageSection 
             {page.audience} · featured
           </span>
         </div>
-        <h2 className="font-sans font-extrabold text-white text-[clamp(20px,2.6vw,32px)] leading-[1.1] tracking-[-0.02em] group-hover:text-accent transition-colors">
+        <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.6vw,32px)] leading-[1.1] tracking-[-0.02em] group-hover:text-accent transition-colors">
           {page.seoTitle.split("·")[0].trim()}
         </h2>
         <p className="text-soft text-[15px] leading-[1.7] max-w-[55ch]">
@@ -74,7 +74,7 @@ function PostCard({ page, section }: { page: PageMeta; section: PageSection }) {
           {page.audience}
         </span>
       </div>
-      <h2 className="font-sans font-bold text-white text-[17px] md:text-[18px] leading-snug tracking-[-0.015em] group-hover:text-accent transition-colors">
+      <h2 className="font-sans font-bold text-white text-[14px] sm:text-[17px] md:text-[18px] leading-snug tracking-[-0.015em] group-hover:text-accent transition-colors">
         {page.seoTitle.split("·")[0].trim()}
       </h2>
       <p className="text-soft text-[13px] leading-[1.65] flex-1">
@@ -116,10 +116,10 @@ export function SectionIndex({
         <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
           AI Product Engineering
         </div>
-        <h1 className="font-sans font-extrabold text-[clamp(32px,4.5vw,60px)] leading-[1.03] tracking-[-0.03em] text-white mb-4">
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(32px,4.5vw,60px)] leading-[1.03] tracking-[-0.03em] text-white mb-4">
           {meta.label}
         </h1>
-        <p className="text-soft text-[16px] leading-[1.7] max-w-[52ch] mb-14">
+        <p className="text-soft text-[15px] sm:text-[16px] leading-[1.7] max-w-[52ch] mb-14">
           {meta.desc}
         </p>
 
@@ -184,7 +184,7 @@ export function SectionIndex({
 
         {/* CTA */}
         <div className="mt-12 sm:mt-20 bg-card border border-accent/30 rounded-[24px] p-5 sm:p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
-          <h2 className="font-sans font-extrabold text-white text-[clamp(20px,2.5vw,28px)] tracking-[-0.02em] mb-3">
+          <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.5vw,28px)] tracking-[-0.02em] mb-3">
             {common("ctaTitle")}
           </h2>
           <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">

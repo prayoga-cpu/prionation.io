@@ -43,17 +43,17 @@ export function ProfitSplitPanel({ split }: { split: ProfitSplit }) {
         {split.breakdown.map((t) => (
           <div key={t.id} className="bg-card-soft border border-line rounded-xl p-3 sm:p-3.5">
             <div className="flex items-start justify-between gap-3 mb-1.5">
-              <p className="font-sans text-[13px] text-white leading-snug min-w-0">
+              <p className="font-sans text-[14px] text-white leading-snug min-w-0">
                 <ExpandableText text={t.name} maxChars={26} />
               </p>
-              <p className="font-sans text-[13px] text-white shrink-0 whitespace-nowrap">
+              <p className="font-sans text-[14px] text-white shrink-0 whitespace-nowrap">
                 {format(t.amountEur)}
               </p>
             </div>
-            <p className="font-sans text-[11px] text-muted mb-1.5">
+            <p className="font-sans text-[12px] text-muted mb-1.5">
               <ExpandableText text={t.project} maxChars={30} />
             </p>
-            <div className="flex items-center justify-between text-[11px] font-sans text-soft">
+            <div className="flex items-center justify-between text-[12px] font-sans text-soft">
               <span>Darwin {format(t.darwinCutEur)} · Evan {format(t.evanCutEur)}</span>
               {t.ownProfitShareDeal && <span className="text-accent">Own deal</span>}
             </div>

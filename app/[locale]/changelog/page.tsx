@@ -83,7 +83,7 @@ export default async function ChangelogPage({
         <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
           Dev log
         </div>
-        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
           Changelog
         </h1>
         <p className="text-soft text-[14px] sm:text-[15px] leading-[1.7] mb-6 max-w-[62ch]">
@@ -96,7 +96,7 @@ export default async function ChangelogPage({
         {/* v3 — this codebase */}
         <section>
           <div className="flex items-center gap-3 mb-8">
-            <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] m-0">
+            <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] m-0">
               v{CURRENT_VERSION} — current
             </h2>
             <span className="font-pixel text-[8px] tracking-[0.12em] text-accent uppercase bg-accent-10 border border-accent-30 rounded-full px-2.5 py-1">
@@ -141,7 +141,7 @@ export default async function ChangelogPage({
 
         {/* v1 / v2 — archived, separate deployments */}
         <section className="mt-20 pt-14 border-t border-line-soft">
-          <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">
+          <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">
             Earlier iterations
           </h2>
           <p className="text-soft text-[14px] leading-[1.7] mb-8 max-w-[62ch]">
@@ -169,7 +169,7 @@ export default async function ChangelogPage({
         <div className="mt-14 pt-8 border-t border-line-soft">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
+            className="inline-flex items-center gap-2 max-sm:min-h-8 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"
           >
             <span aria-hidden="true">←</span> Back to home
           </Link>
