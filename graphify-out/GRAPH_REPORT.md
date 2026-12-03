@@ -1,7 +1,7 @@
 # Graph Report - prionation.io  (2026-12-03)
 
 ## Corpus Check
-- 286 files · ~621,460 words
+- 286 files · ~621,514 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4c8d6c81`
+- Built from commit: `6b8b2532`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -77,13 +77,13 @@
 - [[_COMMUNITY_Community 60|Community 60]]
 - [[_COMMUNITY_Community 61|Community 61]]
 - [[_COMMUNITY_Community 62|Community 62]]
+- [[_COMMUNITY_Community 63|Community 63]]
 - [[_COMMUNITY_Community 64|Community 64]]
 - [[_COMMUNITY_Community 65|Community 65]]
 - [[_COMMUNITY_Community 66|Community 66]]
 - [[_COMMUNITY_Community 67|Community 67]]
 - [[_COMMUNITY_Community 68|Community 68]]
 - [[_COMMUNITY_Community 69|Community 69]]
-- [[_COMMUNITY_Community 70|Community 70]]
 - [[_COMMUNITY_Community 71|Community 71]]
 - [[_COMMUNITY_Community 72|Community 72]]
 - [[_COMMUNITY_Community 73|Community 73]]
@@ -214,8 +214,8 @@ Cohesion: 0.12
 Nodes (15): BACKLOG, GROUND TRUTH (verified — do not re-derive), HARD RULES (non-negotiable — violating any aborts the cycle with STATUS=aborted), ONE-TIME BOOTSTRAP (human/console only — surface as QUESTIONS, never automate), Open (work top-down, ONE logical change per cycle), PHASE 0 — RESUME, PHASE 1 — CRAWL (read GSC), PHASE 2 — AUDIT (pick ONE change) (+7 more)
 
 ### Community 17 - "Community 17"
-Cohesion: 0.23
-Nodes (24): cancelFollowups(), sendOptions(), today(), createLead(), createTouch(), findLeadByEmail(), getLead(), leadProps() (+16 more)
+Cohesion: 0.24
+Nodes (23): cancelFollowups(), today(), createLead(), createTouch(), findLeadByEmail(), getLead(), leadProps(), toLead() (+15 more)
 
 ### Community 18 - "Community 18"
 Cohesion: 0.16
@@ -251,7 +251,7 @@ Nodes (3): pad(), run(), THRESHOLDS
 
 ### Community 27 - "Founders & Foundation"
 Cohesion: 0.17
-Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.22.8, Project structure (+3 more)
+Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.22.9, Project structure (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.07
@@ -314,8 +314,8 @@ Cohesion: 0.20
 Nodes (6): iconSize(), LogoMarquee(), Mark, SHIPPED, ToolItem(), WORKS_WITH
 
 ### Community 51 - "Community 51"
-Cohesion: 0.11
-Nodes (31): ASKS, ClaudePage(), BulkForm(), CopyButton(), LeadFields(), FilterDef, LeadFilters(), Shell() (+23 more)
+Cohesion: 0.09
+Nodes (40): ASKS, ClaudePage(), ActivityLog(), RESULTS, TONE, BulkForm(), CopyButton(), LeadFields() (+32 more)
 
 ### Community 52 - "Community 52"
 Cohesion: 0.11
@@ -330,8 +330,8 @@ Cohesion: 0.38
 Nodes (4): useShowConsentBanner(), CallbackButton(), TelLink(), StickyCta()
 
 ### Community 55 - "Community 55"
-Cohesion: 0.14
-Nodes (25): Composer(), LeadsPage(), addDays(), afterSend(), byName(), fillTemplate(), inView(), isConnectNote() (+17 more)
+Cohesion: 0.12
+Nodes (28): Composer(), LeadsPage(), MetricsPage(), addDays(), afterSend(), byAudience(), byChannel(), byClient() (+20 more)
 
 ### Community 56 - "Community 56"
 Cohesion: 0.23
@@ -342,8 +342,8 @@ Cohesion: 0.17
 Nodes (11): 1. Submitted (in the dashboard): 291, 1f. Earlier refusals, fixed and submitted: 15, 1g. Audience E (influencers and partners who reach café owners): 15, 1h. Audience E, second round: 16, 1i. Bali and Jakarta: audience E, restaurant groups and two suppliers: 17, 2. Scraped and valid, not submitted yet: 0, 3. Scraped but refused by the gate: 5, 4. Plan: what to scrape next, and how many (+3 more)
 
 ### Community 58 - "Community 58"
-Cohesion: 0.14
-Nodes (17): logActivity(), Ctx, fail(), leadFields, Log, ok(), READ, run() (+9 more)
+Cohesion: 0.15
+Nodes (16): logActivity(), Ctx, fail(), leadFields, Log, ok(), READ, run() (+8 more)
 
 ### Community 59 - "Community 59"
 Cohesion: 0.29
@@ -354,12 +354,16 @@ Cohesion: 0.23
 Nodes (9): LEGAL, LegalDoc, LegalLocale, generateMetadata(), LegalNoticePage(), OG_LOCALE, pickLocale(), HOSTING_PROVIDER (+1 more)
 
 ### Community 61 - "Community 61"
-Cohesion: 0.67
-Nodes (4): LeadPage(), telHref(), whatsappHref(), whatsappNumber()
+Cohesion: 0.36
+Nodes (8): outcomeTone(), LeadPage(), telHref(), whatsappHref(), whatsappNumber(), nextTemplate(), sendOptions(), sequenceFor()
 
 ### Community 62 - "Community 62"
 Cohesion: 0.40
 Nodes (3): FooterColumns(), LINK_LABELS, publishedLinks()
+
+### Community 63 - "Community 63"
+Cohesion: 0.38
+Nodes (5): Card(), Eyebrow(), getAuthRequest(), ApproveButtons(), ConnectPage()
 
 ### Community 64 - "Community 64"
 Cohesion: 0.15
@@ -370,8 +374,8 @@ Cohesion: 0.13
 Nodes (15): staggerNormal, staggerSlow, ContentHighlight(), getFeatured(), SCHEMA_HUE, Alternatives(), BetterWay(), Item (+7 more)
 
 ### Community 66 - "Community 66"
-Cohesion: 0.32
-Nodes (13): addLeadAction(), addPostAction(), bulkLeadsAction(), leadCommandAction(), leadFields(), replyAction(), revokeClaudeAction(), run() (+5 more)
+Cohesion: 0.29
+Nodes (14): addLeadAction(), addPostAction(), bulkLeadsAction(), leadCommandAction(), leadFields(), replyAction(), revokeClaudeAction(), run() (+6 more)
 
 ### Community 67 - "Community 67"
 Cohesion: 0.33
@@ -385,10 +389,6 @@ Nodes (7): 1d. Submitted in the fourth pass (sixth scrape round): 26, Epidom · 
 Cohesion: 0.13
 Nodes (16): Attribution, captureAttribution(), classifyChannel(), getAttribution(), CareerForm, EMPTY, POSITIONS, REQUIRED (+8 more)
 
-### Community 70 - "Community 70"
-Cohesion: 0.11
-Nodes (24): pct(), MetricsPage(), Benchmark, BENCHMARKS, CHANNEL_BENCHMARK, WEEKLY_TARGETS, byAudience(), byChannel() (+16 more)
-
 ### Community 71 - "Community 71"
 Cohesion: 0.05
 Nodes (70): BudgetLines, BudgetVsActual(), ChartTooltip(), Props, CurrencyContext, CurrencyContextValue, CurrencyProvider(), useCurrency() (+62 more)
@@ -398,8 +398,8 @@ Cohesion: 0.13
 Nodes (13): VALID_BASE, VALID_BASE, VALID_BASE, VALID_BASE, bookingSchema, CALLBACK_SLOTS, callbackSchema, careerSchema (+5 more)
 
 ### Community 73 - "Community 73"
-Cohesion: 0.17
-Nodes (16): ActivityLog(), RESULTS, TONE, OutreachHeader(), dueFollowUps(), repliesWaiting(), listActivity(), listLeads() (+8 more)
+Cohesion: 0.15
+Nodes (17): OutreachHeader(), Benchmark, BENCHMARKS, CHANNEL_BENCHMARK, WEEKLY_TARGETS, dueFollowUps(), repliesWaiting(), listLeads() (+9 more)
 
 ### Community 75 - "Community 75"
 Cohesion: 0.50
@@ -410,8 +410,8 @@ Cohesion: 0.13
 Nodes (12): EventParams, trackEvent(), LAB_APPS, LabApp, CASE_DEMOS, CASE_SLUGS, CaseData, FeaturedData (+4 more)
 
 ### Community 81 - "Community 81"
-Cohesion: 0.13
-Nodes (21): LeadView, create(), createPost(), DS, Filter, getPage(), getPost(), LEAD_COLUMNS (+13 more)
+Cohesion: 0.11
+Nodes (24): LeadView, create(), createPost(), DS, Filter, getPage(), getPost(), LEAD_COLUMNS (+16 more)
 
 ### Community 82 - "Community 82"
 Cohesion: 0.33
