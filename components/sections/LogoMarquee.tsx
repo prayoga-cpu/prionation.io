@@ -67,7 +67,17 @@ function iconSize(ratio: number) {
     : { width: Math.round(ICON * ratio), height: ICON };
 }
 
-function Img({ mark, size, alt }: { mark: Mark; size: { width: number; height: number }; alt: string }) {
+function Img({
+  mark,
+  size,
+  alt,
+  decorative = false,
+}: {
+  mark: Mark;
+  size: { width: number; height: number };
+  alt: string;
+  decorative?: boolean;
+}) {
   return (
     // Plain <img>: SVGs need no optimisation, and explicit width/height reserve
     // the space so the track never shifts while images load.
@@ -75,6 +85,7 @@ function Img({ mark, size, alt }: { mark: Mark; size: { width: number; height: n
     <img
       src={`/logos/mono/${mark.file}`}
       alt={alt}
+      aria-hidden={decorative || undefined}
       width={size.width}
       height={size.height}
       decoding="async"
@@ -106,8 +117,9 @@ function ToolItem({ mark }: { mark: Mark }) {
   return (
     <li className="flex h-10 shrink-0 items-center gap-2.5 pr-10 opacity-75">
       <span className="flex shrink-0 items-center justify-center" style={{ width: ICON, height: ICON }}>
-        {/* The name is right next to it, so the mark itself is decorative. */}
-        <Img mark={mark} size={iconSize(mark.ratio)} alt="" />
+        {/* The name is right next to it, so screen readers skip the mark; the
+            alt text is there for crawlers. */}
+        <Img mark={mark} size={iconSize(mark.ratio)} alt={`${mark.name} logo`} decorative />
       </span>
       <span className="whitespace-nowrap font-sans text-[15px] font-semibold text-white">{mark.name}</span>
     </li>

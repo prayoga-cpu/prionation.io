@@ -50,7 +50,7 @@ export function Lab() {
                   on ? "border-accent shadow-[0_10px_30px_rgba(88,101,242,0.35)]" : "border-line"
                 }`}
               >
-                <Image src={a.icon} alt="" width={112} height={112} className="h-full w-full object-contain" />
+                <Image src={a.icon} alt={`${a.name} app icon`} aria-hidden="true" width={112} height={112} className="h-full w-full object-contain" />
               </span>
               <span className={`text-[12px] font-semibold ${on ? "text-white" : "text-muted"}`}>{a.name}</span>
               <span aria-hidden="true" className={`h-1 w-1 rounded-full ${on ? "bg-accent" : "bg-transparent"}`} />

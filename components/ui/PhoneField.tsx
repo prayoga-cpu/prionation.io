@@ -62,13 +62,16 @@ export function usePhoneCountry(value: PhoneValue): Country {
   return findCountry(value.country) ?? findCountry(guessed) ?? ALL_COUNTRIES[0];
 }
 
-function Flag({ iso }: { iso: string }) {
+// The flag sits next to the country name or inside a labelled button, so it is
+// hidden from screen readers; the alt text is there for crawlers.
+function Flag({ iso, name }: { iso: string; name: string }) {
   return (
     // Tiny local SVGs: next/image would add a wrapper and a loader for nothing.
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={`/flags/${iso.toLowerCase()}.svg`}
-      alt=""
+      alt={name}
+      aria-hidden="true"
       width={20}
       height={14}
       loading="lazy"
@@ -298,7 +301,7 @@ export function PhoneField({
         }}
         className={`${FIELD_CLS} ${border} flex shrink-0 cursor-pointer items-center gap-2 pr-1 focus-visible:border-accent ${open ? "border-accent" : ""}`}
       >
-        <Flag iso={country.iso} />
+        <Flag iso={country.iso} name={all.find((c) => c.iso === country.iso)?.name ?? country.iso} />
         <span className="tabular-nums">+{country.dial}</span>
         <span className={`text-muted transition-transform duration-fast ${open ? "rotate-180" : ""}`}>
           <Icon name="chevron-down" size={12} />
@@ -378,7 +381,7 @@ export function PhoneField({
                   i === active ? "bg-white/[0.07] text-white" : "text-soft"
                 }`}
               >
-                <Flag iso={item.iso} />
+                <Flag iso={item.iso} name={item.name} />
                 <span className="min-w-0 flex-1 truncate">{item.name}</span>
                 <span className="shrink-0 tabular-nums text-muted">+{item.dial}</span>
                 {item.iso === country.iso && (

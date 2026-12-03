@@ -37,9 +37,10 @@ export function ShowcaseSlideshow({
   }
 
   // Frames = every image + a clone of the first, so the loop always slides
-  // forward and restarts seamlessly. The clone is hidden from assistive tech.
+  // forward and restarts seamlessly. The clone is hidden from assistive tech
+  // (aria-hidden below) and repeats the first alt for crawlers.
   const alts = [alt, ...(t.raw(slug) as string[])];
-  const frames = [...images.map((src, i) => ({ src, alt: alts[i] })), { src: images[0], alt: "" }];
+  const frames = [...images.map((src, i) => ({ src, alt: alts[i] })), { src: images[0], alt }];
   return (
     <div className={`absolute inset-0 overflow-hidden ${className}`}>
       <div className="showcase-step h-full" style={{ "--frames": images.length } as CSSProperties}>
