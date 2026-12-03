@@ -553,4 +553,13 @@ You shared 3 Bing "Recommendations" screenshots. Checked each against the live s
 
 ---
 
+## 2026-12-04 — Phone standard (v3.26.0): minor findings left open
+
+The browser review of 3.26.0 found nothing blocking. Two pre-existing minor issues were left as they were:
+
+- [ ] Careers role table: the `● SOON` status is nearly invisible on the dark theme, at every width.
+- [ ] Finance charts: the axis labels are 10–11 px on a phone (the standard's floor for meta text is 12 px).
+
+---
+
 *PRIONATION.io — Dev TODO v.3.26.0 — 25/11/2026 — © 2026 PRIORITY FOUNDATION*

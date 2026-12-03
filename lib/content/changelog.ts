@@ -31,7 +31,7 @@ export const V3_ENTRIES: ChangelogEntry[] = [
   {
     version: "3.26.0",
     bump: "minor",
-    date: "2026-12-03",
+    date: "2026-12-04",
     title: "A compact phone hero, 16 px form fields and labels you can read on a phone",
     items: [
       "Every form field is 16 px on a phone, so iPhones no longer zoom in when you tap one: the home page hero, the diagnostic, booking and careers forms, the phone number field and its country search, the guides' search, the pod-versus-hire calculator and the Finance ledger filters.",
