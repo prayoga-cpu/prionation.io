@@ -39,8 +39,8 @@ describe('finance session sign/verify', () => {
 });
 
 describe('finance session length and renewal', () => {
-  it('lasts 3 days, in the token and in the cookie', async () => {
-    expect(FINANCE_SESSION_TTL_SECONDS).toBe(3 * 24 * 60 * 60);
+  it('lasts 30 days, in the token and in the cookie', async () => {
+    expect(FINANCE_SESSION_TTL_SECONDS).toBe(30 * 24 * 60 * 60);
     const token = await signFinanceSession({ role: 'ceo', email: 'founder@prionation.io' });
     const { iat, exp } = decodeJwt(token);
     expect(exp! - iat!).toBe(FINANCE_SESSION_TTL_SECONDS);

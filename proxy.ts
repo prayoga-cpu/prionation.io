@@ -63,7 +63,7 @@ async function financeGuard(request: NextRequest): Promise<NextResponse> {
   }
   const response = noStore(NextResponse.next());
   // Sliding session: opening an internal page pushes the expiry back to the
-  // full length, so the session ends 3 days after the last visit.
+  // full length, so the session ends 30 days after the last visit.
   if (token && shouldRenewFinanceSession(token)) {
     response.cookies.set(
       FINANCE_SESSION_COOKIE,

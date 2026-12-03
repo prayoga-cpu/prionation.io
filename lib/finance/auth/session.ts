@@ -8,10 +8,10 @@ export type FinanceSessionClaims = {
 };
 
 export const FINANCE_SESSION_COOKIE = "pn_fin_session";
-// Sliding session: it lasts 3 days from the last time an internal page was
+// Sliding session: it lasts 30 days from the last time an internal page was
 // opened. proxy.ts re-issues the cookie on page requests (see
-// shouldRenewFinanceSession), so 3 days without a visit signs the user out.
-export const FINANCE_SESSION_TTL_SECONDS = 60 * 60 * 24 * 3;
+// shouldRenewFinanceSession), so 30 days without a visit signs the user out.
+export const FINANCE_SESSION_TTL_SECONDS = 60 * 60 * 24 * 30;
 // A token younger than this is left alone, so a burst of page loads does not
 // sign a new one every time.
 export const FINANCE_SESSION_RENEW_AFTER_SECONDS = 60 * 5;
