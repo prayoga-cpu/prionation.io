@@ -491,6 +491,138 @@ select option {
   }
 }
 
+/* Phone proportions for the hero (below 640px, after the 600px block so it
+   wins where both apply). The hero is styled inline, hence !important. Fields
+   are 16px (under that iOS zooms the page on focus), labels and hints 12px in
+   the body font, buttons 44px, card padding 12px, gaps 4-12px, and the CTAs,
+   notes and preview tighter, so the first screens hold more. 640px and up are
+   untouched. */
+@media (max-width: 639.98px) {
+  .pio-hero-main {
+    padding: 84px var(--page-x) 56px !important;
+  }
+  .pio-hero-sub {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 20px !important;
+  }
+  .pio-hero-ctas {
+    gap: 8px !important;
+    margin-bottom: 12px !important;
+  }
+  .pio-hero-btn {
+    height: 44px !important;
+    padding: 0 16px !important;
+    font-size: 14px !important;
+  }
+  .pio-hero-notes {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    gap: 2px 14px !important;
+    margin-bottom: 48px !important;
+  }
+  .pio-toggle {
+    min-height: 32px;
+    padding: 0 10px !important;
+    font-size: 12px !important;
+  }
+  .pio-card {
+    padding: 12px !important;
+  }
+  .pio-tabs {
+    padding: 4px !important;
+    margin-bottom: 12px !important;
+  }
+  .pio-tab {
+    min-height: 36px;
+    padding: 8px 0 !important;
+    font-size: 14px !important;
+  }
+  .pio-intake {
+    gap: 12px !important;
+  }
+  .pio-field {
+    gap: 6px !important;
+  }
+  .pio-label,
+  .pio-error {
+    font-family: var(--font-sans) !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.04em !important;
+  }
+  .pio-hint {
+    font-size: 12px !important;
+    line-height: 1.4;
+  }
+  .pio-field-box {
+    height: 44px !important;
+    padding: 0 12px !important;
+    gap: 4px !important;
+  }
+  .pio-prefix {
+    font-family: var(--font-sans) !important;
+    font-size: 14px !important;
+  }
+  .pio-input {
+    font-size: 16px !important;
+  }
+  .pio-select {
+    height: 44px !important;
+    padding: 0 28px 0 12px !important;
+    font-size: 16px !important;
+  }
+  .pio-chips {
+    gap: 6px !important;
+  }
+  .pio-chip {
+    min-height: 32px;
+    padding: 6px 12px !important;
+    font-size: 13px !important;
+  }
+  .pio-custom {
+    height: 44px !important;
+    padding: 0 12px !important;
+  }
+  .pio-submit {
+    height: 44px !important;
+    margin-top: 0 !important;
+  }
+  .pio-foot {
+    margin-top: 10px !important;
+  }
+  .pio-foot span {
+    font-size: 12px !important;
+  }
+  .pio-bubble {
+    font-size: 14px !important;
+  }
+  .pio-composer {
+    padding: 10px 12px 8px !important;
+  }
+  .pio-preview {
+    margin-top: 12px !important;
+  }
+  .pio-preview-head {
+    padding: 8px 12px !important;
+  }
+  .pio-preview-status {
+    font-size: 12px !important;
+  }
+  .pio-preview-body {
+    padding: 12px !important;
+    min-height: 132px !important;
+  }
+  .pio-stats {
+    margin-top: 32px !important;
+  }
+  .pio-hero-cta {
+    margin-top: 20px !important;
+    gap: 8px 20px !important;
+  }
+}
+
 /* Hero redirect links (diagnostic form / meet us) — quiet text links, not buttons */
 .pio-hero-link {
   transition: color 120ms ease, opacity 120ms ease;
@@ -634,11 +766,21 @@ select option {
   table.stack.stack-3 td[data-wide] { grid-column: 1 / -1; }
 }
 
+/* Below 640px the row cards are as tight as a feed app's: 12px inside, 8px
+   apart, the name the one emphasis and the line under it body-sized. */
+@media (max-width: 639.98px) {
+  table.stack tbody { gap: 0.5rem; }
+  table.stack tr { gap: 0.5rem 0.75rem; padding: 0.75rem; }
+  table.stack td[data-primary] .text-muted { font-size: 14px; }
+}
+
 /* ============================================================
    Phone chrome that gives way to the page (hooks/useScrollChrome.ts):
    below lg, scrolling down slides the fixed top bar / bottom tab bar out of
    view and the smallest scroll up brings it back. `translate` (not
    `transform`) so Framer Motion's own transform on the header is untouched.
+   A bottom bar that does not sit on the screen's edge (the /start WhatsApp bar
+   above the consent banner) sets --pn-chrome-offset to its distance from it.
    ============================================================ */
 @media (max-width: 1023.98px) {
   .pn-chrome-top,
@@ -649,7 +791,7 @@ select option {
     translate: 0 -100%;
   }
   html[data-chrome="hidden"] .pn-chrome-bottom {
-    translate: 0 100%;
+    translate: 0 calc(100% + var(--pn-chrome-offset, 0px));
   }
 }
 @media (prefers-reduced-motion: reduce) {

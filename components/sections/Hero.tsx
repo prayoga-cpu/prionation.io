@@ -621,7 +621,7 @@ export function Hero() {
         <ScaleToFit>
           <m.div
             variants={riseIn}
-            className="inline-flex items-center mb-[30px]"
+            className="inline-flex items-center mb-5 sm:mb-[30px]"
             style={{ gap: 11, background: "rgba(13,22,40,0.72)", border: `1px solid ${LINE_STRONG}`, padding: "10px 20px", borderRadius: 9999, backdropFilter: "blur(2px)" }}
           >
             <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--c-accent)", boxShadow: "0 0 9px var(--c-accent)", flex: "none" }} />
@@ -683,15 +683,16 @@ export function Hero() {
         </ScaleToFit>
 
         {/* subhead */}
-        <m.p variants={riseIn} style={{ fontSize: "clamp(13px,2.7vw,17px)", lineHeight: 1.6, color: "var(--c-soft)", maxWidth: 600, margin: "0 0 26px" }}>
+        <m.p variants={riseIn} className="pio-hero-sub" style={{ fontSize: "clamp(13px,2.7vw,17px)", lineHeight: 1.6, color: "var(--c-soft)", maxWidth: 600, margin: "0 0 26px" }}>
           {t("subhead")}
         </m.p>
 
         {/* primary CTAs: the €300 start, and the proof */}
-        <m.div variants={riseIn} style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, margin: "0 0 16px" }}>
+        <m.div variants={riseIn} className="pio-hero-ctas" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, margin: "0 0 16px" }}>
           <a
             href="#engage?tab=diagnostic"
             onClick={(e) => { e.preventDefault(); trackEvent("hero_cta_click", { cta: "start" }); goEngage("diagnostic"); }}
+            className="pio-hero-btn"
             style={{ display: "inline-flex", alignItems: "center", gap: 8, height: 50, padding: "0 26px", background: "var(--c-accent)", color: "#fff", borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: 15, textDecoration: "none" }}
           >
             {t("cta_primary")} <span style={{ fontSize: 12, opacity: 0.8 }}>→</span>
@@ -699,12 +700,13 @@ export function Hero() {
           <a
             href="#selected-work"
             onClick={(e) => { e.preventDefault(); trackEvent("hero_cta_click", { cta: "work" }); document.getElementById("selected-work")?.scrollIntoView({ behavior: "smooth" }); }}
+            className="pio-hero-btn"
             style={{ display: "inline-flex", alignItems: "center", height: 50, padding: "0 26px", background: "rgba(13,22,40,0.72)", color: "var(--c-fg)", border: `1px solid ${LINE_STRONG}`, borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 600, fontSize: 15, textDecoration: "none" }}
           >
             {t("cta_work")}
           </a>
         </m.div>
-        <m.ul variants={riseIn} style={{ listStyle: "none", padding: 0, margin: "0 0 56px", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 18px", fontSize: 13, lineHeight: 1.6, color: "var(--c-muted)", maxWidth: 640 }}>
+        <m.ul variants={riseIn} className="pio-hero-notes" style={{ listStyle: "none", padding: 0, margin: "0 0 56px", display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "4px 18px", fontSize: 13, lineHeight: 1.6, color: "var(--c-muted)", maxWidth: 640 }}>
           {ctaNote.map((item) => (
             <li key={item}>{item}</li>
           ))}
@@ -761,30 +763,30 @@ export function Hero() {
             {/* card */}
             <div className="pio-card" style={{ background: SURFACE, border: `1px solid ${LINE_STRONG}`, borderRadius: 18, padding: 14, boxShadow: "0 24px 60px rgba(0,0,0,0.5)", backdropFilter: "blur(3px)" }}>
               {/* path toggle */}
-              <div style={{ display: "flex", gap: 5, background: "rgba(7,13,24,0.6)", border: "1px solid rgba(150,180,255,0.12)", padding: 5, borderRadius: 13, marginBottom: 15 }}>
-                <button onClick={() => setPath("intake")} style={tabStyle(path === "intake")}>{t("tab_intake")}</button>
-                <button onClick={() => setPath("chat")} style={tabStyle(path === "chat")}>{t("tab_chat")}</button>
+              <div className="pio-tabs" style={{ display: "flex", gap: 5, background: "rgba(7,13,24,0.6)", border: "1px solid rgba(150,180,255,0.12)", padding: 5, borderRadius: 13, marginBottom: 15 }}>
+                <button onClick={() => setPath("intake")} className="pio-tab" style={tabStyle(path === "intake")}>{t("tab_intake")}</button>
+                <button onClick={() => setPath("chat")} className="pio-tab" style={tabStyle(path === "chat")}>{t("tab_chat")}</button>
               </div>
 
               {/* ── GUIDED INTAKE ── */}
               {path === "intake" && (
-                <div style={{ display: "flex", flexDirection: "column", gap: 13, textAlign: "left" }}>
+                <div className="pio-intake" style={{ display: "flex", flexDirection: "column", gap: 13, textAlign: "left" }}>
                   {/* company website */}
-                  <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-                    <span id="pio-lbl-website" style={pixelLabel}>{t("website_label")}</span>
-                    <div style={{ display: "flex", alignItems: "center", gap: 9, background: SURFACE_DEEP, border: `1px solid ${fieldErrors.website ? "var(--c-accent)" : LINE}`, borderRadius: 11, padding: "0 13px", height: 46 }}>
-                      <span style={{ fontFamily: "var(--font-pixel)", fontSize: 8, color: "var(--c-muted)", flex: "none" }}>https://</span>
+                  <div className="pio-field" style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                    <span id="pio-lbl-website" className="pio-label" style={pixelLabel}>{t("website_label")}</span>
+                    <div className="pio-field-box" style={{ display: "flex", alignItems: "center", gap: 9, background: SURFACE_DEEP, border: `1px solid ${fieldErrors.website ? "var(--c-accent)" : LINE}`, borderRadius: 11, padding: "0 13px", height: 46 }}>
+                      <span className="pio-prefix" style={{ fontFamily: "var(--font-pixel)", fontSize: 8, color: "var(--c-muted)", flex: "none" }}>https://</span>
                       <input aria-labelledby="pio-lbl-website" className="pio-input" type="text" inputMode="url" value={website} onChange={(e) => { setWebsite(formatUrlPath(e.target.value)); if (fieldErrors.website) setFieldErrors((s) => ({ ...s, website: false })); }} placeholder={t("website_placeholder")} style={{ flex: 1, background: "transparent", border: "none", color: "var(--c-fg)", fontFamily: "var(--font-sans)", fontSize: 14, height: "100%" }} />
                     </div>
-                    {fieldErrors.website ? <span style={errorLabel}>{t("required")}</span> : <span style={{ fontSize: 11, color: "var(--c-muted)" }}>{t("website_hint")}</span>}
+                    {fieldErrors.website ? <span className="pio-error" style={errorLabel}>{t("required")}</span> : <span className="pio-hint" style={{ fontSize: 11, color: "var(--c-muted)" }}>{t("website_hint")}</span>}
                   </div>
 
                   {/* industry + stage */}
                   <div className="pio-field-row" style={{ display: "flex", gap: 12 }}>
-                    <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
-                      <span id="pio-lbl-industry" style={pixelLabel}>{t("industry_label")}</span>
+                    <div className="pio-field" style={{ flex: 1, display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
+                      <span id="pio-lbl-industry" className="pio-label" style={pixelLabel}>{t("industry_label")}</span>
                       <div style={{ position: "relative" }}>
-                        <select aria-labelledby="pio-lbl-industry" value={industryIdx} onChange={(e) => { setIndustryIdx(+e.target.value); setBottleneck(""); setCustom(""); }} style={fieldStyle}>
+                        <select aria-labelledby="pio-lbl-industry" value={industryIdx} onChange={(e) => { setIndustryIdx(+e.target.value); setBottleneck(""); setCustom(""); }} className="pio-select" style={fieldStyle}>
                           {industries.map((opt, i) => (
                             <option key={i} value={i}>{opt}</option>
                           ))}
@@ -792,10 +794,10 @@ export function Hero() {
                         <span style={{ position: "absolute", right: 12, top: "50%", transform: "translateY(-50%)", color: "var(--c-muted)", fontSize: 10, pointerEvents: "none" }}>▾</span>
                       </div>
                     </div>
-                    <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
-                      <span id="pio-lbl-stage" style={pixelLabel}>{t("stage_label")}</span>
+                    <div className="pio-field" style={{ flex: 1, display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
+                      <span id="pio-lbl-stage" className="pio-label" style={pixelLabel}>{t("stage_label")}</span>
                       <div style={{ position: "relative" }}>
-                        <select aria-labelledby="pio-lbl-stage" value={stageIdx} onChange={(e) => setStageIdx(+e.target.value)} style={fieldStyle}>
+                        <select aria-labelledby="pio-lbl-stage" value={stageIdx} onChange={(e) => setStageIdx(+e.target.value)} className="pio-select" style={fieldStyle}>
                           {stages.map((st, i) => (
                             <option key={i} value={i}>{st}</option>
                           ))}
@@ -806,18 +808,18 @@ export function Hero() {
                   </div>
 
                   {/* bottleneck */}
-                  <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                    <span id="pio-lbl-bottleneck" style={pixelLabel}>{t("bottleneck_label")}</span>
-                    <div style={{ display: "flex", flexWrap: "wrap", gap: 7 }}>
+                  <div className="pio-field" style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                    <span id="pio-lbl-bottleneck" className="pio-label" style={pixelLabel}>{t("bottleneck_label")}</span>
+                    <div className="pio-chips" style={{ display: "flex", flexWrap: "wrap", gap: 7 }}>
                       {bnList.map((label, i) => (
-                        <button key={i} onClick={() => { setBottleneck(label); setCustom(""); if (fieldErrors.bottleneck) setFieldErrors((s) => ({ ...s, bottleneck: false })); }} style={chipStyle(bottleneck === label && !custom.trim())}>{label}</button>
+                        <button key={i} onClick={() => { setBottleneck(label); setCustom(""); if (fieldErrors.bottleneck) setFieldErrors((s) => ({ ...s, bottleneck: false })); }} className="pio-chip" style={chipStyle(bottleneck === label && !custom.trim())}>{label}</button>
                       ))}
                     </div>
-                    <input aria-labelledby="pio-lbl-bottleneck" className="pio-input" type="text" value={custom} onChange={(e) => { setCustom(e.target.value); if (fieldErrors.bottleneck) setFieldErrors((s) => ({ ...s, bottleneck: false })); }} placeholder={t("bottleneck_custom_placeholder")} style={{ background: SURFACE_DEEP, border: `1px solid ${fieldErrors.bottleneck ? "var(--c-accent)" : LINE}`, borderRadius: 11, padding: "0 13px", height: 42, color: "var(--c-fg)", fontFamily: "var(--font-sans)", fontSize: 14 }} />
-                    {fieldErrors.bottleneck && <span style={errorLabel}>{t("required")}</span>}
+                    <input aria-labelledby="pio-lbl-bottleneck" className="pio-input pio-custom" type="text" value={custom} onChange={(e) => { setCustom(e.target.value); if (fieldErrors.bottleneck) setFieldErrors((s) => ({ ...s, bottleneck: false })); }} placeholder={t("bottleneck_custom_placeholder")} style={{ background: SURFACE_DEEP, border: `1px solid ${fieldErrors.bottleneck ? "var(--c-accent)" : LINE}`, borderRadius: 11, padding: "0 13px", height: 42, color: "var(--c-fg)", fontFamily: "var(--font-sans)", fontSize: 14 }} />
+                    {fieldErrors.bottleneck && <span className="pio-error" style={errorLabel}>{t("required")}</span>}
                   </div>
 
-                  <button onClick={submitIntake} style={{ height: 50, background: "var(--c-accent)", color: "#fff", border: "none", borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: 15, cursor: "pointer", marginTop: 2 }}>
+                  <button onClick={submitIntake} className="pio-submit" style={{ height: 50, background: "var(--c-accent)", color: "#fff", border: "none", borderRadius: 12, fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: 15, cursor: "pointer", marginTop: 2 }}>
                     {phase === "loading" ? t("analyzing") : t("generate")}
                   </button>
                 </div>
@@ -832,6 +834,7 @@ export function Hero() {
                       return (
                         <div key={i} style={{ display: "flex", justifyContent: u ? "flex-end" : "flex-start" }}>
                           <div
+                            className="pio-bubble"
                             style={{
                               maxWidth: "82%",
                               padding: "9px 13px",
@@ -864,7 +867,7 @@ export function Hero() {
                   </div>
 
                   {/* composer */}
-                  <div style={{ background: SURFACE_DEEP, border: `1px solid ${LINE}`, borderRadius: 14, padding: "13px 13px 10px" }}>
+                  <div className="pio-composer" style={{ background: SURFACE_DEEP, border: `1px solid ${LINE}`, borderRadius: 14, padding: "13px 13px 10px" }}>
                     <input aria-label={t("chat_input_label")} className="pio-input" type="text" value={draft} onChange={(e: ChangeEvent<HTMLInputElement>) => setDraft(e.target.value)} onKeyDown={(e: KeyboardEvent<HTMLInputElement>) => { if (e.key === "Enter") { e.preventDefault(); doSend(); } }} placeholder={chatStep === 0 ? t("chat_placeholder_initial") : t("chat_placeholder_reply")} style={{ width: "100%", background: "transparent", border: "none", color: "var(--c-fg)", fontFamily: "var(--font-sans)", fontSize: 14, height: 24 }} />
                     <div style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 10 }}>
                       <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 8 }}>
@@ -900,15 +903,15 @@ export function Hero() {
           </div>
 
           {/* ───── DIAGNOSTIC PREVIEW PANEL ───── */}
-          <div style={{ width: "100%", maxWidth: 700, marginTop: 18, background: SURFACE, border: "1px solid rgba(150,180,255,0.2)", borderRadius: 14, overflow: "hidden", textAlign: "left", boxShadow: "0 12px 40px rgba(0,0,0,0.4)", backdropFilter: "blur(3px)" }}>
-            <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 16px", background: "rgba(13,22,40,0.8)", borderBottom: "1px solid rgba(150,180,255,0.16)" }}>
+          <div className="pio-preview" style={{ width: "100%", maxWidth: 700, marginTop: 18, background: SURFACE, border: "1px solid rgba(150,180,255,0.2)", borderRadius: 14, overflow: "hidden", textAlign: "left", boxShadow: "0 12px 40px rgba(0,0,0,0.4)", backdropFilter: "blur(3px)" }}>
+            <div className="pio-preview-head" style={{ display: "flex", alignItems: "center", gap: 10, padding: "11px 16px", background: "rgba(13,22,40,0.8)", borderBottom: "1px solid rgba(150,180,255,0.16)" }}>
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: "#ed4245" }} />
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: "#f7de52" }} />
               <span style={{ width: 11, height: 11, borderRadius: "50%", background: GREEN }} />
               <span style={{ fontFamily: "var(--font-pixel)", fontSize: 9, letterSpacing: "0.06em", color: "var(--c-muted)", marginLeft: 8 }}>{fileName}</span>
-              <span style={{ marginLeft: "auto", fontSize: 11, fontWeight: 600, color: "var(--c-muted)" }}>{statusLabel}</span>
+              <span className="pio-preview-status" style={{ marginLeft: "auto", fontSize: 11, fontWeight: 600, color: "var(--c-muted)" }}>{statusLabel}</span>
             </div>
-            <div style={{ position: "relative", padding: 20, minHeight: 184 }}>
+            <div className="pio-preview-body" style={{ position: "relative", padding: 20, minHeight: 184 }}>
               {phase === "loading" && (
                 <div style={{ position: "absolute", top: 0, left: 0, height: 2, width: "38%", background: "linear-gradient(90deg,transparent,var(--c-accent),transparent)", animationName: "scan", animationDuration: "0.9s", animationTimingFunction: "linear", animationIterationCount: "infinite" }} />
               )}

@@ -12,11 +12,18 @@ import { initialChromeState, nextChromeState } from "@/lib/ui/scroll-chrome";
  *
  * A hidden bar is `inert` so Tab never lands on something invisible, and focus
  * arriving on one (a screen reader, a programmatic focus) reveals it. Anything
- * that locks page scroll (the mobile menu sets body overflow: hidden) keeps the
- * bars shown.
+ * that locks page scroll (the mobile menu sets body overflow: hidden, the
+ * Outreach "More" sheet too) keeps the bars shown, and so does keyboard focus
+ * inside a bar: hiding it would make the focused control inert and drop focus
+ * on the page. A tap focuses without :focus-visible, so it does not pin a bar.
  */
 const COMPACT = "(max-width: 1023.98px)";
 const BARS = ".pn-chrome-top, .pn-chrome-bottom";
+
+const keyboardFocusInBar = () => {
+  const el = document.activeElement;
+  return el instanceof HTMLElement && el.closest(BARS) !== null && el.matches(":focus-visible");
+};
 
 export function useScrollChrome() {
   useEffect(() => {
@@ -38,7 +45,7 @@ export function useScrollChrome() {
         scrollHeight: scroller.scrollHeight,
         clientHeight: window.innerHeight,
         compact: query.matches,
-        locked: getComputedStyle(document.body).overflow === "hidden",
+        locked: getComputedStyle(document.body).overflow === "hidden" || keyboardFocusInBar(),
       });
       if (next.hidden !== state.hidden) apply(next.hidden);
       state = next;

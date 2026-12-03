@@ -87,7 +87,7 @@ function Block({ block }: { block: PrivacyBlock }) {
       </ul>
     );
   }
-  return <p className="text-soft text-[15px] leading-[1.75] mb-4">{renderText(block.p)}</p>;
+  return <p className="text-soft text-[15px] leading-[1.7] sm:leading-[1.75] mb-4">{renderText(block.p)}</p>;
 }
 
 export default async function PrivacyPage({
@@ -103,7 +103,7 @@ export default async function PrivacyPage({
     <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-[820px] mx-auto">
         <nav
-          className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-10 font-sans"
+          className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-6 sm:mb-10 font-sans"
           aria-label="Breadcrumb"
         >
           <Link href="/" className="hover:text-white transition-colors">
@@ -116,10 +116,10 @@ export default async function PrivacyPage({
         <div className="font-pixel text-[10px] tracking-[0.15em] text-accent uppercase mb-4">
           {doc.badge}
         </div>
-        <h1 className="font-sans font-extrabold text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-4">
+        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-3 sm:mb-4">
           {doc.title}
         </h1>
-        <p className="text-muted text-[13px] font-sans mb-12">
+        <p className="text-muted text-[12px] sm:text-[13px] font-sans mb-8 sm:mb-12">
           {doc.updatedLabel}: {LAST_UPDATED}
         </p>
 
@@ -129,7 +129,7 @@ export default async function PrivacyPage({
 
         {doc.sections.map((section, si) => (
           <section key={si}>
-            <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mt-12 mb-3">
+            <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mt-8 sm:mt-12 mb-3">
               {section.h}
             </h2>
             {section.blocks.map((block, bi) => (
@@ -138,7 +138,7 @@ export default async function PrivacyPage({
           </section>
         ))}
 
-        <div className="mt-14 pt-8 border-t border-line-soft">
+        <div className="mt-10 sm:mt-14 pt-6 sm:pt-8 border-t border-line-soft">
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"

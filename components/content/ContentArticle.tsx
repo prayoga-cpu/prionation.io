@@ -268,7 +268,7 @@ export function ContentArticle({
             </div>
 
             {quote && (
-              <figure className="mb-14 border-l-2 border-accent pl-6 py-1">
+              <figure className="mb-10 sm:mb-14 border-l-2 border-accent pl-4 sm:pl-6 py-1">
                 <blockquote className="text-white text-[18px] md:text-[20px] leading-[1.6] font-medium">
                   “{quote.text}”
                 </blockquote>
@@ -279,7 +279,7 @@ export function ContentArticle({
             )}
 
             {/* Optional interactive widget (framework pages) */}
-            {widget && <div className="mb-14">{widget}</div>}
+            {widget && <div className="mb-10 sm:mb-14">{widget}</div>}
 
             {/* Sections with anchor IDs */}
             <div className="flex flex-col gap-8 sm:gap-12">
@@ -299,7 +299,7 @@ export function ContentArticle({
 
             {/* Related links */}
             {related.length > 0 && (
-              <div className="mt-14 flex flex-wrap gap-3">
+              <div className="mt-10 sm:mt-14 flex flex-wrap gap-2 sm:gap-3">
                 {related.map((r) => (
                   <Link key={r.href} href={r.href} className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-line-soft text-soft text-[13px] hover:text-white hover:border-soft transition-colors">
                     {r.label} <span aria-hidden="true">→</span>
@@ -310,10 +310,10 @@ export function ContentArticle({
 
             {/* FAQ */}
             <div className="mt-12 sm:mt-20">
-              <h2 className="font-sans font-extrabold text-white text-[clamp(22px,2.8vw,32px)] tracking-[-0.02em] mb-8">
+              <h2 className="font-sans font-extrabold text-white text-[18px] sm:text-[clamp(22px,2.8vw,32px)] tracking-[-0.02em] mb-4 sm:mb-8">
                 {common("faqTitle")}
               </h2>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2 sm:gap-3">
                 {faq.map((f, i) => (
                   <details key={i} className="group bg-card border border-line-soft rounded-2xl px-4 py-3 sm:px-6 sm:py-5 transition-colors duration-fast hover:border-soft open:border-accent/40">
                     <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-sans font-semibold text-white text-[15px] md:text-[16px] leading-snug">

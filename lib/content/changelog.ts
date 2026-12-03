@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.25.0";
+export const CURRENT_VERSION = "3.26.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.26.0",
+    bump: "minor",
+    date: "2026-12-03",
+    title: "The WhatsApp bar gives way on scroll, and a compact phone hero",
+    items: [
+      "On a phone, the WhatsApp bar of the /start page now slides away when you scroll down and comes back on the smallest scroll up, like the top bar. It still shows only between the first and the last WhatsApp button, sits above the cookie banner while that is open, and cannot be reached with Tab while it is hidden.",
+      "A phone bar that holds keyboard focus now stays on screen instead of sliding away under it.",
+      "The home page hero is shorter on a phone: the form fields use 16 px text, so iPhones no longer zoom in when you tap one, labels and hints are 12 px, the buttons and the form card are tighter, the two buttons share a line where they fit, and the preview panel is smaller.",
+      "The privacy policy, the legal notice and the Discord page follow the phone sizes of the rest of the site. The Discord heading wraps on a narrow screen instead of running off its edges.",
+      "In the guides, the FAQ heading and the spacing around it are phone-sized.",
+      "In Outreach on a phone, page titles are 20 px, cards and table rows are tighter, and the \"More\" menu holds the page still, so the tab bar no longer slides away behind it.",
+      "Sizes and spacing from 640 px up are unchanged, and on a desktop no bar moves.",
+    ],
+  },
   {
     version: "3.25.0",
     bump: "minor",

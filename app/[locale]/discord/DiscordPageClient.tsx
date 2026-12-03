@@ -186,7 +186,7 @@ export function DiscordPageClient() {
         {/* Heading */}
         <m.h1
           variants={fadeUp}
-          className="font-display font-normal text-2xl sm:text-3xl md:text-5xl tracking-normal text-white mb-3 uppercase whitespace-nowrap"
+          className="font-display font-normal text-2xl max-sm:text-xl sm:text-3xl md:text-5xl tracking-normal text-white mb-3 uppercase whitespace-nowrap max-sm:whitespace-normal max-sm:text-balance"
         >
           {t("titlePre")} <span className="text-accent">{t("titlePost")}</span>
         </m.h1>
@@ -194,7 +194,7 @@ export function DiscordPageClient() {
         {/* Description */}
         <m.p
           variants={fadeUp}
-          className="max-w-[55ch] text-soft text-[15px] md:text-[16px] leading-[1.5] mb-5 mx-0 text-balance"
+          className="max-w-[55ch] text-soft text-[15px] max-sm:text-[14px] md:text-[16px] leading-[1.5] mb-5 mx-0 text-balance"
         >
           {t("description")}
         </m.p>
@@ -202,11 +202,11 @@ export function DiscordPageClient() {
         {/* CTA Buttons */}
         <m.div
           variants={fadeUp}
-          className="flex gap-3 flex-wrap justify-center mb-10"
+          className="flex gap-3 max-sm:gap-2 flex-wrap justify-center mb-10 max-sm:mb-6"
         >
           <Btn
             variant="primary"
-            className="!bg-[#5865f2] !text-white hover:!bg-[#4752c4] border-none shadow-[0_0_24px_rgba(88,101,242,0.4)] px-8 py-4 text-base"
+            className="!bg-[#5865f2] !text-white hover:!bg-[#4752c4] border-none shadow-[0_0_24px_rgba(88,101,242,0.4)] px-8 py-4 text-base max-sm:px-5 max-sm:py-3 max-sm:text-[15px]"
             onClick={handleJoinDiscord}
           >
             {/* Discord Icon SVG */}
@@ -221,7 +221,7 @@ export function DiscordPageClient() {
             <span>{t("joinCTA")}</span>
           </Btn>
           <Link href="/">
-            <Btn variant="ghost" className="px-8 py-4 text-base">
+            <Btn variant="ghost" className="px-8 py-4 text-base max-sm:px-5 max-sm:py-3 max-sm:text-[15px]">
               {t("backHome")}
             </Btn>
           </Link>
@@ -230,14 +230,14 @@ export function DiscordPageClient() {
         {/* Feature/Posters Grid */}
         <m.div
           variants={staggerFast}
-          className="grid grid-cols-1 lg:grid-cols-3 gap-8 w-full max-w-[1200px] mx-auto text-left items-stretch"
+          className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-sm:gap-4 w-full max-w-[1200px] mx-auto text-left items-stretch"
         >
           {/* Card 1: Mid-Year Bug Hunt */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 hover:bg-[#11131a]/80 hover:border-[#39e17b] hover:shadow-[0_16px_40px_rgba(57,225,123,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#39e17b] hover:shadow-[0_16px_40px_rgba(57,225,123,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#39e17b] shadow-[0_0_10px_#39e17b]" />
                 {t("bugHunt.tagline")}
@@ -247,18 +247,18 @@ export function DiscordPageClient() {
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl md:text-[26px] leading-tight mb-4 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
               {t("bugHunt.title", { span: "" })}
               <br />
               <span className="text-[#39e17b]">{t("bugHunt.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] leading-relaxed mb-6 flex-grow">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4 flex-grow">
               {t("bugHunt.description")}
             </p>
 
             {/* Prize block */}
-            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 bg-[#11131a] max-w-xs">
+            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] max-w-xs">
               <div className="bg-[#39e17b] text-[#08090d] font-pixel text-[9px] tracking-wider font-extrabold px-4 flex items-center justify-center uppercase select-none">
                 {t("bugHunt.prizeLabel")}
               </div>
@@ -269,7 +269,7 @@ export function DiscordPageClient() {
             </div>
 
             {/* Role Badges */}
-            <div className="flex gap-2 flex-wrap mb-8">
+            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-5">
               <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
                 {t("bugHunt.role1")}
               </span>
@@ -290,9 +290,9 @@ export function DiscordPageClient() {
           {/* Card 2: Motion Graphics Competition */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 hover:bg-[#11131a]/80 hover:border-[#eb459f] hover:shadow-[0_16px_40px_rgba(235,69,159,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#eb459f] hover:shadow-[0_16px_40px_rgba(235,69,159,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#eb459f] shadow-[0_0_10px_#eb459f]" />
                 {t("motion.tagline")}
@@ -302,18 +302,18 @@ export function DiscordPageClient() {
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl md:text-[26px] leading-tight mb-4 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
               {t("motion.title", { span: "" })}
               <br />
               <span className="text-[#eb459f]">{t("motion.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] leading-relaxed mb-6 flex-grow">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4 flex-grow">
               {t("motion.description")}
             </p>
 
             {/* Prize block */}
-            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 bg-[#11131a] max-w-xs">
+            <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] max-w-xs">
               <div className="bg-[#eb459f] text-white font-pixel text-[8px] tracking-wider font-extrabold px-3 flex items-center justify-center uppercase select-none text-center leading-none">
                 {t("motion.prizeLabel")}
               </div>
@@ -324,7 +324,7 @@ export function DiscordPageClient() {
             </div>
 
             {/* Role Badges */}
-            <div className="flex gap-2 flex-wrap mb-8">
+            <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-5">
               <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
                 {t("motion.role1")}
               </span>
@@ -345,9 +345,9 @@ export function DiscordPageClient() {
           {/* Card 3: AI Talent Pool */}
           <m.div
             variants={fadeUp}
-            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 hover:bg-[#11131a]/80 hover:border-[#e2b714] hover:shadow-[0_16px_40px_rgba(226,183,20,0.1)] transition-all duration-fast"
+            className="flex flex-col bg-[#0c0d12]/60 border border-line-soft rounded-[24px] p-8 max-sm:p-4 hover:bg-[#11131a]/80 hover:border-[#e2b714] hover:shadow-[0_16px_40px_rgba(226,183,20,0.1)] transition-all duration-fast"
           >
-            <div className="flex items-center justify-between gap-2 mb-6">
+            <div className="flex items-center justify-between gap-2 mb-6 max-sm:mb-4">
               <div className="text-muted font-pixel text-[9px] tracking-widest uppercase flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#e2b714] shadow-[0_0_10px_#e2b714]" />
                 {t("pool.tagline")}
@@ -357,18 +357,18 @@ export function DiscordPageClient() {
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl md:text-[26px] leading-tight mb-4 tracking-tight">
+            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-xl md:text-[26px] leading-tight mb-4 max-sm:mb-3 tracking-tight">
               {t("pool.title", { span: "" })}
               <br />
               <span className="text-[#e2b714]">{t("pool.span")}</span>
             </h3>
 
-            <p className="text-soft text-[13px] leading-relaxed mb-6">
+            <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-4">
               {t("pool.description")}
             </p>
 
             {/* Custom mapping roles table */}
-            <div className="border border-line-soft rounded-xl overflow-hidden mb-6 bg-[#11131a] text-[11px] leading-relaxed flex-grow">
+            <div className="border border-line-soft rounded-xl overflow-hidden mb-6 max-sm:mb-4 bg-[#11131a] text-[11px] leading-relaxed flex-grow">
               <div className="grid grid-cols-2 bg-[#0c0d12] px-4 py-2 border-b border-line-soft font-pixel text-[7px] text-[#73767d] uppercase tracking-wider">
                 <div>{t("pool.tableCol1")}</div>
                 <div>{t("pool.tableCol2")}</div>

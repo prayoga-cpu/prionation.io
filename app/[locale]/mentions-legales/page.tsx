@@ -56,8 +56,8 @@ export async function generateMetadata({
 
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-[220px_1fr] gap-1 sm:gap-6 py-3 border-t border-line-soft">
-      <dt className="text-muted text-[13px] font-sans">{label}</dt>
+    <div className="grid grid-cols-1 sm:grid-cols-[220px_1fr] gap-0.5 sm:gap-6 py-2.5 sm:py-3 border-t border-line-soft">
+      <dt className="text-muted text-[12px] sm:text-[13px] font-sans">{label}</dt>
       <dd className="m-0 text-soft text-[15px] leading-[1.7]">{children}</dd>
     </div>
   );
@@ -77,7 +77,7 @@ export default async function LegalNoticePage({
   return (
     <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
       <div className="max-w-[820px] mx-auto">
-        <nav className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-10 font-sans" aria-label="Breadcrumb">
+        <nav className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-6 sm:mb-10 font-sans" aria-label="Breadcrumb">
           <Link href="/" className="hover:text-white transition-colors">
             Home
           </Link>
@@ -86,13 +86,13 @@ export default async function LegalNoticePage({
         </nav>
 
         <div className="font-sans text-[12px] font-semibold tracking-[0.12em] text-accent uppercase mb-4">{doc.badge}</div>
-        <h1 className="font-sans font-extrabold text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-12">
+        <h1 className="font-sans font-extrabold text-[24px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-8 sm:mb-12">
           {doc.title}
         </h1>
 
         <section>
           <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.publisher}</h2>
-          <dl className="m-0 mb-10">
+          <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.name}>{LEGAL_ENTITY.name} ({SITE_NAME})</Row>
             {LEGAL_ENTITY.legalForm && <Row label={l.legalForm}>{LEGAL_ENTITY.legalForm}</Row>}
             {LEGAL_ENTITY.registration && <Row label={l.registration}>{LEGAL_ENTITY.registration}</Row>}
@@ -103,7 +103,7 @@ export default async function LegalNoticePage({
 
         <section>
           <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.contact}</h2>
-          <dl className="m-0 mb-10">
+          <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.email}>
               <a href={`mailto:${CONTACT_EMAIL}`} className={linkCls}>
                 {CONTACT_EMAIL}
@@ -120,7 +120,7 @@ export default async function LegalNoticePage({
 
         <section>
           <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.host}</h2>
-          <dl className="m-0 mb-10">
+          <dl className="m-0 mb-8 sm:mb-10">
             <Row label={l.name}>
               {HOSTING_PROVIDER.name}, {HOSTING_PROVIDER.address} ·{" "}
               <a href={HOSTING_PROVIDER.website} className={linkCls} rel="noopener noreferrer" target="_blank">
@@ -132,7 +132,7 @@ export default async function LegalNoticePage({
 
         <section>
           <h2 className="font-sans font-bold text-white text-[clamp(18px,2.2vw,24px)] tracking-[-0.01em] mb-3">{l.privacy}</h2>
-          <p className="text-soft text-[15px] leading-[1.75] mb-4">
+          <p className="text-soft text-[15px] leading-[1.7] sm:leading-[1.75] mb-4">
             {doc.privacyText}{" "}
             <Link href="/privacy" className={linkCls}>
               {doc.privacyLink}
@@ -141,7 +141,7 @@ export default async function LegalNoticePage({
           </p>
         </section>
 
-        <div className="mt-14 pt-8 border-t border-line-soft">
+        <div className="mt-10 sm:mt-14 pt-6 sm:pt-8 border-t border-line-soft">
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-accent font-sans font-semibold text-[14px] hover:opacity-85 transition-opacity"

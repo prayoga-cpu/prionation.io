@@ -18,8 +18,9 @@ export const tableWrapCls = "stack-wrap overflow-x-auto rounded-2xl border borde
 /** Checkbox sized for a finger. */
 export const checkCls = "h-5 w-5 shrink-0 accent-[#5865f2]";
 
+/** 12px of padding on a phone, as in the feed apps people use daily; 20px from 640px up. */
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`rounded-2xl border border-line bg-card p-5 ${className}`}>{children}</div>;
+  return <div className={`rounded-2xl border border-line bg-card p-3 sm:p-5 ${className}`}>{children}</div>;
 }
 
 export function Eyebrow({ children }: { children: ReactNode }) {
@@ -82,9 +83,9 @@ export function Notice({ text, tone = "plain" }: { text?: string; tone?: "plain"
 
 export function PageTitle({ title, sub, children }: { title: string; sub?: string; children?: ReactNode }) {
   return (
-    <div className="flex flex-wrap items-end justify-between gap-4 pt-8 pb-6">
+    <div className="flex flex-wrap items-end justify-between gap-3 sm:gap-4 pt-5 pb-4 sm:pt-8 sm:pb-6">
       <div>
-        <h1 className="font-sans font-extrabold text-[26px] sm:text-[30px] tracking-[-0.02em] leading-[1.1]">{title}</h1>
+        <h1 className="font-sans font-extrabold text-[20px] sm:text-[30px] tracking-[-0.02em] leading-[1.1]">{title}</h1>
         {sub && <p className="mt-2 max-w-[70ch] text-soft text-[14px] leading-[1.6]">{sub}</p>}
       </div>
       {children}

@@ -41,7 +41,16 @@ export function NavTabs() {
     if (!more) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMore(false);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    // The sheet holds the page still: scrolling behind it used to slide the bar
+    // it opens from out of view and leave the sheet floating. A locked page also
+    // keeps the bars shown (hooks/useScrollChrome.ts).
+    const { body } = document;
+    const overflow = body.style.overflow;
+    body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      body.style.overflow = overflow;
+    };
   }, [more]);
 
   return (
@@ -107,7 +116,7 @@ export function NavTabs() {
           >
             {rest.map((t) => (
               <li key={t.href}>
-                <Link href={t.href} onClick={() => setMore(false)} aria-current={isActive(pathname, t.href) ? "page" : undefined} className={`flex min-h-[48px] items-center gap-3 rounded-xl px-3 text-[15px] ${isActive(pathname, t.href) ? "bg-white/10 text-white" : "text-soft"}`}>
+                <Link href={t.href} onClick={() => setMore(false)} aria-current={isActive(pathname, t.href) ? "page" : undefined} className={`flex min-h-[48px] items-center gap-3 rounded-xl px-3 text-[14px] sm:text-[15px] ${isActive(pathname, t.href) ? "bg-white/10 text-white" : "text-soft"}`}>
                   <span className="text-muted">{t.icon}</span>
                   {t.label}
                 </Link>
