@@ -1,7 +1,13 @@
 import createMiddleware from 'next-intl/middleware';
 import { NextResponse, type NextRequest } from 'next/server';
 import { routing } from './i18n/routing';
-import { FINANCE_SESSION_COOKIE, verifyFinanceSession } from './lib/finance/auth/session';
+import {
+  FINANCE_SESSION_COOKIE,
+  financeSessionCookieOptions,
+  shouldRenewFinanceSession,
+  signFinanceSession,
+  verifyFinanceSession,
+} from './lib/finance/auth/session';
 
 const intlMiddleware = createMiddleware(routing);
 
@@ -55,7 +61,17 @@ async function financeGuard(request: NextRequest): Promise<NextResponse> {
     if (!wanted.startsWith('/finance')) url.searchParams.set('next', wanted);
     return noStore(NextResponse.redirect(url));
   }
-  return noStore(NextResponse.next());
+  const response = noStore(NextResponse.next());
+  // Sliding session: opening an internal page pushes the expiry back to the
+  // full length, so the session ends 3 days after the last visit.
+  if (token && shouldRenewFinanceSession(token)) {
+    response.cookies.set(
+      FINANCE_SESSION_COOKIE,
+      await signFinanceSession(session),
+      financeSessionCookieOptions(),
+    );
+  }
+  return response;
 }
 
 // Wrap next-intl's middleware to also stamp a geo cookie the client reads to

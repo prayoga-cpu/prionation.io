@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.22.7";
+export const CURRENT_VERSION = "3.22.8";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,15 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.22.8",
+    bump: "patch",
+    date: "2026-12-03",
+    title: "Internal sign-in lasts 3 days from the last visit",
+    items: [
+      "The internal session (Finance and Outreach) used to end 8 hours after sign-in, whatever you were doing. It now lasts 3 days and is renewed each time an internal page is opened, so it ends after 3 days without a visit.",
+    ],
+  },
   {
     version: "3.22.7",
     bump: "patch",

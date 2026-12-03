@@ -1,5 +1,5 @@
 import "server-only";
-import { SignJWT, jwtVerify } from "jose";
+import { SignJWT, decodeJwt, jwtVerify } from "jose";
 import type { FinanceRole } from "./otp";
 
 export type FinanceSessionClaims = {
@@ -8,7 +8,27 @@ export type FinanceSessionClaims = {
 };
 
 export const FINANCE_SESSION_COOKIE = "pn_fin_session";
-export const FINANCE_SESSION_TTL_SECONDS = 60 * 60 * 8; // 8 hours, no refresh
+// Sliding session: it lasts 3 days from the last time an internal page was
+// opened. proxy.ts re-issues the cookie on page requests (see
+// shouldRenewFinanceSession), so 3 days without a visit signs the user out.
+export const FINANCE_SESSION_TTL_SECONDS = 60 * 60 * 24 * 3;
+// A token younger than this is left alone, so a burst of page loads does not
+// sign a new one every time.
+export const FINANCE_SESSION_RENEW_AFTER_SECONDS = 60 * 5;
+
+// One definition of the cookie, shared by sign-in and renewal.
+export function financeSessionCookieOptions() {
+  return {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "strict" as const,
+    // Plan calls for Path=/finance, but /api/finance/* routes (refresh,
+    // acknowledge) and /outreach need this cookie too and don't share that
+    // prefix, so this uses "/" instead.
+    path: "/",
+    maxAge: FINANCE_SESSION_TTL_SECONDS,
+  };
+}
 
 function secretKey(): Uint8Array {
   const secret = process.env.FINANCE_JWT_SECRET;
@@ -42,5 +62,20 @@ export async function verifyFinanceSession(
     return { role: payload.role, email: payload.email };
   } catch {
     return null;
+  }
+}
+
+// True when a (valid) token is old enough to be replaced with a fresh one.
+// A token with no readable issue time is renewed.
+export function shouldRenewFinanceSession(
+  token: string,
+  nowSeconds: number = Math.floor(Date.now() / 1000),
+): boolean {
+  try {
+    const iat = decodeJwt(token).iat;
+    if (typeof iat !== "number") return true;
+    return nowSeconds - iat >= FINANCE_SESSION_RENEW_AFTER_SECONDS;
+  } catch {
+    return true;
   }
 }

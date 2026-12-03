@@ -5,7 +5,7 @@ import { emailForRole } from "@/lib/finance/auth/roles";
 import { logSuccessfulLogin } from "@/lib/finance/auth/audit";
 import {
   FINANCE_SESSION_COOKIE,
-  FINANCE_SESSION_TTL_SECONDS,
+  financeSessionCookieOptions,
   signFinanceSession,
 } from "@/lib/finance/auth/session";
 
@@ -37,16 +37,7 @@ export async function POST(req: NextRequest) {
 
     const token = await signFinanceSession({ role, email: emailForRole(role) });
     const res = NextResponse.json({ success: true });
-    res.cookies.set(FINANCE_SESSION_COOKIE, token, {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "strict",
-      // Plan calls for Path=/finance, but /api/finance/* routes (refresh,
-      // acknowledge) need this cookie too and don't share that prefix — a
-      // single cookie can't scope to both, so this uses "/" instead.
-      path: "/",
-      maxAge: FINANCE_SESSION_TTL_SECONDS,
-    });
+    res.cookies.set(FINANCE_SESSION_COOKIE, token, financeSessionCookieOptions());
     return res;
   } catch (error) {
     console.error("[finance/auth/verify-otp] Route error", error);
