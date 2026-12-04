@@ -114,3 +114,46 @@ describe("body-font text on a phone is 12px or more", () => {
     expect(small).toEqual([]);
   });
 });
+
+// Round 3 (3.26.1): chart axis labels, the Careers "soon" status and the tap
+// areas of the plain links the first pass missed.
+describe("Finance chart axis labels", () => {
+  it("are 12px or more (SVG text, set through the tick prop)", () => {
+    const dir = join(ROOT, "app/finance/components");
+    const small: string[] = [];
+    for (const name of readdirSync(dir).filter((n) => n.endsWith(".tsx"))) {
+      const src = read(join(dir, name));
+      for (const m of src.matchAll(/fontSize:\s*(\d+(?:\.\d+)?)/g)) {
+        if (Number(m[1]) < 12) small.push(`${name}:${src.slice(0, m.index!).split("\n").length} ${m[1]}px`);
+      }
+    }
+    expect(small).toEqual([]);
+  });
+});
+
+describe("Careers role table status", () => {
+  it("shows the soon status in white, since the row it sits in is already at half opacity", () => {
+    const src = read(join(ROOT, "components/sections/engage/CareersTab.tsx"));
+    // The row is `opacity-50`: a line-soft (#36383d) label under it measured 1.2:1; white measures 5.3:1.
+    expect(src).toMatch(/opacity-50/);
+    expect(src).toMatch(/<span className="text-white">● SOON<\/span>/);
+    expect(src).not.toMatch(/text-line-soft">● SOON/);
+  });
+});
+
+describe("tap areas of plain text links", () => {
+  it("/start's call link and the legal notice's contact links are 32px tall on a phone", () => {
+    for (const [file, pattern] of [
+      ["components/sales/SalesPage.tsx", /const LINK = "[^"]*max-sm:py-2 max-sm:-my-2[^"]*"/],
+      ["app/[locale]/mentions-legales/page.tsx", /const linkCls = "[^"]*max-sm:py-2 max-sm:-my-2[^"]*"/],
+    ] as const) {
+      expect(read(join(ROOT, file)), file).toMatch(pattern);
+    }
+  });
+
+  it("a wrapped breadcrumb keeps its rows 32px apart so the tap areas never overlap", () => {
+    const css = read(join(ROOT, "app/globals.css"));
+    expect(css).toMatch(/nav\[aria-label="Breadcrumb"\] a \{\s*padding: 7px 8px;\s*margin: -7px -8px;/);
+    expect(css).toMatch(/nav\[aria-label="Breadcrumb"\] \{\s*row-gap: 14px;/);
+  });
+});

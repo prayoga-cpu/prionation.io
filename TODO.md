@@ -1,6 +1,6 @@
 # TODO — Technical SEO & Attribution Recovery
 
-**Version:** v.3.26.0
+**Version:** v.3.26.1
 **Date:** 13/07/2026
 **Repo:** `prayoga-cpu/prionation.io` · Next.js 16 · next-intl (en/fr/id) · Vercel
 **Based on:** GSC (12 indexed / 39 not) + Bing (duplicate titles, duplicate meta descriptions, weak backlinks)
@@ -557,9 +557,9 @@ You shared 3 Bing "Recommendations" screenshots. Checked each against the live s
 
 The browser review of 3.26.0 found nothing blocking. Two pre-existing minor issues were left as they were:
 
-- [ ] Careers role table: the `● SOON` status is nearly invisible on the dark theme, at every width.
-- [ ] Finance charts: the axis labels are 10–11 px on a phone (the standard's floor for meta text is 12 px).
+- [x] Careers role table: the `● SOON` status is nearly invisible on the dark theme, at every width. Fixed in 3.26.1 (white, 5.3:1).
+- [x] Finance charts: the axis labels are 10–11 px on a phone (the standard's floor for meta text is 12 px). Fixed in 3.26.1 (12 px; the pipeline's stage names are angled on a phone).
 
 ---
 
-*PRIONATION.io — Dev TODO v.3.26.0 — 25/11/2026 — © 2026 PRIORITY FOUNDATION*
+*PRIONATION.io — Dev TODO v.3.26.1 — 25/11/2026 — © 2026 PRIORITY FOUNDATION*

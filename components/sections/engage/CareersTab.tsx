@@ -276,7 +276,7 @@ export function CareersTab() {
                         {pos.open ? (
                           <span className="text-accent">● OPEN</span>
                         ) : (
-                          <span className="text-line-soft">● SOON</span>
+                          <span className="text-white">● SOON</span>
                         )}
                       </td>
                     </tr>

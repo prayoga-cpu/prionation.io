@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.26.0";
+export const CURRENT_VERSION = "3.26.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.26.1",
+    bump: "patch",
+    date: "2026-12-04",
+    title: "The last phone details: readable chart labels, a visible Careers status and larger contact links",
+    items: [
+      "The \"SOON\" status on the careers role table was nearly invisible on the dark theme (about 1.2 to 1 against the background); it is now white, over 5 to 1. This is a legibility fix and applies at every width.",
+      "The Finance chart labels are 12 px, up from 9 to 11 px. This is a legibility fix and applies at every width. On a phone the six pipeline stage names are set at an angle so they no longer touch.",
+      "On a phone, the call link under the buttons on /start and the email, phone and hosting links on the legal notice are 32 px tall to tap, with no change to the lines around them.",
+      "When a breadcrumb wraps onto a second line on a phone, the lines are now 32 px apart so one link's tap area no longer covers the link above it.",
+      "Left on purpose: the large headlines of the home page, /start, the AI product engineering page and the Blueprint Sprint page, and the section display headings on the home page, keep their landing-page scale. The pixel-font brand labels stay 12 px sans on a phone, and the logo's \".io\" tag stays as drawn.",
+      "Checked in the browser at 360, 390 and 430 px and found already in order after 3.26.0: tap targets on the home page's questions, the footer, the guides' tables of contents and the /start links; 20 px page titles on the content, legal, changelog and Discord pages; Finance cards at 12 and 14 px; the careers table sizes. Sizes and spacing from 640 px up are unchanged.",
+    ],
+  },
   {
     version: "3.26.0",
     bump: "minor",

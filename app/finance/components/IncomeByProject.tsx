@@ -39,7 +39,7 @@ function BarPanel({ label, data, xKey }: { label: string; data: { amountEur: num
               dataKey={xKey}
               width={92}
               tickFormatter={truncateTick}
-              tick={{ fill: CHART.text, fontSize: 10 }}
+              tick={{ fill: CHART.text, fontSize: 12 }}
               axisLine={false}
               tickLine={false}
             />
@@ -79,7 +79,7 @@ export function IncomeByProject({
               <CartesianGrid stroke={CHART.grid} vertical={false} />
               <XAxis
                 dataKey="label"
-                tick={{ fill: CHART.text, fontSize: 11 }}
+                tick={{ fill: CHART.text, fontSize: 12 }}
                 axisLine={false}
                 tickLine={false}
               />

@@ -55,7 +55,7 @@ const CTA =
   "inline-flex items-center justify-center gap-3 rounded-full bg-accent text-white font-sans font-bold text-center transition-all duration-fast hover:-translate-y-0.5 hover:bg-[#6773ff] hover:shadow-[0_0_0_6px_rgba(88,101,242,0.18),0_18px_48px_rgba(88,101,242,0.45)]";
 const CARD = "bg-card border border-white/10";
 const LABEL = "font-sans text-[12px] font-semibold tracking-[0.08em] uppercase";
-const LINK = "text-white underline underline-offset-4 decoration-white/30 hover:decoration-white";
+const LINK = "text-white underline underline-offset-4 decoration-white/30 hover:decoration-white max-sm:inline-block max-sm:py-2 max-sm:-my-2";
 const GRID_BG =
   "bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:72px_72px]";
 

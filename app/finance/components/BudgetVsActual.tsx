@@ -40,7 +40,7 @@ export function BudgetVsActual({ lines }: { lines: BudgetLines }) {
                 type="category"
                 dataKey="name"
                 width={140}
-                tick={{ fill: CHART.text, fontSize: 11 }}
+                tick={{ fill: CHART.text, fontSize: 12 }}
                 axisLine={false}
                 tickLine={false}
               />

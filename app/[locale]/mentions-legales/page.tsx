@@ -72,7 +72,7 @@ export default async function LegalNoticePage({
   setRequestLocale(locale);
   const doc = LEGAL[pickLocale(locale)];
   const l = doc.labels;
-  const linkCls = "text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent";
+  const linkCls = "text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent max-sm:inline-block max-sm:py-2 max-sm:-my-2";
 
   return (
     // No header on this page: on a phone it starts 32px down, not 96px.

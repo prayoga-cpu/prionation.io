@@ -689,10 +689,15 @@ select option {
     letter-spacing: 0.06em !important;
   }
   /* Breadcrumb links are 18px-tall words: padding offset by an equal negative
-     margin gives each a 34px tap area without moving the line. */
+     margin gives each a 32px tap area without moving the line. When the
+     trail wraps, the rows are 32px apart so one link's tap area never
+     covers the one above or below it. */
   nav[aria-label="Breadcrumb"] a {
-    padding: 8px;
-    margin: -8px;
+    padding: 7px 8px;
+    margin: -7px -8px;
+  }
+  nav[aria-label="Breadcrumb"] {
+    row-gap: 14px;
   }
 }
 
