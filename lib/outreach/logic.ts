@@ -25,20 +25,26 @@ export function placeholders(message: string): string[] {
  * brackets, so whoever sends it sees what still needs a real detail.
  */
 export function fillTemplate(message: string, lead: Pick<Lead, "name" | "company" | "market" | "detail">): string {
-  const first = lead.name.trim().split(/\s+/)[0] ?? "";
+  // A lead found as a business carries the business as its name: there is no
+  // first name to use, so [name] stays for the person to fill.
+  const isBusiness = !lead.name.trim() || lead.name.trim().toLowerCase() === lead.company.trim().toLowerCase();
+  const first = isBusiness ? "" : (lead.name.trim().split(/\s+/)[0] ?? "");
   const known: Record<string, string> = {
     "[name]": first,
+    "[prénom]": first,
     "[company]": lead.company,
     "[group]": lead.company,
     "[venue]": lead.company,
+    "[café]": lead.company,
+    "[café name]": lead.company,
     "[city]": lead.market === "Other" ? "" : lead.market,
   };
   return message.replace(/\[[^\]\n]{1,60}\]/g, (token) => known[token.toLowerCase()] || token);
 }
 
-/** Email templates start with "Subject: …" then a blank line. */
+/** Email templates start with "Subject: …" (French ones "Objet : …") then a blank line. */
 export function splitSubject(message: string): { subject: string; body: string } {
-  const m = message.match(/^Subject:\s*(.+)\n+([\s\S]*)$/);
+  const m = message.match(/^(?:Subject|Objet)\s*:\s*(.+)\n+([\s\S]*)$/);
   return m ? { subject: m[1].trim(), body: m[2].trim() } : { subject: "", body: message.trim() };
 }
 
@@ -84,6 +90,26 @@ export function nextTemplate(
   const last = lead.lastTemplate ? templates.find((t) => t.code === lead.lastTemplate) : undefined;
   if (!last) return lead.replied ? seq[0] : seq.find((t) => OPENING_STAGES.has(t.stage));
   return seq.find((t) => t.day > last.day);
+}
+
+/**
+ * The draft written ahead of time for this lead, while it is still the right
+ * message: written from the lead's next message or one of its same-day
+ * alternatives (the French version of an opener), and the lead can be written
+ * to. "" otherwise, so a draft stops being offered once it was sent (the next
+ * message moves on) without anyone clearing it.
+ */
+export function readyDraft(
+  templates: readonly Template[],
+  lead: Pick<Lead, "audience" | "channel" | "lastTemplate" | "replied" | "doNotContact" | "draft" | "draftTemplate">,
+): string {
+  if (lead.doNotContact || !lead.draft.trim() || !lead.draftTemplate) return "";
+  const next = nextTemplate(templates, lead);
+  if (!next) return "";
+  if (next.code === lead.draftTemplate) return lead.draft;
+  const alt = sequenceFor(templates, lead).find((t) => t.code === lead.draftTemplate);
+  const sameStep = alt && alt.day === next.day && (lead.replied || !isAfterReply(alt));
+  return sameStep ? lead.draft : "";
 }
 
 /**

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.26.2";
+export const CURRENT_VERSION = "3.27.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.27.0",
+    bump: "minor",
+    date: "2026-12-07",
+    title: "Outreach: drafts written ahead of time, marked Ready",
+    items: [
+      "A lead can carry a draft written ahead of time for its next message, exact and ready to send, kept in two new Notion columns (Draft, Draft template).",
+      "The lead page's composer opens with that draft instead of the filled-in saved message, and a small Ready label shows on the lead and in the Leads list, with a Draft filter to list only the ready ones.",
+      "A draft is offered only while its message is still the lead's next one: once it is sent the sequence moves on and the label goes away by itself. Leads marked do not contact never show one.",
+      "Claude's draft tool returns the ready draft too, and says so.",
+      "When a lead is a business rather than a person, [name] is no longer filled with the first word of the business name; it stays in brackets for the sender to fill. French emails fill [prénom] and [café], and their \"Objet :\" line now becomes the subject when the message opens in the mail app.",
+    ],
+  },
   {
     version: "3.26.2",
     bump: "patch",

@@ -131,6 +131,8 @@ const LEAD_COLUMNS: { [K in keyof LeadInput]-?: [string, keyof typeof write] } =
   notes: ["Notes", "text"],
   pipelineUrl: ["Pipeline link", "url"],
   followupIds: ["Follow-up IDs", "text"],
+  draft: ["Draft", "text"],
+  draftTemplate: ["Draft template", "text"],
 };
 
 function toLead(page: PageObjectResponse): Lead {
@@ -165,6 +167,8 @@ function toLead(page: PageObjectResponse): Lead {
     notes: read.text(p, "Notes"),
     pipelineUrl: read.url(p, "Pipeline link"),
     followupIds: read.text(p, "Follow-up IDs"),
+    draft: read.text(p, "Draft"),
+    draftTemplate: read.text(p, "Draft template"),
     notionUrl: page.url,
   };
 }

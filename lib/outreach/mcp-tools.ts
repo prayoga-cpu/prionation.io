@@ -12,7 +12,7 @@ import { logActivity } from "./activity";
 import { runGate, type Candidate } from "./gate";
 import {
   byAudience, byChannel, byClient, dueFollowUps, fillTemplate, nextTemplate, placeholders, repliesWaiting, sendOptions,
-  sentThisWeek, sequenceFor, today,
+  readyDraft, sentThisWeek, sequenceFor, today,
 } from "./logic";
 import { AUDIENCES, AUDIENCE_LABEL, CHANNELS, CLIENTS, LANGS, MARKETS, OUTCOMES, PLATFORMS, POST_CHANNELS, POST_STATUSES, VIA_CLAUDE_MANUAL, ownerOf, type ActivityInput, type Lead } from "./types";
 
@@ -250,22 +250,26 @@ export function registerOutreachTools(server: McpServer) {
 
   server.registerTool("draft_message", {
     title: "Draft the next message for a lead",
-    description: "Fills a saved message with the lead's details. Without templateCode it uses the next message in the lead's sequence. Returns the text, the [brackets] still to fill by hand, and how it may be sent. It sends nothing and records nothing.",
+    description: "Fills a saved message with the lead's details. Without templateCode it uses the next message in the lead's sequence. When a draft was written ahead of time for that message (readyDraft: true), it returns that exact draft. Returns the text, the [brackets] still to fill by hand, and how it may be sent. It sends nothing and records nothing.",
     inputSchema: z.object({ leadId: z.string().min(10).max(60), templateCode: z.string().max(10).optional() }), annotations: READ,
   }, ({ leadId, templateCode }) => run(async () => {
     const lead = await getLead(leadId);
     if (!lead) throw new OutreachError("Lead not found.");
     if (lead.doNotContact) throw new OutreachError(`${lead.name} is marked do not contact.`);
     const templates = await listTemplates();
-    const template = templateCode ? templates.find((t) => t.code === templateCode.toUpperCase()) : nextTemplate(templates, lead);
+    const ready = readyDraft(templates, lead);
+    const template = templateCode
+      ? templates.find((t) => t.code === templateCode.toUpperCase())
+      : ready ? templates.find((t) => t.code === lead.draftTemplate) : nextTemplate(templates, lead);
     if (!template) {
       const opener = !lead.lastTemplate && !lead.replied && lead.channel ? ` Audience ${lead.audience} has no opening message on ${lead.channel}: ask the person which one to use and pass its templateCode.` : "";
       throw new OutreachError(templateCode ? `No saved message ${templateCode}.` : `No next message for this lead.${opener} Its sequence: ${sequenceFor(templates, lead).map((t) => t.code).join(", ") || "none (set the lead's audience and channel)"}.`);
     }
-    const text = fillTemplate(template.message, lead);
+    const fromDraft = Boolean(ready) && template.code === lead.draftTemplate;
+    const text = fromDraft ? ready : fillTemplate(template.message, lead);
     return {
       template: { code: template.code, step: template.step, channel: template.channel, day: template.day, notes: template.notes },
-      text, characters: text.length, stillToFill: placeholders(text), sendOptions: sendOptions(lead),
+      readyDraft: fromDraft, text, characters: text.length, stillToFill: placeholders(text), sendOptions: sendOptions(lead),
       profileUrl: lead.profileUrl,
     };
   }));

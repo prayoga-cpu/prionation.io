@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
-import { listLeads } from "@/lib/outreach/notion";
-import { LEAD_SORT_NAMES, inView, leadMatches, sortLeads } from "@/lib/outreach/logic";
+import { listLeads, listTemplates } from "@/lib/outreach/notion";
+import { LEAD_SORT_NAMES, inView, leadMatches, readyDraft, sortLeads } from "@/lib/outreach/logic";
 import { ADDED_VIA, AUDIENCES, CLIENTS, MARKETS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction, bulkLeadsAction } from "../actions";
 import { BulkForm } from "../components/BulkForm";
@@ -14,7 +14,7 @@ import { SubmitButton } from "../components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 
-type Search = { show?: string; sort?: string; market?: string; via?: string; client?: string; audience?: string; outcome?: string; q?: string; msg?: string; error?: string };
+type Search = { show?: string; sort?: string; market?: string; via?: string; client?: string; audience?: string; outcome?: string; draft?: string; q?: string; msg?: string; error?: string };
 
 // The line under the name: role and company, without repeating the name when the lead is a business.
 const sub = (l: { name: string; role: string; company: string }) =>
@@ -24,7 +24,9 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
   const user = await requireInternal("/outreach/leads");
   const sp = await searchParams;
   const archivedView = sp.show === "archived";
-  const everything = await listLeads("all");
+  const [everything, templates] = await Promise.all([listLeads("all"), listTemplates()]);
+  // Leads with a draft written ahead of time that is still their next message.
+  const ready = new Set(everything.filter((l) => readyDraft(templates, l)).map((l) => l.id));
   const activeCount = inView(everything, "active").length;
   const archivedCount = inView(everything, "archived").length;
   const all = inView(everything, archivedView ? "archived" : "active");
@@ -34,6 +36,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
     .filter((l) => !sp.market || l.market === sp.market)
     .filter((l) => !sp.via || (sp.via === "Claude" ? isFromClaude(l.addedVia) : l.addedVia === sp.via))
     .filter((l) => !sp.outcome || (l.outcome || "Not contacted") === sp.outcome)
+    .filter((l) => sp.draft !== "Ready" || ready.has(l.id))
     .filter((l) => leadMatches(l, sp.q ?? "")), sp.sort);
   // The markets to pick from: the usual ones, plus any other that a lead carries.
   const markets = [...new Set([...MARKETS, ...everything.map((l) => l.market).filter(Boolean)])];
@@ -43,6 +46,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
     { key: "market", label: "Market", blank: "All markets", options: markets },
     { key: "outcome", label: "Outcome", blank: "All outcomes", options: OUTCOMES },
     { key: "via", label: "Source", blank: "All sources", options: ["Claude", ...ADDED_VIA] },
+    { key: "draft", label: "Draft", blank: "Any draft", options: ["Ready"] },
   ];
   const sortName = sp.sort && LEAD_SORT_NAMES.includes(sp.sort as never) ? sp.sort : LEAD_SORT_NAMES[0];
 
@@ -67,7 +71,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
 
       <LeadFilters
         filters={filterDefs}
-        values={{ client: sp.client, audience: sp.audience, market: sp.market, outcome: sp.outcome, via: sp.via }}
+        values={{ client: sp.client, audience: sp.audience, market: sp.market, outcome: sp.outcome, via: sp.via, draft: sp.draft }}
         q={sp.q}
         sort={sortName}
         sorts={LEAD_SORT_NAMES}
@@ -94,6 +98,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
                       </label>
                       <div className="min-w-0">
                         <Link href={`/outreach/leads/${l.id}`} className="inline-block py-2.5 sm:py-1 text-white font-medium hover:text-accent">{l.name}</Link>
+                        {ready.has(l.id) && <span className="ml-2 align-middle"><Badge tone="good">Ready</Badge></span>}
                         {sub(l) && <span className="block text-muted">{sub(l)}</span>}
                       </div>
                     </div>

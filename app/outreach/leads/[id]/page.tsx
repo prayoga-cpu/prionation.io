@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireInternal } from "@/lib/outreach/session";
 import { getLead, listTemplates, listTouches } from "@/lib/outreach/notion";
-import { nextTemplate, sendOptions, sequenceFor } from "@/lib/outreach/logic";
+import { nextTemplate, readyDraft, sendOptions, sequenceFor } from "@/lib/outreach/logic";
 import { AUDIENCE_LABEL, OUTCOMES } from "@/lib/outreach/types";
 import { leadCommandAction, replyAction, updateLeadAction } from "../../actions";
 import { Shell } from "../../components/Shell";
@@ -39,6 +39,9 @@ export default async function LeadPage({
   const sequence = sequenceFor(templates, lead);
   const others = templates.filter((t) => t.active && !sequence.includes(t));
   const next = nextTemplate(templates, lead);
+  const ready = readyDraft(templates, lead);
+  // The message on screen: the ready draft's one (it may be a same-day alternative such as the French opener), else the next one.
+  const shown = (ready && templates.find((t) => t.code === lead.draftTemplate)) || next;
   const followups = lead.followupIds.split(",").filter(Boolean).length;
 
   return (
@@ -48,6 +51,7 @@ export default async function LeadPage({
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <h1 className="font-sans font-extrabold text-[20px] sm:text-[26px] tracking-[-0.02em] break-words">{lead.name}</h1>
           {lead.doNotContact ? <Badge tone="bad">Do not contact</Badge> : <Badge tone={outcomeTone(lead.outcome)}>{lead.outcome || "Not contacted"}</Badge>}
+          {ready && <Badge tone="good">Ready</Badge>}
           {lead.archived && <Badge tone="warn">Archived</Badge>}
           {lead.replied && <Badge tone="accent">Replied</Badge>}
           {lead.optedIn && <Badge tone="good">Opted in</Badge>}
@@ -71,12 +75,12 @@ export default async function LeadPage({
       <div className="grid gap-6 lg:grid-cols-[3fr_2fr]">
         <div className="flex flex-col gap-6">
           <Card>
-            <Eyebrow>Next message{next && !lead.doNotContact ? ` · ${next.code} ${next.step}` : ""}</Eyebrow>
+            <Eyebrow>Next message{shown && !lead.doNotContact ? ` · ${shown.code} ${shown.step}` : ""}</Eyebrow>
             <div className="mt-4">
               {lead.doNotContact ? (
                 <p className="text-[14px] text-soft">This lead asked not to be contacted. Nothing can be sent or logged.</p>
               ) : (
-                <Composer lead={lead} templates={[...sequence, ...others]} suggested={next?.code ?? ""} options={sendOptions(lead)} />
+                <Composer lead={lead} templates={[...sequence, ...others]} suggested={ready ? lead.draftTemplate : (next?.code ?? "")} options={sendOptions(lead)} ready={ready} />
               )}
             </div>
           </Card>

@@ -10,13 +10,19 @@ import { SubmitButton } from "./SubmitButton";
 // Writes the next message for a lead: pick a message, the lead's details fill
 // the [brackets] they can, you fix the rest, then send it your way and log it.
 // Copying and opening the mail app change nothing; only the three buttons at
-// the bottom record a send.
+// the bottom record a send. A draft written ahead of time for this lead
+// (`ready`, see readyDraft) opens instead of the filled-in message.
 export function Composer({
-  lead, templates, suggested, options,
-}: { lead: Lead; templates: Template[]; suggested: string; options: SendOption[] }) {
+  lead, templates, suggested, options, ready = "",
+}: { lead: Lead; templates: Template[]; suggested: string; options: SendOption[]; ready?: string }) {
+  const textFor = (c: string) => {
+    if (ready && c === lead.draftTemplate) return ready;
+    const t = templates.find((x) => x.code === c);
+    return t ? fillTemplate(t.message, lead) : "";
+  };
   const [code, setCode] = useState(suggested);
   const template = templates.find((t) => t.code === code);
-  const [text, setText] = useState(() => (template ? fillTemplate(template.message, lead) : ""));
+  const [text, setText] = useState(() => textFor(suggested));
   const [copied, setCopied] = useState(false);
 
   const left = useMemo(() => placeholders(text), [text]);
@@ -28,8 +34,7 @@ export function Composer({
 
   const pick = (next: string) => {
     setCode(next);
-    const t = templates.find((x) => x.code === next);
-    setText(t ? fillTemplate(t.message, lead) : "");
+    setText(textFor(next));
   };
 
   const copy = async () => {
@@ -53,6 +58,7 @@ export function Composer({
           ))}
         </select>
       </label>
+      {ready && code === lead.draftTemplate && <p className="text-[12px] text-soft">Written for this lead and ready to send. Check it, then send it your way.</p>}
       {template?.notes && <p className="text-[12px] text-[#f5c26b]">Note: {template.notes}</p>}
 
       <textarea name="body" value={text} onChange={(e) => setText(e.target.value)} rows={10} className={`${inputCls} font-sans leading-[1.55]`} aria-label="Message text" />

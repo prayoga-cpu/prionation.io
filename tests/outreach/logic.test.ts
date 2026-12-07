@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   addDays, afterSend, byChannel, dueFollowUps, fillTemplate, isConnectNote, nextTemplate,
-  placeholders, repliesWaiting, sendOptions, sentThisWeek, sequenceFor, splitSubject, weekStart,
+  placeholders, readyDraft, repliesWaiting, sendOptions, sentThisWeek, sequenceFor, splitSubject, weekStart,
 } from "@/lib/outreach/logic";
 import type { Lead, Template, Touch } from "@/lib/outreach/types";
 
@@ -10,7 +10,7 @@ const lead = (over: Partial<Lead> = {}): Lead => ({
   market: "France", platform: "LinkedIn", addedVia: "", profileUrl: "", email: "", phone: "", otherContact: "", detail: "",
   channel: "LinkedIn", lastTemplate: "", step: "", firstTouch: "", nextFollowUp: "", replied: false,
   optedIn: false, doNotContact: false, archived: false, addedAt: "2026-12-01T09:00:00.000Z", outcome: "Not contacted", owner: "CEO", notes: "", pipelineUrl: "",
-  followupIds: "", notionUrl: "", ...over,
+  followupIds: "", draft: "", draftTemplate: "", notionUrl: "", ...over,
 });
 
 const tpl = (code: string, day: number, order: number, over: Partial<Template> = {}): Template => ({
@@ -38,8 +38,15 @@ describe("templates", () => {
     expect(fillTemplate("[company] / [city]", lead({ company: "", market: "Other" }))).toBe("[company] / [city]");
   });
 
+  it("leaves [name] for the person when the lead is a business, not someone", () => {
+    const shop = lead({ name: "Eatwell Culinary", company: "Eatwell Culinary" });
+    expect(fillTemplate("Hi [name], [company] / Bonjour [prénom], [café]", shop)).toBe("Hi [name], Eatwell Culinary / Bonjour [prénom], Eatwell Culinary");
+    expect(fillTemplate("Bonjour [prénom],", lead())).toBe("Bonjour Ana,");
+  });
+
   it("splits an email subject from its body", () => {
     expect(splitSubject("Subject: Quick question\n\nHello there")).toEqual({ subject: "Quick question", body: "Hello there" });
+    expect(splitSubject("Objet : commandes Café Sample\n\nBonjour")).toEqual({ subject: "commandes Café Sample", body: "Bonjour" });
     expect(splitSubject("Hello there")).toEqual({ subject: "", body: "Hello there" });
   });
 
@@ -240,5 +247,48 @@ describe("leadMatches", () => {
   it("matches everything when empty, and the default outcome by its label", () => {
     expect(leadMatches(l, "   ")).toBe(true);
     expect(leadMatches(lead({ outcome: "" }), "not contacted")).toBe(true);
+  });
+});
+
+describe("readyDraft", () => {
+  const seq = [
+    tpl("M06", 0, 1, { channel: "Email", stage: "Open" }),
+    tpl("M07", 3, 2, { channel: "Email", stage: "Proof" }),
+  ];
+  const fresh = lead({ channel: "Email", email: "ana@sample.co", draft: "Subject: Sample Co orders\n\nHi Ana,", draftTemplate: "M06" });
+
+  it("offers the draft while it is the lead's next message", () => {
+    expect(readyDraft(seq, fresh)).toBe("Subject: Sample Co orders\n\nHi Ana,");
+  });
+  it("stops once that message was sent, without clearing it", () => {
+    expect(readyDraft(seq, { ...fresh, lastTemplate: "M06" })).toBe("");
+  });
+  it("is never offered for a lead marked do not contact, or with no draft", () => {
+    expect(readyDraft(seq, { ...fresh, doNotContact: true })).toBe("");
+    expect(readyDraft(seq, { ...fresh, draft: "  " })).toBe("");
+    expect(readyDraft(seq, { ...fresh, draftTemplate: "" })).toBe("");
+  });
+  it("is not offered when it was written from another message than the next one", () => {
+    expect(readyDraft(seq, { ...fresh, draftTemplate: "M07" })).toBe("");
+  });
+});
+
+describe("readyDraft with a same-day alternative", () => {
+  const seq = [
+    tpl("M27", 0, 1, { audience: "A", channel: "Email", stage: "Open", lang: "EN" }),
+    tpl("M66", 0, 2, { audience: "A", channel: "Email", stage: "Open", lang: "FR" }),
+    tpl("M28", 3, 3, { audience: "A", channel: "Email", stage: "Nudge" }),
+  ];
+  const fr = lead({ audience: "A", channel: "Email", email: "a@b.fr", draft: "Objet : commandes Café\n\nBonjour,", draftTemplate: "M66" });
+
+  it("offers a draft written from the French version of the next opener", () => {
+    expect(nextTemplate(seq, fr)?.code).toBe("M27");
+    expect(readyDraft(seq, fr)).toBe("Objet : commandes Café\n\nBonjour,");
+  });
+  it("drops it once an opener was sent", () => {
+    expect(readyDraft(seq, { ...fr, lastTemplate: "M66" })).toBe("");
+  });
+  it("does not offer a draft from a later step", () => {
+    expect(readyDraft(seq, { ...fr, draftTemplate: "M28" })).toBe("");
   });
 });

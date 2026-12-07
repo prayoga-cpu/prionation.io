@@ -67,6 +67,10 @@ export type Lead = {
   notes: string;
   pipelineUrl: string;
   followupIds: string;
+  /** A message written for this lead ahead of time, exact and ready to send (an email starts with its "Subject:" line); "" when none. */
+  draft: string;
+  /** Code of the saved message the draft was written from ("M06"). The draft is offered only while that is the lead's next message. */
+  draftTemplate: string;
   notionUrl: string;
 };
 

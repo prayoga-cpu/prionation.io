@@ -1,6 +1,6 @@
 # TODO — Technical SEO & Attribution Recovery
 
-**Version:** v.3.26.2
+**Version:** v.3.27.0
 **Date:** 13/07/2026
 **Repo:** `prayoga-cpu/prionation.io` · Next.js 16 · next-intl (en/fr/id) · Vercel
 **Based on:** GSC (12 indexed / 39 not) + Bing (duplicate titles, duplicate meta descriptions, weak backlinks)
@@ -562,4 +562,4 @@ The browser review of 3.26.0 found nothing blocking. Two pre-existing minor issu
 
 ---
 
-*PRIONATION.io — Dev TODO v.3.26.2 — 25/11/2026 — © 2026 PRIORITY FOUNDATION*
+*PRIONATION.io — Dev TODO v.3.27.0 — 25/11/2026 — © 2026 PRIORITY FOUNDATION*
