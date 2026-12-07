@@ -1,6 +1,6 @@
 # Outreach scrape log
 
-Last updated: 2026-12-02. Public version: company names, counts and the plan only. Emails, phone numbers and exact payloads are kept in the git-ignored `private-assets/outreach/` folder and in the Outreach dashboard.
+Last updated: 2026-12-07. Public version: company names, counts and the plan only. Emails, phone numbers and exact payloads are kept in the git-ignored `private-assets/outreach/` folder and in the Outreach dashboard.
 
 ## Summary
 
@@ -582,12 +582,25 @@ Could not be read at all (sites block automated reads): most Melbourne and Sydne
 
 Not for scraping, done by hand by a person: every LinkedIn, Instagram and Facebook search (S01 to S05, S08, S09, S11, S20 to S35, S39 to S43; S39 to S42 now also have a web version, above).
 
-What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it.
+What is left: nothing on the scraping plan. Every web-scrapable search has reached its weekly target, and several are over it. Two new markets are proposed below, on hold.
 
 Next steps that are not scraping:
 1. The 5 refused leads left in section 3 can only be added by hand.
 2. The LinkedIn, Instagram and Facebook searches stay with a person.
 3. A new scrape round is only worth it when the weekly targets reset or a new search is added.
+
+### New markets proposed, on hold
+
+Proposed on 2026-12-07, after Monaco, Hawaii, Dubai and Miami were looked at as "luxury cities". Nothing is scraped yet, and no saved search exists for them.
+
+When to start: not before the 291 leads already in the dashboard are being contacted (on 2026-12-07 none had been). Start once there are replies to compare by market, or once fewer than about 50 leads are left uncontacted.
+
+| Proposal | Who | How many | How | Before starting |
+| --- | --- | --- | --- | --- |
+| Côte d'Azur (Nice, Cannes, Antibes, Monaco) | Epidom restaurant groups (B, like S13) and PRIONATION transport and wholesale firms (G, like S03) | No new target: the next round of S13 and S03 looks here as well as Paris | French company sites; French messages (Evan) | Monaco counts as part of France here. On its own it has too few businesses of 20 to 200 staff, and much of its hospitality belongs to one large group or to hotels |
+| Dubai, one test round | Epidom restaurant groups (B) and PRIONATION owner-run trading, freight and logistics firms (G) | 25 in one round: about 15 groups and 10 firms | Company websites; English messages | Check that Epidom's till works with the card terminals used in the UAE (Foodics, a POS from the region, is common there). Add a UAE saved search to the Searches database first, so the round has a code and a target |
+
+Looked at and left out: Hawaii (Honolulu) and Miami. Both are in the US, outside the France / Australia / South-East Asia markets; Toast and Square are already strong there, and their working hours fall mostly at night in Jakarta. "Luxury" is not used as a filter: many luxury venues sit inside hotels or very large groups, which this plan already drops.
 
 ## Submit record
 
