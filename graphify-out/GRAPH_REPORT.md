@@ -1,7 +1,7 @@
 # Graph Report - prionation.io  (2026-12-07)
 
 ## Corpus Check
-- 295 files · ~644,655 words
+- 295 files · ~612,548 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fd904998`
+- Built from commit: `b54ba254`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -260,7 +260,7 @@ Nodes (3): pad(), run(), THRESHOLDS
 
 ### Community 27 - "Founders & Foundation"
 Cohesion: 0.17
-Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.27.0, Project structure (+3 more)
+Nodes (11): Analytics & consent, Environment variables, Features, Form pipelines, Getting started, Notion setup, PRIONATION.io — v.3.27.1, Project structure (+3 more)
 
 ### Community 33 - "Community 33"
 Cohesion: 0.13
@@ -463,7 +463,7 @@ Cohesion: 0.47
 Nodes (4): useTrackingAllowed(), Clarity(), CLARITY_ENABLED, GA4()
 
 ## Knowledge Gaps
-- **484 isolated node(s):** `Summary`, `1. Submitted (in the dashboard): 291`, `2. Scraped and valid, not submitted yet: 0`, `Epidom · restaurant groups · Australia (S12) (9)`, `Epidom · restaurant groups · France (S13) (6)` (+479 more)
+- **484 isolated node(s):** `Features`, `Tech stack`, `Project structure`, `Environment variables`, `Analytics & consent` (+479 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -471,16 +471,16 @@ Nodes (4): useTrackingAllowed(), Clarity(), CLARITY_ENABLED, GA4()
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `getFinanceSession()` connect `Community 72` to `Community 66`, `Community 73`, `Community 48`, `Community 52`, `Community 85`, `Community 62`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+  _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Why does `T` connect `Community 44` to `Community 65`, `Start Page & Discord Page`, `Community 35`, `Header, Modal & Motion Library`, `Community 40`, `Community 12`, `Community 15`, `Community 80`, `Community 18`, `Community 50`, `Hero Section & Animations`, `Community 53`, `Community 23`, `Community 56`, `Community 90`?**
-  _High betweenness centrality (0.035) - this node is a cross-community bridge._
-- **Why does `getPublishedPages()` connect `Community 6` to `Community 65`, `Community 34`, `Community 90`, `Community 42`, `Community 43`, `Community 12`, `Community 14`, `Community 88`, `Community 58`?**
-  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `notion` connect `Community 22` to `Community 81`, `Community 19`, `Community 17`, `Community 39`?**
+  _High betweenness centrality (0.027) - this node is a cross-community bridge._
 - **Are the 35 inferred relationships involving `T` (e.g. with `generateMetadata()` and `BlueprintSprintPage()`) actually correct?**
   _`T` has 35 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 4 inferred relationships involving `getPublishedPages()` (e.g. with `generateStaticParams()` and `generateStaticParams()`) actually correct?**
   _`getPublishedPages()` has 4 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Summary`, `1. Submitted (in the dashboard): 291`, `2. Scraped and valid, not submitted yet: 0` to the rest of the system?**
+- **What connects `Features`, `Tech stack`, `Project structure` to the rest of the system?**
   _484 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
