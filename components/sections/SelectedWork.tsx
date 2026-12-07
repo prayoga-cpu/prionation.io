@@ -20,7 +20,7 @@ type CaseData = {
 // Index-aligned with messages/*.json → SelectedWork.cases. The first FEATURED
 // cases lead the section as large cards with a quote (SelectedWork.featured,
 // same order); the rest follow as "More builds" tiles.
-const CASE_SLUGS = ["epidom", "expeditop", "acte", "the-lead-agent", "serrurier-paris-express", "glvitr-clean"];
+const CASE_SLUGS = ["epidom", "expeditop", "the-lead-agent", "serrurier-paris-express", "glvitr-clean"];
 const FEATURED = 2;
 
 type FeaturedData = { kicker: string; quote: string; by: string };
@@ -32,7 +32,6 @@ type Stat = { value: string; label: string };
 const CASE_DEMOS: (string | null)[] = [
   "https://www.epidom.fr/@your-cafe",
   "https://www.expeditop.fr/",
-  "https://acte-web.vercel.app/",
   "https://lead-agent-lac.vercel.app/",
   "https://serrurier-paris-theta.vercel.app/",
   "https://www.glvitr-clean.com/",
@@ -204,7 +203,7 @@ export function SelectedWork() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-80px" }}
-        className="hidden md:grid md:grid-cols-2 gap-5 mt-6"
+        className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-6"
       >
         {moreCards}
       </m.div>

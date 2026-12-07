@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.27.0";
+export const CURRENT_VERSION = "3.27.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.27.1",
+    bump: "patch",
+    date: "2026-12-07",
+    title: "ACTE removed from the showcases",
+    items: [
+      "The ACTE project was cancelled, so its case study is gone in English, French and Indonesian, with its screenshots, its wordmark in the Shipped logo row, its cards on the homepage and on /start, its footer link and its line in llms.txt.",
+      "Old links to /showcases/acte now redirect permanently to the showcases index.",
+      "The fixed price vs hourly guide no longer links to it, and on wide screens the homepage's More builds row shows its three remaining projects side by side.",
+    ],
+  },
   {
     version: "3.27.0",
     bump: "minor",

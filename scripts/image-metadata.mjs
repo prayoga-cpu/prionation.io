@@ -95,14 +95,6 @@ const MANIFEST = [
       "Two connected products for one French logistics group: Expedion reads the auction invoice with a vision model and quotes a fixed price; Expeditop, formerly Expeditoo, is a transport marketplace where vetted carriers send offers.",
     keywords: ["Expedion", "Expeditop", "auction shipping", "transport marketplace", "LLM document extraction", "PRIONATION showcase", "France"],
   })),
-  // lib/content/text/en.ts → showcases.acte — beta dashboard (journal, cases, statistics; synthetic data), public site
-  ...["acte-dashboard-journal", "acte-dashboard-cases", "acte-dashboard-statistics", "acte-home"].map((name) => ({
-    file: `public/work/${name}.png`,
-    title: "ACTE — legal time tracking and billing, France · PRIONATION",
-    description:
-      "How PRIONATION built the beta of ACTE, time tracking and billing for French law firms: per-firm encryption, a pseudonymised AI assistant, a correct billing ledger — and an eval set before any AI case matching.",
-    keywords: ["ACTE", "legal tech", "time tracking", "law firm billing", "privacy-first AI", "PRIONATION showcase", "France"],
-  })),
   // lib/content/text/en.ts → showcases["serrurier-paris-express"] — home, price grid, phones
   ...["serrurier-home", "serrurier-tarifs", "serrurier-mobile"].map((name) => ({
     file: `public/work/${name}.png`,

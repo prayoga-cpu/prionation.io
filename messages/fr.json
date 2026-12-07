@@ -275,13 +275,6 @@
         "body": "A quitté Airtable et n8n pour sa propre plateforme. Environ 70 mises à jour en 2 mois."
       },
       {
-        "name": "ACTE",
-        "geo": "🇫🇷 FRANCE · EUROPE",
-        "tag": "LEGAL TECH · BÊTA",
-        "year": "2026",
-        "body": "Développement de la bêta d'un outil de suivi du temps et de facturation pour cabinets d'avocats : budgets par dossier, validation en un clic, brouillons de facture, chiffrement par cabinet et assistant IA pseudonymisé. Le rapprochement automatique des dossiers vient ensuite, jeu d'évaluation d'abord."
-      },
-      {
         "name": "The Lead Agent",
         "geo": "🇦🇺 AUSTRALIE",
         "tag": "IMMOBILIER · GÉNÉRATION DE LEADS",
@@ -830,12 +823,6 @@
           "alt": "App acheteurs Expedion"
         },
         {
-          "tag": "Client · Legal tech · France",
-          "name": "ACTE",
-          "body": "La bêta d'un outil de suivi du temps et de facturation pour cabinets d'avocats, avec chiffrement par cabinet et un assistant IA respectueux de la confidentialité.",
-          "alt": "Tableau de bord ACTE"
-        },
-        {
           "tag": "Client · Immobilier · Australie",
           "name": "The Lead Agent",
           "body": "Une plateforme complète de génération de leads et de prise de rendez-vous pour une agence immobilière.",
@@ -970,11 +957,6 @@
       "App Expedion : choix du type de devis. Déposer le bordereau en PDF pour que les lots soient extraits automatiquement, ou remplir le formulaire",
       "App Expedion : les devis de l’acheteur, avec leur statut et le suivi de livraison (données de test)",
       "Expedion et Expeditop sur mobile : l’accueil de l’app des acheteurs aux enchères et celui de la marketplace de transport"
-    ],
-    "acte": [
-      "Vue Dossiers de la bêta d’ACTE : chaque affaire avec son budget d’heures, son statut et sa dernière activité, en données de test",
-      "Vue Statistiques de la bêta d’ACTE : revenu sécurisé par mois, taux horaire, temps capté et répartition par source, en données de test",
-      "Site public d’ACTE : suivi du temps et facturation pour cabinets d’avocats, avec un aperçu du tableau de bord signalé comme données de démonstration"
     ],
     "serrurier-paris-express": [
       "Grille tarifaire de Serrurier Paris Express : chaque intervention avec son prix TTC et HT",

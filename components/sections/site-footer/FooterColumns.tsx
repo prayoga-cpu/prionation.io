@@ -67,7 +67,6 @@ function EngageLink({
 
 // Brand names that title-casing the slug gets wrong.
 const LINK_LABELS: Record<string, string> = {
-  acte: "ACTE",
   "glvitr-clean": "GLVitr'Clean",
 };
 

@@ -275,13 +275,6 @@
         "body": "Pindah dari Airtable dan n8n ke platform sendiri. Sekitar 70 pembaruan dalam 2 bulan."
       },
       {
-        "name": "ACTE",
-        "geo": "🇫🇷 PRANCIS · EROPA",
-        "tag": "LEGAL TECH · BETA",
-        "year": "2026",
-        "body": "Membangun versi beta pelacakan waktu dan penagihan untuk firma hukum di Prancis: anggaran per perkara, validasi sekali klik, draf faktur, enkripsi per firma, dan asisten AI dengan data yang dipseudonimkan. Pencocokan perkara otomatis menyusul, dimulai dari set evaluasi."
-      },
-      {
         "name": "The Lead Agent",
         "geo": "🇦🇺 AUSTRALIA",
         "tag": "PROPERTI · GENERASI PROSPEK",
@@ -830,12 +823,6 @@
           "alt": "Aplikasi pembeli Expedion"
         },
         {
-          "tag": "Klien · Legal tech · Prancis",
-          "name": "ACTE",
-          "body": "Versi beta pelacakan waktu dan penagihan untuk firma hukum, dengan enkripsi per firma dan asisten AI yang menjaga kerahasiaan.",
-          "alt": "Dasbor ACTE"
-        },
-        {
           "tag": "Klien · Properti · Australia",
           "name": "The Lead Agent",
           "body": "Platform lengkap untuk menghasilkan prospek dan membuat janji temu bagi agen properti.",
@@ -970,11 +957,6 @@
       "Aplikasi Expedion: pilih jenis penawaran harga. Unggah bordereau balai lelang dalam PDF agar lot diekstrak otomatis, atau isi formulir",
       "Aplikasi Expedion: daftar penawaran harga pembeli, dengan status dan tautan pelacakan pengiriman (data uji)",
       "Expedion dan Expeditop di ponsel: beranda aplikasi pembeli lelang dan beranda marketplace transportasi"
-    ],
-    "acte": [
-      "Tampilan Perkara di versi beta ACTE: setiap perkara dengan anggaran jam, status, dan aktivitas terakhirnya, dengan data sintetis",
-      "Tampilan Statistik di versi beta ACTE: pendapatan yang diamankan per bulan, tarif per jam, waktu yang tercatat, dan rincian per sumber, dengan data sintetis",
-      "Situs publik ACTE: pelacakan waktu dan penagihan untuk firma hukum, dengan pratinjau dasbor yang diberi label data demo"
     ],
     "serrurier-paris-express": [
       "Daftar harga Serrurier Paris Express: setiap layanan dengan harga termasuk dan belum termasuk PPN",

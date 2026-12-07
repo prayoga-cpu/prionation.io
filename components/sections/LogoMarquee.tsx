@@ -14,8 +14,7 @@ import { useTranslations } from "next-intl";
  * phones, which is what made the first version blurry. `ratio` is each file's
  * width / height (from its viewBox) and drives the sizing below, so adding a
  * logo means: drop the white SVG in, add its ratio here.
- * Tool marks come from worldvectorlogo.com, recoloured; ACTE is its wordmark as
- * rendered on acte-web.vercel.app (a PNG at 8x, the site has no logo file).
+ * Tool marks come from worldvectorlogo.com, recoloured.
  */
 type Mark = { name: string; file: string; ratio: number };
 
@@ -26,7 +25,6 @@ const SHIPPED: Mark[][] = [
     { name: "Expeditop", file: "expeditop.svg", ratio: 4.118 },
     { name: "Expedion", file: "expedion.svg", ratio: 5.719 },
   ],
-  [{ name: "ACTE", file: "acte.png", ratio: 2.438 }],
   [{ name: "The Lead Agent", file: "the-lead-agent.svg", ratio: 5.448 }],
   [{ name: "Serrurier Paris Express", file: "serrurier-paris-express.svg", ratio: 3.922 }],
   [{ name: "GLVitr'Clean", file: "glvitr-clean.svg", ratio: 4.323 }],

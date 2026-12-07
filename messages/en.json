@@ -275,13 +275,6 @@
         "body": "Moved off Airtable and n8n to its own platform. About 70 updates in 2 months."
       },
       {
-        "name": "ACTE",
-        "geo": "🇫🇷 FRANCE · EUROPE",
-        "tag": "LEGAL TECH · BETA",
-        "year": "2026",
-        "body": "Built the beta of time tracking and billing for French law firms: case budgets, one-click validation, invoice drafts, per-firm encryption and a pseudonymised AI assistant. Automatic case matching comes next, eval set first."
-      },
-      {
         "name": "The Lead Agent",
         "geo": "🇦🇺 AUSTRALIA",
         "tag": "REAL ESTATE · LEAD GEN",
@@ -830,12 +823,6 @@
           "alt": "Expedion buyer app"
         },
         {
-          "tag": "Client · Legal tech · France",
-          "name": "ACTE",
-          "body": "The beta of time tracking and billing for law firms, with per-firm encryption and a privacy-first AI assistant.",
-          "alt": "ACTE dashboard"
-        },
-        {
           "tag": "Client · Real estate · Australia",
           "name": "The Lead Agent",
           "body": "A complete lead-generation and appointment-booking platform for a real-estate agency.",
@@ -970,11 +957,6 @@
       "Expedion app: choose a quote type. Upload the auction house slip as a PDF and the lots are extracted for you, or fill in the form",
       "Expedion app: the buyer’s quotes, with their status and a link to track the delivery (test data)",
       "Expedion and Expeditop on phones: the auction buyer app's homepage and the transport marketplace's homepage"
-    ],
-    "acte": [
-      "ACTE cases view in the beta: each matter with its hour budget, status and last activity, with synthetic data",
-      "ACTE statistics view in the beta: secured revenue by month, hourly rate, time captured and the breakdown by source, with synthetic data",
-      "ACTE public site: time tracking and billing for law firms, with a dashboard preview labelled as demo data"
     ],
     "serrurier-paris-express": [
       "Serrurier Paris Express price grid: each intervention with its price including and excluding VAT",

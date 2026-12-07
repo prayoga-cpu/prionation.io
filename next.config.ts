@@ -20,6 +20,10 @@ const nextConfig: NextConfig = {
       { source: "/work/:slug(epidom|expeditop)", destination: "/en/showcases/:slug", permanent: true },
       { source: `/${L}/work`, destination: "/:locale/showcases", permanent: true },
       { source: "/work", destination: "/en/showcases", permanent: true },
+      // ACTE was cancelled on 2026-12-07 and its case study removed; old links
+      // land on the showcases index.
+      { source: `/${L}/showcases/acte`, destination: "/:locale/showcases", permanent: true },
+      { source: "/showcases/acte", destination: "/en/showcases", permanent: true },
       // Guides rewritten on 2026-12-02 for owners replacing spreadsheets; each
       // old AI-consulting slug points at the guide that answers the same question.
       ...Object.entries({

@@ -19,7 +19,6 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Epidom](https://www.prionation.io/en/showcases/epidom): PRIONATION's own product. A POS, stock and staff system that 12 cafés, bakeries and restaurants in France and Indonesia use every day
 - [Expeditop](https://www.prionation.io/en/showcases/expeditop): French transport marketplace moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form; about 70 updates in 2 months
 - [The Lead Agent](https://www.prionation.io/en/showcases/the-lead-agent): Real-estate lead-generation AI (Australia)
-- [ACTE](https://www.prionation.io/en/showcases/acte): Time tracking and billing for law firms — beta with per-firm encryption and a pseudonymised AI assistant (France)
 - [Serrurier Paris Express](https://www.prionation.io/en/showcases/serrurier-paris-express): Price-first, bilingual lead site for an independent Paris locksmith (France)
 - [GLVitr'Clean](https://www.prionation.io/en/showcases/glvitr-clean): Local-search site for a cleaning company in Essonne, with a tax-credit compliance check (France)
 - [Clipbored](https://www.prionation.io/en/showcases/clipbored): PRIONATION's own free app, not client work. A clipboard with history and a to-do list in one installable web app that works offline; live at https://clip.prionation.io

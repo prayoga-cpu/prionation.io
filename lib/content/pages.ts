@@ -56,8 +56,8 @@ export const ANCHOR_PATH = "/ai-product-engineering-for-mid-market-companies";
 // "Inside the app" frames from expeditop.fr (the client's demo account, fictional
 // names), the Expedion homepage, two Expedion app frames from the client build
 // (test data) and both homepages on phones, captured on 2026-11-25 except the
-// app frames (2026-10-16). Serrurier Paris Express and GLVitr'Clean frames and
-// ACTE's last one are captures of public pages (2026-10-16). Sections showing
+// app frames (2026-10-16). Serrurier Paris Express and GLVitr'Clean frames are
+// captures of public pages (2026-10-16). Sections showing
 // figures or claims that can't be verified (Expedion's star line and its banner
 // still naming Expeditoo, Epidom's "24h support" line, a response-time badge)
 // are cropped out or hidden rather than shown. Raw shots, and why some were not
@@ -84,12 +84,6 @@ export const SHOWCASE_IMAGES: Record<string, ShowcaseImages> = {
     "/work/expedion-expeditop-mobile-2026-11.png",
   ],
   "the-lead-agent": ["/work/lead-agent.png"],
-  acte: [
-    "/work/acte-dashboard-journal.png",
-    "/work/acte-dashboard-cases.png",
-    "/work/acte-dashboard-statistics.png",
-    "/work/acte-home.png",
-  ],
   "serrurier-paris-express": [
     "/work/serrurier-home.png",
     "/work/serrurier-tarifs.png",
@@ -184,30 +178,6 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/intelligence/ai-lead-generation-mid-market",
-    ],
-  },
-  {
-    slug: "acte",
-    section: "showcases",
-    status: "published",
-    seoTitle: "ACTE — legal time tracking and billing, France · PRIONATION",
-    metaDescription:
-      "The beta of ACTE, time tracking and billing for French law firms: per-firm encryption, a pseudonymised AI assistant, a correct billing ledger — and an eval set before any AI case matching.",
-    ogTitle: "ACTE — time tracking and billing for law firms · PRIONATION.io",
-    audience: "cto",
-    schema: "CaseStudy",
-    publishedAt: "2026-10-16",
-    updatedAt: "2026-10-16",
-    sitemapPriority: 0.9,
-    changeFreq: "monthly",
-    tier1Keywords: [
-      "legal time tracking software France",
-      "privacy-first AI for law firms",
-      "pseudonymisation before LLM",
-    ],
-    interlinkTo: [
-      ANCHOR_PATH,
-      "/guides/fixed-price-vs-hourly-custom-software",
     ],
   },
   {
@@ -428,7 +398,6 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       "/guides/custom-operations-system-cost",
       "/guides/scope-system-to-replace-spreadsheets",
-      "/showcases/acte",
     ],
   },
   // Added 2026-12-02: the comparison owners make before they call anyone.

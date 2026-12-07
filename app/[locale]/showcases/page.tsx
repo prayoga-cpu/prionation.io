@@ -17,7 +17,7 @@ export async function generateMetadata({
   return {
     title: { absolute: "Showcases · PRIONATION.io" },
     description:
-      "First-party case studies from real builds: Epidom, Expedion × Expeditop, ACTE, The Lead Agent, Serrurier Paris Express and GLVitr'Clean, plus our own app, Clipbored.",
+      "First-party case studies from real builds: Epidom, Expedion × Expeditop, The Lead Agent, Serrurier Paris Express and GLVitr'Clean, plus our own app, Clipbored.",
     alternates: {
       canonical: `${SITE_URL}/${locale}/showcases`,
       languages: {
