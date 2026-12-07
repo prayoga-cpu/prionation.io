@@ -270,6 +270,7 @@ function toTemplate(page: PageObjectResponse): Template {
     notes: read.text(p, "Notes"),
     active: read.check(p, "Active"),
     order: read.number(p, "Order"),
+    stage: read.select(p, "Stage"),
   };
 }
 

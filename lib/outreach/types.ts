@@ -100,7 +100,12 @@ export type Template = {
   notes: string;
   active: boolean;
   order: number;
+  /** Where it sits in the funnel, one of STAGES; "" when nobody set it. */
+  stage: string;
 };
+
+/** Funnel stages of a saved message (Notion "Stage"), in funnel order. */
+export const STAGES = ["Warm-up", "Open", "Pitch", "Proof", "Nudge", "Break-up", "After reply", "Close", "Onboard"] as const;
 
 export type SavedSearch = {
   id: string;

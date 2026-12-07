@@ -15,7 +15,7 @@ const lead = (over: Partial<Lead> = {}): Lead => ({
 
 const tpl = (code: string, day: number, order: number, over: Partial<Template> = {}): Template => ({
   id: code, code, client: "PRIONATION", product: "Sprint", audience: "G", channel: "LinkedIn",
-  step: "Follow-up", day, lang: "EN", message: "", notes: "", active: true, order, ...over,
+  step: "Follow-up", day, lang: "EN", message: "", notes: "", active: true, order, stage: "", ...over,
 });
 
 const templates = [
@@ -64,6 +64,46 @@ describe("sequence", () => {
     const withAlt = [...templates, tpl("M09", 0, 9, { step: "Message to existing connection" })];
     expect(nextTemplate(withAlt, lead({ lastTemplate: "M01" }))?.code).toBe("M02");
     expect(nextTemplate(withAlt, lead({ lastTemplate: "M09" }))?.code).toBe("M02");
+  });
+
+  // Partner-style audience: the LinkedIn path opens with a connect note, the
+  // email path with "Message 1" on day 1, and the after-reply message (day 0)
+  // is on both channels.
+  const partner = [
+    tpl("P1", 0, 1, { audience: "D", step: "Connect note", stage: "Open" }),
+    tpl("P2", 1, 2, { audience: "D", channel: "LinkedIn / Email", step: "Message 1", stage: "Pitch" }),
+    tpl("P3", 4, 3, { audience: "D", channel: "LinkedIn / Email", stage: "Nudge" }),
+    tpl("P4", 0, 4, { audience: "D", channel: "LinkedIn / Email", step: "After they reply", stage: "After reply" }),
+  ];
+
+  it("opens an email lead with its opener, not with the after-reply message", () => {
+    expect(nextTemplate(partner, lead({ audience: "D", channel: "Email" }))?.code).toBe("P2");
+    expect(nextTemplate(partner, lead({ audience: "D", channel: "LinkedIn" }))?.code).toBe("P1");
+    // still offered by hand: the after-reply message stays in the lead's list
+    expect(sequenceFor(partner, lead({ audience: "D", channel: "Email" })).map((t) => t.code)).toContain("P4");
+  });
+
+  it("suggests nothing when the channel has no opener, then follows on from a hand-picked one", () => {
+    const collab = [
+      tpl("E1", 0, 1, { audience: "E", channel: "Instagram", stage: "Open" }),
+      tpl("E2", 1, 2, { audience: "E", step: "Message 1", stage: "Pitch" }),
+      tpl("E3", 4, 3, { audience: "E", channel: "Any", stage: "Nudge" }),
+      tpl("E4", 0, 4, { audience: "E", channel: "Any", step: "After they reply", stage: "After reply" }),
+    ];
+    expect(nextTemplate(collab, lead({ audience: "E", channel: "Email" }))).toBeUndefined();
+    expect(nextTemplate(collab, lead({ audience: "E", channel: "Email", lastTemplate: "E2" }))?.code).toBe("E3");
+  });
+
+  it("keeps after-reply messages for a lead who replied", () => {
+    const cafe = [tpl("A1", 0, 1, { audience: "A", channel: "WhatsApp", step: "After they reply", stage: "After reply" })];
+    expect(nextTemplate(cafe, lead({ audience: "A", channel: "WhatsApp", replied: true }))?.code).toBe("A1");
+    expect(nextTemplate(cafe, lead({ audience: "A", channel: "WhatsApp" }))).toBeUndefined();
+  });
+
+  it("never plans an after-reply message as a cold follow-up", () => {
+    const withLateReply = [...partner, tpl("P5", 2, 5, { audience: "D", channel: "Email", step: "Trial check-in", stage: "Onboard" })];
+    const after = afterSend(lead({ audience: "D", channel: "Email" }), withLateReply[1], withLateReply, "2026-12-01");
+    expect(after.nextFollowUp).toBe("2026-12-05"); // P3 on day 4, not P5 on day 2
   });
 
   it("counts the next follow-up from the first touch", () => {

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.26.1";
+export const CURRENT_VERSION = "3.26.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.26.2",
+    bump: "patch",
+    date: "2026-12-07",
+    title: "Outreach: the first suggested message fits the lead's channel",
+    items: [
+      "Saved messages now carry a funnel stage (warm-up, open, pitch, proof, nudge, break-up, after reply, close, onboard), read from a new Stage column in the Templates database and returned by Claude's list_templates tool.",
+      "Until a lead replies, the suggested next message never comes from the after-reply, close or onboarding messages, and the first one must be a warm-up, an opener or a pitch. Partner and investor leads reached by email now start on their first email instead of the after-reply message.",
+      "When an audience has no opening message on the lead's channel, nothing is pre-selected and Claude's draft tool asks which message to use, instead of proposing a follow-up or a reply to send cold. Every message can still be picked by hand.",
+      "Follow-up dates before a reply are planned only from cold-sequence messages.",
+    ],
+  },
   {
     version: "3.26.1",
     bump: "patch",

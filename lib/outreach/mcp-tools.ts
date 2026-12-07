@@ -246,7 +246,7 @@ export function registerOutreachTools(server: McpServer) {
   }, ({ audience, client, includeInactive }) => run(async () =>
     (await listTemplates())
       .filter((t) => (includeInactive || t.active) && (!audience || t.audience === audience) && (!client || t.client === client || t.product.includes(client)))
-      .map((t) => ({ code: t.code, audience: t.audience, product: t.product, channel: t.channel, step: t.step, day: t.day, lang: t.lang, message: t.message, notes: t.notes }))));
+      .map((t) => ({ code: t.code, audience: t.audience, product: t.product, channel: t.channel, step: t.step, stage: t.stage, day: t.day, lang: t.lang, message: t.message, notes: t.notes }))));
 
   server.registerTool("draft_message", {
     title: "Draft the next message for a lead",
@@ -259,7 +259,8 @@ export function registerOutreachTools(server: McpServer) {
     const templates = await listTemplates();
     const template = templateCode ? templates.find((t) => t.code === templateCode.toUpperCase()) : nextTemplate(templates, lead);
     if (!template) {
-      throw new OutreachError(templateCode ? `No saved message ${templateCode}.` : `No next message for this lead. Its sequence: ${sequenceFor(templates, lead).map((t) => t.code).join(", ") || "none (set the lead's audience and channel)"}.`);
+      const opener = !lead.lastTemplate && !lead.replied && lead.channel ? ` Audience ${lead.audience} has no opening message on ${lead.channel}: ask the person which one to use and pass its templateCode.` : "";
+      throw new OutreachError(templateCode ? `No saved message ${templateCode}.` : `No next message for this lead.${opener} Its sequence: ${sequenceFor(templates, lead).map((t) => t.code).join(", ") || "none (set the lead's audience and channel)"}.`);
     }
     const text = fillTemplate(template.message, lead);
     return {

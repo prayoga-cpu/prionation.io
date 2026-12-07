@@ -60,19 +60,29 @@ export function sequenceFor(templates: readonly Template[], lead: Pick<Lead, "au
     .sort((a, b) => a.day - b.day || a.order - b.order);
 }
 
+/** Stages written for someone who has already answered (see STAGES in ./types). */
+const AFTER_REPLY_STAGES: ReadonlySet<string> = new Set(["After reply", "Close", "Onboard"]);
+/** Stages a first message can be; "" keeps messages nobody staged usable as before. */
+const OPENING_STAGES: ReadonlySet<string> = new Set(["", "Warm-up", "Open", "Pitch"]);
+export const isAfterReply = (t: Pick<Template, "stage">) => AFTER_REPLY_STAGES.has(t.stage);
+
 /**
  * The message to send after the last one ("" = nothing sent yet): the first
  * one planned for a later day. Messages on the same day are alternatives (a
  * French connect note, a note for an existing connection), not a next step.
+ *
+ * Until the lead replies, messages written for after a reply are left out and
+ * the first message must be an opener: an audience with no opener on the
+ * lead's channel gets no suggestion rather than a follow-up or a reply sent
+ * cold. Every message stays in sequenceFor, so it can still be picked by hand.
  */
 export function nextTemplate(
   templates: readonly Template[],
-  lead: Pick<Lead, "audience" | "channel" | "lastTemplate">,
+  lead: Pick<Lead, "audience" | "channel" | "lastTemplate" | "replied">,
 ): Template | undefined {
-  const seq = sequenceFor(templates, lead);
-  if (!lead.lastTemplate) return seq[0];
-  const last = templates.find((t) => t.code === lead.lastTemplate);
-  if (!last) return seq[0];
+  const seq = sequenceFor(templates, lead).filter((t) => lead.replied || !isAfterReply(t));
+  const last = lead.lastTemplate ? templates.find((t) => t.code === lead.lastTemplate) : undefined;
+  if (!last) return lead.replied ? seq[0] : seq.find((t) => OPENING_STAGES.has(t.stage));
   return seq.find((t) => t.day > last.day);
 }
 
