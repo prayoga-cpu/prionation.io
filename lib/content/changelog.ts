@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.27.1";
+export const CURRENT_VERSION = "3.28.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.28.0",
+    bump: "minor",
+    date: "2026-12-08",
+    title: "Outreach: send from your own Gmail",
+    items: [
+      "A new Sending page in the outreach dashboard connects each person's own Gmail with Google's sign-in (permission to send, and to read so replies are spotted). The connection is kept encrypted.",
+      "Emails can go out from a \"Send mail as\" address Gmail has verified, so a personal Gmail sends as an address on our own domains, which only forward mail. Each client gets its own From address, guessed from the domain and changeable on the page.",
+      "On the Leads list, Send with Gmail approves the ticked leads' ready drafts into a queue. A job running every minute sends them, one a minute per mailbox, and logs each send like any other. Leads without a ready draft, already queued, or who replied are left out, with the reason.",
+      "Before each email goes, the lead is checked again: one who replied, was marked do not contact, was archived or got a message another way since it was approved is skipped. A draft signed by one person is never sent from the other's mailbox. Sending can be paused and resumed.",
+      "Every ten minutes the job reads the mailbox for answers from leads only: an answer is logged and stops the follow-ups, a plain \"no\" or stop request marks the lead do not contact, and a bounce stops the follow-ups with a note.",
+      "The lead page's composer has a Send now from Gmail button once your Gmail is connected.",
+      "Off until the Google sign-in app and the job secret are added to the site's settings.",
+    ],
+  },
   {
     version: "3.27.1",
     bump: "patch",

@@ -11,10 +11,11 @@ import { SubmitButton } from "./SubmitButton";
 // the [brackets] they can, you fix the rest, then send it your way and log it.
 // Copying and opening the mail app change nothing; only the three buttons at
 // the bottom record a send. A draft written ahead of time for this lead
-// (`ready`, see readyDraft) opens instead of the filled-in message.
+// (`ready`, see readyDraft) opens instead of the filled-in message. With the
+// person's Gmail connected (`gmail`), one button sends it from there and logs it.
 export function Composer({
-  lead, templates, suggested, options, ready = "",
-}: { lead: Lead; templates: Template[]; suggested: string; options: SendOption[]; ready?: string }) {
+  lead, templates, suggested, options, ready = "", gmail = null,
+}: { lead: Lead; templates: Template[]; suggested: string; options: SendOption[]; ready?: string; gmail?: { from: string } | null }) {
   const textFor = (c: string) => {
     if (ready && c === lead.draftTemplate) return ready;
     const t = templates.find((x) => x.code === c);
@@ -75,6 +76,21 @@ export function Composer({
         {lead.profileUrl && <a href={lead.profileUrl} target="_blank" rel="noopener noreferrer" className={btnGhostCls}>Open profile ↗</a>}
         {opt("Mailbox")?.allowed && <a href={mailto} className={btnGhostCls}>Open in my mail app ↗</a>}
       </div>
+
+      {gmail && (
+        <div className="border-t border-line pt-4">
+          <SubmitButton
+            name="via" value="Gmail" disabled={!text.trim() || left.length > 0 || !subject} className={btnCls} pending="Sending…"
+            confirm={`Send this email to ${lead.email} from ${gmail.from} now?`}
+          >
+            Send now from Gmail
+          </SubmitButton>
+          <p className="mt-2 text-[12px] text-muted break-words">
+            From {gmail.from}. Sent at once and logged; the next follow-up date is set for you.
+            {!subject && " Start the text with a “Subject:” line first."}
+          </p>
+        </div>
+      )}
 
       <div className="border-t border-line pt-4">
         <p className="mb-3 text-[13px] text-soft">After you sent it, record it. The next follow-up date is set for you.</p>

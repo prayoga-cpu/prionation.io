@@ -2,15 +2,16 @@
 
 import { useRef, useState, type ReactNode } from "react";
 import { SubmitButton } from "./SubmitButton";
-import { btnGhostCls, checkCls } from "./ui";
+import { btnCls, btnGhostCls, checkCls } from "./ui";
 
 // The select-and-act bar of the Leads table. The table itself stays a server
 // component: its rows carry <input type="checkbox" name="id">, and this form
 // only watches them. Archive hides leads and can be undone; Delete moves them
-// to the Notion trash and asks first.
+// to the Notion trash and asks first. With the person's Gmail connected,
+// "Send with Gmail" approves the ticked leads' ready drafts for the queue.
 export function BulkForm({
-  action, view, total, children,
-}: { action: (f: FormData) => void | Promise<void>; view: "active" | "archived"; total: number; children: ReactNode }) {
+  action, view, total, gmail = false, children,
+}: { action: (f: FormData) => void | Promise<void>; view: "active" | "archived"; total: number; gmail?: boolean; children: ReactNode }) {
   const ref = useRef<HTMLFormElement>(null);
   const [count, setCount] = useState(0);
   const boxes = () => Array.from(ref.current?.querySelectorAll<HTMLInputElement>('input[name="id"]') ?? []);
@@ -41,6 +42,14 @@ export function BulkForm({
           style={{ bottom: "calc(68px + env(safe-area-inset-bottom))" }}
         >
           <span className="px-2 text-[14px] text-white" aria-live="polite">{count} selected</span>
+          {gmail && view === "active" && (
+            <SubmitButton
+              name="command" value="gmail" pending="Approving…" className={btnCls}
+              confirm={`Approve the ready drafts of ${count} lead${count === 1 ? "" : "s"}? They go out from your Gmail, one a minute. Leads without a ready draft are left out.`}
+            >
+              Send with Gmail
+            </SubmitButton>
+          )}
           <SubmitButton name="command" value={view === "archived" ? "restore" : "archive"} className={btnGhostCls} pending="Working…">
             {view === "archived" ? "Restore" : "Archive"}
           </SubmitButton>

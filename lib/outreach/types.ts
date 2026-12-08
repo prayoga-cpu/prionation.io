@@ -24,7 +24,7 @@ export const WIN_OUTCOMES = ["Call booked", "Free page", "Trial", "Sprint sold",
 export const POST_STATUSES = ["Draft", "Approved", "Posted", "Dropped"] as const;
 export const POST_CHANNELS = ["LinkedIn", "Discord", "Instagram", "Facebook", "Other"] as const;
 export const LANGS = ["EN", "FR", "ID"] as const;
-export const SENT_VIA = ["Mailbox", "Resend", "Copy", "Claude", "Website"] as const;
+export const SENT_VIA = ["Mailbox", "Gmail", "Resend", "Copy", "Claude", "Website"] as const;
 
 /** How a lead got into the list. "Claude · checked scrape" passed the scraping gate (lib/outreach/gate.ts). */
 export const ADDED_VIA = ["Dashboard", "Claude · checked scrape", "Claude · manual", "Import", "Website form"] as const;

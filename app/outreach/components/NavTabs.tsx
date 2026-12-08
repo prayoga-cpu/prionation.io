@@ -20,6 +20,7 @@ const TABS: Tab[] = [
   { href: "/outreach/searches", label: "Searches", icon: svg("M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM20 20l-4-4") },
   { href: "/outreach/templates", label: "Messages", icon: svg("M4 6.5h16v11H4zM4 7l8 6 8-6") },
   { href: "/outreach/posts", label: "Posts", icon: svg("M5 19h14M7 15l9.5-9.5 2.5 2.5L9.5 17.5 6.5 18z") },
+  { href: "/outreach/sending", label: "Sending", icon: svg("M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z") },
   { href: "/outreach/metrics", label: "Metrics", icon: svg("M5 19V11M12 19V5M19 19v-5") },
   { href: "/outreach/claude", label: "Claude", icon: svg("M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6") },
 ];

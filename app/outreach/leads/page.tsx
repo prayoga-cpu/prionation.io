@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { requireInternal } from "@/lib/outreach/session";
 import { listLeads, listTemplates } from "@/lib/outreach/notion";
+import { getMailbox } from "@/lib/outreach/gmail";
 import { LEAD_SORT_NAMES, inView, leadMatches, readyDraft, sortLeads } from "@/lib/outreach/logic";
 import { ADDED_VIA, AUDIENCES, CLIENTS, MARKETS, OUTCOMES, isFromClaude } from "@/lib/outreach/types";
 import { addLeadAction, bulkLeadsAction } from "../actions";
@@ -24,7 +25,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
   const user = await requireInternal("/outreach/leads");
   const sp = await searchParams;
   const archivedView = sp.show === "archived";
-  const [everything, templates] = await Promise.all([listLeads("all"), listTemplates()]);
+  const [everything, templates, box] = await Promise.all([listLeads("all"), listTemplates(), getMailbox(user.email).catch(() => null)]);
   // Leads with a draft written ahead of time that is still their next message.
   const ready = new Set(everything.filter((l) => readyDraft(templates, l)).map((l) => l.id));
   const activeCount = inView(everything, "active").length;
@@ -81,7 +82,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
       {leads.length === 0 ? (
         <p className="text-muted text-[14px] py-8">No lead matches. Add one above, or ask Claude to add the ones you found.</p>
       ) : (
-        <BulkForm action={bulkLeadsAction} view={archivedView ? "archived" : "active"} total={leads.length}>
+        <BulkForm action={bulkLeadsAction} view={archivedView ? "archived" : "active"} total={leads.length} gmail={Boolean(box && !box.broken)}>
         <div className={tableWrapCls}>
           <table className={stackCls}>
             <thead><tr className="border-b border-line">

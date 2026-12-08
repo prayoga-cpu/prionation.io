@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireInternal } from "@/lib/outreach/session";
 import { getLead, listTemplates, listTouches } from "@/lib/outreach/notion";
+import { fromFor, getMailbox } from "@/lib/outreach/gmail";
 import { nextTemplate, readyDraft, sendOptions, sequenceFor } from "@/lib/outreach/logic";
 import { AUDIENCE_LABEL, OUTCOMES } from "@/lib/outreach/types";
 import { leadCommandAction, replyAction, updateLeadAction } from "../../actions";
@@ -32,7 +33,9 @@ export default async function LeadPage({
   const sp = await searchParams;
   const lead = await getLead(id);
   if (!lead) notFound();
-  const [templates, touches] = await Promise.all([listTemplates(), listTouches(lead.id)]);
+  const [templates, touches, box] = await Promise.all([listTemplates(), listTouches(lead.id), getMailbox(user.email).catch(() => null)]);
+  // "Send now from Gmail" shows once this person's Gmail is connected and working.
+  const gmail = box && !box.broken && lead.email ? { from: fromFor(box, lead.client).email } : null;
 
   // The messages for this lead's audience first, then the rest, so an unusual
   // choice is possible but the expected one is on top.
@@ -80,7 +83,7 @@ export default async function LeadPage({
               {lead.doNotContact ? (
                 <p className="text-[14px] text-soft">This lead asked not to be contacted. Nothing can be sent or logged.</p>
               ) : (
-                <Composer lead={lead} templates={[...sequence, ...others]} suggested={ready ? lead.draftTemplate : (next?.code ?? "")} options={sendOptions(lead)} ready={ready} />
+                <Composer lead={lead} templates={[...sequence, ...others]} suggested={ready ? lead.draftTemplate : (next?.code ?? "")} options={sendOptions(lead)} ready={ready} gmail={gmail} />
               )}
             </div>
           </Card>

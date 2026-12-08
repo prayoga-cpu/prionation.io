@@ -7,7 +7,10 @@ import { requireInternal } from "@/lib/outreach/session";
 import {
   OutreachError, addLead, archiveLeads, cancelLeadFollowups, deleteLeads, logReply, logSend, markDoNotContact, pushToPipeline, sendByResend,
 } from "@/lib/outreach/service";
-import { createPost, updateLead, updatePost, updateTemplate } from "@/lib/outreach/notion";
+import { createPost, listLeads, updateLead, updatePost, updateTemplate } from "@/lib/outreach/notion";
+import {
+  approveReadyDrafts, clearFinished, disconnect, refreshAddresses, removeFromQueue, sendFromGmail, setFromAddress, setPaused, tick,
+} from "@/lib/outreach/gmail";
 import { splitSubject, today } from "@/lib/outreach/logic";
 import type { LeadInput, Touch } from "@/lib/outreach/types";
 
@@ -77,6 +80,10 @@ export async function sendAction(f: FormData) {
   const templateCode = str(f, "templateCode") || undefined;
   await run(`/outreach/leads/${id}`, async () => {
     if (!body) throw new OutreachError("The message is empty.");
+    if (via === "Gmail") {
+      await sendFromGmail({ user: user.email, owner: user.owner, leadId: id, text: body, templateCode });
+      return "Sent from your Gmail and logged.";
+    }
     if (via === "Resend") {
       const { subject, body: text } = splitSubject(body);
       await sendByResend({ leadId: id, subject: str(f, "subject") || subject, body: text, templateCode, by: user.owner });
@@ -112,15 +119,25 @@ export async function leadCommandAction(f: FormData) {
   });
 }
 
-/** The select-and-act bar on the Leads table: archive, restore or delete the ticked leads. */
+/**
+ * The select-and-act bar on the Leads table: archive, restore or delete the
+ * ticked leads, or approve their ready drafts for sending from your Gmail.
+ */
 export async function bulkLeadsAction(f: FormData) {
-  await requireInternal();
-  const ids = [...new Set(f.getAll("id").map(String).filter((v) => v.length >= 10 && v.length <= 60))].slice(0, 100);
+  const user = await requireInternal();
   const command = str(f, "command");
-  const back = str(f, "view") === "archived" ? "/outreach/leads?show=archived" : "/outreach/leads";
+  const ids = [...new Set(f.getAll("id").map(String).filter((v) => v.length >= 10 && v.length <= 60))].slice(0, command === "gmail" ? 300 : 100);
+  const back = command === "gmail" ? "/outreach/sending" : str(f, "view") === "archived" ? "/outreach/leads?show=archived" : "/outreach/leads";
   await run(back, async () => {
     if (ids.length === 0) throw new OutreachError("Tick at least one lead first.");
     const n = (count: number, verb: string) => `${count} lead${count === 1 ? "" : "s"} ${verb}.`;
+    if (command === "gmail") {
+      const wanted = new Set(ids);
+      const leads = (await listLeads("all")).filter((l) => wanted.has(l.id));
+      const { queued, skipped } = await approveReadyDrafts(user.email, user.owner, leads);
+      const why = skipped.slice(0, 6).map((s) => `${s.name} (${s.why})`).join("; ");
+      return `${queued} email${queued === 1 ? "" : "s"} approved: they go out from your Gmail one a minute.${skipped.length ? ` ${skipped.length} not queued: ${why}${skipped.length > 6 ? "; …" : ""}.` : ""}`;
+    }
     if (command === "archive") return n(await archiveLeads(ids, true), "archived");
     if (command === "restore") return n(await archiveLeads(ids, false), "restored");
     if (command === "delete") return `${n(await deleteLeads(ids), "deleted")} They stay in the Notion trash for 30 days.`;
@@ -173,5 +190,26 @@ export async function revokeClaudeAction(f: FormData) {
   await run("/outreach/claude", async () => {
     await revokeGrant(str(f, "id"));
     return "Connection removed. That Claude can no longer read or write here.";
+  });
+}
+
+// ─── Sending (Gmail) ───────────────────────────────────────────────────────
+
+export async function gmailCommandAction(f: FormData) {
+  const user = await requireInternal("/outreach/sending");
+  const command = str(f, "command");
+  await run("/outreach/sending", async () => {
+    if (command === "disconnect") { await disconnect(user.email); return "Gmail disconnected. Emails still in the queue wait until it is connected again."; }
+    if (command === "refresh") { const box = await refreshAddresses(user.email); return `${box.sendAs.length} address${box.sendAs.length === 1 ? "" : "es"} found in this Gmail.`; }
+    if (command === "from") { await setFromAddress(user.email, str(f, "client"), str(f, "email")); return `${str(f, "client")} emails now go out from ${str(f, "email")}.`; }
+    if (command === "pause") { await setPaused(true); return "Sending paused. Nothing goes out until you resume."; }
+    if (command === "resume") { await setPaused(false); return "Sending resumed."; }
+    if (command === "remove") { await removeFromQueue(str(f, "item")); return "Removed from the queue."; }
+    if (command === "clear") { const n = await clearFinished(); return `${n} finished email${n === 1 ? "" : "s"} cleared from the list.`; }
+    if (command === "run") {
+      const r = await tick(true);
+      return [r.send, ...r.replies].filter(Boolean).join(" · ") || "Nothing to do.";
+    }
+    throw new OutreachError("Unknown command.");
   });
 }
