@@ -12,6 +12,7 @@ import { LeadFields } from "../components/LeadFields";
 import { LeadFilters, type FilterDef } from "../components/LeadFilters";
 import { Badge, Notice, PageTitle, Select, btnCls, btnGhostCls, checkCls, inputCls, outcomeTone, stackCls, tableWrapCls, tdCls, thCls } from "../components/ui";
 import { SubmitButton } from "../components/SubmitButton";
+import { REMEMBERED_PARAMS, viewOf } from "@/lib/ui/view-memory";
 
 export const dynamic = "force-dynamic";
 
@@ -50,12 +51,15 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
     { key: "draft", label: "Draft", blank: "Any draft", options: ["Ready"] },
   ];
   const sortName = sp.sort && LEAD_SORT_NAMES.includes(sp.sort as never) ? sp.sort : LEAD_SORT_NAMES[0];
+  // Active and Archived are two lists under the same filters: switching keeps the search, the sort and the filters.
+  const view = viewOf(new URLSearchParams(Object.entries(sp).filter((e): e is [string, string] => typeof e[1] === "string")).toString(), REMEMBERED_PARAMS["/outreach/leads"]);
+  const listHref = (archived: boolean) => `/outreach/leads${[archived ? "show=archived" : "", view].filter(Boolean).map((p, i) => (i ? "&" : "?") + p).join("")}`;
 
   return (
     <Shell role={user.role}>
       <PageTitle title={archivedView ? "Archived leads" : "Leads"} sub={`${leads.length} of ${all.length} shown, sorted by ${sortName.toLowerCase()}. ${archivedView ? "Archived leads are hidden everywhere else. Restore them, or delete them for good." : "Website enquiries arrive here by themselves."}`} />
       <nav aria-label="Lead list" className="mb-4 flex flex-wrap gap-2">
-        {[["Active", activeCount, "/outreach/leads", !archivedView], ["Archived", archivedCount, "/outreach/leads?show=archived", archivedView]].map(([label, n, href, on]) => (
+        {[["Active", activeCount, listHref(false), !archivedView], ["Archived", archivedCount, listHref(true), archivedView]].map(([label, n, href, on]) => (
           <Link key={String(label)} href={String(href)} aria-current={on ? "page" : undefined} className={`${btnGhostCls} ${on ? "!border-accent !text-white" : ""}`}>{label} · {n}</Link>
         ))}
       </nav>
@@ -71,6 +75,7 @@ export default async function LeadsPage({ searchParams }: { searchParams: Promis
       </details>}
 
       <LeadFilters
+        key={`${archivedView}|${view}`}
         filters={filterDefs}
         values={{ client: sp.client, audience: sp.audience, market: sp.market, outcome: sp.outcome, via: sp.via, draft: sp.draft }}
         q={sp.q}

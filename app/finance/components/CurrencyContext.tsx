@@ -1,6 +1,7 @@
 "use client";
 
-import { createContext, useContext, useMemo, useState } from "react";
+import { createContext, useContext, useMemo } from "react";
+import { useRemembered } from "@/hooks/useRemembered";
 import type { Currency, FxRates } from "@/lib/finance/currency";
 import { formatMoney, formatMoneySigned } from "@/lib/finance/format";
 
@@ -13,6 +14,8 @@ type CurrencyContextValue = {
   formatSigned: (amountEur: number | null) => string;
 };
 
+const isCurrency = (v: string) => v === "EUR" || v === "USD" || v === "IDR";
+
 const CurrencyContext = createContext<CurrencyContextValue | null>(null);
 
 export function CurrencyProvider({
@@ -24,7 +27,9 @@ export function CurrencyProvider({
   fetchedAt: string;
   children: React.ReactNode;
 }) {
-  const [currency, setCurrency] = useState<Currency>("EUR");
+  // The chosen currency is kept in the browser. One whose live rate is missing today falls back to euros.
+  const [saved, setCurrency] = useRemembered<Currency>("finance:currency", "EUR", isCurrency);
+  const currency: Currency = saved !== "EUR" && rates[saved] === null ? "EUR" : saved;
 
   const value = useMemo<CurrencyContextValue>(
     () => ({
@@ -35,7 +40,7 @@ export function CurrencyProvider({
       format: (amountEur) => formatMoney(amountEur, currency, rates),
       formatSigned: (amountEur) => formatMoneySigned(amountEur, currency, rates),
     }),
-    [currency, rates, fetchedAt],
+    [currency, setCurrency, rates, fetchedAt],
   );
 
   return <CurrencyContext.Provider value={value}>{children}</CurrencyContext.Provider>;

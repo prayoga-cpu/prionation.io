@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { useScrollChrome } from "@/hooks/useScrollChrome";
 import { holdPageForSheet } from "@/lib/ui/sheet-lock";
+import { RememberedLink } from "@/components/internal/ViewMemory";
 
 type Tab = { href: string; label: string; icon: ReactNode };
 
@@ -68,14 +68,14 @@ export function NavTabs() {
         {TABS.map((t) => {
           const active = isActive(pathname, t.href);
           return (
-            <Link
+            <RememberedLink
               key={t.href}
               href={t.href}
               aria-current={active ? "page" : undefined}
               className={`rounded-full px-3.5 py-1.5 text-[13px] whitespace-nowrap transition-colors ${active ? "bg-white/10 text-white" : "text-muted hover:text-white"}`}
             >
               {t.label}
-            </Link>
+            </RememberedLink>
           );
         })}
       </nav>
@@ -91,10 +91,10 @@ export function NavTabs() {
             const active = isActive(pathname, t.href);
             return (
               <li key={t.href}>
-                <Link href={t.href} onClick={() => setMore(false)} aria-current={active ? "page" : undefined} className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] ${active ? "text-white" : "text-muted"}`}>
+                <RememberedLink href={t.href} onClick={() => setMore(false)} aria-current={active ? "page" : undefined} className={`flex min-h-[56px] flex-col items-center justify-center gap-0.5 text-[11px] ${active ? "text-white" : "text-muted"}`}>
                   <span className={active ? "text-accent" : ""}>{t.icon}</span>
                   {t.label}
-                </Link>
+                </RememberedLink>
               </li>
             );
           })}
@@ -124,10 +124,10 @@ export function NavTabs() {
           >
             {rest.map((t) => (
               <li key={t.href}>
-                <Link href={t.href} onClick={() => setMore(false)} aria-current={isActive(pathname, t.href) ? "page" : undefined} className={`flex min-h-[48px] items-center gap-3 rounded-xl px-3 text-[14px] sm:text-[15px] ${isActive(pathname, t.href) ? "bg-white/10 text-white" : "text-soft"}`}>
+                <RememberedLink href={t.href} onClick={() => setMore(false)} aria-current={isActive(pathname, t.href) ? "page" : undefined} className={`flex min-h-[48px] items-center gap-3 rounded-xl px-3 text-[14px] sm:text-[15px] ${isActive(pathname, t.href) ? "bg-white/10 text-white" : "text-soft"}`}>
                   <span className="text-muted">{t.icon}</span>
                   {t.label}
-                </Link>
+                </RememberedLink>
               </li>
             ))}
           </ul>

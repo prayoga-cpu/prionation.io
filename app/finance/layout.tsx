@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "../globals.css";
+import { ViewMemory } from "@/components/internal/ViewMemory";
 
 // /finance is a sibling of app/[locale], not nested inside it — it needs its
 // own root layout (<html>/<body>). Internal tool, English-only, no next-intl.
@@ -55,6 +56,7 @@ export default function FinanceRootLayout({
         suppressHydrationWarning
         className="bg-bg text-white font-sans antialiased min-h-screen"
       >
+        <ViewMemory />
         {children}
       </body>
     </html>

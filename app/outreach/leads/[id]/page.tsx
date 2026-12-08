@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { RememberedLink } from "@/components/internal/ViewMemory";
 import { notFound } from "next/navigation";
 import { requireInternal } from "@/lib/outreach/session";
 import { getLead, listTemplates, listTouches } from "@/lib/outreach/notion";
@@ -50,7 +51,7 @@ export default async function LeadPage({
   return (
     <Shell role={user.role}>
       <div className="pt-8 pb-6">
-        <Link href="/outreach/leads" className="inline-flex min-h-[44px] items-center text-[14px] text-muted hover:text-white">← Leads</Link>
+        <RememberedLink href="/outreach/leads" className="inline-flex min-h-[44px] items-center text-[14px] text-muted hover:text-white">← Leads</RememberedLink>
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <h1 className="font-sans font-extrabold text-[20px] sm:text-[26px] tracking-[-0.02em] break-words">{lead.name}</h1>
           {lead.doNotContact ? <Badge tone="bad">Do not contact</Badge> : <Badge tone={outcomeTone(lead.outcome)}>{lead.outcome || "Not contacted"}</Badge>}

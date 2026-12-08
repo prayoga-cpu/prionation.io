@@ -1,24 +1,29 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
+import { useRemembered } from "@/hooks/useRemembered";
 import { formatDate } from "@/lib/finance/format";
 import type { Transaction } from "@/lib/finance/notion/types";
 import { useCurrency } from "./CurrencyContext";
 import { ExpandableText } from "./ExpandableText";
 
 type SortKey = "date" | "amountEur" | "name";
+const isSortKey = (v: string) => v === "date" || v === "amountEur" || v === "name";
 
 export function LedgerTable({ transactions }: { transactions: Transaction[] }) {
   const { currency, format } = useCurrency();
-  const [query, setQuery] = useState("");
-  const [typeFilter, setTypeFilter] = useState<string>("all");
-  const [sortKey, setSortKey] = useState<SortKey>("date");
-  const [sortDesc, setSortDesc] = useState(true);
+  // Search, type and sort are kept in the browser: a reload shows the ledger as it was left.
+  const [query, setQuery] = useRemembered<string>("finance:ledger:q", "");
+  const [savedType, setTypeFilter] = useRemembered<string>("finance:ledger:type", "all");
+  const [sortKey, setSortKey] = useRemembered<SortKey>("finance:ledger:sort", "date", isSortKey);
+  const [sortDesc, setSortDesc] = useRemembered<boolean>("finance:ledger:desc", true);
 
   const types = useMemo(
     () => ["all", ...new Set(transactions.map((t) => t.type).filter((v): v is string => !!v))],
     [transactions],
   );
+  // A remembered type that the ledger no longer contains shows everything instead of nothing.
+  const typeFilter = types.includes(savedType) ? savedType : "all";
 
   const rows = useMemo(() => {
     let filtered = transactions;

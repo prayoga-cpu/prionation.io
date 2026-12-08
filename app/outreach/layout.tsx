@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "../globals.css";
+import { ViewMemory } from "@/components/internal/ViewMemory";
 
 // /outreach is the internal sales and distribution workspace. Like /finance it
 // sits outside app/[locale] (English-only, no next-intl), has its own root
@@ -47,6 +48,7 @@ export default function OutreachRootLayout({ children }: { children: React.React
   return (
     <html lang="en" className={`${rubik.variable} ${pressStart2P.variable}`}>
       <body suppressHydrationWarning className="bg-bg text-white font-sans antialiased min-h-screen">
+        <ViewMemory />
         {children}
       </body>
     </html>

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.28.0";
+export const CURRENT_VERSION = "3.28.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.28.1",
+    bump: "patch",
+    date: "2026-12-08",
+    title: "Internal dashboards remember where you were",
+    items: [
+      "Outreach and Finance pages reopen as you left them, also after a reload or a closed tab: the same scroll position, and on Leads the same search, sort and filters.",
+      "The Leads tab, the \"← Leads\" link on a lead and the list shown after a bulk action all come back to the filtered list at the row you were on. Changing a filter starts the new list at the top.",
+      "Active and Archived keep the search, sort and filters when you switch between them.",
+      "The activity filters on the Claude page are remembered too. In Finance, the chosen currency and the ledger's search, type and sort are kept.",
+      "Kept in the browser you use, per page. No change to sizes or layout, on phones or desktop.",
+    ],
+  },
   {
     version: "3.28.0",
     bump: "minor",
