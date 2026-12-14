@@ -360,9 +360,9 @@ export const pagesEn: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "What a custom system costs",
-      seoTitle: "Custom software cost: what you really pay · PRIONATION",
+      seoTitle: "How much does custom software cost? The 3 bills to expect · PRIONATION",
       metaDescription:
-        "What decides the price of a system that replaces your spreadsheets, what you keep paying after launch, and how to get a fixed price before you commit. Starts with a €300 sprint.",
+        "What you pay for in custom business software, what pushes the price up, what you pay after launch, and how to get a fixed price first. Start with a €300 sprint.",
       badge: "Guide · Cost",
       tldr: "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before.",
       h1: "What custom software costs: a custom operations system, explained",
@@ -451,9 +451,9 @@ export const pagesEn: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Scoping your system",
-      seoTitle: "How to write a software project brief · PRIONATION",
+      seoTitle: "Software project brief: a one-page template in 6 parts · PRIONATION",
       metaDescription:
-        "A one-page brief any owner can write before talking to a developer: the job, the people, the data, the tools, the rules and the date. With a good and a vague example.",
+        "Write a brief that gets you comparable quotes: the six parts of a one-page brief, a clear example next to a vague one, and what to leave out of version one.",
       badge: "Guide · Scoping",
       tldr: "Before you talk to a developer, write one page with six parts: the job you want to fix, the people who do it, the data it uses, the tools it must keep working with, the rules that cannot break, and the date it matters. You do not need technical knowledge to write it. A clear page gets you a faster start, a price you can compare, and a first version your team will use.",
       h1: "How to write a software project brief for a system that replaces your spreadsheets",
@@ -551,9 +551,9 @@ export const pagesEn: LocalePages = {
 
     "fixed-price-vs-hourly-custom-software": {
       navLabel: "Fixed price vs hourly",
-      seoTitle: "Fixed price vs hourly for custom software · PRIONATION",
+      seoTitle: "Fixed price or hourly for custom software: who pays for delays? · PRIONATION",
       metaDescription:
-        "Who carries the risk when the work takes longer than planned, when hourly is the right choice, and what makes a fixed price for custom software one you can trust.",
+        "Who carries the risk when a project runs long, when hourly is fair, what makes a fixed price trustworthy and how changes should be handled. Start with a €300 sprint.",
       badge: "Guide · Pricing models",
       tldr: "With hourly billing, you pay more when the work takes longer. With a fixed price, the developer does. A fixed price is the safer choice for a first version you can describe, but only when it is given after the developer has seen your data and tools. Hourly or monthly billing suits small fixes and ongoing changes, where nobody can say in advance what will be needed.",
       h1: "Fixed price vs hourly for custom software",
@@ -648,9 +648,9 @@ export const pagesEn: LocalePages = {
 
     "move-off-airtable-to-your-own-system": {
       navLabel: "Moving off Airtable",
-      seoTitle: "Airtable alternative: when to move to your own system · PRIONATION",
+      seoTitle: "Outgrown Airtable? The signs, the alternatives and how to move · PRIONATION",
       metaDescription:
-        "The signs you have outgrown Airtable, your options besides building your own, and how to move one job at a time without stopping the business. Starts with a €300 sprint.",
+        "The signs you have outgrown Airtable, the alternatives besides building, and how to move one job at a time without stopping the business. Start with a €300 sprint.",
       badge: "Guide · Migration",
       tldr: "Stay on Airtable while one person can still explain every table and your automations rarely break. Start planning a move when nobody wants to touch the base, when your team works around it, when customers or partners need to use it, or when the rules have become too complicated for formulas. Move one job at a time, keep the old base running until the numbers match, and keep the tools that still work. A PRIONATION Blueprint Sprint is a two-week, €300 way to see what your own system would look like before you commit.",
       h1: "Moving off Airtable: when to leave, what to move and what to keep",
@@ -737,9 +737,9 @@ export const pagesEn: LocalePages = {
 
     "custom-software-for-small-business": {
       navLabel: "Custom software for small business",
-      seoTitle: "Custom software for small business: how it works · PRIONATION",
+      seoTitle: "Custom software for a small business: when it pays off · PRIONATION",
       metaDescription:
-        "What custom software means for a business of 20 to 200 people, when it is worth it, what you should receive and the questions to ask any developer. Starts with a €300 sprint.",
+        "When custom software is worth it for a business of 20 to 200 people, when it is not, what you should receive and what to ask any developer. Start with a €300 sprint.",
       badge: "Guide · Getting started",
       tldr: "Custom software for a business of 20 to 200 people is a system built around how you already work: one place for orders, stock, jobs, staff and reports, instead of spreadsheets and too many tools. It is worth it when your way of working is what makes you different. It should come in steps you can stop at, with your code and accounts handed over. At PRIONATION the steps are a two-week Blueprint Sprint for €300, a one-month MVP Launch at a fixed price given after the demo, and an optional Development Partner step.",
       h1: "Custom software for a business of 20 to 200 people: what you get and how it works",
@@ -818,9 +818,9 @@ export const pagesEn: LocalePages = {
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel to web app",
-      seoTitle: "Excel to web app: 3 ways, and what to move first · PRIONATION",
+      seoTitle: "Excel to web app: 3 ways, plus a free 1-minute check · PRIONATION",
       metaDescription:
-        "Excel to web app: the signs your spreadsheet has outgrown Excel, three ways to turn it into a web app, and what to move first.",
+        "Answer 8 questions to see if your spreadsheet should stay a sheet, move to a converter or become an app. Then the signs, three ways to do it and what to move first.",
       badge: "Guide · Excel to app",
       tldr: "You can turn a spreadsheet into a web app in three ways: a converter that puts screens on your existing sheet, a no-code database, or a system built around the job the sheet does. The first two are quick and fit one person's lists. The third fits when several people, rules and tools depend on the sheet. Whichever you choose, do not copy the columns screen by screen. Write down the job the sheet does, move that job with its rules, and keep the old sheet read-only until the numbers match.",
       h1: "Turn your Excel spreadsheet into a web app: three ways, and what to move first",
@@ -916,9 +916,9 @@ export const pagesEn: LocalePages = {
 
     "mvp-first-version-of-your-system": {
       navLabel: "MVP vs prototype",
-      seoTitle: "What an MVP is, and what to put in yours · PRIONATION",
+      seoTitle: "What is an MVP? What goes in version one, and what stays out · PRIONATION",
       metaDescription:
-        "What a minimum viable product means for a system that replaces your spreadsheets, how it differs from a prototype, and what belongs in the first version.",
+        "An MVP in plain words: how it differs from a prototype, what belongs in the first version of your system, what does not, and how to know it worked.",
       badge: "Guide · First version",
       tldr: "An MVP, or minimum viable product, is the first version of a system that real people use for real work. A prototype only shows how the system could look and behave. For an owner replacing spreadsheets, the right MVP handles the one job that hurts most from start to finish, keeps the tools that already work, and leaves everything else for later. At PRIONATION the prototype is the working demo at the end of the €300 Blueprint Sprint, and the MVP is the one-month MVP Launch, at a fixed price given after that demo.",
       h1: "What an MVP is for a business system, and how it differs from a prototype",
@@ -992,9 +992,9 @@ export const pagesEn: LocalePages = {
 
     "erp-or-custom-software-for-small-business": {
       navLabel: "ERP or custom system",
-      seoTitle: "Do you need an ERP? ERP vs a custom system · PRIONATION",
+      seoTitle: "Do you need an ERP? Signs it fits, and signs it won't · PRIONATION",
       metaDescription:
-        "What an ERP is, when a business of 20 to 200 people needs one, when it will not fit how you work, and how a custom system can sit beside the tools you keep.",
+        "What an ERP is, the signs a business of 20 to 200 people needs one, the signs it will not fit, and the questions to ask before you buy.",
       badge: "Guide · ERP",
       tldr: "An ERP is one packaged system that runs several back-office jobs together, such as accounting, stock, purchasing and orders. It fits when your way of working is close to the standard one it was built for. It fits badly when your team keeps working around it in spreadsheets. In that case a system built for your own workflow, connected to the accounting tool you already use, can be a better choice than bending your business to a large ERP. According to Eurostat, 41% of small EU enterprises used ERP software in 2025, against 89% of large ones.",
       h1: "Do you need an ERP? ERP or custom software for a business of 20 to 200 people",
@@ -1062,8 +1062,8 @@ export const pagesEn: LocalePages = {
 
     "custom-software-development-steps": {
       "navLabel": "Steps to custom software",
-      "seoTitle": "Custom software development: the steps, for owners · PRIONATION",
-      "metaDescription": "The six steps of a custom software project seen from the owner's side: what you do, what you receive and what to check at each one.",
+      "seoTitle": "Custom software development: the 6 steps, from the owner's side · PRIONATION",
+      "metaDescription": "What you do, what you receive and what to check at each of the six steps of a custom software project, so you never pay for the next step blind.",
       "badge": "Guide · Process",
       "tldr": "A custom software project has six steps: describe the job, map data and tools, see a working demo, build the first version, move the data and train the team, then run and improve it. Most guides describe these steps for the developer. This one describes them for the owner: what you do, what you receive and what to check before you pay for the next step. The step that protects you most is the demo, because it comes before the large commitment.",
       "h1": "Custom software development: the six steps, from the owner's side",
@@ -1182,8 +1182,8 @@ export const pagesEn: LocalePages = {
 
     "custom-erp-for-small-business": {
       "navLabel": "Custom ERP",
-      "seoTitle": "Custom ERP for a small business: buy, extend or build · PRIONATION",
-      "metaDescription": "The three things people mean by a custom ERP, when each one is justified for a business of 20 to 200 people, and why you should rarely build the accounting part.",
+      "seoTitle": "Custom ERP for a small business: when building is worth it · PRIONATION",
+      "metaDescription": "Configure, extend or build: what a custom ERP can mean, when each route is worth it at 20 to 200 people, and why you should rarely rebuild accounting.",
       "badge": "Guide · Custom ERP",
       "tldr": "A custom ERP can mean three things: a standard ERP configured for you, a standard ERP with custom modules added, or a system built from nothing. For a business of 20 to 200 people, building everything from nothing is rarely sensible, because accounting, payroll and compliance already exist and are well made. What is often justified is building only the part that is specific to how you work, and connecting it to the accounting tool you keep.",
       "h1": "Custom ERP for a small business: when to buy, when to extend and when to build",
@@ -1277,8 +1277,8 @@ export const pagesEn: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Replace Excel: your options",
-      "seoTitle": "Replace Excel with a web app: converter, no-code or custom · PRIONATION",
-      "metaDescription": "Spreadsheet-to-app converters, no-code databases and custom systems compared: what each one keeps from your Excel file, where each stops, and how to choose.",
+      "seoTitle": "Replace Excel with a web app: converter vs no-code vs custom · PRIONATION",
+      "metaDescription": "Spreadsheet-to-app converters, no-code databases and custom systems side by side: what each keeps from your Excel file, where each stops and how to choose.",
       "badge": "Guide · Replace Excel",
       "tldr": "There are three ways to replace an Excel file with a web app. A converter publishes the file as an app and keeps its formulas. A no-code database gives you real tables, forms and views. A custom system is built around the job the file does. Converters and no-code tools are the right choice more often than developers admit. Build a custom system when several people, firm rules and other tools depend on the file.",
       "h1": "Replace Excel with a web app: converters, no-code tools and custom systems compared",
@@ -1382,11 +1382,440 @@ export const pagesEn: LocalePages = {
       ]
     },
 
+    "erp-cost-for-small-business": {
+      "navLabel": "What an ERP costs",
+      "seoTitle": "What does an ERP really cost? The 6 items on the bill · PRIONATION",
+      "metaDescription": "Subscription, setup, data, training, connections and changes after launch: what an ERP costs a small business, and the questions that make a quote complete.",
+      "badge": "Guide · ERP cost",
+      "tldr": "An ERP costs more than its subscription. For a business of 20 to 200 people the bill has six parts: the subscription or licence, the setup, moving your data, training, connecting your other tools, and every change after launch. The last one is the one most estimates leave out. The honest way to compare two ERPs, or an ERP with your own system, is to add up these items over three years, on your own processes, before you sign.",
+      "h1": "What an ERP costs a small business: every item on the bill",
+      "intro": [
+        "Ask an ERP vendor for a price and you will usually get the subscription per user. That is the easiest number to give and rarely the largest part of what you will pay.",
+        "This guide lists the items you pay for, when each one arrives and what to ask about it. We do not quote vendor prices here: they change often and depend on your scope. The point is to know which questions make a quote complete."
+      ],
+      "sections": [
+        {
+          "h2": "The six items on the bill",
+          "body": [
+            "Each item arrives at a different time. Ask for each one separately, in writing."
+          ],
+          "table": {
+            "head": [
+              "Item",
+              "When you pay",
+              "What to ask"
+            ],
+            "rows": [
+              [
+                "Subscription or licence",
+                "Every month or year, often per user or per module",
+                "What happens to the price when we add people or a module?"
+              ],
+              [
+                "Setup",
+                "Once, at the start",
+                "Who configures it, and how many days are included?"
+              ],
+              [
+                "Moving your data",
+                "Once, at the start",
+                "Who cleans and imports our existing records?"
+              ],
+              [
+                "Training",
+                "At the start, then for each new hire",
+                "How long before the team works in it without help?"
+              ],
+              [
+                "Connections to other tools",
+                "At the start, then when a tool changes",
+                "Which of our tools connect out of the box, and which need work?"
+              ],
+              [
+                "Changes after launch",
+                "Every time your way of working changes",
+                "Who makes a change, and what does one cost?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "The cost most estimates leave out",
+          "body": [
+            "Changes after launch are where budgets slip. A business changes: a new product line, a new site, a new way of paying suppliers. In an ERP each change goes through configuration, sometimes through a consultant, and each one is billed.",
+            "Ask the vendor for two or three examples of changes their customers made in the past year and what they cost. The answer tells you more than the price list."
+          ]
+        },
+        {
+          "h2": "The cost of the spreadsheets that stay",
+          "body": [
+            "If your team keeps spreadsheets beside the ERP because it does not do what they need, you pay twice: for the ERP and for the time spent copying data between the two. That time appears on no invoice, but it is real.",
+            "Before signing, list the spreadsheets your team uses today and ask, one by one, which of them the ERP will replace."
+          ]
+        },
+        {
+          "h2": "How to compare two options over three years",
+          "body": [
+            "Add up all six items over three years for each option, using your own processes rather than the vendor's demo. Include your team's time for training and data cleaning. The cheapest subscription is often not the cheapest option.",
+            "Do the same for the alternative: keep a standard accounting tool and build your own system for the part that is specific to you. It costs more at the start and less to run, because you do not pay per user or per module."
+          ]
+        },
+        {
+          "h2": "Getting a figure you can rely on",
+          "body": [
+            "A price given before anyone has seen your processes and data is an estimate with a margin for everything unknown. Ask for a demo on one of your real cases before you ask for a firm price, whether you are looking at an ERP or at your own system.",
+            "At PRIONATION this is the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. The fixed price for the first version comes after the demo, and the €300 counts toward it."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does an ERP cost for a small business?",
+          "a": "It depends on the vendor, the number of users and modules, the setup, the data to move, training, connections and the changes you make after launch. Compare the total over three years on your own processes, not the subscription alone."
+        },
+        {
+          "q": "What are the hidden costs of an ERP?",
+          "a": "Changes after launch, connections to tools the ERP does not support out of the box, and the staff time spent on spreadsheets the ERP did not replace."
+        },
+        {
+          "q": "Is a custom system cheaper than an ERP?",
+          "a": "It usually costs more at the start and less to run, because there is no fee per user or per module. It makes sense for the part of your business that is specific to you, next to standard accounting."
+        },
+        {
+          "q": "How do we get a firm price?",
+          "a": "Ask for a working demo on one of your real cases first. A Blueprint Sprint gives you a blueprint, a roadmap and a demo in two weeks for €300, and the fixed price for the first version follows."
+        }
+      ]
+    },
+
+    "custom-business-management-software": {
+      "navLabel": "Business management software",
+      "seoTitle": "Custom management software: what to build, what to buy · PRIONATION",
+      "metaDescription": "Job by job: which parts of running a business of 20 to 200 people to buy as standard software, which to build, and how the two work together.",
+      "badge": "Guide · Management software",
+      "tldr": "Business management software covers many jobs: accounting, payroll, invoicing, orders, stock, planning and customer follow-up. You rarely need custom software for all of them. Buy the jobs that work the same in every business, such as accounting and payroll. Consider building the jobs where your way of working is what makes you different, usually orders, planning or stock, and connect them to the tools you keep.",
+      "h1": "Custom business management software: which jobs to build and which to buy",
+      "intro": [
+        "When owners look for custom management software, they often picture one system that does everything. That is the most expensive way to get there, and rarely the best.",
+        "A better question is job by job: which parts of running the business are the same as everyone else's, and which parts are yours."
+      ],
+      "sections": [
+        {
+          "h2": "Build or buy, job by job",
+          "body": [
+            "Most businesses of 20 to 200 people end up with a mix: standard tools for the common jobs, and one system of their own for the jobs that set them apart."
+          ],
+          "table": {
+            "head": [
+              "Job",
+              "Usually",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Accounting and tax",
+                "Buy",
+                "Rules set by law, the same for everyone"
+              ],
+              [
+                "Payroll",
+                "Buy",
+                "Rules change with the law every year"
+              ],
+              [
+                "Invoicing",
+                "Buy, or generate from your own system",
+                "A standard format, often fed by your orders"
+              ],
+              [
+                "Orders, from request to delivery",
+                "Build when it is specific to you",
+                "This is where most businesses differ"
+              ],
+              [
+                "Planning of jobs, staff or rounds",
+                "Build when standard tools force workarounds",
+                "The constraints are specific to your trade"
+              ],
+              [
+                "Stock across sites or by recipe",
+                "Build when counts follow your own rules",
+                "Standard tools count units, not your way of producing"
+              ],
+              [
+                "Customer follow-up",
+                "Buy a CRM, unless it is part of your service",
+                "Standard CRMs cover most needs"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Signs a standard tool no longer fits",
+          "body": [
+            "Your team keeps a spreadsheet beside the software because it does not handle a case you meet every week. Data is typed twice, once in the tool and once somewhere else. Every change to your way of working needs a consultant or a workaround.",
+            "One sign is an annoyance. When all three appear on the same job, that job is a candidate for your own system."
+          ]
+        },
+        {
+          "h2": "What your own system should do, and not do",
+          "body": [
+            "It should handle the specific job from start to end, with a screen for each role and the rules your team applies today. It should send data to your accounting tool rather than replace it.",
+            "It should not try to copy every feature of a standard suite. A first version that covers one job completely is worth more than a large system that covers five jobs halfway."
+          ]
+        },
+        {
+          "h2": "How the pieces work together",
+          "body": [
+            "Your own system and your standard tools exchange data: an order created in your system becomes an invoice in your accounting tool, and a payment received updates the order. The connection is part of the project, and it should be tested on real cases before launch.",
+            "The accounts for every tool, including your own system, should be in your name."
+          ]
+        },
+        {
+          "h2": "An example",
+          "body": [
+            "Epidom, our own product for cafés, bakeries and restaurants, follows this pattern. It handles the jobs specific to food service: orders from every channel in one queue, the till, stock drawn by recipe, staff scheduling, and finance reports by item and shift. 12 cafés, bakeries and restaurants in France and Indonesia use it every day."
+          ]
+        },
+        {
+          "h2": "How to start",
+          "body": [
+            "Pick the one job that hurts most and write one page about it: who uses it, which data, which tools, which rules. A Blueprint Sprint turns that page into a blueprint, a roadmap and a working demo in two weeks, for €300."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is custom business management software?",
+          "a": "Software built for how your business runs a specific job, such as orders, planning or stock, instead of a standard tool built for how most businesses run it. It usually works next to standard accounting and payroll tools."
+        },
+        {
+          "q": "Should a small business build its own management software?",
+          "a": "Only for the jobs where its way of working is what makes it different, and where standard tools push the team back to spreadsheets. Accounting and payroll are almost always better bought."
+        },
+        {
+          "q": "Can custom software connect to our accounting tool?",
+          "a": "Yes. A good first version sends data to the accounting tool you keep instead of replacing it."
+        },
+        {
+          "q": "How long does a first version take?",
+          "a": "At PRIONATION the blueprint and demo take two weeks, and a first version that handles one job takes one month."
+        }
+      ]
+    },
+
+    "custom-delivery-transport-software": {
+      "navLabel": "Delivery and transport software",
+      "seoTitle": "Custom delivery and transport software: what it should handle · PRIONATION",
+      "metaDescription": "Quotes, payment, drivers and tracking in one system: when a delivery business outgrows spreadsheets, and what we learned building one for a logistics group.",
+      "badge": "Guide · Delivery",
+      "tldr": "Delivery and transport businesses outgrow spreadsheets and no-code tools quickly, because one job touches the quote, the payment, the driver, the tracking and the customer at once. A custom system is worth it when those steps must share one set of data and one price. Route optimisation is a separate problem that specialised tools already solve; a custom system should connect to them, not rebuild them. Our work for a French logistics group, Expedion and Expeditop, is the example used here.",
+      "h1": "Custom software for a delivery or transport business: what it should handle",
+      "intro": [
+        "A delivery business can run for a long time on spreadsheets, messaging apps and a no-code tool. It stops working when volume grows and the same job is copied into several places: the quote, the payment, the driver's list, the customer's updates.",
+        "This guide describes what a custom system for delivery or transport should handle, what it should leave to specialised tools, and what we learned building one."
+      ],
+      "sections": [
+        {
+          "h2": "The jobs in a delivery business",
+          "body": [
+            "Most delivery and transport businesses share the same chain of jobs. The question is which links your current tools handle well."
+          ],
+          "table": {
+            "head": [
+              "Job",
+              "What goes wrong without one system",
+              "What a custom system does"
+            ],
+            "rows": [
+              [
+                "Quote",
+                "Prices differ depending on who answers",
+                "One pricing rule for every channel"
+              ],
+              [
+                "Payment",
+                "Paid jobs are checked by hand",
+                "A job is ready for a driver once it is paid"
+              ],
+              [
+                "Driver assignment",
+                "Jobs wait in a chat until someone notices",
+                "Unassigned jobs are flagged or passed on after a set delay"
+              ],
+              [
+                "Tracking",
+                "Customers call to ask where their delivery is",
+                "Status updates reach the customer from one feed"
+              ],
+              [
+                "Outside carriers",
+                "Offers arrive by phone and e-mail",
+                "Carriers send offers in one place, and a person approves them"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "When spreadsheets and no-code tools stop being enough",
+          "body": [
+            "The signs are concrete: two people quote the same run at different prices, a paid job waits because nobody saw it, a customer gets no update because the driver's status lives in a different tool.",
+            "No-code tools such as Airtable can carry a delivery business further than many expect. They reach their limit when the rules multiply and every change to one automation risks breaking another."
+          ]
+        },
+        {
+          "h2": "What to leave to specialised tools",
+          "body": [
+            "Route optimisation, mapping and payment processing are solved problems with good tools behind them. A custom system should connect to them rather than rebuild them.",
+            "What deserves to be built is the flow specific to your business: how a job is priced, who can take it, when it is passed on, and what the customer sees."
+          ]
+        },
+        {
+          "h2": "What we learned building Expedion and Expeditop",
+          "body": [
+            "A French logistics group runs two brands. Expedion ships lots won at auction to the buyer's door, and Expeditop is a transport marketplace where vetted carriers send offers. We built both on one database, so a job and the listing it may become are linked records, not two copies kept in sync. Expedion's 4,656 existing quotes were moved from Airtable into that database in September 2026.",
+            "Prices come from one shared pricing service, so the two brands never quote the same run differently. A paid job with no driver after 48 hours is posted to the marketplace automatically, and an outside carrier's status updates are written back, so the buyer follows one delivery feed. A person approves every driver before they start. About 70 updates were shipped between 23 September and 26 November 2026."
+          ]
+        },
+        {
+          "h2": "How to start",
+          "body": [
+            "Write one page about the job that breaks most often: a quote, a hand-over to a driver, an update to a customer. A Blueprint Sprint turns that page into a blueprint, a roadmap and a working demo in two weeks, for €300. The €300 counts toward the first version if you continue."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do we need custom software for a delivery business?",
+          "a": "Not always. Spreadsheets and no-code tools work while volume is small and rules are simple. Custom software is worth it when quotes, payments, drivers and tracking must share one set of data and one price."
+        },
+        {
+          "q": "Can custom delivery software optimise routes?",
+          "a": "Route optimisation is better handled by specialised tools. A custom system connects to them and handles the flow specific to your business: pricing, assignment, hand-over and customer updates."
+        },
+        {
+          "q": "Can we move off Airtable without stopping deliveries?",
+          "a": "Yes, if the move is done one job at a time. Records are copied into the new database and checked against the old tool before anyone relies on them, and the old tool stays available until the numbers match."
+        },
+        {
+          "q": "How do we start?",
+          "a": "Write one page about the job that breaks most often. A Blueprint Sprint turns it into a blueprint, a roadmap and a working demo in two weeks, for €300."
+        }
+      ]
+    },
+
+    "cafe-bakery-restaurant-software": {
+      "navLabel": "Café and restaurant software",
+      "seoTitle": "Café and restaurant software: till, stock and true recipe costs · PRIONATION",
+      "metaDescription": "Orders, till, stock by recipe, staff and the real margin on each item: what a café, bakery or restaurant needs from its software, and when one system beats several.",
+      "badge": "Guide · Food service",
+      "tldr": "A café, bakery or restaurant needs software for five jobs: taking orders, the till, stock, staff and knowing the margin on each item. Many venues use a separate tool for each and a spreadsheet to join them. The margin is where that breaks, because it needs sales, recipes and purchase prices in one place. Epidom, our own product, is built around that single flow, and 12 cafés, bakeries and restaurants in France and Indonesia use it every day.",
+      "h1": "Software for a café, bakery or restaurant: till, stock and the cost of each item",
+      "intro": [
+        "Most food-service owners start with a till, then add an ordering app, a stock spreadsheet and a staff planner. Each works on its own. Knowing what a latte or a croissant really earns needs all of them at once.",
+        "This guide explains what each job needs from the software, where separate tools fall short, and how to cost a recipe so the margin is real."
+      ],
+      "sections": [
+        {
+          "h2": "The five jobs and what each one needs",
+          "body": [
+            "Each job is simple on its own. The difficulty is that the margin needs data from all of them."
+          ],
+          "table": {
+            "head": [
+              "Job",
+              "What it needs",
+              "Where separate tools fall short"
+            ],
+            "rows": [
+              [
+                "Orders",
+                "Counter, phone and delivery-app orders in one queue",
+                "Each channel has its own screen"
+              ],
+              [
+                "Till",
+                "Fast sales, payment methods, shifts",
+                "Sales are not linked to stock"
+              ],
+              [
+                "Stock",
+                "Drawn from each sale, by recipe or by batch",
+                "Counted by hand in a spreadsheet"
+              ],
+              [
+                "Staff",
+                "Rosters and hours",
+                "Hours are not set against sales"
+              ],
+              [
+                "Margin",
+                "Revenue minus the cost of each item, by shift and channel",
+                "Needs data from every other tool"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "How to cost a recipe",
+          "body": [
+            "The cost of an item is the sum of what goes into it at today's purchase prices: for a latte, the milk, the coffee and the cup. Write each recipe down with quantities, enter the purchase price of each ingredient, and update those prices when your supplier changes them.",
+            "Two kinds of products need different treatment. An item made to order, such as a latte, draws its ingredients at the moment of sale. An item baked in batches, such as a croissant, draws from a counted stock of finished goods, and its ingredients are drawn when the batch is made."
+          ]
+        },
+        {
+          "h2": "Why the margin breaks across separate tools",
+          "body": [
+            "The till knows what was sold, the stock sheet knows what was bought, and the recipes live in someone's head or in a third file. Joining them takes an evening of copying every week, and the result is out of date as soon as a price changes.",
+            "Delivery apps add a commission that changes the margin by channel. Without it, an item that sells well on a delivery app can look profitable when it is not."
+          ]
+        },
+        {
+          "h2": "One system or several",
+          "body": [
+            "Separate tools are fine for a single venue with a small menu and an owner who does the counts. One system pays off when there are several staff on the till, a menu with recipes, more than one channel, or more than one site.",
+            "Whichever you choose, check that you can export your sales and stock data, and that the accounts are in your name."
+          ]
+        },
+        {
+          "h2": "Epidom, our product for food service",
+          "body": [
+            "Epidom is PRIONATION's own product, built around that single flow. An order from the customer's phone, from the counter or from a delivery app lands in one queue and goes to the kitchen display. When it is delivered, stock is drawn by recipe or from a batch, and the finance reports show revenue, cost of goods and margin by item, by shift and by channel, with delivery-app commission included.",
+            "It started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use it every day, and owners can connect it to Claude to ask about sales, stock and staff in plain words."
+          ]
+        },
+        {
+          "h2": "If your venue needs something different",
+          "body": [
+            "Some venues need a job that no standard product covers, such as a production kitchen supplying several shops. That is custom work. A Blueprint Sprint, two weeks and €300, shows what it would look like before you commit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What software does a café or restaurant need?",
+          "a": "Software for orders, the till, stock, staff and the margin on each item. These can be separate tools or one system; one system pays off once there are recipes, several staff or several channels."
+        },
+        {
+          "q": "How do I calculate the cost of a recipe?",
+          "a": "List each ingredient with its quantity, multiply by today's purchase price, and add packaging such as the cup. Update the purchase prices when suppliers change them, or the margin will drift."
+        },
+        {
+          "q": "Can stock be deducted automatically from sales?",
+          "a": "Yes, when each item has a recipe or is counted as a batch. Each sale then draws the right ingredients or finished goods from stock."
+        },
+        {
+          "q": "What is Epidom?",
+          "a": "PRIONATION's own system for cafés, bakeries and restaurants: ordering, a web till, a kitchen display, stock, staff scheduling and finance reports in one place."
+        }
+      ]
+    },
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code or off-the-shelf",
-      seoTitle: "Custom system, no-code tool or off-the-shelf app · PRIONATION",
+      seoTitle: "Custom system, no-code or off-the-shelf? How to choose · PRIONATION",
       metaDescription:
-        "When a spreadsheet or a no-code tool is still the right choice, the signs you have outgrown it, and when a ready-made app or your own system fits better.",
+        "When a spreadsheet or no-code tool is still right, the signs you have outgrown it, when a ready-made app fits and when your own system is worth it.",
       badge: "Guide · Choosing",
       tldr: "Stay on a spreadsheet or a no-code tool while your process is still changing and few people use it. Buy an off-the-shelf app when your process is the same as everyone else's. Build your own system when the way you work is what makes your business different and your team keeps working around the tools. Most businesses end up with a mix: one system of their own for the core job, connected to ready-made tools for the rest.",
       h1: "Custom system, no-code tool or off-the-shelf app: which one fits your business",

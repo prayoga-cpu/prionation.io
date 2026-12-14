@@ -360,9 +360,9 @@ export const pagesId: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Biaya sistem custom",
-      seoTitle: "Biaya pembuatan aplikasi custom untuk bisnis · PRIONATION",
+      seoTitle: "Biaya pembuatan aplikasi custom: berapa dan untuk apa saja? · PRIONATION",
       metaDescription:
-        "Apa yang menentukan harga sistem pengganti spreadsheet, biaya setelah rilis, dan cara mendapat harga tetap sebelum berkomitmen. Mulai dari sprint €300.",
+        "Tiga hal yang Anda bayar untuk aplikasi bisnis custom, apa yang membuat harga naik, biaya setelah rilis, dan cara mendapat harga tetap lebih dulu. Mulai dari sprint €300.",
       badge: "Panduan · Biaya",
       tldr: "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
       h1: "Biaya pembuatan aplikasi custom: berapa harga sistem operasional pengganti spreadsheet",
@@ -455,9 +455,9 @@ export const pagesId: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Menentukan lingkup sistem",
-      seoTitle: "Cara menentukan lingkup sistem pengganti spreadsheet · PRIONATION",
+      seoTitle: "Cara menulis brief proyek software: template 1 halaman, 6 bagian · PRIONATION",
       metaDescription:
-        "Brief satu halaman yang bisa ditulis pemilik bisnis sebelum bicara dengan developer: pekerjaan, orang, data, tool, aturan, tanggal. Dengan contoh jelas dan kabur.",
+        "Tulis brief yang menghasilkan penawaran yang bisa dibandingkan: 6 bagian brief satu halaman, contoh yang jelas dan yang kabur, dan apa yang ditunda dari versi pertama.",
       badge: "Panduan · Lingkup",
       tldr: "Sebelum bicara dengan developer, tulis satu halaman berisi enam bagian: pekerjaan yang ingin Anda perbaiki, orang yang mengerjakannya, data yang dipakai, tool yang harus tetap terhubung, aturan yang tidak boleh dilanggar, dan tanggal yang penting. Anda tidak perlu pengetahuan teknis untuk menulisnya. Halaman yang jelas memberi Anda awal yang lebih cepat, harga yang bisa dibandingkan, dan versi pertama yang benar-benar dipakai tim Anda.",
       h1: "Cara menentukan lingkup sistem pengganti spreadsheet",
@@ -555,9 +555,9 @@ export const pagesId: LocalePages = {
 
     "fixed-price-vs-hourly-custom-software": {
       navLabel: "Harga tetap vs per jam",
-      seoTitle: "Harga tetap vs tarif per jam untuk software custom · PRIONATION",
+      seoTitle: "Harga tetap atau per jam untuk software custom: siapa tanggung molor? · PRIONATION",
       metaDescription:
-        "Siapa yang menanggung risiko saat pekerjaan lebih lama dari rencana, kapan tarif per jam tepat, dan apa yang membuat harga tetap untuk software custom bisa dipercaya.",
+        "Siapa yang menanggung risiko saat proyek molor, kapan tarif per jam adil, apa yang membuat harga tetap bisa dipercaya, dan cara menangani perubahan. Mulai dari sprint €300.",
       badge: "Panduan · Model harga",
       tldr: "Dengan tarif per jam, Anda yang membayar lebih saat pekerjaan memakan waktu lebih lama. Dengan harga tetap, developer yang menanggungnya. Harga tetap adalah pilihan yang lebih aman untuk versi pertama yang bisa Anda jelaskan, tetapi hanya jika diberikan setelah developer melihat data dan tool Anda. Tagihan per jam atau bulanan cocok untuk perbaikan kecil dan perubahan berkelanjutan, saat tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
       h1: "Harga tetap vs tarif per jam untuk software custom",
@@ -652,9 +652,9 @@ export const pagesId: LocalePages = {
 
     "move-off-airtable-to-your-own-system": {
       navLabel: "Pindah dari Airtable",
-      seoTitle: "Alternatif Airtable: kapan pindah ke sistem sendiri · PRIONATION",
+      seoTitle: "Airtable tidak cukup lagi? Alternatif dan cara pindah · PRIONATION",
       metaDescription:
-        "Tanda Anda sudah melampaui Airtable, pilihan selain membangun sistem sendiri, dan cara pindah satu pekerjaan demi satu tanpa menghentikan bisnis. Mulai dari sprint €300.",
+        "Tanda Anda sudah melampaui Airtable, alternatif selain membangun sendiri, dan cara pindah satu pekerjaan demi satu tanpa menghentikan bisnis. Mulai dari sprint €300.",
       badge: "Panduan · Migrasi",
       tldr: "Tetaplah di Airtable selama satu orang masih bisa menjelaskan setiap tabel dan otomatisasi Anda jarang rusak. Mulailah merencanakan perpindahan ketika tidak ada yang berani menyentuh base, ketika tim Anda mengakali tool-nya, ketika pelanggan atau mitra perlu memakainya, atau ketika aturannya sudah terlalu rumit untuk formula. Pindahkan satu pekerjaan demi satu, biarkan base lama tetap berjalan sampai angkanya cocok, dan pertahankan tool yang masih berfungsi. Blueprint Sprint PRIONATION berlangsung dua minggu dan berbiaya €300, sehingga Anda bisa melihat seperti apa sistem sendiri sebelum berkomitmen.",
       h1: "Pindah dari Airtable: kapan pergi, apa yang dipindahkan, dan apa yang dipertahankan",
@@ -741,9 +741,9 @@ export const pagesId: LocalePages = {
 
     "custom-software-for-small-business": {
       navLabel: "Software custom untuk bisnis",
-      seoTitle: "Jasa pembuatan software custom untuk bisnis · PRIONATION",
+      seoTitle: "Jasa pembuatan software custom: kapan layak untuk bisnis Anda? · PRIONATION",
       metaDescription:
-        "Apa arti software custom untuk bisnis 20 sampai 200 orang, kapan layak dibuat, apa yang harus Anda terima, dan pertanyaan untuk developer mana pun. Mulai dari sprint €300.",
+        "Kapan software custom layak untuk bisnis 20 sampai 200 orang, kapan tidak, apa yang harus Anda terima, dan pertanyaan untuk developer mana pun. Mulai dari sprint €300.",
       badge: "Panduan · Memulai",
       tldr: "Software custom untuk bisnis 20 sampai 200 orang adalah sistem yang dibangun di sekitar cara Anda sudah bekerja: satu tempat untuk pesanan, stok, pekerjaan, staf, dan laporan, sebagai pengganti spreadsheet dan terlalu banyak tool. Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda. Pengerjaannya harus bertahap sehingga Anda bisa berhenti kapan saja, dengan kode dan akun diserahkan kepada Anda. Di PRIONATION tahapannya adalah Blueprint Sprint dua minggu seharga €300, MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, dan tahap Development Partner yang opsional.",
       h1: "Software custom untuk bisnis 20 sampai 200 orang: apa yang Anda dapat dan bagaimana cara kerjanya",
@@ -830,9 +830,9 @@ export const pagesId: LocalePages = {
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel jadi aplikasi",
-      seoTitle: "Ubah Excel jadi aplikasi web: 3 cara dan apa yang dipindah dulu · PRIONATION",
+      seoTitle: "Ubah Excel jadi aplikasi web: 3 cara + tes gratis 1 menit · PRIONATION",
       metaDescription:
-        "Excel ke aplikasi web: tanda spreadsheet Anda sudah melampaui Excel, tiga cara mengubahnya, dan apa yang dipindahkan lebih dulu.",
+        "Jawab 8 pertanyaan untuk tahu apakah spreadsheet Anda tetap spreadsheet, pindah ke konverter, atau jadi aplikasi. Lalu tandanya, 3 cara, dan apa yang dipindah dulu.",
       badge: "Panduan · Excel ke aplikasi",
       tldr: "Anda bisa mengubah spreadsheet menjadi aplikasi web dengan tiga cara: konverter yang memasang layar di atas file Anda, database no-code, atau sistem yang dibangun di sekitar pekerjaan yang ditangani file itu. Dua yang pertama cepat dan cocok untuk daftar satu orang. Yang ketiga cocok ketika beberapa orang, aturan, dan tool bergantung pada file tersebut. Apa pun pilihan Anda, jangan menyalin kolom layar demi layar. Tuliskan pekerjaan yang ditangani file itu, pindahkan pekerjaan itu beserta aturannya, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
       h1: "Ubah file Excel menjadi aplikasi web: tiga cara, dan apa yang dipindahkan dulu",
@@ -928,9 +928,9 @@ export const pagesId: LocalePages = {
 
     "mvp-first-version-of-your-system": {
       navLabel: "MVP vs prototipe",
-      seoTitle: "Apa itu MVP dan apa isi MVP Anda · PRIONATION",
+      seoTitle: "Apa itu MVP? Arti dan isi versi pertama sistem Anda · PRIONATION",
       metaDescription:
-        "Apa arti produk minimum yang layak untuk sistem pengganti spreadsheet, bedanya dengan prototipe, dan apa yang masuk ke versi pertama.",
+        "MVP dalam bahasa sederhana: bedanya dengan prototipe, apa yang masuk versi pertama sistem Anda, apa yang tidak, dan cara mengetahui apakah MVP-nya berhasil.",
       badge: "Panduan · Versi pertama",
       tldr: "MVP, atau minimum viable product, adalah versi pertama sebuah sistem yang dipakai orang sungguhan untuk pekerjaan sungguhan. Prototipe hanya menunjukkan bagaimana sistem bisa terlihat dan berperilaku. Bagi pemilik bisnis yang mengganti spreadsheet, MVP yang tepat menangani satu pekerjaan yang paling merepotkan dari awal sampai akhir, mempertahankan tool yang sudah berfungsi, dan menunda sisanya. Di PRIONATION prototipenya adalah demo yang berfungsi di akhir Blueprint Sprint seharga €300, dan MVP-nya adalah MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo itu.",
       h1: "Apa itu MVP untuk sistem bisnis, dan apa bedanya dengan prototipe",
@@ -1006,7 +1006,7 @@ export const pagesId: LocalePages = {
       navLabel: "ERP atau custom",
       seoTitle: "ERP untuk UMKM: perlu ERP atau software custom? · PRIONATION",
       metaDescription:
-        "Apa itu ERP, kapan bisnis 20 sampai 200 orang membutuhkannya, kapan ia tidak cocok dengan cara kerja Anda, dan bagaimana sistem custom bisa berdampingan dengan tool yang Anda pertahankan.",
+        "Apa itu ERP, tanda bisnis 20 sampai 200 orang membutuhkannya, tanda ERP tidak akan cocok, dan pertanyaan yang perlu diajukan sebelum membeli.",
       badge: "Panduan · ERP",
       tldr: "ERP adalah satu sistem jadi yang menjalankan beberapa pekerjaan back-office sekaligus, seperti akuntansi, stok, pembelian, dan pesanan. ERP cocok ketika cara kerja Anda mendekati cara standar yang menjadi dasar rancangannya. ERP kurang cocok ketika tim Anda terus mengakalinya dengan spreadsheet. Dalam kasus itu, sistem yang dibangun untuk alur kerja Anda sendiri, terhubung dengan tool akuntansi yang sudah Anda pakai, bisa menjadi pilihan yang lebih baik daripada memaksa bisnis Anda mengikuti ERP besar. Menurut Eurostat, 41% perusahaan kecil di UE memakai ERP pada 2025, dibanding 89% perusahaan besar.",
       h1: "Perlukah ERP? ERP atau software custom untuk bisnis 20 sampai 200 orang",
@@ -1074,8 +1074,8 @@ export const pagesId: LocalePages = {
 
     "custom-software-development-steps": {
       "navLabel": "Tahapan software custom",
-      "seoTitle": "Tahapan pembuatan software custom, dari sisi pemilik · PRIONATION",
-      "metaDescription": "Enam tahap proyek pembuatan software custom dilihat dari sisi pemilik bisnis: apa yang Anda lakukan, apa yang Anda terima, dan apa yang perlu diperiksa.",
+      "seoTitle": "6 tahapan pembuatan software custom, dari sisi pemilik bisnis · PRIONATION",
+      "metaDescription": "Apa yang Anda lakukan, terima, dan periksa di setiap 6 tahap proyek software custom, agar tidak pernah membayar tahap berikutnya tanpa bukti.",
       "badge": "Panduan · Tahapan",
       "tldr": "Proyek software custom punya enam tahap: menjelaskan pekerjaannya, memetakan data dan tool, melihat demo yang berfungsi, membangun versi pertama, memindahkan data dan melatih tim, lalu menjalankan dan memperbaikinya. Kebanyakan panduan menjelaskan tahap ini untuk developer. Panduan ini menjelaskannya untuk pemilik: apa yang Anda lakukan, apa yang Anda terima, dan apa yang diperiksa sebelum membayar tahap berikutnya. Tahap yang paling melindungi Anda adalah demo, karena datang sebelum komitmen besar.",
       "h1": "Tahapan pembuatan software custom: enam langkah dari sisi pemilik bisnis",
@@ -1194,8 +1194,8 @@ export const pagesId: LocalePages = {
 
     "custom-erp-for-small-business": {
       "navLabel": "ERP custom",
-      "seoTitle": "ERP custom untuk perusahaan: beli, lengkapi, atau bangun · PRIONATION",
-      "metaDescription": "Tiga arti ERP custom, kapan masing-masing layak untuk bisnis dengan 20 sampai 200 orang, dan mengapa bagian akuntansi jarang perlu dibangun sendiri.",
+      "seoTitle": "ERP custom untuk perusahaan: kapan layak dibangun sendiri? · PRIONATION",
+      "metaDescription": "Mengatur, melengkapi, atau membangun: 3 arti ERP custom, kapan masing-masing layak untuk 20 sampai 200 orang, dan mengapa akuntansi jarang perlu dibuat ulang.",
       "badge": "Panduan · ERP custom",
       "tldr": "ERP custom bisa berarti tiga hal: ERP standar yang diatur untuk Anda, ERP standar yang ditambah modul custom, atau sistem yang dibangun dari nol. Untuk bisnis dengan 20 sampai 200 orang, membangun semuanya dari nol jarang masuk akal, karena akuntansi, penggajian, dan kepatuhan sudah tersedia dan dibuat dengan baik. Yang sering layak adalah membangun hanya bagian yang khas dari cara kerja Anda, lalu menghubungkannya dengan tool akuntansi yang Anda pertahankan.",
       "h1": "ERP custom untuk perusahaan: kapan membeli, melengkapi, atau membangun",
@@ -1289,8 +1289,8 @@ export const pagesId: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Mengganti Excel: pilihannya",
-      "seoTitle": "Mengganti Excel dengan aplikasi web: pilihan Anda · PRIONATION",
-      "metaDescription": "Konverter spreadsheet, database no-code, dan sistem custom dibandingkan: apa yang dipertahankan dari file Excel Anda, di mana batasnya, dan cara memilih.",
+      "seoTitle": "Mengganti Excel: konverter, no-code, atau sistem custom? · PRIONATION",
+      "metaDescription": "Konverter spreadsheet, database no-code, dan sistem custom berdampingan: apa yang dipertahankan dari file Excel Anda, di mana batasnya, dan cara memilih.",
       "badge": "Panduan · Mengganti Excel",
       "tldr": "Ada tiga cara mengganti file Excel dengan aplikasi web. Konverter menerbitkan file sebagai aplikasi dan mempertahankan formulanya. Database no-code memberi tabel, formulir, dan tampilan yang sesungguhnya. Sistem custom dibangun di sekitar pekerjaan yang ditangani file itu. Konverter dan tool no-code lebih sering menjadi pilihan tepat daripada yang diakui developer. Bangun sistem custom ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
       "h1": "Mengganti Excel dengan aplikasi web: konverter, no-code, dan sistem custom dibandingkan",
@@ -1394,11 +1394,440 @@ export const pagesId: LocalePages = {
       ]
     },
 
+    "erp-cost-for-small-business": {
+      "navLabel": "Biaya ERP",
+      "seoTitle": "Berapa biaya ERP sebenarnya? 6 pos dalam tagihannya · PRIONATION",
+      "metaDescription": "Langganan, pengaturan, pemindahan data, pelatihan, integrasi, dan perubahan setelah rilis: biaya ERP yang sebenarnya, dan pertanyaan yang membuat penawaran lengkap.",
+      "badge": "Panduan · Biaya ERP",
+      "tldr": "ERP lebih mahal daripada biaya langganannya. Untuk bisnis dengan 20 sampai 200 orang, tagihannya punya enam pos: langganan atau lisensi, pengaturan, pemindahan data, pelatihan, integrasi dengan tool lain, dan setiap perubahan setelah rilis. Pos terakhir inilah yang paling sering dilupakan dalam perkiraan. Cara jujur membandingkan dua ERP, atau ERP dengan sistem Anda sendiri, adalah menjumlahkan pos-pos ini selama tiga tahun, berdasarkan proses Anda sendiri, sebelum menandatangani.",
+      "h1": "Berapa biaya ERP untuk perusahaan: semua pos dalam tagihannya",
+      "intro": [
+        "Tanyakan harga kepada vendor ERP dan biasanya Anda akan mendapat biaya langganan per pengguna. Itu angka yang paling mudah diberikan, dan jarang menjadi bagian terbesar dari yang Anda bayar.",
+        "Panduan ini mendaftar pos yang Anda bayar, kapan masing-masing datang, dan apa yang perlu ditanyakan. Kami tidak mengutip harga vendor di sini: harga sering berubah dan bergantung pada cakupan Anda. Tujuannya adalah mengetahui pertanyaan mana yang membuat sebuah penawaran lengkap."
+      ],
+      "sections": [
+        {
+          "h2": "Enam pos dalam tagihan",
+          "body": [
+            "Setiap pos datang pada waktu yang berbeda. Mintalah masing-masing secara terpisah dan tertulis."
+          ],
+          "table": {
+            "head": [
+              "Pos",
+              "Kapan Anda membayar",
+              "Yang perlu ditanyakan"
+            ],
+            "rows": [
+              [
+                "Langganan atau lisensi",
+                "Setiap bulan atau tahun, sering per pengguna atau per modul",
+                "Bagaimana harganya jika kami menambah orang atau modul?"
+              ],
+              [
+                "Pengaturan",
+                "Sekali, di awal",
+                "Siapa yang mengaturnya, dan berapa hari kerja yang termasuk?"
+              ],
+              [
+                "Pemindahan data",
+                "Sekali, di awal",
+                "Siapa yang membersihkan dan mengimpor data kami yang sudah ada?"
+              ],
+              [
+                "Pelatihan",
+                "Di awal, lalu untuk setiap karyawan baru",
+                "Berapa lama sampai tim bisa memakainya tanpa bantuan?"
+              ],
+              [
+                "Integrasi dengan tool lain",
+                "Di awal, lalu saat sebuah tool berubah",
+                "Tool kami yang mana yang langsung terhubung, dan mana yang butuh pekerjaan?"
+              ],
+              [
+                "Perubahan setelah rilis",
+                "Setiap kali cara kerja Anda berubah",
+                "Siapa yang membuat perubahan, dan berapa biayanya?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Biaya yang paling sering dilupakan",
+          "body": [
+            "Perubahan setelah rilis adalah tempat anggaran membengkak. Bisnis berubah: lini produk baru, lokasi baru, cara baru membayar pemasok. Di ERP, setiap perubahan melewati pengaturan, kadang lewat konsultan, dan masing-masing ditagih.",
+            "Mintalah vendor memberi dua atau tiga contoh perubahan yang dibuat pelanggannya tahun lalu beserta biayanya. Jawabannya lebih jujur daripada daftar harga."
+          ]
+        },
+        {
+          "h2": "Biaya spreadsheet yang tetap dipakai",
+          "body": [
+            "Jika tim Anda tetap memakai spreadsheet di samping ERP karena ERP tidak melakukan yang mereka butuhkan, Anda membayar dua kali: untuk ERP dan untuk waktu yang dipakai menyalin data di antara keduanya. Waktu itu tidak muncul di tagihan mana pun, tetapi nyata.",
+            "Sebelum menandatangani, daftar spreadsheet yang dipakai tim hari ini dan tanyakan satu per satu mana yang akan digantikan ERP."
+          ]
+        },
+        {
+          "h2": "Membandingkan dua pilihan selama tiga tahun",
+          "body": [
+            "Jumlahkan keenam pos selama tiga tahun untuk setiap pilihan, berdasarkan proses Anda sendiri, bukan demo vendor. Hitung juga waktu tim untuk pelatihan dan pembersihan data. Langganan termurah sering bukan pilihan termurah.",
+            "Lakukan hal yang sama untuk jalur lain: pertahankan tool akuntansi standar dan bangun sistem sendiri untuk bagian yang khas bagi bisnis Anda. Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, karena tidak ada biaya per pengguna atau per modul."
+          ]
+        },
+        {
+          "h2": "Mendapatkan angka yang bisa diandalkan",
+          "body": [
+            "Harga yang diberikan sebelum ada yang melihat proses dan data Anda adalah perkiraan dengan margin untuk semua hal yang belum diketahui. Mintalah demo dengan salah satu kasus nyata Anda sebelum meminta harga tetap, baik untuk ERP maupun untuk sistem Anda sendiri.",
+            "Di PRIONATION, ini adalah Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo, dan €300 itu diperhitungkan ke dalamnya."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Berapa biaya ERP untuk perusahaan kecil dan menengah?",
+          "a": "Bergantung pada vendor, jumlah pengguna dan modul, pengaturan, data yang dipindahkan, pelatihan, integrasi, dan perubahan setelah rilis. Bandingkan total selama tiga tahun berdasarkan proses Anda sendiri, bukan biaya langganan saja."
+        },
+        {
+          "q": "Apa saja biaya tersembunyi ERP?",
+          "a": "Perubahan setelah rilis, integrasi dengan tool yang tidak didukung langsung oleh ERP, dan waktu tim untuk spreadsheet yang tidak digantikan ERP."
+        },
+        {
+          "q": "Apakah sistem custom lebih murah daripada ERP?",
+          "a": "Biasanya lebih mahal di awal dan lebih murah untuk dijalankan, karena tidak ada biaya per pengguna atau per modul. Pilihan ini masuk akal untuk bagian bisnis yang khas bagi Anda, di samping akuntansi standar."
+        },
+        {
+          "q": "Bagaimana mendapatkan harga tetap?",
+          "a": "Minta dulu demo yang berfungsi dengan salah satu kasus nyata Anda. Blueprint Sprint memberi blueprint, roadmap, dan demo dalam dua minggu seharga €300, lalu harga tetap untuk versi pertama menyusul."
+        }
+      ]
+    },
+
+    "custom-business-management-software": {
+      "navLabel": "Aplikasi manajemen bisnis",
+      "seoTitle": "Aplikasi manajemen bisnis custom: apa dibangun, apa dibeli? · PRIONATION",
+      "metaDescription": "Per pekerjaan: mana yang sebaiknya dibeli sebagai software standar oleh bisnis 20 sampai 200 orang, mana yang layak dibangun, dan bagaimana keduanya bekerja bersama.",
+      "badge": "Panduan · Aplikasi manajemen",
+      "tldr": "Software manajemen bisnis mencakup banyak pekerjaan: akuntansi, penggajian, faktur, pesanan, stok, penjadwalan, dan tindak lanjut pelanggan. Anda jarang butuh software custom untuk semuanya. Belilah pekerjaan yang sama di setiap bisnis, seperti akuntansi dan penggajian. Pertimbangkan membangun pekerjaan di mana cara kerja Anda menjadi pembeda, biasanya pesanan, penjadwalan, atau stok, lalu hubungkan dengan tool yang Anda pertahankan.",
+      "h1": "Aplikasi manajemen bisnis custom: pekerjaan mana yang dibangun dan mana yang dibeli",
+      "intro": [
+        "Ketika pemilik bisnis mencari software manajemen custom, mereka sering membayangkan satu sistem yang mengerjakan semuanya. Itu cara termahal untuk sampai ke sana, dan jarang yang terbaik.",
+        "Pertanyaan yang lebih baik diajukan per pekerjaan: bagian mana dari menjalankan bisnis yang sama dengan bisnis lain, dan bagian mana yang khas milik Anda."
+      ],
+      "sections": [
+        {
+          "h2": "Bangun atau beli, per pekerjaan",
+          "body": [
+            "Kebanyakan bisnis dengan 20 sampai 200 orang berakhir dengan campuran: tool standar untuk pekerjaan umum, dan satu sistem sendiri untuk pekerjaan yang membedakan mereka."
+          ],
+          "table": {
+            "head": [
+              "Pekerjaan",
+              "Biasanya",
+              "Alasannya"
+            ],
+            "rows": [
+              [
+                "Akuntansi dan pajak",
+                "Beli",
+                "Aturannya ditetapkan undang-undang, sama untuk semua"
+              ],
+              [
+                "Penggajian",
+                "Beli",
+                "Aturannya berubah setiap tahun"
+              ],
+              [
+                "Faktur",
+                "Beli, atau dibuat dari sistem Anda sendiri",
+                "Format standar, sering diisi dari pesanan Anda"
+              ],
+              [
+                "Pesanan, dari permintaan sampai pengiriman",
+                "Bangun jika khas bagi Anda",
+                "Di sinilah kebanyakan bisnis berbeda"
+              ],
+              [
+                "Penjadwalan pekerjaan, staf, atau rute",
+                "Bangun jika tool standar memaksa jalan pintas",
+                "Batasannya khas untuk bidang Anda"
+              ],
+              [
+                "Stok di beberapa lokasi atau per resep",
+                "Bangun jika hitungannya mengikuti aturan Anda sendiri",
+                "Tool standar menghitung unit, bukan cara Anda berproduksi"
+              ],
+              [
+                "Tindak lanjut pelanggan",
+                "Beli CRM, kecuali itu bagian dari layanan Anda",
+                "CRM standar mencakup sebagian besar kebutuhan"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Tanda tool standar sudah tidak cocok",
+          "body": [
+            "Tim Anda tetap memakai spreadsheet di samping software karena software itu tidak menangani kasus yang Anda temui setiap minggu. Data diketik dua kali, sekali di tool dan sekali di tempat lain. Setiap perubahan cara kerja butuh konsultan atau jalan pintas.",
+            "Satu tanda hanyalah gangguan. Ketika ketiganya muncul pada pekerjaan yang sama, pekerjaan itu kandidat untuk sistem Anda sendiri."
+          ]
+        },
+        {
+          "h2": "Yang harus dan tidak perlu dilakukan sistem Anda",
+          "body": [
+            "Sistem itu harus menangani pekerjaan khas tersebut dari awal sampai akhir, dengan layar untuk setiap peran dan aturan yang dipakai tim hari ini. Sistem itu sebaiknya mengirim data ke tool akuntansi Anda, bukan menggantikannya.",
+            "Sistem itu tidak perlu meniru semua fitur paket software standar. Versi pertama yang menuntaskan satu pekerjaan lebih berharga daripada sistem besar yang mengerjakan lima pekerjaan setengah-setengah."
+          ]
+        },
+        {
+          "h2": "Bagaimana bagian-bagiannya bekerja bersama",
+          "body": [
+            "Sistem Anda dan tool standar saling bertukar data: pesanan yang dibuat di sistem Anda menjadi faktur di tool akuntansi, dan pembayaran yang masuk memperbarui pesanan. Sambungan ini bagian dari proyek, dan harus diuji dengan kasus nyata sebelum rilis.",
+            "Akun setiap tool, termasuk sistem Anda sendiri, sebaiknya atas nama Anda."
+          ]
+        },
+        {
+          "h2": "Sebuah contoh",
+          "body": [
+            "Epidom, produk kami sendiri untuk kafe, toko roti, dan restoran, mengikuti pola ini. Epidom menangani pekerjaan khas usaha makanan: pesanan dari semua saluran dalam satu antrean, kasir, stok yang dipotong per resep, jadwal staf, dan laporan keuangan per item dan per shift. 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari."
+          ]
+        },
+        {
+          "h2": "Cara memulai",
+          "body": [
+            "Pilih satu pekerjaan yang paling merepotkan dan tulis satu halaman tentangnya: siapa yang memakai, data apa, tool apa, aturan apa. Blueprint Sprint mengubah halaman itu menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa itu aplikasi manajemen bisnis custom?",
+          "a": "Software yang dibangun untuk cara bisnis Anda menjalankan pekerjaan tertentu, seperti pesanan, penjadwalan, atau stok, bukan tool standar yang dibuat untuk cara kebanyakan bisnis menjalankannya. Biasanya bekerja di samping tool akuntansi dan penggajian standar."
+        },
+        {
+          "q": "Apakah bisnis kecil dan menengah perlu membangun software manajemennya sendiri?",
+          "a": "Hanya untuk pekerjaan di mana cara kerjanya menjadi pembeda, dan di mana tool standar mendorong tim kembali ke spreadsheet. Akuntansi dan penggajian hampir selalu lebih baik dibeli."
+        },
+        {
+          "q": "Bisakah software custom terhubung dengan tool akuntansi kami?",
+          "a": "Bisa. Versi pertama yang baik mengirim data ke tool akuntansi yang Anda pertahankan, bukan menggantikannya."
+        },
+        {
+          "q": "Berapa lama membuat versi pertama?",
+          "a": "Di PRIONATION, blueprint dan demo memakan dua minggu, dan versi pertama yang menangani satu pekerjaan memakan satu bulan."
+        }
+      ]
+    },
+
+    "custom-delivery-transport-software": {
+      "navLabel": "Software pengiriman dan logistik",
+      "seoTitle": "Software pengiriman dan logistik custom: apa yang harus ditangani · PRIONATION",
+      "metaDescription": "Penawaran harga, pembayaran, pengemudi, dan pelacakan dalam satu sistem: kapan bisnis pengiriman melampaui spreadsheet, dan pelajaran dari grup logistik di Prancis.",
+      "badge": "Panduan · Pengiriman",
+      "tldr": "Bisnis pengiriman dan transportasi cepat melampaui spreadsheet dan tool no-code, karena satu pekerjaan menyentuh penawaran harga, pembayaran, pengemudi, pelacakan, dan pelanggan sekaligus. Sistem custom layak ketika langkah-langkah itu harus berbagi satu data dan satu harga. Optimasi rute adalah masalah terpisah yang sudah diselesaikan tool khusus; sistem custom sebaiknya terhubung dengannya, bukan membangunnya ulang. Pekerjaan kami untuk grup logistik di Prancis, Expedion dan Expeditop, menjadi contohnya.",
+      "h1": "Software custom untuk bisnis pengiriman atau transportasi: apa yang harus ditangani",
+      "intro": [
+        "Bisnis pengiriman bisa berjalan lama dengan spreadsheet, aplikasi pesan, dan tool no-code. Cara itu berhenti berfungsi ketika volume bertambah dan pekerjaan yang sama disalin ke banyak tempat: penawaran harga, pembayaran, daftar pengemudi, kabar untuk pelanggan.",
+        "Panduan ini menjelaskan apa yang harus ditangani sistem custom untuk pengiriman atau transportasi, apa yang sebaiknya diserahkan ke tool khusus, dan pelajaran dari membangunnya."
+      ],
+      "sections": [
+        {
+          "h2": "Pekerjaan dalam bisnis pengiriman",
+          "body": [
+            "Kebanyakan bisnis pengiriman dan transportasi punya rantai pekerjaan yang sama. Pertanyaannya adalah mata rantai mana yang sudah ditangani dengan baik oleh tool Anda sekarang."
+          ],
+          "table": {
+            "head": [
+              "Pekerjaan",
+              "Masalah tanpa satu sistem",
+              "Yang dilakukan sistem custom"
+            ],
+            "rows": [
+              [
+                "Penawaran harga",
+                "Harga berbeda tergantung siapa yang menjawab",
+                "Satu aturan harga untuk semua saluran"
+              ],
+              [
+                "Pembayaran",
+                "Pekerjaan yang sudah dibayar dicek manual",
+                "Pekerjaan siap untuk pengemudi begitu dibayar"
+              ],
+              [
+                "Penugasan pengemudi",
+                "Pekerjaan menunggu di chat sampai ada yang melihat",
+                "Pekerjaan tanpa pengemudi ditandai atau diteruskan setelah batas waktu"
+              ],
+              [
+                "Pelacakan",
+                "Pelanggan menelepon menanyakan kirimannya",
+                "Kabar terbaru sampai ke pelanggan dari satu alur"
+              ],
+              [
+                "Mitra pengangkut luar",
+                "Penawaran datang lewat telepon dan e-mail",
+                "Pengangkut mengirim penawaran di satu tempat, dan seseorang menyetujuinya"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Kapan spreadsheet dan no-code tidak lagi cukup",
+          "body": [
+            "Tandanya nyata: dua orang memberi harga berbeda untuk rute yang sama, pekerjaan yang sudah dibayar menunggu karena tidak ada yang melihat, pelanggan tidak mendapat kabar karena status pengemudi ada di tool lain.",
+            "Tool no-code seperti Airtable bisa membawa bisnis pengiriman lebih jauh daripada yang banyak orang kira. Batasnya tercapai ketika aturan bertambah dan setiap perubahan satu otomatisasi berisiko merusak yang lain."
+          ]
+        },
+        {
+          "h2": "Apa yang diserahkan ke tool khusus",
+          "body": [
+            "Optimasi rute, peta, dan pemrosesan pembayaran adalah masalah yang sudah terpecahkan dengan tool yang baik. Sistem custom sebaiknya terhubung dengannya, bukan membangunnya ulang.",
+            "Yang layak dibangun adalah alur khas bisnis Anda: bagaimana pekerjaan diberi harga, siapa yang boleh mengambilnya, kapan diteruskan, dan apa yang dilihat pelanggan."
+          ]
+        },
+        {
+          "h2": "Pelajaran dari membangun Expedion dan Expeditop",
+          "body": [
+            "Sebuah grup logistik di Prancis menjalankan dua merek. Expedion mengirim barang yang dimenangkan di lelang sampai ke pintu pembeli, dan Expeditop adalah marketplace transportasi tempat pengangkut terverifikasi mengirim penawaran. Kami membangun keduanya di satu database, sehingga sebuah pekerjaan dan listing yang mungkin dihasilkannya adalah catatan yang terhubung, bukan dua salinan yang harus disinkronkan. 4.656 penawaran Expedion yang sudah ada dipindahkan dari Airtable ke database itu pada September 2026.",
+            "Harga berasal dari satu layanan penetapan harga bersama, sehingga kedua merek tidak pernah memberi harga berbeda untuk rute yang sama. Pekerjaan yang sudah dibayar tanpa pengemudi setelah 48 jam otomatis diterbitkan ke marketplace, dan kabar status dari pengangkut luar ditulis kembali, sehingga pembeli mengikuti satu alur pengiriman. Seseorang menyetujui setiap pengemudi sebelum mulai bekerja. Sekitar 70 pembaruan dirilis antara 23 September dan 26 November 2026."
+          ]
+        },
+        {
+          "h2": "Cara memulai",
+          "body": [
+            "Tulis satu halaman tentang pekerjaan yang paling sering bermasalah: penawaran harga, serah terima ke pengemudi, kabar ke pelanggan. Blueprint Sprint mengubah halaman itu menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300. Biaya €300 diperhitungkan ke versi pertama jika Anda melanjutkan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apakah bisnis pengiriman butuh software custom?",
+          "a": "Tidak selalu. Spreadsheet dan tool no-code berfungsi selama volume kecil dan aturannya sederhana. Software custom layak ketika penawaran harga, pembayaran, pengemudi, dan pelacakan harus berbagi satu data dan satu harga."
+        },
+        {
+          "q": "Bisakah software pengiriman custom mengoptimalkan rute?",
+          "a": "Optimasi rute lebih baik ditangani tool khusus. Sistem custom terhubung dengannya dan menangani alur khas bisnis Anda: harga, penugasan, serah terima, dan kabar untuk pelanggan."
+        },
+        {
+          "q": "Bisakah kami pindah dari Airtable tanpa menghentikan pengiriman?",
+          "a": "Bisa, jika perpindahan dilakukan satu pekerjaan demi satu pekerjaan. Data disalin ke database baru dan diperiksa terhadap tool lama sebelum diandalkan, dan tool lama tetap tersedia sampai angkanya cocok."
+        },
+        {
+          "q": "Bagaimana cara memulai?",
+          "a": "Tulis satu halaman tentang pekerjaan yang paling sering bermasalah. Blueprint Sprint mengubahnya menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300."
+        }
+      ]
+    },
+
+    "cafe-bakery-restaurant-software": {
+      "navLabel": "Aplikasi kafe dan restoran",
+      "seoTitle": "Aplikasi kasir, stok, dan HPP untuk kafe, toko roti, dan restoran · PRIONATION",
+      "metaDescription": "Pesanan, kasir, stok per resep, staf, dan margin nyata per item: apa yang dibutuhkan kafe, toko roti, atau restoran dari software-nya, dan kapan satu sistem cukup.",
+      "badge": "Panduan · Usaha makanan",
+      "tldr": "Kafe, toko roti, atau restoran butuh software untuk lima pekerjaan: menerima pesanan, kasir, stok, staf, dan mengetahui margin setiap item. Banyak tempat memakai satu tool untuk setiap pekerjaan dan spreadsheet untuk menyambungkannya. Di margin-lah semuanya rusak, karena margin butuh penjualan, resep, dan harga beli di satu tempat. Epidom, produk kami sendiri, dibangun di sekitar satu alur itu, dan 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari.",
+      "h1": "Aplikasi untuk kafe, toko roti, atau restoran: kasir, stok, dan HPP setiap item",
+      "intro": [
+        "Kebanyakan pemilik usaha makanan mulai dari mesin kasir, lalu menambah aplikasi pemesanan, spreadsheet stok, dan aplikasi jadwal staf. Masing-masing berjalan sendiri. Mengetahui berapa sebenarnya untung dari segelas latte atau sepotong croissant membutuhkan semuanya sekaligus.",
+        "Panduan ini menjelaskan apa yang dibutuhkan setiap pekerjaan dari software, di mana tool terpisah kurang, dan cara menghitung HPP (harga pokok penjualan) sebuah resep agar margin Anda benar."
+      ],
+      "sections": [
+        {
+          "h2": "Lima pekerjaan dan kebutuhannya",
+          "body": [
+            "Setiap pekerjaan sederhana jika berdiri sendiri. Kesulitannya, margin butuh data dari semuanya."
+          ],
+          "table": {
+            "head": [
+              "Pekerjaan",
+              "Yang dibutuhkan",
+              "Kekurangan tool terpisah"
+            ],
+            "rows": [
+              [
+                "Pesanan",
+                "Pesanan dari kasir, ponsel, dan aplikasi pesan-antar dalam satu antrean",
+                "Setiap saluran punya layar sendiri"
+              ],
+              [
+                "Kasir",
+                "Penjualan cepat, metode pembayaran, shift",
+                "Penjualan tidak terhubung ke stok"
+              ],
+              [
+                "Stok",
+                "Dipotong dari setiap penjualan, per resep atau per batch",
+                "Dihitung manual di spreadsheet"
+              ],
+              [
+                "Staf",
+                "Jadwal dan jam kerja",
+                "Jam kerja tidak dibandingkan dengan penjualan"
+              ],
+              [
+                "Margin",
+                "Pendapatan dikurangi HPP setiap item, per shift dan per saluran",
+                "Butuh data dari semua tool lain"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Cara menghitung HPP sebuah resep",
+          "body": [
+            "HPP sebuah item adalah jumlah semua bahannya dengan harga beli hari ini: untuk latte, susu, kopi, dan gelasnya. Tuliskan setiap resep beserta takarannya, masukkan harga beli setiap bahan, dan perbarui harga itu saat pemasok mengubahnya.",
+            "Dua jenis produk diperlakukan berbeda. Item yang dibuat saat dipesan, seperti latte, memotong bahannya saat terjual. Item yang dipanggang per batch, seperti croissant, dipotong dari stok barang jadi yang dihitung, dan bahannya dipotong saat batch dibuat."
+          ]
+        },
+        {
+          "h2": "Mengapa margin rusak di antara tool terpisah",
+          "body": [
+            "Kasir tahu apa yang terjual, spreadsheet stok tahu apa yang dibeli, dan resepnya ada di kepala seseorang atau di file ketiga. Menyambungkannya butuh satu malam menyalin data setiap minggu, dan hasilnya sudah usang begitu ada harga yang berubah.",
+            "Aplikasi pesan-antar menambahkan komisi yang mengubah margin per saluran. Tanpa memperhitungkannya, item yang laris di aplikasi pesan-antar bisa terlihat untung padahal tidak."
+          ]
+        },
+        {
+          "h2": "Satu sistem atau beberapa",
+          "body": [
+            "Tool terpisah cukup untuk satu tempat dengan menu kecil dan pemilik yang menghitung stok sendiri. Satu sistem menjadi sepadan ketika beberapa staf memegang kasir, menu memakai resep, ada lebih dari satu saluran, atau lebih dari satu cabang.",
+            "Apa pun pilihan Anda, pastikan data penjualan dan stok bisa diekspor, dan akunnya atas nama Anda."
+          ]
+        },
+        {
+          "h2": "Epidom, produk kami untuk usaha makanan",
+          "body": [
+            "Epidom adalah produk milik PRIONATION yang dibangun di sekitar satu alur itu. Pesanan dari ponsel pelanggan, dari kasir, atau dari aplikasi pesan-antar masuk ke satu antrean dan diteruskan ke layar dapur. Begitu disajikan, stok dipotong per resep atau dari batch, dan laporan keuangan menampilkan pendapatan, HPP, dan margin per item, per shift, dan per saluran, termasuk komisi aplikasi pesan-antar.",
+            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari, dan pemilik bisa menghubungkannya ke Claude untuk bertanya soal penjualan, stok, dan staf dengan bahasa sehari-hari."
+          ]
+        },
+        {
+          "h2": "Jika usaha Anda butuh sesuatu yang berbeda",
+          "body": [
+            "Sebagian usaha punya pekerjaan yang tidak dicakup produk standar mana pun, seperti dapur produksi yang memasok beberapa toko. Itu pekerjaan custom. Blueprint Sprint, dua minggu dan €300, menunjukkan seperti apa wujudnya sebelum Anda berkomitmen."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Software apa yang dibutuhkan kafe atau restoran?",
+          "a": "Software untuk pesanan, kasir, stok, staf, dan margin setiap item. Bisa berupa tool terpisah atau satu sistem; satu sistem menjadi sepadan begitu ada resep, beberapa staf, atau beberapa saluran."
+        },
+        {
+          "q": "Bagaimana cara menghitung HPP resep?",
+          "a": "Daftar setiap bahan beserta takarannya, kalikan dengan harga beli hari ini, lalu tambahkan kemasan seperti gelas. Perbarui harga beli saat pemasok mengubahnya, atau margin Anda akan meleset."
+        },
+        {
+          "q": "Bisakah stok dipotong otomatis dari penjualan?",
+          "a": "Bisa, jika setiap item punya resep atau dihitung per batch. Setiap penjualan lalu memotong bahan atau barang jadi yang tepat dari stok."
+        },
+        {
+          "q": "Apa itu Epidom?",
+          "a": "Sistem milik PRIONATION untuk kafe, toko roti, dan restoran: pemesanan online, kasir web, layar dapur, stok, jadwal staf, dan laporan keuangan dalam satu tempat."
+        }
+      ]
+    },
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code, atau siap pakai",
-      seoTitle: "Sistem custom, tool no-code, atau aplikasi siap pakai · PRIONATION",
+      seoTitle: "Sistem custom, no-code, atau aplikasi siap pakai: pilih yang mana? · PRIONATION",
       metaDescription:
-        "Kapan spreadsheet atau tool no-code masih pilihan yang tepat, tanda bahwa Anda sudah butuh lebih, dan kapan aplikasi siap pakai atau sistem sendiri lebih cocok.",
+        "Kapan spreadsheet atau tool no-code masih tepat, tanda Anda sudah melampauinya, kapan aplikasi siap pakai cocok, dan kapan sistem sendiri layak.",
       badge: "Panduan · Memilih",
       tldr: "Tetap pakai spreadsheet atau tool no-code selama proses Anda masih sering berubah dan hanya sedikit orang yang memakainya. Beli aplikasi siap pakai jika proses Anda sama dengan bisnis lain. Bangun sistem sendiri jika cara kerja Anda adalah hal yang membedakan bisnis Anda dan tim terus mengakali tool yang ada. Kebanyakan bisnis akhirnya memakai campuran: satu sistem sendiri untuk pekerjaan inti, terhubung dengan tool siap pakai untuk sisanya.",
       h1: "Sistem custom, tool no-code, atau aplikasi siap pakai: mana yang cocok untuk bisnis Anda",

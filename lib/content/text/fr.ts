@@ -360,9 +360,9 @@ export const pagesFr: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Le coût d'un système sur mesure",
-      seoTitle: "Prix d'un logiciel sur mesure : combien ça coûte pour une PME · PRIONATION",
+      seoTitle: "Prix d'un logiciel sur mesure : combien ça coûte pour une PME ? · PRIONATION",
       metaDescription:
-        "Ce qui fait le prix d'un système qui remplace vos tableurs, ce que vous payez après le lancement, et comment obtenir un prix fixe avant de vous engager. Dès 300 €.",
+        "Ce que vous payez pour un logiciel métier sur mesure, ce qui fait varier le prix, ce qui reste après le lancement, et comment obtenir un prix fixe. Dès 300 €.",
       badge: "Guide · Coût",
       tldr: "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
       h1: "Prix d'un logiciel sur mesure : combien coûte un logiciel métier pour une PME",
@@ -459,9 +459,9 @@ export const pagesFr: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Cadrer votre système",
-      seoTitle: "Cahier des charges logiciel : l'écrire en une page · PRIONATION",
+      seoTitle: "Cahier des charges logiciel : un modèle d'une page en 6 parties · PRIONATION",
       metaDescription:
-        "Une page que tout dirigeant peut écrire avant de parler à un développeur : processus, personnes, données, outils, règles et date. Avec un exemple clair et un flou.",
+        "Écrire un cahier des charges qui donne des devis comparables : les 6 parties d'une page, un exemple clair face à un flou, et quoi laisser hors de la première version.",
       badge: "Guide · Cadrage",
       tldr: "Avant de parler à un développeur, écrivez une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Aucune connaissance technique n'est nécessaire. Une page claire vous donne un démarrage plus rapide, un prix que vous pouvez comparer et une première version que votre équipe utilisera.",
       h1: "Cahier des charges logiciel : comment cadrer le système qui remplace vos fichiers Excel",
@@ -559,9 +559,9 @@ export const pagesFr: LocalePages = {
 
     "fixed-price-vs-hourly-custom-software": {
       navLabel: "Prix fixe ou à l'heure",
-      seoTitle: "Prix fixe ou facturation à l'heure pour un logiciel sur mesure · PRIONATION",
+      seoTitle: "Prix fixe ou régie pour un logiciel sur mesure : qui paie les retards ? · PRIONATION",
       metaDescription:
-        "Qui porte le risque quand le travail dure plus longtemps que prévu, quand la facturation à l'heure est le bon choix, et ce qui rend un prix fixe digne de confiance.",
+        "Qui porte le risque quand un projet dure, quand la facturation à l'heure est juste, ce qui rend un prix fixe fiable et comment gérer les changements. Dès 300 €.",
       badge: "Guide · Modes de facturation",
       tldr: "Avec une facturation à l'heure, c'est vous qui payez plus quand le travail dure plus longtemps. Avec un prix fixe, c'est le développeur. Le prix fixe est le choix le plus sûr pour une première version que vous savez décrire, mais seulement s'il est donné après que le développeur a vu vos données et vos outils. La facturation à l'heure ou au mois convient aux petites corrections et aux évolutions dans la durée, quand personne ne peut dire à l'avance ce qu'il faudra.",
       h1: "Prix fixe ou facturation à l'heure pour un logiciel sur mesure",
@@ -656,9 +656,9 @@ export const pagesFr: LocalePages = {
 
     "move-off-airtable-to-your-own-system": {
       navLabel: "Quitter Airtable",
-      seoTitle: "Alternative à Airtable : quand passer au sur mesure · PRIONATION",
+      seoTitle: "Airtable ne suffit plus ? Les alternatives et comment migrer · PRIONATION",
       metaDescription:
-        "Les signes que vous avez dépassé Airtable, les options autres que le sur mesure, et comment migrer un processus à la fois sans arrêter l'activité. Dès 300 €.",
+        "Les signes que vous avez dépassé Airtable, les alternatives au sur mesure, et comment migrer un processus à la fois sans arrêter l'activité. Dès 300 €.",
       badge: "Guide · Migration",
       tldr: "Restez sur Airtable tant qu'une seule personne peut expliquer chaque table et que vos automatisations tombent rarement en panne. Préparez le départ quand plus personne n'ose toucher à la base, quand votre équipe la contourne, quand des clients ou des partenaires doivent s'en servir, ou quand les règles sont devenues trop compliquées pour des formules. Migrez un processus à la fois, laissez l'ancienne base tourner jusqu'à ce que les chiffres concordent, et gardez les outils qui fonctionnent. Un Blueprint Sprint PRIONATION dure deux semaines et coûte 300 € : vous voyez à quoi ressemblerait votre propre système avant de vous engager.",
       h1: "Quitter Airtable : quand partir, quoi déplacer et quoi garder",
@@ -745,9 +745,9 @@ export const pagesFr: LocalePages = {
 
     "custom-software-for-small-business": {
       navLabel: "Logiciel sur mesure pour PME",
-      seoTitle: "Logiciel sur mesure pour PME : comment ça marche · PRIONATION",
+      seoTitle: "Logiciel sur mesure pour PME : quand ça vaut vraiment le coup · PRIONATION",
       metaDescription:
-        "Ce que signifie un logiciel sur mesure pour une entreprise de 20 à 200 personnes, quand il vaut le coup, ce que vous devez recevoir et les questions à poser. Dès 300 €.",
+        "Quand un logiciel sur mesure se justifie pour une entreprise de 20 à 200 personnes, quand il ne se justifie pas, ce que vous devez recevoir et quoi demander. Dès 300 €.",
       badge: "Guide · Démarrer",
       tldr: "Un logiciel sur mesure pour une entreprise de 20 à 200 personnes est un système construit autour de votre façon de travailler : un seul endroit pour les commandes, le stock, les chantiers, le personnel et les rapports, à la place des tableurs et de trop d'outils. Il vaut le coup quand votre façon de travailler est ce qui vous distingue. Il doit arriver par étapes où vous pouvez vous arrêter, avec votre code et vos comptes remis. Chez PRIONATION, les étapes sont un Blueprint Sprint de deux semaines pour 300 €, un MVP Launch d'un mois à prix fixe donné après la démo, et une étape Development Partner facultative.",
       h1: "Logiciel sur mesure pour une entreprise de 20 à 200 personnes : ce que vous obtenez et comment ça marche",
@@ -826,9 +826,9 @@ export const pagesFr: LocalePages = {
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel vers application web",
-      seoTitle: "Excel en application web : 3 façons, et quoi déplacer d'abord · PRIONATION",
+      seoTitle: "Excel en application web : 3 façons et un test gratuit d'une minute · PRIONATION",
       metaDescription:
-        "Excel en application web : les signes que votre tableur a dépassé Excel, trois façons de le transformer et quoi déplacer d'abord.",
+        "8 questions pour savoir si votre tableur doit rester un tableur, passer à un convertisseur ou devenir une application. Puis les signes, 3 façons de faire et quoi déplacer.",
       badge: "Guide · Excel vers appli",
       tldr: "Vous pouvez transformer un tableur en application web de trois façons : un convertisseur qui pose des écrans sur votre fichier, une base de données no-code, ou un système construit autour du processus que le fichier porte. Les deux premières sont rapides et conviennent aux listes d'une personne. La troisième convient quand plusieurs personnes, des règles et des outils dépendent du fichier. Quel que soit votre choix, ne recopiez pas les colonnes écran par écran. Écrivez le processus que le fichier porte, déplacez-le avec ses règles, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
       h1: "Transformer votre fichier Excel en application web : trois façons, et quoi déplacer d'abord",
@@ -924,9 +924,9 @@ export const pagesFr: LocalePages = {
 
     "mvp-first-version-of-your-system": {
       navLabel: "MVP ou prototype",
-      seoTitle: "Qu'est-ce qu'un MVP, et que mettre dans le vôtre · PRIONATION",
+      seoTitle: "MVP en informatique : définition, et que mettre dans le vôtre · PRIONATION",
       metaDescription:
-        "Ce que veut dire produit minimum viable pour un système qui remplace vos tableurs, en quoi il diffère d'un prototype, et ce qui doit figurer dans la première version.",
+        "Le MVP en mots simples : la différence avec un prototype, ce qui entre dans la première version de votre système, ce qui n'y entre pas, et comment savoir s'il a marché.",
       badge: "Guide · Première version",
       tldr: "Un MVP, ou produit minimum viable, est la première version d'un système que de vraies personnes utilisent pour un vrai travail. Un prototype montre seulement comment le système pourrait se présenter et se comporter. Pour un dirigeant qui remplace ses tableurs, le bon MVP gère de bout en bout le processus qui pèse le plus, garde les outils qui fonctionnent et laisse le reste pour plus tard. Chez PRIONATION, le prototype est la démo fonctionnelle de fin de Blueprint Sprint à 300 €, et le MVP est le MVP Launch d'un mois, à un prix fixe donné après cette démo.",
       h1: "Qu'est-ce qu'un MVP pour un logiciel métier, et en quoi diffère-t-il d'un prototype",
@@ -1000,9 +1000,9 @@ export const pagesFr: LocalePages = {
 
     "erp-or-custom-software-for-small-business": {
       navLabel: "ERP ou sur mesure",
-      seoTitle: "ERP pour PME : faut-il un ERP ou du sur mesure ? · PRIONATION",
+      seoTitle: "ERP ou logiciel sur mesure pour une PME : comment choisir ? · PRIONATION",
       metaDescription:
-        "Ce qu'est un ERP, quand une entreprise de 20 à 200 personnes en a besoin, quand il ne colle pas à votre façon de travailler, et comment un système sur mesure peut s'ajouter aux outils que vous gardez.",
+        "Ce qu'est un ERP, les signes qu'une entreprise de 20 à 200 personnes en a besoin, les signes qu'il ne conviendra pas, et les questions à poser avant d'acheter.",
       badge: "Guide · ERP",
       tldr: "Un ERP est un système tout fait qui gère ensemble plusieurs tâches de gestion, comme la comptabilité, le stock, les achats et les commandes. Il convient quand votre façon de travailler est proche de la façon standard pour laquelle il a été conçu. Il convient mal quand votre équipe le contourne avec des tableurs. Dans ce cas, un système construit pour votre propre processus, relié à l'outil de comptabilité que vous utilisez déjà, peut être un meilleur choix que de plier votre entreprise à un gros ERP. Selon Eurostat, 41 % des petites entreprises de l'UE utilisaient un ERP en 2025, contre 89 % des grandes.",
       h1: "Faut-il un ERP ? ERP ou logiciel sur mesure pour une entreprise de 20 à 200 personnes",
@@ -1078,26 +1078,14 @@ export const pagesFr: LocalePages = {
           q: "Comment commencer ?",
           a: "Avec un Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Il montre à quoi ressemblerait votre propre système à côté des outils que vous gardez, avant de vous engager.",
         },
-        {
-          q: "Qu'est-ce qu'un ERP sur mesure ?",
-          a: "L'expression désigne soit un ERP du marché paramétré et complété pour votre métier, soit un système construit pour votre propre processus. Pour une entreprise de 20 à 200 personnes, la seconde voie fonctionne mieux quand elle ne recrée pas la comptabilité : le système sur mesure gère ce qui vous est propre et se relie à l'outil que vous gardez.",
-        },
-        {
-          q: "Combien coûte un ERP pour une PME ?",
-          a: "Cela dépend de l'éditeur, du nombre d'utilisateurs ou de modules, du paramétrage, de la formation et des intégrations, puis des évolutions. Comparez le coût total sur plusieurs années, pas seulement la licence. Un prix donné avant que quelqu'un ait regardé vos processus est une estimation au hasard.",
-        },
-        {
-          q: "Comment compléter un ERP existant avec du sur mesure ?",
-          a: "On garde l'ERP pour ce qu'il fait bien, comme la comptabilité, et l'on construit à côté le système qui gère votre processus propre, relié à l'ERP par ses échanges de données. Le Blueprint Sprint (deux semaines, 300 €) permet de voir à quoi cela ressemblerait avant de vous engager.",
-        },
       ],
     },
 
 
     "custom-software-development-steps": {
       "navLabel": "Les étapes du sur mesure",
-      "seoTitle": "Création de logiciel sur mesure : les étapes, côté dirigeant · PRIONATION",
-      "metaDescription": "Les six étapes de la création d'un logiciel sur mesure vues par le dirigeant : ce que vous faites, ce que vous recevez et ce qu'il faut vérifier à chacune.",
+      "seoTitle": "Création de logiciel sur mesure : les 6 étapes côté dirigeant · PRIONATION",
+      "metaDescription": "Ce que vous faites, ce que vous recevez et ce qu'il faut vérifier à chacune des 6 étapes d'un logiciel sur mesure, pour ne jamais payer l'étape suivante à l'aveugle.",
       "badge": "Guide · Étapes",
       "tldr": "La création d'un logiciel sur mesure se fait en six étapes : décrire le processus, cartographier les données et les outils, voir une démo fonctionnelle, construire la première version, reprendre les données et former l'équipe, puis faire tourner et améliorer le système. La plupart des guides décrivent ces étapes pour le développeur. Celui-ci les décrit pour le dirigeant : ce que vous faites, ce que vous recevez et ce qu'il faut vérifier avant de payer l'étape suivante. L'étape qui vous protège le plus est la démo, parce qu'elle vient avant le gros engagement.",
       "h1": "Création de logiciel sur mesure : les six étapes, vues par le dirigeant",
@@ -1216,8 +1204,8 @@ export const pagesFr: LocalePages = {
 
     "custom-erp-for-small-business": {
       "navLabel": "ERP sur mesure",
-      "seoTitle": "ERP sur mesure pour PME : acheter, compléter ou construire · PRIONATION",
-      "metaDescription": "Les trois choses que l'on appelle ERP sur mesure, quand chacune se justifie pour une entreprise de 20 à 200 personnes, et pourquoi il faut rarement reconstruire la comptabilité.",
+      "seoTitle": "ERP sur mesure pour PME : quand le construire vaut le coup · PRIONATION",
+      "metaDescription": "Paramétrer, compléter ou construire : les 3 sens d'un ERP sur mesure, quand chacun se justifie dans une PME, et pourquoi refaire la comptabilité est rarement utile.",
       "badge": "Guide · ERP sur mesure",
       "tldr": "Un ERP sur mesure peut désigner trois choses : un ERP standard paramétré pour vous, un ERP standard complété par des modules sur mesure, ou un système construit de zéro. Pour une entreprise de 20 à 200 personnes, tout construire de zéro est rarement raisonnable, car la comptabilité, la paie et la conformité existent déjà et sont bien faites. Ce qui se justifie souvent, c'est de construire seulement la partie propre à votre façon de travailler, et de la relier à l'outil de comptabilité que vous gardez.",
       "h1": "ERP sur mesure pour PME : quand acheter, quand compléter et quand construire",
@@ -1311,8 +1299,8 @@ export const pagesFr: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Remplacer Excel : les options",
-      "seoTitle": "Remplacer Excel par une application web : les options · PRIONATION",
-      "metaDescription": "Convertisseurs de tableur, bases de données no-code et systèmes sur mesure comparés : ce que chacun garde de votre fichier Excel, où chacun s'arrête et comment choisir.",
+      "seoTitle": "Remplacer Excel : convertisseur, no-code ou sur mesure ? · PRIONATION",
+      "metaDescription": "Convertisseurs de tableur, bases no-code et systèmes sur mesure côte à côte : ce que chacun garde de votre fichier Excel, où chacun s'arrête et comment choisir.",
       "badge": "Guide · Remplacer Excel",
       "tldr": "Il y a trois façons de remplacer un fichier Excel par une application web. Un convertisseur publie le fichier comme une application et garde ses formules. Une base de données no-code donne de vraies tables, des formulaires et des vues. Un système sur mesure est construit autour du processus que le fichier porte. Les convertisseurs et le no-code sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez un système sur mesure quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
       "h1": "Remplacer Excel par une application web : convertisseurs, no-code et sur mesure comparés",
@@ -1416,11 +1404,440 @@ export const pagesFr: LocalePages = {
       ]
     },
 
+    "erp-cost-for-small-business": {
+      "navLabel": "Coût d'un ERP",
+      "seoTitle": "Combien coûte un ERP pour une PME ? Les 6 postes du vrai coût · PRIONATION",
+      "metaDescription": "Abonnement, paramétrage, reprise des données, formation, connexions et évolutions : ce que coûte vraiment un ERP à une PME, et les questions qui rendent un devis complet.",
+      "badge": "Guide · Coût d'un ERP",
+      "tldr": "Un ERP coûte plus que son abonnement. Pour une entreprise de 20 à 200 personnes, la facture a six postes : l'abonnement ou la licence, le paramétrage, la reprise des données, la formation, la connexion à vos autres outils, et chaque évolution après le lancement. Ce dernier poste est celui que la plupart des estimations oublient. La façon honnête de comparer deux ERP, ou un ERP et votre propre système, est d'additionner ces postes sur trois ans, sur vos propres processus, avant de signer.",
+      "h1": "Combien coûte un ERP pour une PME : tous les postes de la facture",
+      "intro": [
+        "Demandez un prix à un éditeur d'ERP et vous obtiendrez en général l'abonnement par utilisateur. C'est le chiffre le plus facile à donner, et rarement la plus grosse partie de ce que vous paierez.",
+        "Ce guide liste les postes que vous payez, le moment où chacun arrive et ce qu'il faut demander. Nous ne citons pas de prix d'éditeurs : ils changent souvent et dépendent de votre périmètre. L'objectif est de savoir quelles questions rendent un devis complet."
+      ],
+      "sections": [
+        {
+          "h2": "Les six postes de la facture",
+          "body": [
+            "Chaque poste arrive à un moment différent. Demandez-les un par un, par écrit."
+          ],
+          "table": {
+            "head": [
+              "Poste",
+              "Quand vous payez",
+              "Ce qu'il faut demander"
+            ],
+            "rows": [
+              [
+                "Abonnement ou licence",
+                "Chaque mois ou chaque année, souvent par utilisateur ou par module",
+                "Que devient le prix si nous ajoutons des personnes ou un module ?"
+              ],
+              [
+                "Paramétrage",
+                "Une fois, au départ",
+                "Qui le configure, et combien de jours sont compris ?"
+              ],
+              [
+                "Reprise des données",
+                "Une fois, au départ",
+                "Qui nettoie et importe nos données existantes ?"
+              ],
+              [
+                "Formation",
+                "Au départ, puis à chaque recrutement",
+                "Combien de temps avant que l'équipe s'en serve sans aide ?"
+              ],
+              [
+                "Connexions aux autres outils",
+                "Au départ, puis quand un outil change",
+                "Lesquels de nos outils se connectent d'office, et lesquels demandent du travail ?"
+              ],
+              [
+                "Évolutions après le lancement",
+                "À chaque changement de votre façon de travailler",
+                "Qui fait une modification, et combien coûte-t-elle ?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Le coût que la plupart des estimations oublient",
+          "body": [
+            "Les évolutions après le lancement sont là où les budgets dérapent. Une entreprise change : une nouvelle gamme, un nouveau site, une nouvelle façon de payer les fournisseurs. Dans un ERP, chaque changement passe par le paramétrage, parfois par un consultant, et chacun est facturé.",
+            "Demandez à l'éditeur deux ou trois exemples de modifications faites par ses clients l'an dernier et leur coût. La réponse en dit plus que la grille tarifaire."
+          ]
+        },
+        {
+          "h2": "Le coût des tableurs qui restent",
+          "body": [
+            "Si votre équipe garde des tableurs à côté de l'ERP parce qu'il ne fait pas ce dont elle a besoin, vous payez deux fois : l'ERP, et le temps passé à recopier les données de l'un à l'autre. Ce temps n'apparaît sur aucune facture, mais il est bien réel.",
+            "Avant de signer, listez les tableurs que votre équipe utilise aujourd'hui et demandez, un par un, lesquels l'ERP remplacera."
+          ]
+        },
+        {
+          "h2": "Comparer deux options sur trois ans",
+          "body": [
+            "Additionnez les six postes sur trois ans pour chaque option, en partant de vos propres processus plutôt que de la démo de l'éditeur. Comptez le temps de votre équipe pour la formation et le nettoyage des données. L'abonnement le moins cher n'est souvent pas l'option la moins chère.",
+            "Faites le même calcul pour l'autre voie : garder un outil de comptabilité standard et construire votre propre système pour la partie qui vous est propre. Il coûte plus cher au départ et moins à faire tourner, car vous ne payez ni par utilisateur ni par module."
+          ]
+        },
+        {
+          "h2": "Obtenir un chiffre fiable",
+          "body": [
+            "Un prix donné avant que quiconque ait vu vos processus et vos données est une estimation avec une marge pour tout ce qui est inconnu. Demandez une démo sur l'un de vos vrais cas avant de demander un prix ferme, que vous regardiez un ERP ou votre propre système.",
+            "Chez PRIONATION, c'est le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Le prix fixe de la première version vient après la démo, et les 300 € en sont déduits."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien coûte un ERP pour une PME ?",
+          "a": "Cela dépend de l'éditeur, du nombre d'utilisateurs et de modules, du paramétrage, des données à reprendre, de la formation, des connexions et des évolutions après le lancement. Comparez le total sur trois ans sur vos propres processus, pas l'abonnement seul."
+        },
+        {
+          "q": "Quels sont les coûts cachés d'un ERP ?",
+          "a": "Les évolutions après le lancement, les connexions aux outils que l'ERP ne gère pas d'office, et le temps passé par l'équipe sur les tableurs que l'ERP n'a pas remplacés."
+        },
+        {
+          "q": "Un système sur mesure coûte-t-il moins cher qu'un ERP ?",
+          "a": "Il coûte en général plus cher au départ et moins à faire tourner, car il n'y a ni frais par utilisateur ni frais par module. Il se justifie pour la partie de votre entreprise qui vous est propre, à côté d'une comptabilité standard."
+        },
+        {
+          "q": "Comment obtenir un prix ferme ?",
+          "a": "Demandez d'abord une démo fonctionnelle sur l'un de vos vrais cas. Un Blueprint Sprint vous donne un plan, une feuille de route et une démo en deux semaines pour 300 €, et le prix fixe de la première version suit."
+        }
+      ]
+    },
+
+    "custom-business-management-software": {
+      "navLabel": "Logiciel de gestion sur mesure",
+      "seoTitle": "Logiciel de gestion sur mesure : quoi construire, quoi acheter · PRIONATION",
+      "metaDescription": "Tâche par tâche : ce qu'une entreprise de 20 à 200 personnes doit acheter en logiciel standard, ce qu'elle gagne à construire, et comment les deux s'articulent.",
+      "badge": "Guide · Logiciel de gestion",
+      "tldr": "Un logiciel de gestion couvre beaucoup de tâches : comptabilité, paie, facturation, commandes, stock, planning et suivi client. Il est rare d'avoir besoin du sur mesure pour toutes. Achetez celles qui fonctionnent de la même façon dans toutes les entreprises, comme la comptabilité et la paie. Envisagez de construire celles où votre façon de travailler fait votre différence, en général les commandes, le planning ou le stock, et reliez-les aux outils que vous gardez.",
+      "h1": "Logiciel de gestion sur mesure : quelles tâches construire, lesquelles acheter",
+      "intro": [
+        "Quand un dirigeant cherche un logiciel de gestion sur mesure, il imagine souvent un seul système qui fait tout. C'est la façon la plus chère d'y arriver, et rarement la meilleure.",
+        "Une meilleure question se pose tâche par tâche : quelles parties de la gestion de l'entreprise sont les mêmes que chez tout le monde, et lesquelles sont les vôtres."
+      ],
+      "sections": [
+        {
+          "h2": "Construire ou acheter, tâche par tâche",
+          "body": [
+            "La plupart des entreprises de 20 à 200 personnes finissent avec un mélange : des outils standard pour les tâches communes, et un système à elles pour les tâches qui les distinguent."
+          ],
+          "table": {
+            "head": [
+              "Tâche",
+              "En général",
+              "Pourquoi"
+            ],
+            "rows": [
+              [
+                "Comptabilité et fiscalité",
+                "Acheter",
+                "Des règles fixées par la loi, les mêmes pour tous"
+              ],
+              [
+                "Paie",
+                "Acheter",
+                "Les règles changent avec la loi chaque année"
+              ],
+              [
+                "Facturation",
+                "Acheter, ou la produire depuis votre propre système",
+                "Un format standard, souvent alimenté par vos commandes"
+              ],
+              [
+                "Commandes, de la demande à la livraison",
+                "Construire quand c'est propre à vous",
+                "C'est là que la plupart des entreprises diffèrent"
+              ],
+              [
+                "Planning des interventions, du personnel ou des tournées",
+                "Construire quand les outils standard imposent des contournements",
+                "Les contraintes sont propres à votre métier"
+              ],
+              [
+                "Stock multi-sites ou par recette",
+                "Construire quand le comptage suit vos propres règles",
+                "Les outils standard comptent des unités, pas votre façon de produire"
+              ],
+              [
+                "Suivi client",
+                "Acheter un CRM, sauf s'il fait partie de votre service",
+                "Un CRM standard couvre la plupart des besoins"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Les signes qu'un outil standard ne convient plus",
+          "body": [
+            "Votre équipe garde un tableur à côté du logiciel parce qu'il ne gère pas un cas que vous rencontrez chaque semaine. Les données sont saisies deux fois, une fois dans l'outil et une fois ailleurs. Chaque changement de votre façon de travailler demande un consultant ou un contournement.",
+            "Un seul signe est un désagrément. Quand les trois apparaissent sur la même tâche, cette tâche est candidate à votre propre système."
+          ]
+        },
+        {
+          "h2": "Ce que votre propre système doit faire, et ne pas faire",
+          "body": [
+            "Il doit gérer la tâche spécifique du début à la fin, avec un écran pour chaque rôle et les règles que votre équipe applique aujourd'hui. Il doit envoyer les données à votre outil de comptabilité plutôt que le remplacer.",
+            "Il ne doit pas chercher à copier toutes les fonctions d'une suite standard. Une première version qui couvre une tâche en entier vaut mieux qu'un gros système qui en couvre cinq à moitié."
+          ]
+        },
+        {
+          "h2": "Comment les pièces fonctionnent ensemble",
+          "body": [
+            "Votre propre système et vos outils standard échangent des données : une commande créée dans votre système devient une facture dans votre outil de comptabilité, et un paiement reçu met la commande à jour. Cette connexion fait partie du projet, et elle doit être testée sur de vrais cas avant le lancement.",
+            "Les comptes de chaque outil, y compris votre propre système, doivent être à votre nom."
+          ]
+        },
+        {
+          "h2": "Un exemple",
+          "body": [
+            "Epidom, notre propre produit pour les cafés, boulangeries et restaurants, suit ce modèle. Il gère les tâches propres à la restauration : les commandes de tous les canaux dans une seule file, la caisse, le stock déduit par recette, le planning du personnel et les rapports financiers par article et par service. 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour."
+          ]
+        },
+        {
+          "h2": "Comment commencer",
+          "body": [
+            "Choisissez la tâche qui vous pèse le plus et écrivez une page à son sujet : qui s'en sert, quelles données, quels outils, quelles règles. Un Blueprint Sprint transforme cette page en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qu'est-ce qu'un logiciel de gestion sur mesure ?",
+          "a": "Un logiciel construit pour la façon dont votre entreprise mène une tâche précise, comme les commandes, le planning ou le stock, au lieu d'un outil standard conçu pour la façon dont la plupart des entreprises la mènent. Il fonctionne en général à côté d'outils standard de comptabilité et de paie."
+        },
+        {
+          "q": "Une PME doit-elle faire développer son propre logiciel de gestion ?",
+          "a": "Seulement pour les tâches où sa façon de travailler fait sa différence, et où les outils standard renvoient l'équipe vers les tableurs. La comptabilité et la paie s'achètent presque toujours."
+        },
+        {
+          "q": "Un logiciel sur mesure peut-il se connecter à notre outil de comptabilité ?",
+          "a": "Oui. Une bonne première version envoie les données à l'outil de comptabilité que vous gardez au lieu de le remplacer."
+        },
+        {
+          "q": "Combien de temps faut-il pour une première version ?",
+          "a": "Chez PRIONATION, le plan et la démo prennent deux semaines, et une première version qui gère une tâche prend un mois."
+        }
+      ]
+    },
+
+    "custom-delivery-transport-software": {
+      "navLabel": "Logiciel de livraison et transport",
+      "seoTitle": "Logiciel de livraison et de transport sur mesure : ce qu'il doit gérer · PRIONATION",
+      "metaDescription": "Devis, paiement, chauffeurs et suivi dans un seul système : quand une entreprise de livraison dépasse les tableurs, et ce que nous avons appris pour un groupe logistique.",
+      "badge": "Guide · Livraison",
+      "tldr": "Les entreprises de livraison et de transport dépassent vite les tableurs et les outils no-code, car une seule course touche à la fois le devis, le paiement, le chauffeur, le suivi et le client. Un système sur mesure se justifie quand ces étapes doivent partager les mêmes données et le même prix. L'optimisation des tournées est un autre problème, que des outils spécialisés résolvent déjà ; un système sur mesure doit s'y connecter, pas la refaire. Notre travail pour un groupe logistique français, Expedion et Expeditop, sert d'exemple.",
+      "h1": "Logiciel sur mesure pour une entreprise de livraison ou de transport : ce qu'il doit gérer",
+      "intro": [
+        "Une entreprise de livraison peut tourner longtemps avec des tableurs, des messageries et un outil no-code. Cela cesse de fonctionner quand le volume augmente et que la même course est recopiée à plusieurs endroits : le devis, le paiement, la liste du chauffeur, les nouvelles au client.",
+        "Ce guide décrit ce qu'un système sur mesure de livraison ou de transport doit gérer, ce qu'il doit laisser aux outils spécialisés, et ce que nous avons appris en en construisant un."
+      ],
+      "sections": [
+        {
+          "h2": "Les tâches d'une entreprise de livraison",
+          "body": [
+            "La plupart des entreprises de livraison et de transport partagent la même chaîne de tâches. La question est de savoir quels maillons vos outils actuels gèrent bien."
+          ],
+          "table": {
+            "head": [
+              "Tâche",
+              "Ce qui coince sans un seul système",
+              "Ce que fait un système sur mesure"
+            ],
+            "rows": [
+              [
+                "Devis",
+                "Les prix varient selon qui répond",
+                "Une seule règle de prix pour tous les canaux"
+              ],
+              [
+                "Paiement",
+                "Les courses payées sont vérifiées à la main",
+                "Une course est prête pour un chauffeur dès qu'elle est payée"
+              ],
+              [
+                "Attribution des chauffeurs",
+                "Les courses attendent dans une messagerie jusqu'à ce que quelqu'un les voie",
+                "Les courses sans chauffeur sont signalées ou transmises après un délai fixé"
+              ],
+              [
+                "Suivi",
+                "Les clients appellent pour savoir où en est leur livraison",
+                "Les mises à jour arrivent au client depuis un seul fil"
+              ],
+              [
+                "Transporteurs externes",
+                "Les offres arrivent par téléphone et par e-mail",
+                "Les transporteurs envoient leurs offres au même endroit, et une personne les valide"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Quand les tableurs et le no-code ne suffisent plus",
+          "body": [
+            "Les signes sont concrets : deux personnes chiffrent la même course à des prix différents, une course payée attend parce que personne ne l'a vue, un client n'a aucune nouvelle parce que le statut du chauffeur vit dans un autre outil.",
+            "Les outils no-code comme Airtable peuvent porter une entreprise de livraison plus loin qu'on ne le croit. Ils atteignent leur limite quand les règles se multiplient et que chaque modification d'une automatisation risque d'en casser une autre."
+          ]
+        },
+        {
+          "h2": "Ce qu'il faut laisser aux outils spécialisés",
+          "body": [
+            "L'optimisation des tournées, la cartographie et le traitement des paiements sont des problèmes résolus, avec de bons outils derrière. Un système sur mesure doit s'y connecter plutôt que les refaire.",
+            "Ce qui mérite d'être construit, c'est l'enchaînement propre à votre entreprise : comment une course est chiffrée, qui peut la prendre, quand elle est transmise, et ce que voit le client."
+          ]
+        },
+        {
+          "h2": "Ce que nous avons appris avec Expedion et Expeditop",
+          "body": [
+            "Un groupe logistique français exploite deux marques. Expedion livre au domicile de l'acheteur les lots remportés aux enchères, et Expeditop est une place de marché du transport où des transporteurs vérifiés envoient des offres. Nous avons construit les deux sur une seule base de données : une course et l'annonce qu'elle peut devenir sont des enregistrements liés, pas deux copies à synchroniser. Les 4 656 devis existants d'Expedion ont été repris d'Airtable dans cette base en septembre 2026.",
+            "Les prix viennent d'un seul service de tarification, donc les deux marques ne chiffrent jamais la même course différemment. Une course payée sans chauffeur au bout de 48 heures est publiée automatiquement sur la place de marché, et les mises à jour d'un transporteur externe sont reportées, si bien que l'acheteur suit un seul fil de livraison. Une personne valide chaque chauffeur avant qu'il commence. Environ 70 mises à jour ont été livrées entre le 23 septembre et le 26 novembre 2026."
+          ]
+        },
+        {
+          "h2": "Comment commencer",
+          "body": [
+            "Écrivez une page sur la tâche qui casse le plus souvent : un devis, une passation à un chauffeur, une nouvelle au client. Un Blueprint Sprint transforme cette page en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €. Les 300 € sont déduits de la première version si vous continuez."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Faut-il un logiciel sur mesure pour une entreprise de livraison ?",
+          "a": "Pas toujours. Les tableurs et le no-code fonctionnent tant que le volume est faible et les règles simples. Le sur mesure se justifie quand les devis, les paiements, les chauffeurs et le suivi doivent partager les mêmes données et le même prix."
+        },
+        {
+          "q": "Un logiciel de livraison sur mesure peut-il optimiser les tournées ?",
+          "a": "L'optimisation des tournées est mieux traitée par des outils spécialisés. Un système sur mesure s'y connecte et gère l'enchaînement propre à votre entreprise : tarification, attribution, passation et nouvelles au client."
+        },
+        {
+          "q": "Peut-on quitter Airtable sans arrêter les livraisons ?",
+          "a": "Oui, si le passage se fait une tâche à la fois. Les données sont copiées dans la nouvelle base et vérifiées par rapport à l'ancien outil avant que quiconque s'appuie dessus, et l'ancien outil reste disponible jusqu'à ce que les chiffres concordent."
+        },
+        {
+          "q": "Comment commencer ?",
+          "a": "Écrivez une page sur la tâche qui casse le plus souvent. Un Blueprint Sprint la transforme en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €."
+        }
+      ]
+    },
+
+    "cafe-bakery-restaurant-software": {
+      "navLabel": "Logiciel café et restaurant",
+      "seoTitle": "Logiciel restaurant, café, boulangerie : caisse, stock, coût de revient · PRIONATION",
+      "metaDescription": "Caisse, stock par recette, personnel et vraie marge par article : ce qu'un café, une boulangerie ou un restaurant attend de son logiciel, et quand un seul suffit.",
+      "badge": "Guide · Restauration",
+      "tldr": "Un café, une boulangerie ou un restaurant a besoin d'un logiciel pour cinq tâches : prendre les commandes, encaisser, gérer le stock, gérer le personnel et connaître la marge de chaque article. Beaucoup d'établissements utilisent un outil par tâche et un tableur pour les relier. C'est la marge qui casse, car elle demande les ventes, les fiches techniques et les prix d'achat au même endroit. Epidom, notre propre produit, est construit autour de ce flux unique, et 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour.",
+      "h1": "Logiciel pour café, boulangerie ou restaurant : caisse, stock et coût de revient de chaque article",
+      "intro": [
+        "La plupart des restaurateurs commencent par une caisse, puis ajoutent une application de commande, un tableur de stock et un outil de planning. Chacun fonctionne seul. Savoir ce que rapporte vraiment un café crème ou un croissant demande tous ces outils à la fois.",
+        "Ce guide explique ce que chaque tâche attend du logiciel, où des outils séparés montrent leurs limites, et comment calculer le coût de revient d'une recette pour que la marge soit juste."
+      ],
+      "sections": [
+        {
+          "h2": "Les cinq tâches et ce que chacune demande",
+          "body": [
+            "Chaque tâche est simple prise seule. La difficulté, c'est que la marge a besoin des données de toutes les autres."
+          ],
+          "table": {
+            "head": [
+              "Tâche",
+              "Ce qu'elle demande",
+              "Où des outils séparés coincent"
+            ],
+            "rows": [
+              [
+                "Commandes",
+                "Comptoir, téléphone et plateformes de livraison dans une seule file",
+                "Chaque canal a son propre écran"
+              ],
+              [
+                "Caisse",
+                "Ventes rapides, moyens de paiement, services",
+                "Les ventes ne sont pas reliées au stock"
+              ],
+              [
+                "Stock",
+                "Déduit à chaque vente, par recette ou par fournée",
+                "Compté à la main dans un tableur"
+              ],
+              [
+                "Personnel",
+                "Plannings et heures",
+                "Les heures ne sont pas rapprochées des ventes"
+              ],
+              [
+                "Marge",
+                "Chiffre d'affaires moins le coût de chaque article, par service et par canal",
+                "Demande les données de tous les autres outils"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Calculer le coût de revient d'une recette",
+          "body": [
+            "Le coût d'un article est la somme de ce qui le compose aux prix d'achat du jour : pour un café crème, le lait, le café et le gobelet. Écrivez chaque fiche technique avec les quantités, saisissez le prix d'achat de chaque ingrédient, et mettez ces prix à jour quand votre fournisseur les change.",
+            "Deux types de produits se traitent différemment. Un article préparé à la commande, comme un café crème, déduit ses ingrédients au moment de la vente. Un article cuit par fournées, comme un croissant, se déduit d'un stock de produits finis compté, et ses ingrédients sont déduits au moment de la fournée."
+          ]
+        },
+        {
+          "h2": "Pourquoi la marge casse entre des outils séparés",
+          "body": [
+            "La caisse sait ce qui a été vendu, le tableur de stock sait ce qui a été acheté, et les fiches techniques vivent dans la tête de quelqu'un ou dans un troisième fichier. Les rapprocher prend une soirée de recopie chaque semaine, et le résultat est faux dès qu'un prix change.",
+            "Les plateformes de livraison ajoutent une commission qui change la marge selon le canal. Sans elle, un article qui se vend bien en livraison peut sembler rentable alors qu'il ne l'est pas."
+          ]
+        },
+        {
+          "h2": "Un seul système ou plusieurs",
+          "body": [
+            "Des outils séparés conviennent à un seul établissement avec une petite carte et un gérant qui fait les comptages. Un seul système devient rentable quand plusieurs personnes tiennent la caisse, que la carte repose sur des recettes, qu'il y a plusieurs canaux ou plusieurs sites.",
+            "Quel que soit votre choix, vérifiez que vous pouvez exporter vos données de ventes et de stock, et que les comptes sont à votre nom."
+          ]
+        },
+        {
+          "h2": "Epidom, notre produit pour la restauration",
+          "body": [
+            "Epidom est le produit de PRIONATION, construit autour de ce flux unique. Une commande passée depuis le téléphone du client, au comptoir ou sur une plateforme de livraison arrive dans une seule file et part vers l'écran de cuisine. Une fois servie, le stock est déduit par recette ou par fournée, et les rapports financiers montrent le chiffre d'affaires, le coût des marchandises et la marge par article, par service et par canal, commission des plateformes comprise.",
+            "Il est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour, et les gérants peuvent le relier à Claude pour poser leurs questions sur les ventes, le stock et le personnel en langage courant."
+          ]
+        },
+        {
+          "h2": "Si votre établissement a besoin d'autre chose",
+          "body": [
+            "Certains établissements ont une tâche qu'aucun produit standard ne couvre, comme un laboratoire de production qui approvisionne plusieurs boutiques. C'est du sur mesure. Un Blueprint Sprint, deux semaines et 300 €, montre à quoi cela ressemblerait avant de vous engager."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "De quel logiciel a besoin un café ou un restaurant ?",
+          "a": "D'un logiciel pour les commandes, la caisse, le stock, le personnel et la marge de chaque article. Ce peuvent être des outils séparés ou un seul système ; un seul système devient rentable dès qu'il y a des recettes, plusieurs personnes ou plusieurs canaux."
+        },
+        {
+          "q": "Comment calculer le coût de revient d'une recette ?",
+          "a": "Listez chaque ingrédient avec sa quantité, multipliez par le prix d'achat du jour, et ajoutez l'emballage comme le gobelet. Mettez à jour les prix d'achat quand les fournisseurs les changent, sinon la marge dérive."
+        },
+        {
+          "q": "Le stock peut-il être déduit automatiquement des ventes ?",
+          "a": "Oui, quand chaque article a une fiche technique ou est compté par fournée. Chaque vente déduit alors du stock les bons ingrédients ou les bons produits finis."
+        },
+        {
+          "q": "Qu'est-ce qu'Epidom ?",
+          "a": "Le système de PRIONATION pour les cafés, boulangeries et restaurants : commande en ligne, caisse web, écran de cuisine, stock, planning du personnel et rapports financiers au même endroit."
+        }
+      ]
+    },
+
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Sur mesure, no-code ou standard",
-      seoTitle: "Logiciel métier sur mesure, no-code ou logiciel standard · PRIONATION",
+      seoTitle: "Logiciel métier sur mesure, no-code ou standard : comment choisir ? · PRIONATION",
       metaDescription:
-        "Quand un tableur ou un outil no-code reste le bon choix, les signes qu'il ne suffit plus, et quand un logiciel standard ou votre propre système convient mieux.",
+        "Quand un tableur ou un outil no-code suffit encore, les signes que vous l'avez dépassé, quand un logiciel standard convient et quand votre propre système vaut le coup.",
       badge: "Guide · Choisir",
       tldr: "Restez sur un tableur ou un outil no-code tant que votre processus change encore et que peu de personnes l'utilisent. Achetez un logiciel standard quand votre processus est le même que partout ailleurs. Faites construire votre propre système quand votre façon de travailler est ce qui vous distingue et que votre équipe contourne sans cesse les outils. La plupart des entreprises finissent avec un mélange : un système à elles pour le cœur du métier, relié à des outils standard pour le reste.",
       h1: "Logiciel métier sur mesure, outil no-code ou logiciel standard : lequel convient à votre entreprise",

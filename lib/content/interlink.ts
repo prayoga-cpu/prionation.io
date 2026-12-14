@@ -20,4 +20,20 @@ export const INTERLINKS: Interlink[] = [
       id: ["dataset acuan", "golden dataset", "golden set"],
     },
   },
+  {
+    href: "/guides/custom-erp-for-small-business",
+    phrases: { en: ["custom ERP"], fr: ["ERP sur mesure"], id: ["ERP custom"] },
+  },
+  {
+    href: "/guides/replace-excel-with-web-app",
+    phrases: {
+      en: ["spreadsheet-to-app converter", "spreadsheet to app converter"],
+      fr: ["convertisseur de tableur"],
+      id: ["konverter spreadsheet"],
+    },
+  },
+  {
+    href: "/guides/erp-cost-for-small-business",
+    phrases: { en: ["cost of an ERP"], fr: ["coût d'un ERP"], id: ["biaya ERP"] },
+  },
 ];

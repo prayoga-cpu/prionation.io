@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.29.0";
+export const CURRENT_VERSION = "3.30.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.0",
+    bump: "minor",
+    date: "2026-12-14",
+    title: "Six new guides, and clearer titles on every guide",
+    items: [
+      "Six new guides in English, French and Indonesian: custom ERP for a small business, replacing Excel with a web app, what an ERP costs, custom business management software, custom software for delivery and transport, and software for cafés, bakeries and restaurants.",
+      "The new guides use comparison tables, real examples from Epidom and from the Expedion × Expeditop work, and answer the questions people search for, with no prices other than the €300 Blueprint Sprint.",
+      "Every guide has a new title and description that says what the reader gets, in all three languages. The French MVP guide now leads with \"MVP en informatique\" and the fixed-price guide with \"régie\".",
+      "Guides link to each other in the text where a phrase such as \"ERP sur mesure\" or \"custom ERP\" appears, and the French ERP guide hands three of its questions to the new custom-ERP and ERP-cost guides so no two pages give the same answer.",
+    ],
+  },
   {
     version: "3.29.0",
     bump: "minor",
