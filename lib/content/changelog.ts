@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.6";
+export const CURRENT_VERSION = "3.30.7";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.7",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Cost guides quote published price ranges, with their sources",
+    items: [
+      "The custom software cost guide has a new section and table of published figures, each credited and dated: Clutch's verified-client reviews (custom software projects typically $10,000 to $49,999, $25 to $49 an hour on average, with rates by country), Kolonell's ranges in euros excluding VAT (minimum viable product, internal business tool, yearly maintenance at 12 to 20% of the build) and Codeur.com's average freelance developer rate (€37 an hour). The page says plainly that these are other firms' figures, not PRIONATION prices.",
+      "The steps guide, the fixed price or hourly guide and the custom software guide give the same figures where buyers ask about cost or rates, in English, French and Indonesian, and each lists the pages it quotes under “Sources”.",
+      "The ERP cost guide shows what Odoo's published plans include and leave out (implementation is billed separately). The Indonesian page quotes Odoo's Indonesian price for the Standard plan and what it adds up to for 30 users.",
+    ],
+  },
   {
     version: "3.30.6",
     bump: "patch",

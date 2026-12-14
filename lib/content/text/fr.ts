@@ -363,7 +363,7 @@ export const pagesFr: LocalePages = {
       "seoTitle": "Prix d'un logiciel sur mesure : combien ça coûte pour une PME ? · PRIONATION",
       "metaDescription": "Ce que vous payez pour un logiciel métier sur mesure, ce qui fait varier le prix, ce qui reste après le lancement, et comment obtenir un prix fixe. Dès 300 €.",
       "badge": "Guide · Coût",
-      "tldr": "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
+      "tldr": "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant. Les fourchettes publiées donnent un ordre de grandeur : l'agence Kolonell situe un outil métier interne entre 50 000 et 110 000 € HT, hors maintenance.",
       "h1": "Prix d'un logiciel sur mesure : combien coûte un logiciel métier pour une PME",
       "intro": [
         "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
@@ -418,6 +418,55 @@ export const pagesFr: LocalePages = {
                 "Règles et exceptions",
                 "Chaque client a ses propres prix, validations ou cas de TVA",
                 "Les mêmes règles s'appliquent à la plupart des commandes"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Ce que disent les fourchettes de prix publiées",
+          "body": [
+            "Les chiffres publiés aident à situer l'ordre de grandeur, à condition de savoir d'où ils viennent et ce qu'ils comprennent. Le tableau ci-dessous rassemble ceux de trois sources, vérifiés le 14 décembre 2026. Ce sont les chiffres d'autres acteurs, pas les prix de PRIONATION.",
+            "Kolonell, une agence digitale qui publie ses fourchettes en français, situe un MVP entre 30 000 et 60 000 € HT et un outil métier interne entre 50 000 et 110 000 € HT, hors TMA. Elle ajoute une TMA de 12 à 20 % du coût de build par an. Elle les présente comme des ordres de grandeur et ne précise pas sur quelles données ils reposent.",
+            "Codeur.com, une plateforme de freelances, indique 37 € de l'heure comme moyenne des tarifs proposés par ses développeurs freelances, à titre indicatif.",
+            "Clutch, un annuaire qui recueille les avis de clients vérifiés d'entreprises de développement, indique que les projets de logiciel sur mesure évalués sur son site coûtent le plus souvent entre 10 000 et 49 999 dollars. La moyenne de ses avis est bien plus élevée, 132 480 dollars, pour une durée habituelle d'environ 13 mois : la fourchette courante en dit donc plus sur une première version que la moyenne. Les entreprises qui y sont listées facturent en moyenne 25 à 49 dollars de l'heure.",
+            "Ces fourchettes sont larges pour les raisons du tableau précédent : le nombre de processus, les outils, les données et les exceptions. Elles montrent que la plupart des prestataires chiffrent un projet en dizaines de milliers d'euros, d'où l'intérêt de voir une démo fonctionnelle avant de s'engager avec l'un d'eux."
+          ],
+          "table": {
+            "head": [
+              "Source",
+              "Ce que couvre le chiffre",
+              "Chiffre publié"
+            ],
+            "rows": [
+              [
+                "Kolonell, 6 septembre 2026",
+                "MVP, HT, hors TMA",
+                "30 000 – 60 000 €, 8 à 16 semaines"
+              ],
+              [
+                "Kolonell",
+                "Outil métier interne, HT, hors TMA",
+                "50 000 – 110 000 €, 3 à 5 mois"
+              ],
+              [
+                "Kolonell",
+                "TMA par an",
+                "12 à 20 % du coût de build"
+              ],
+              [
+                "Codeur.com",
+                "Tarif horaire moyen proposé par ses développeurs freelances",
+                "37 €"
+              ],
+              [
+                "Clutch, mis à jour le 21 septembre 2026",
+                "Projets de logiciel sur mesure évalués par des clients vérifiés",
+                "Le plus souvent 10 000 – 49 999 $ ; moyenne 132 480 $ ; environ 13 mois"
+              ],
+              [
+                "Clutch",
+                "Tarif horaire des entreprises de développement",
+                "25 – 49 $ en moyenne"
               ]
             ]
           }
@@ -498,7 +547,7 @@ export const pagesFr: LocalePages = {
       "faq": [
         {
           "q": "Combien coûte un logiciel métier sur mesure ?",
-          "a": "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo."
+          "a": "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo. Pour un ordre de grandeur, l'agence Kolonell situe un outil métier interne entre 50 000 et 110 000 € HT, hors maintenance."
         },
         {
           "q": "Un système sur mesure coûte-t-il plus cher qu'un logiciel standard ?",
@@ -530,7 +579,7 @@ export const pagesFr: LocalePages = {
         },
         {
           "q": "Le TJM est-il le bon indicateur pour comparer des devis ?",
-          "a": "Pas à lui seul. Un taux journalier moyen plus bas sur plus de jours peut coûter plus cher qu'un TJM plus élevé sur moins de jours, et le nombre de jours est justement ce que personne ne peut vérifier avant d'avoir vu vos données. Comparez ce que chaque devis comprend : un prix fixe donné après une démo fonctionnelle vous en dit plus que n'importe quel TJM."
+          "a": "Pas à lui seul. Un taux journalier moyen plus bas sur plus de jours peut coûter plus cher qu'un TJM plus élevé sur moins de jours, et le nombre de jours est justement ce que personne ne peut vérifier avant d'avoir vu vos données. Comparez ce que chaque devis comprend : un prix fixe donné après une démo fonctionnelle vous en dit plus que n'importe quel TJM. À titre de repère, Codeur.com indique 37 € de l'heure en moyenne pour ses développeurs freelances, et Clutch 25 à 49 dollars de l'heure pour les entreprises qu'il liste."
         },
         {
           "q": "Forfait ou régie : que choisir pour un logiciel sur mesure ?",
@@ -644,104 +693,104 @@ export const pagesFr: LocalePages = {
     },
 
     "fixed-price-vs-hourly-custom-software": {
-      navLabel: "Prix fixe ou à l'heure",
-      seoTitle: "Prix fixe ou régie pour un logiciel sur mesure : qui paie les retards ? · PRIONATION",
-      metaDescription:
-        "Qui porte le risque quand un projet dure, quand la facturation à l'heure est juste, ce qui rend un prix fixe fiable et comment gérer les changements. Dès 300 €.",
-      badge: "Guide · Modes de facturation",
-      tldr: "Avec une facturation à l'heure, c'est vous qui payez plus quand le travail dure plus longtemps. Avec un prix fixe, c'est le développeur. Le prix fixe est le choix le plus sûr pour une première version que vous savez décrire, mais seulement s'il est donné après que le développeur a vu vos données et vos outils. La facturation à l'heure ou au mois convient aux petites corrections et aux évolutions dans la durée, quand personne ne peut dire à l'avance ce qu'il faudra.",
-      h1: "Prix fixe ou facturation à l'heure pour un logiciel sur mesure",
-      intro: [
+      "navLabel": "Prix fixe ou à l'heure",
+      "seoTitle": "Prix fixe ou régie pour un logiciel sur mesure : qui paie les retards ? · PRIONATION",
+      "metaDescription": "Qui porte le risque quand un projet dure, quand la facturation à l'heure est juste, ce qui rend un prix fixe fiable et comment gérer les changements. Dès 300 €.",
+      "badge": "Guide · Modes de facturation",
+      "tldr": "Avec une facturation à l'heure, c'est vous qui payez plus quand le travail dure plus longtemps. Avec un prix fixe, c'est le développeur. Le prix fixe est le choix le plus sûr pour une première version que vous savez décrire, mais seulement s'il est donné après que le développeur a vu vos données et vos outils. La facturation à l'heure ou au mois convient aux petites corrections et aux évolutions dans la durée, quand personne ne peut dire à l'avance ce qu'il faudra.",
+      "h1": "Prix fixe ou facturation à l'heure pour un logiciel sur mesure",
+      "intro": [
         "Quand vous demandez à un développeur ou à une agence de construire un système pour votre entreprise, ils vous facturent de l'une de ces deux façons : pour le temps passé, ou pour le résultat livré. Les devis se ressemblent. Ce qui se passe quand le travail s'avère plus difficile que prévu est très différent.",
-        "Ce guide explique ce que chaque mode de paiement signifie pour vous, dirigeant, quand chacun est le bon choix, et ce qu'il faut vérifier avant de faire confiance à un prix fixe.",
+        "Ce guide explique ce que chaque mode de paiement signifie pour vous, dirigeant, quand chacun est le bon choix, et ce qu'il faut vérifier avant de faire confiance à un prix fixe."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "La vraie différence : qui paie quand cela dure plus longtemps",
-          body: [
+          "h2": "La vraie différence : qui paie quand cela dure plus longtemps",
+          "body": [
             "Un projet logiciel rencontre presque toujours quelque chose que personne n'avait prévu : un outil qui refuse de partager ses données, une règle avec dix exceptions, un fichier qui n'était pas ce qu'il semblait être. Le mode de paiement décide qui en supporte le coût.",
             "Avec une facturation à l'heure, aussi appelée « en régie », c'est vous. Chaque heure supplémentaire est sur votre facture. Le développeur peut être parfaitement honnête, vous payez quand même chaque surprise.",
             "Avec un prix fixe, c'est le développeur. Il s'est engagé à livrer un résultat pour un montant convenu, donc les heures supplémentaires sont prises sur sa marge. Cela lui donne une raison de bien préparer le travail et de le terminer.",
-          ],
+            "Les tarifs horaires varient beaucoup, ce qui rend le compteur difficile à juger. Codeur.com, une plateforme de freelances, indique 37 € de l'heure comme moyenne des tarifs proposés par ses développeurs freelances. Clutch, un annuaire d'entreprises de développement, indique 25 à 49 dollars de l'heure en moyenne pour les entreprises qu'il liste. Un tarif plus bas ne dit rien tant que vous ne savez pas combien d'heures il faudra."
+          ]
         },
         {
-          h2: "Quand la facturation à l'heure est le bon choix",
-          body: [
+          "h2": "Quand la facturation à l'heure est le bon choix",
+          "body": [
             "La facturation à l'heure est juste quand personne ne peut décrire le résultat à l'avance. Les petites corrections sont le cas le plus courant : quelque chose est cassé, personne ne sait encore pourquoi, et le travail consiste justement à le trouver.",
             "Elle convient aussi aux évolutions dans la durée, une fois le système en service. Votre entreprise demandera des choses que vous ne pouvez pas lister aujourd'hui. Payer du temps, ou un mois de disponibilité d'une équipe, correspond à cette situation.",
-            "C'est le mauvais choix pour une première version que vous savez décrire. Si vous savez ce que le système doit faire, un compteur qui tourne ne fait que reporter le risque sur vous.",
-          ],
+            "C'est le mauvais choix pour une première version que vous savez décrire. Si vous savez ce que le système doit faire, un compteur qui tourne ne fait que reporter le risque sur vous."
+          ]
         },
         {
-          h2: "Quand le prix fixe est le bon choix",
-          body: [
+          "h2": "Quand le prix fixe est le bon choix",
+          "body": [
             "Un prix fixe convient à un résultat défini avec une date : une première version qui gère un processus du début à la fin, connectée aux outils que vous nommez, entre les mains de votre équipe à un jour donné.",
             "Il vous permet de prévoir votre budget. Vous connaissez le montant avant de commencer, vous pouvez le comparer à ce que le problème vous coûte chaque mois, et vous pouvez décider.",
-            "Sa limite : un prix fixe couvre ce qui a été écrit. Tout ce qui n'a pas été écrit n'est pas compris, et c'est pourquoi ce qui est écrit compte autant.",
-          ],
+            "Sa limite : un prix fixe couvre ce qui a été écrit. Tout ce qui n'a pas été écrit n'est pas compris, et c'est pourquoi ce qui est écrit compte autant."
+          ]
         },
         {
-          h2: "Ce qui rend un prix fixe digne de confiance",
-          body: [
+          "h2": "Ce qui rend un prix fixe digne de confiance",
+          "body": [
             "Vérifiez quand il a été donné. Un prix fixe annoncé après un seul appel a été donné avant que le développeur ait vu vos données ou essayé de se connecter à vos outils. Soit il est gonflé pour couvrir l'inconnu, soit il sera renégocié plus tard.",
             "Vérifiez sur quoi il s'appuie. Un prix fixe fiable est accompagné d'une liste écrite de ce que fait la première version, et d'une deuxième liste de ce qu'elle ne fait pas. Si vous ne trouvez pas la deuxième liste, attendez-vous à des discussions.",
-            "Vérifiez ce que vous pouvez voir avant de payer la construction. Une démo fonctionnelle que vous pouvez tester vous en dit plus qu'une proposition écrite. Elle montre que le développeur a compris le processus, et elle donne aux deux parties la même image de ce que « terminé » veut dire.",
-          ],
+            "Vérifiez ce que vous pouvez voir avant de payer la construction. Une démo fonctionnelle que vous pouvez tester vous en dit plus qu'une proposition écrite. Elle montre que le développeur a compris le processus, et elle donne aux deux parties la même image de ce que « terminé » veut dire."
+          ]
         },
         {
-          h2: "Comment les changements doivent être gérés",
-          body: [
+          "h2": "Comment les changements doivent être gérés",
+          "body": [
             "Vous penserez à de nouvelles choses pendant la construction. C'est bon signe : le système devient concret pour vous. La question est de savoir ce qui se passe ensuite.",
             "Dans un projet à prix fixe sain, une nouvelle demande est notée, chiffrée comme un petit travail à part, puis ajoutée avec votre accord ou reportée à la phase suivante. La date et le prix de la première version ne changent pas sans que vous l'ayez décidé.",
-            "Méfiez-vous de deux extrêmes. Un développeur qui dit oui à tout gratuitement ne suit pas ce qu'il fait, et la date glissera. Un développeur qui facture chaque question comme un changement a volontairement rédigé un périmètre flou.",
-          ],
+            "Méfiez-vous de deux extrêmes. Un développeur qui dit oui à tout gratuitement ne suit pas ce qu'il fait, et la date glissera. Un développeur qui facture chaque question comme un changement a volontairement rédigé un périmètre flou."
+          ]
         },
         {
-          h2: "Ce que vous avez en main à la fin compte plus que la façon de payer",
-          body: [
+          "h2": "Ce que vous avez en main à la fin compte plus que la façon de payer",
+          "body": [
             "Un prix fixe pour un système que vous ne pouvez pas faire tourner sans le développeur n'est pas une bonne affaire. Demandez où le code sera conservé, à quel nom sont les comptes d'hébergement et de services, et qui détient les accès.",
-            "Si la réponse est « nous l'hébergeons pour vous », le prix annoncé est un droit d'entrée, et le vrai coût est une facture mensuelle dont vous ne pouvez pas sortir. Si la réponse est que tout vous est remis, vous pouvez garder la même équipe, recruter la vôtre ou changer de développeur.",
-          ],
+            "Si la réponse est « nous l'hébergeons pour vous », le prix annoncé est un droit d'entrée, et le vrai coût est une facture mensuelle dont vous ne pouvez pas sortir. Si la réponse est que tout vous est remis, vous pouvez garder la même équipe, recruter la vôtre ou changer de développeur."
+          ]
         },
         {
-          h2: "Comment PRIONATION facture son travail",
-          body: [
+          "h2": "Comment PRIONATION facture son travail",
+          "body": [
             "Nous utilisons les deux modes, chacun là où il convient. Le Blueprint Sprint est à prix fixe, 300 € pour deux semaines : un plan, une feuille de route et une démo fonctionnelle. Vous payez la moitié au départ, l'autre moitié quand la démo est prête, et vous gardez les trois même si vous arrêtez.",
             "Le MVP Launch est à prix fixe pour un mois de travail. Vous recevez ce prix après la démo, il s'appuie donc sur vos vraies données et vos vrais outils. Les 300 € en sont déduits.",
-            "L'étape Development Partner se facture au mois pendant trois à six mois, parce que le support, les corrections à partir de vos retours et les nouvelles fonctionnalités ne peuvent pas être listés à l'avance. Votre code, vos comptes, tous les accès remis.",
-          ],
-        },
+            "L'étape Development Partner se facture au mois pendant trois à six mois, parce que le support, les corrections à partir de vos retours et les nouvelles fonctionnalités ne peuvent pas être listés à l'avance. Votre code, vos comptes, tous les accès remis."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Prix fixe ou facturation à l'heure : que choisir pour un logiciel sur mesure ?",
-          a: "Pour une première version que vous savez décrire, le prix fixe est plus sûr pour vous, car c'est le développeur qui paie les surprises. Pour les petites corrections et les évolutions dans la durée, la facturation à l'heure ou au mois est plus juste, car personne ne peut dire à l'avance ce qu'il faudra.",
+          "q": "Prix fixe ou facturation à l'heure : que choisir pour un logiciel sur mesure ?",
+          "a": "Pour une première version que vous savez décrire, le prix fixe est plus sûr pour vous, car c'est le développeur qui paie les surprises. Pour les petites corrections et les évolutions dans la durée, la facturation à l'heure ou au mois est plus juste, car personne ne peut dire à l'avance ce qu'il faudra."
         },
         {
-          q: "Pourquoi beaucoup de développeurs préfèrent-ils facturer à l'heure ?",
-          a: "Parce qu'un projet logiciel réserve des surprises, et qu'avec une facturation à l'heure c'est le client qui les paie. C'est le choix prudent pour un développeur qui n'a pas encore vu vos données et vos outils. Ce n'est pas malhonnête, mais le risque reste chez vous.",
+          "q": "Pourquoi beaucoup de développeurs préfèrent-ils facturer à l'heure ?",
+          "a": "Parce qu'un projet logiciel réserve des surprises, et qu'avec une facturation à l'heure c'est le client qui les paie. C'est le choix prudent pour un développeur qui n'a pas encore vu vos données et vos outils. Ce n'est pas malhonnête, mais le risque reste chez vous."
         },
         {
-          q: "Comment un prix fixe peut-il être fiable si un projet logiciel est imprévisible ?",
-          a: "En faisant d'abord la partie imprévisible. Quand le développeur a cartographié vos données et vos outils et construit une démo fonctionnelle, la plupart des surprises ont déjà été trouvées, et le prix s'appuie sur un travail connu. C'est à cela que sert le Blueprint Sprint de deux semaines.",
+          "q": "Comment un prix fixe peut-il être fiable si un projet logiciel est imprévisible ?",
+          "a": "En faisant d'abord la partie imprévisible. Quand le développeur a cartographié vos données et vos outils et construit une démo fonctionnelle, la plupart des surprises ont déjà été trouvées, et le prix s'appuie sur un travail connu. C'est à cela que sert le Blueprint Sprint de deux semaines."
         },
         {
-          q: "Que se passe-t-il si nous voulons des changements pendant un projet à prix fixe ?",
-          a: "Une nouvelle demande doit être notée et chiffrée comme un travail à part, puis ajoutée avec votre accord ou reportée à la phase suivante. Le prix et la date de la première version ne doivent pas changer sans votre décision.",
+          "q": "Que se passe-t-il si nous voulons des changements pendant un projet à prix fixe ?",
+          "a": "Une nouvelle demande doit être notée et chiffrée comme un travail à part, puis ajoutée avec votre accord ou reportée à la phase suivante. Le prix et la date de la première version ne doivent pas changer sans votre décision."
         },
         {
-          q: "Que faut-il vérifier avant de signer un devis à prix fixe ?",
-          a: "Trois choses : que le prix a été donné après que le développeur a vu vos données et vos outils, qu'il existe une liste écrite de ce qui est compris et de ce qui ne l'est pas, et que le code, les comptes et les accès vous sont remis à la fin.",
+          "q": "Que faut-il vérifier avant de signer un devis à prix fixe ?",
+          "a": "Trois choses : que le prix a été donné après que le développeur a vu vos données et vos outils, qu'il existe une liste écrite de ce qui est compris et de ce qui ne l'est pas, et que le code, les comptes et les accès vous sont remis à la fin."
         },
         {
-          q: "Pourquoi commencer par un petit pilote à prix fixe plutôt que par du travail à l'heure ?",
-          a: "Parce qu'il plafonne ce que vous pouvez perdre pendant que vous vérifiez si l'équipe et le plan sont les bons. Une première étape courte et payante, avec un prix et un résultat fixés, vous montre comment l'équipe travaille, ce que le système doit faire et ce que coûterait le projet complet, avant de vous engager. Le travail à l'heure n'a pas ce point d'arrêt : la facture grossit pendant que le périmètre se découvre encore. Chez PRIONATION, cette première étape est le Blueprint Sprint de 2 semaines à 300 €. Il se termine par un plan, une feuille de route et une démo fonctionnelle, les 300 € sont déduits de votre projet, et vous pouvez arrêter après le sprint.",
+          "q": "Pourquoi commencer par un petit pilote à prix fixe plutôt que par du travail à l'heure ?",
+          "a": "Parce qu'il plafonne ce que vous pouvez perdre pendant que vous vérifiez si l'équipe et le plan sont les bons. Une première étape courte et payante, avec un prix et un résultat fixés, vous montre comment l'équipe travaille, ce que le système doit faire et ce que coûterait le projet complet, avant de vous engager. Le travail à l'heure n'a pas ce point d'arrêt : la facture grossit pendant que le périmètre se découvre encore. Chez PRIONATION, cette première étape est le Blueprint Sprint de 2 semaines à 300 €. Il se termine par un plan, une feuille de route et une démo fonctionnelle, les 300 € sont déduits de votre projet, et vous pouvez arrêter après le sprint."
         },
         {
-          q: "Comment PRIONATION facture-t-il ?",
-          a: "Un Blueprint Sprint de deux semaines à prix fixe, 300 €, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une étape Development Partner facultative, facturée au mois pendant trois à six mois.",
-        },
-      ],
+          "q": "Comment PRIONATION facture-t-il ?",
+          "a": "Un Blueprint Sprint de deux semaines à prix fixe, 300 €, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une étape Development Partner facultative, facturée au mois pendant trois à six mois."
+        }
+      ]
     },
 
     "move-off-airtable-to-your-own-system": {
@@ -1020,6 +1069,10 @@ export const pagesFr: LocalePages = {
         {
           "q": "Le sur mesure est-il réservé aux grandes entreprises ?",
           "a": "Non. Les entreprises de 20 à 200 personnes sont souvent celles qui ressentent le plus le coût des tableurs, parce qu'elles les ont dépassés sans être assez grandes pour un gros ERP. Nous travaillons avec des entreprises dirigées par leur propriétaire de cette taille."
+        },
+        {
+          "q": "Combien coûte un logiciel sur mesure pour une PME ?",
+          "a": "Cela dépend du nombre de processus que le logiciel gère, des outils à connecter et de l'état de vos données. Pour un ordre de grandeur, Clutch, un annuaire qui recueille les avis de clients vérifiés, indique que la plupart des projets de logiciel sur mesure qu'il recense coûtent entre 10 000 et 49 999 dollars. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et le prix fixe de la première version vient ensuite."
         },
         {
           "q": "Comment démarrer sans gros engagement ?",
@@ -1404,7 +1457,8 @@ export const pagesFr: LocalePages = {
           "h2": "Combien coûte la création d'un logiciel sur mesure ?",
           "body": [
             "À chaque étape, le coût dépend des trois mêmes choses : le nombre de processus que le système gère, le nombre d'outils à connecter et l'état de vos données. C'est pourquoi un prix juste arrive après l'étape 3, une fois que quelqu'un a vu vos fichiers et essayé vos outils. Notre guide sur le prix d'un logiciel sur mesure détaille chaque facteur et la façon de comparer les devis.",
-            "Répartissez le coût sur les étapes plutôt que de tout payer d'avance : d'abord le plan et la démo, puis la première version au forfait, puis le suivi au mois. Payer au forfait ou en régie ne fait pas porter les mêmes risques, et vous pouvez vous arrêter entre deux étapes en gardant ce qui a été fait."
+            "Répartissez le coût sur les étapes plutôt que de tout payer d'avance : d'abord le plan et la démo, puis la première version au forfait, puis le suivi au mois. Payer au forfait ou en régie ne fait pas porter les mêmes risques, et vous pouvez vous arrêter entre deux étapes en gardant ce qui a été fait.",
+            "Pour un ordre de grandeur, l'agence Kolonell situe un MVP entre 30 000 et 60 000 € HT, réalisé en 8 à 16 semaines, et un outil métier interne entre 50 000 et 110 000 € HT, en 3 à 5 mois. Clutch, un annuaire qui recueille les avis de clients vérifiés, indique que la plupart des projets de logiciel sur mesure qu'il recense coûtent entre 10 000 et 49 999 dollars. Ce sont les chiffres d'autres acteurs, et notre guide sur les prix les compare."
           ]
         },
         {
@@ -1449,7 +1503,7 @@ export const pagesFr: LocalePages = {
         },
         {
           "q": "Combien coûte la création d'un logiciel sur mesure ?",
-          "a": "Cela dépend du nombre de processus, du nombre d'outils à connecter et de l'état de vos données, donc un prix juste arrive après une démo fonctionnelle. Chez PRIONATION, le plan et la démo coûtent 300 € sur deux semaines, et la première version a un prix fixe donné après la démo."
+          "a": "Cela dépend du nombre de processus, du nombre d'outils à connecter et de l'état de vos données, donc un prix juste arrive après une démo fonctionnelle. Chez PRIONATION, le plan et la démo coûtent 300 € sur deux semaines, et la première version a un prix fixe donné après la démo. Pour un ordre de grandeur, Kolonell situe un MVP entre 30 000 et 60 000 € HT, et Clutch indique que la plupart des projets qu'il recense coûtent entre 10 000 et 49 999 dollars."
         }
       ]
     },
@@ -1735,13 +1789,14 @@ export const pagesFr: LocalePages = {
       "h1": "Combien coûte un ERP pour une PME : tous les postes de la facture",
       "intro": [
         "Demandez un prix à un éditeur d'ERP et vous obtiendrez en général l'abonnement par utilisateur. C'est le chiffre le plus facile à donner, et rarement la plus grosse partie de ce que vous paierez.",
-        "Ce guide liste les postes que vous payez, le moment où chacun arrive et ce qu'il faut demander. Nous ne citons pas de prix d'éditeurs : ils changent souvent et dépendent de votre périmètre. L'objectif est de savoir quelles questions rendent un devis complet."
+        "Ce guide liste les postes que vous payez, le moment où chacun arrive et ce qu'il faut demander. Quand un éditeur publie ses prix, nous montrons ce qu'ils couvrent ; mais ils changent souvent et dépendent de votre périmètre, donc l'objectif est de savoir quelles questions rendent un devis complet."
       ],
       "sections": [
         {
           "h2": "Les six postes de la facture",
           "body": [
-            "Chaque poste arrive à un moment différent. Demandez-les un par un, par écrit."
+            "Chaque poste arrive à un moment différent. Demandez-les un par un, par écrit.",
+            "Odoo montre bien que l'abonnement n'est qu'une ligne. Sa page de tarifs affiche un prix par utilisateur et par mois, dans la devise du visiteur, et indique que ses plans comprennent le support, l'hébergement et la maintenance. La mise en œuvre est un coût à part : gestion de projet, analyse des besoins, importation des données, personnalisations et formation. Selon Odoo, les entreprises de moins de 50 employés l'achètent en général directement à Odoo sous forme de Success Packs, et les plus grandes passent par un partenaire."
           ],
           "table": {
             "head": [
@@ -1815,7 +1870,7 @@ export const pagesFr: LocalePages = {
       "faq": [
         {
           "q": "Combien coûte un ERP pour une PME ?",
-          "a": "Cela dépend de l'éditeur, du nombre d'utilisateurs et de modules, du paramétrage, des données à reprendre, de la formation, des connexions et des évolutions après le lancement. Comparez le total sur trois ans sur vos propres processus, pas l'abonnement seul."
+          "a": "Cela dépend de l'éditeur, du nombre d'utilisateurs et de modules, du paramétrage, des données à reprendre, de la formation, des connexions et des évolutions après le lancement. Comparez le total sur trois ans sur vos propres processus, pas l'abonnement seul. Des éditeurs comme Odoo publient un prix par utilisateur et par mois, mais la mise en œuvre est facturée à part."
         },
         {
           "q": "Quels sont les coûts cachés d'un ERP ?",

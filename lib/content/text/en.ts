@@ -363,7 +363,7 @@ export const pagesEn: LocalePages = {
       "seoTitle": "How much does custom software cost? The 3 bills to expect · PRIONATION",
       "metaDescription": "What you pay for in custom business software, what pushes the price up, what you pay after launch, and how to get a fixed price first. Start with a €300 sprint.",
       "badge": "Guide · Cost",
-      "tldr": "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before.",
+      "tldr": "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before. Published ranges give an order of magnitude: Clutch, which collects reviews from verified clients, reports that custom software projects reviewed on its site typically cost $10,000 to $49,999.",
       "h1": "What custom software costs: a custom operations system, explained",
       "intro": [
         "If your orders, stock or jobs live in Excel, WhatsApp and a handful of apps, you have probably asked what it would cost to replace them with one system built for your business. Most answers you find are either a range too wide to plan with, or a number from someone who has not seen how you work.",
@@ -418,6 +418,55 @@ export const pagesEn: LocalePages = {
                 "Rules and exceptions",
                 "Each customer has its own prices, approvals or tax cases",
                 "The same rules apply to most orders"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What published price ranges say",
+          "body": [
+            "Published figures help you see the order of magnitude, as long as you know where they come from and what they include. The table below gathers figures from three sources, checked on 14 December 2026. They are other firms' figures, not PRIONATION prices.",
+            "Clutch, a directory that collects reviews from verified clients of software companies, reports that custom software projects reviewed on its site typically cost $10,000 to $49,999. The average across its reviews is much higher, $132,480, with a usual timeline of about 13 months, so the typical range says more about a first version than the average does. Companies listed there charge $25 to $49 an hour on average; its table by country shows $100 to $149 for Australia and $50 to $99 for the United States.",
+            "Kolonell, a digital agency that publishes its ranges in French, puts a minimum viable product at €30,000 to €60,000 excluding VAT and an internal business tool at €50,000 to €110,000, before maintenance. It adds 12 to 20% of the build cost each year for maintenance. It presents these as orders of magnitude and does not say what data they come from.",
+            "Codeur.com, a French freelance marketplace, gives €37 an hour as the average rate its freelance software developers propose, for information only.",
+            "The ranges are wide for the reasons in the table above: the number of jobs, the tools, the data and the exceptions. What they show is that most firms price a build in the tens of thousands, which is why it pays to see a working demo before you commit to any of them."
+          ],
+          "table": {
+            "head": [
+              "Source",
+              "What the figure covers",
+              "Published figure"
+            ],
+            "rows": [
+              [
+                "Clutch, updated 21 September 2026",
+                "Custom software projects reviewed by verified clients",
+                "Typically $10,000–$49,999; average $132,480; about 13 months"
+              ],
+              [
+                "Clutch",
+                "Hourly rate of software development companies",
+                "$25–$49 on average; Australia $100–$149; United States $50–$99"
+              ],
+              [
+                "Kolonell, 6 September 2026",
+                "Minimum viable product, excluding VAT and maintenance",
+                "€30,000–€60,000, 8 to 16 weeks"
+              ],
+              [
+                "Kolonell",
+                "Internal business tool, excluding VAT and maintenance",
+                "€50,000–€110,000, 3 to 5 months"
+              ],
+              [
+                "Kolonell",
+                "Maintenance each year",
+                "12–20% of the build cost"
+              ],
+              [
+                "Codeur.com",
+                "Average hourly rate proposed by its freelance software developers",
+                "€37"
               ]
             ]
           }
@@ -498,7 +547,7 @@ export const pagesEn: LocalePages = {
       "faq": [
         {
           "q": "How much does a custom operations system cost?",
-          "a": "It depends on how many jobs the system handles, how many tools it connects to and the state of your data, so a price given before anyone has looked at these is a guess. At PRIONATION you start with a two-week Blueprint Sprint for €300 that ends with a working demo, and you get a fixed price for the first version after that demo."
+          "a": "It depends on how many jobs the system handles, how many tools it connects to and the state of your data, so a price given before anyone has looked at these is a guess. At PRIONATION you start with a two-week Blueprint Sprint for €300 that ends with a working demo, and you get a fixed price for the first version after that demo. For an order of magnitude, Clutch reports that custom software projects reviewed on its site typically cost $10,000 to $49,999."
         },
         {
           "q": "Is a custom system more expensive than an off-the-shelf app?",
@@ -522,7 +571,7 @@ export const pagesEn: LocalePages = {
         },
         {
           "q": "Is the day rate a good way to compare quotes?",
-          "a": "Not on its own. A lower day rate over more days can cost more than a higher rate over fewer days, and the number of days is exactly what nobody can check before seeing your data. Compare what each quote covers: a fixed price given after a working demo tells you more than any rate."
+          "a": "Not on its own. A lower day rate over more days can cost more than a higher rate over fewer days, and the number of days is exactly what nobody can check before seeing your data. Compare what each quote covers: a fixed price given after a working demo tells you more than any rate. For reference, Clutch reports $25 to $49 an hour on average for the software companies it lists, and Codeur.com €37 an hour for its freelance developers."
         },
         {
           "q": "Should we pay a fixed price or by the hour?",
@@ -636,104 +685,104 @@ export const pagesEn: LocalePages = {
     },
 
     "fixed-price-vs-hourly-custom-software": {
-      navLabel: "Fixed price vs hourly",
-      seoTitle: "Fixed price or hourly for custom software: who pays for delays? · PRIONATION",
-      metaDescription:
-        "Who carries the risk when a project runs long, when hourly is fair, what makes a fixed price trustworthy and how changes should be handled. Start with a €300 sprint.",
-      badge: "Guide · Pricing models",
-      tldr: "With hourly billing, you pay more when the work takes longer. With a fixed price, the developer does. A fixed price is the safer choice for a first version you can describe, but only when it is given after the developer has seen your data and tools. Hourly or monthly billing suits small fixes and ongoing changes, where nobody can say in advance what will be needed.",
-      h1: "Fixed price vs hourly for custom software",
-      intro: [
+      "navLabel": "Fixed price vs hourly",
+      "seoTitle": "Fixed price or hourly for custom software: who pays for delays? · PRIONATION",
+      "metaDescription": "Who carries the risk when a project runs long, when hourly is fair, what makes a fixed price trustworthy and how changes should be handled. Start with a €300 sprint.",
+      "badge": "Guide · Pricing models",
+      "tldr": "With hourly billing, you pay more when the work takes longer. With a fixed price, the developer does. A fixed price is the safer choice for a first version you can describe, but only when it is given after the developer has seen your data and tools. Hourly or monthly billing suits small fixes and ongoing changes, where nobody can say in advance what will be needed.",
+      "h1": "Fixed price vs hourly for custom software",
+      "intro": [
         "When you ask a developer or an agency to build a system for your business, they will bill you in one of two ways: for the time they spend, or for the result they deliver. The quote looks similar. What happens when the work turns out harder than expected is very different.",
-        "This guide explains what each way of paying means for you as the owner, when each is the right choice, and what to check before you trust a fixed price.",
+        "This guide explains what each way of paying means for you as the owner, when each is the right choice, and what to check before you trust a fixed price."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "The real difference: who pays when it takes longer",
-          body: [
+          "h2": "The real difference: who pays when it takes longer",
+          "body": [
             "Software work almost always meets something nobody planned for: a tool that will not share its data, a rule with ten exceptions, a file that was not what it seemed. The way you pay decides who covers that.",
             "With hourly billing, also called time and materials, you do. Every extra hour is on your invoice. The developer can be perfectly honest and you still pay for every surprise.",
             "With a fixed price, the developer does. They agreed to deliver a result for a set amount, so extra hours come out of their margin. That gives them a reason to plan carefully and to finish.",
-          ],
+            "Hourly rates vary widely, which makes the meter hard to judge. Clutch reports that software development companies listed on its site charge $25 to $49 an hour on average, with $100 to $149 in Australia and $50 to $99 in the United States. Codeur.com, a French freelance marketplace, gives €37 an hour as the average its freelance software developers propose. A lower rate tells you nothing until you know how many hours it will take."
+          ]
         },
         {
-          h2: "When hourly is the right choice",
-          body: [
+          "h2": "When hourly is the right choice",
+          "body": [
             "Hourly billing is fair when nobody can describe the result in advance. Small fixes are the common case: something is broken, nobody knows why yet, and finding out is the work.",
             "It also suits ongoing changes after a system is live. Your business will ask for things you cannot list today, and paying for time, or for a month of a team's capacity, matches that.",
-            "It is the wrong choice for a first version you can describe. If you know what the system must do, an open meter only moves the risk onto you.",
-          ],
+            "It is the wrong choice for a first version you can describe. If you know what the system must do, an open meter only moves the risk onto you."
+          ]
         },
         {
-          h2: "When a fixed price is the right choice",
-          body: [
+          "h2": "When a fixed price is the right choice",
+          "body": [
             "A fixed price fits a defined result with a date: a first version that takes one job from start to finish, connected to the tools you name, in front of your team by a given day.",
             "It lets you budget. You know the amount before you start, you can compare it with what the problem costs you each month, and you can decide.",
-            "The limit is that a fixed price covers what was written down. Whatever was not written down is not included, and that is why what is written matters so much.",
-          ],
+            "The limit is that a fixed price covers what was written down. Whatever was not written down is not included, and that is why what is written matters so much."
+          ]
         },
         {
-          h2: "What makes a fixed price one you can trust",
-          body: [
+          "h2": "What makes a fixed price one you can trust",
+          "body": [
             "Check when it was given. A fixed price quoted after one call was given before the developer saw your data or tried to connect to your tools. It is either padded to cover the unknown, or it will be renegotiated later.",
             "Check what it is based on. A trustworthy fixed price comes with a written list of what the first version does and a second list of what it does not do. If you cannot find the second list, expect arguments.",
-            "Check what you can see before you pay for the build. A working demo you can click tells you more than a proposal. It shows that the developer understood the job, and it gives both sides the same picture of what 'done' means.",
-          ],
+            "Check what you can see before you pay for the build. A working demo you can click tells you more than a proposal. It shows that the developer understood the job, and it gives both sides the same picture of what 'done' means."
+          ]
         },
         {
-          h2: "How changes should be handled",
-          body: [
+          "h2": "How changes should be handled",
+          "body": [
             "You will think of new things during the build. That is a good sign, because it means the system is becoming real to you. The question is what happens next.",
             "In a healthy fixed-price project, a new request is written down, priced as its own small piece of work, and either added with your agreement or moved to the next phase. The date and price of the first version do not change without you saying so.",
-            "Be careful with two extremes. A developer who says yes to everything for free is not keeping track, and the date will slip. A developer who bills every question as a change wrote the scope loosely on purpose.",
-          ],
+            "Be careful with two extremes. A developer who says yes to everything for free is not keeping track, and the date will slip. A developer who bills every question as a change wrote the scope loosely on purpose."
+          ]
         },
         {
-          h2: "What you hold at the end matters more than how you paid",
-          body: [
+          "h2": "What you hold at the end matters more than how you paid",
+          "body": [
             "A fixed price for a system you cannot run without the developer is not a good deal. Ask where the code will live, whose name the hosting and service accounts are in, and who has the logins.",
-            "If the answer is 'we host it for you', the price you were quoted is an entry fee, and the real cost is a monthly bill you cannot leave. If the answer is that everything is handed over, you can keep the same team, hire your own, or change developer.",
-          ],
+            "If the answer is 'we host it for you', the price you were quoted is an entry fee, and the real cost is a monthly bill you cannot leave. If the answer is that everything is handed over, you can keep the same team, hire your own, or change developer."
+          ]
         },
         {
-          h2: "How PRIONATION prices its work",
-          body: [
+          "h2": "How PRIONATION prices its work",
+          "body": [
             "We use both models, each where it fits. The Blueprint Sprint is a fixed €300 for two weeks: a blueprint, a roadmap and a working demo. You pay half to start and half when the demo is ready, and you keep all three even if you stop.",
             "The MVP Launch is a fixed price for one month of work, and you get that price after the demo, so it is based on your real data and tools. The €300 counts toward it.",
-            "The Development Partner step is billed monthly for three to six months, because support, fixes from your feedback and new features cannot be listed in advance. Your code, your accounts and all logins are handed over.",
-          ],
-        },
+            "The Development Partner step is billed monthly for three to six months, because support, fixes from your feedback and new features cannot be listed in advance. Your code, your accounts and all logins are handed over."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Is fixed price or hourly better for custom software?",
-          a: "For a first version you can describe, a fixed price is safer for you, because the developer pays for the surprises. For small fixes and ongoing changes, hourly or monthly billing is fairer, because nobody can say in advance what will be needed.",
+          "q": "Is fixed price or hourly better for custom software?",
+          "a": "For a first version you can describe, a fixed price is safer for you, because the developer pays for the surprises. For small fixes and ongoing changes, hourly or monthly billing is fairer, because nobody can say in advance what will be needed."
         },
         {
-          q: "Why do many developers prefer to bill hourly?",
-          a: "Because software work has surprises, and hourly billing means the client pays for them. It is the safe choice for a developer who has not yet seen your data and tools. It is not dishonest, but it leaves the risk with you.",
+          "q": "Why do many developers prefer to bill hourly?",
+          "a": "Because software work has surprises, and hourly billing means the client pays for them. It is the safe choice for a developer who has not yet seen your data and tools. It is not dishonest, but it leaves the risk with you."
         },
         {
-          q: "How can a fixed price be reliable if software work is unpredictable?",
-          a: "By doing the unpredictable part first. When the developer has mapped your data and tools and built a working demo, most surprises have already been found, and the price is based on known work. This is what the two-week Blueprint Sprint is for.",
+          "q": "How can a fixed price be reliable if software work is unpredictable?",
+          "a": "By doing the unpredictable part first. When the developer has mapped your data and tools and built a working demo, most surprises have already been found, and the price is based on known work. This is what the two-week Blueprint Sprint is for."
         },
         {
-          q: "What happens if we want changes during a fixed-price build?",
-          a: "A new request should be written down and priced as its own piece of work, then added with your agreement or moved to the next phase. The price and date of the first version should not change without your decision.",
+          "q": "What happens if we want changes during a fixed-price build?",
+          "a": "A new request should be written down and priced as its own piece of work, then added with your agreement or moved to the next phase. The price and date of the first version should not change without your decision."
         },
         {
-          q: "What should we check before signing a fixed-price quote?",
-          a: "Three things: that the price was given after the developer saw your data and tools, that there is a written list of what is included and what is not, and that the code, the accounts and the logins are handed over to you at the end.",
+          "q": "What should we check before signing a fixed-price quote?",
+          "a": "Three things: that the price was given after the developer saw your data and tools, that there is a written list of what is included and what is not, and that the code, the accounts and the logins are handed over to you at the end."
         },
         {
-          q: "Why start with a small fixed-price pilot rather than hourly work?",
-          a: "Because it caps what you can lose while you find out whether the team and the plan are right. A short, paid first step with a fixed price and a fixed result shows you how the team works, what the system should do and what the full build would cost, before you commit to it. Hourly work has no such stopping point: the bill grows while the scope is still being discovered. At PRIONATION that first step is the 2-week Blueprint Sprint at €300. It ends with a blueprint, a roadmap and a working demo, the €300 counts toward your build, and you can stop after the sprint.",
+          "q": "Why start with a small fixed-price pilot rather than hourly work?",
+          "a": "Because it caps what you can lose while you find out whether the team and the plan are right. A short, paid first step with a fixed price and a fixed result shows you how the team works, what the system should do and what the full build would cost, before you commit to it. Hourly work has no such stopping point: the bill grows while the scope is still being discovered. At PRIONATION that first step is the 2-week Blueprint Sprint at €300. It ends with a blueprint, a roadmap and a working demo, the €300 counts toward your build, and you can stop after the sprint."
         },
         {
-          q: "How does PRIONATION charge?",
-          a: "A two-week Blueprint Sprint at a fixed €300, then a one-month MVP Launch at a fixed price given after the demo, then an optional Development Partner step billed monthly for three to six months.",
-        },
-      ],
+          "q": "How does PRIONATION charge?",
+          "a": "A two-week Blueprint Sprint at a fixed €300, then a one-month MVP Launch at a fixed price given after the demo, then an optional Development Partner step billed monthly for three to six months."
+        }
+      ]
     },
 
     "move-off-airtable-to-your-own-system": {
@@ -1012,6 +1061,10 @@ export const pagesEn: LocalePages = {
         {
           "q": "Is custom software only for large companies?",
           "a": "No. Businesses of 20 to 200 people are often the ones that feel the cost of spreadsheets most, because they have outgrown them but are too small for a large ERP. We work with owner-led businesses of that size."
+        },
+        {
+          "q": "How much does custom software cost for a small business?",
+          "a": "It depends on how many jobs the software handles, how many tools it connects to and the state of your data. For an order of magnitude, Clutch, which collects reviews from verified clients, reports that most custom software projects reviewed on its site cost $10,000 to $49,999. At PRIONATION you start with a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version comes after it."
         },
         {
           "q": "How do we get started without a big commitment?",
@@ -1382,7 +1435,8 @@ export const pagesEn: LocalePages = {
           "h2": "What creating custom software costs",
           "body": [
             "At every step the cost follows the same three things: how many jobs the system runs, how many tools it connects to, and the state of your data. That is why a fair price comes after step 3, once someone has seen your files and tried your tools. Our guide on what custom software costs explains each factor and how to compare quotes.",
-            "Spread the cost across the steps rather than paying for everything up front: first the plan and the demo, then the first version at a fixed price, then ongoing work month by month. A fixed price or hourly work carry different risks, and you can stop between any two steps and keep what was made."
+            "Spread the cost across the steps rather than paying for everything up front: first the plan and the demo, then the first version at a fixed price, then ongoing work month by month. A fixed price or hourly work carry different risks, and you can stop between any two steps and keep what was made.",
+            "For an order of magnitude, Clutch's reviews from verified clients put most custom software projects at $10,000 to $49,999. Kolonell, an agency that publishes its ranges in French, puts a minimum viable product at €30,000 to €60,000 excluding VAT, built in 8 to 16 weeks. These are other firms' figures, and our cost guide compares them."
           ]
         },
         {
@@ -1427,7 +1481,7 @@ export const pagesEn: LocalePages = {
         },
         {
           "q": "How much does it cost to create custom software?",
-          "a": "It depends on how many jobs the system runs, how many tools it connects to and the state of your data, so a fair price comes after a working demo. At PRIONATION the plan and the demo cost €300 over two weeks, and the first version has a fixed price given after the demo."
+          "a": "It depends on how many jobs the system runs, how many tools it connects to and the state of your data, so a fair price comes after a working demo. At PRIONATION the plan and the demo cost €300 over two weeks, and the first version has a fixed price given after the demo. For an order of magnitude, Clutch reports that most custom software projects reviewed on its site cost $10,000 to $49,999, and Kolonell puts a minimum viable product at €30,000 to €60,000 excluding VAT."
         }
       ]
     },
@@ -1713,13 +1767,14 @@ export const pagesEn: LocalePages = {
       "h1": "What an ERP costs a small business: every item on the bill",
       "intro": [
         "Ask an ERP vendor for a price and you will usually get the subscription per user. That is the easiest number to give and rarely the largest part of what you will pay.",
-        "This guide lists the items you pay for, when each one arrives and what to ask about it. We do not quote vendor prices here: they change often and depend on your scope. The point is to know which questions make a quote complete."
+        "This guide lists the items you pay for, when each one arrives and what to ask about it. Where a vendor publishes its prices we show what they cover, but prices change often and depend on your scope, so the point is to know which questions make a quote complete."
       ],
       "sections": [
         {
           "h2": "The six items on the bill",
           "body": [
-            "Each item arrives at a different time. Ask for each one separately, in writing."
+            "Each item arrives at a different time. Ask for each one separately, in writing.",
+            "Odoo shows why the subscription is only one line. Its pricing page gives a price per user per month, in the visitor's local currency, and says its plans include support, hosting and maintenance. Implementation is a separate cost: project management, analysis of your needs, data import, customisations and training. Odoo says companies under 50 employees usually buy it from Odoo as Success Packs, and larger ones work with a partner."
           ],
           "table": {
             "head": [
@@ -1793,7 +1848,7 @@ export const pagesEn: LocalePages = {
       "faq": [
         {
           "q": "How much does an ERP cost for a small business?",
-          "a": "It depends on the vendor, the number of users and modules, the setup, the data to move, training, connections and the changes you make after launch. Compare the total over three years on your own processes, not the subscription alone."
+          "a": "It depends on the vendor, the number of users and modules, the setup, the data to move, training, connections and the changes you make after launch. Compare the total over three years on your own processes, not the subscription alone. Vendors such as Odoo publish a price per user per month, but implementation is billed separately."
         },
         {
           "q": "What are the hidden costs of an ERP?",

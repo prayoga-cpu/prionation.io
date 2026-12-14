@@ -67,11 +67,63 @@ const RIES_MVP: Source = {
   mention: "Ries",
 };
 
+// Third-party price figures, quoted with credit (the owner approved this on
+// 2026-12-14). They are other firms' figures, never PRIONATION prices, and the
+// pages say so. All checked 2026-12-14.
+
+// "Updated September 21, 2026" (Hannah Hicklen). Based on Clutch's first-party
+// reviews by verified clients: custom software projects "typically cost $10,000 -
+// $49,999"; average project $132,480.29; usual timeline about 13 months; hire rate
+// $25–$49/hour; by country: Australia $100–$149, United States $50–$99, India and
+// the Philippines $25–$49 (the table has no Indonesia row).
+const CLUTCH_PRICING: Source = {
+  title: "Software Development Company Pricing Guide 2026",
+  publisher: "Clutch (updated 21 September 2026)",
+  url: "https://clutch.co/developers/pricing",
+  mention: "Clutch",
+};
+
+// Agency article of 6 September 2026, given as orders of magnitude with no data
+// source: MVP €30,000–60,000 HT in 8–16 weeks, internal business tool
+// €50,000–110,000 HT in 3–5 months, both before TMA; TMA 12–20% of the build a year.
+const KOLONELL_COST: Source = {
+  title: "Combien coûte un logiciel sur mesure en 2026 ?",
+  publisher: "Kolonell (6 September 2026)",
+  url: "https://kolonell.com/fr/blog/combien-coute-logiciel-sur-mesure-2026",
+  mention: "Kolonell",
+};
+
+// "Tarifs développeur logiciel | 37 €": the average hourly rate proposed by the
+// platform's freelance developers, "à titre purement informatif". No date shown.
+const CODEUR_RATES: Source = {
+  title: "Combien coûte le développement d'un logiciel ?",
+  publisher: "Codeur.com",
+  url: "https://www.codeur.com/pages/combien-coute-developpement-logiciel",
+  mention: "Codeur",
+};
+
+// Prices follow the visitor's country. From Indonesia: Standard Rp 137,500 per user
+// per month billed yearly (Rp 170,000 monthly), discount for 12 months on initial
+// users. "All our plans include unlimited support, hosting and maintenance."
+// Implementation (project management, business needs analysis, data import,
+// customizations, training) is separate: Success Packs under 50 employees, a
+// partner above. Only the Indonesian page quotes a figure.
+const ODOO_PRICING: Source = {
+  title: "Odoo pricing",
+  publisher: "Odoo",
+  url: "https://www.odoo.com/pricing",
+  mention: "Odoo",
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
   "guides/replace-excel-with-web-app": [PANKO, GOOGLE_SHEETS_LIMITS, AIRTABLE_PLANS],
-  "guides/custom-software-for-small-business": [SME_DEFINITION],
+  "guides/custom-software-for-small-business": [SME_DEFINITION, CLUTCH_PRICING],
+  "guides/custom-operations-system-cost": [CLUTCH_PRICING, KOLONELL_COST, CODEUR_RATES],
+  "guides/custom-software-development-steps": [CLUTCH_PRICING, KOLONELL_COST],
+  "guides/fixed-price-vs-hourly-custom-software": [CLUTCH_PRICING, CODEUR_RATES],
+  "guides/erp-cost-for-small-business": [ODOO_PRICING],
   "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP],
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
   "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],

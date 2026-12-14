@@ -363,7 +363,7 @@ export const pagesId: LocalePages = {
       "seoTitle": "Biaya pembuatan software dan aplikasi custom: 5 faktor penentu harga · PRIONATION",
       "metaDescription": "Biaya pembuatan software custom untuk perusahaan 20–200 orang: tiga hal yang Anda bayar, 5 faktor penentu harga, biaya bulanan, dan cara membaca penawaran.",
       "badge": "Panduan · Biaya",
-      "tldr": "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
+      "tldr": "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya. Kisaran harga yang dipublikasikan memberi gambaran besarnya: Clutch, yang mengumpulkan ulasan dari klien terverifikasi, melaporkan bahwa proyek software custom yang diulas di situsnya umumnya berbiaya $10.000 sampai $49.999.",
       "h1": "Biaya pembuatan software dan aplikasi custom untuk perusahaan: apa yang Anda bayar dan apa yang menentukan harganya",
       "intro": [
         "Jika pesanan, stok, atau pekerjaan Anda masih ada di Excel, WhatsApp, dan beberapa aplikasi lain, Anda mungkin pernah bertanya berapa biaya untuk menggantinya dengan satu sistem yang dibangun khusus untuk bisnis Anda. Kebanyakan jawaban yang Anda temukan berupa rentang harga yang terlalu lebar untuk dijadikan dasar rencana, atau angka dari orang yang belum melihat cara kerja Anda.",
@@ -418,6 +418,55 @@ export const pagesId: LocalePages = {
                 "Aturan dan pengecualian",
                 "Setiap pelanggan punya harga, persetujuan, atau aturan pajak sendiri",
                 "Aturannya sama untuk sebagian besar pesanan"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Apa kata kisaran harga yang dipublikasikan",
+          "body": [
+            "Angka yang dipublikasikan membantu Anda melihat besarnya biaya, selama Anda tahu dari mana angka itu berasal dan apa saja yang termasuk. Tabel di bawah mengumpulkan angka dari tiga sumber, dicek pada 14 Desember 2026. Ini angka dari pihak lain, bukan harga PRIONATION.",
+            "Clutch, direktori yang mengumpulkan ulasan dari klien terverifikasi perusahaan software, melaporkan bahwa proyek software custom yang diulas di situsnya umumnya berbiaya $10.000 sampai $49.999. Rata-rata dari semua ulasannya jauh lebih tinggi, $132.480, dengan durasi biasa sekitar 13 bulan, jadi kisaran umum lebih berguna untuk versi pertama daripada rata-ratanya. Perusahaan yang terdaftar di sana rata-rata mengenakan $25 sampai $49 per jam. Tabel per negaranya tidak memuat Indonesia; untuk India dan Filipina angkanya $25 sampai $49 per jam, dan untuk Australia $100 sampai $149.",
+            "Kolonell, agensi digital yang menerbitkan kisaran harganya dalam bahasa Prancis, menyebut MVP sekitar €30.000 sampai €60.000 dan tool bisnis internal €50.000 sampai €110.000, di luar pajak dan pemeliharaan. Untuk pemeliharaan, ia menambahkan 12 sampai 20% dari biaya pembuatan per tahun. Kolonell menyajikannya sebagai gambaran besaran dan tidak menyebut data sumbernya.",
+            "Codeur.com, marketplace freelancer di Prancis, menyebut €37 per jam sebagai rata-rata tarif yang ditawarkan developer freelance di platformnya, sebagai informasi saja.",
+            "Kisarannya lebar karena alasan di tabel sebelumnya: jumlah pekerjaan, tool, data, dan pengecualian. Yang terlihat jelas, kebanyakan penyedia menghitung pembangunan sistem dalam puluhan ribu dolar, karena itu sebaiknya Anda melihat demo yang berfungsi sebelum berkomitmen dengan salah satunya."
+          ],
+          "table": {
+            "head": [
+              "Sumber",
+              "Yang dicakup angka",
+              "Angka yang dipublikasikan"
+            ],
+            "rows": [
+              [
+                "Clutch, diperbarui 21 September 2026",
+                "Proyek software custom yang diulas klien terverifikasi",
+                "Umumnya $10.000–$49.999; rata-rata $132.480; sekitar 13 bulan"
+              ],
+              [
+                "Clutch",
+                "Tarif per jam perusahaan pengembang software",
+                "Rata-rata $25–$49; India dan Filipina $25–$49; Australia $100–$149"
+              ],
+              [
+                "Kolonell, 6 September 2026",
+                "MVP, di luar pajak dan pemeliharaan",
+                "€30.000–€60.000, 8 sampai 16 minggu"
+              ],
+              [
+                "Kolonell",
+                "Tool bisnis internal, di luar pajak dan pemeliharaan",
+                "€50.000–€110.000, 3 sampai 5 bulan"
+              ],
+              [
+                "Kolonell",
+                "Pemeliharaan per tahun",
+                "12–20% dari biaya pembuatan"
+              ],
+              [
+                "Codeur.com",
+                "Rata-rata tarif per jam developer freelance di platformnya",
+                "€37"
               ]
             ]
           }
@@ -498,7 +547,7 @@ export const pagesId: LocalePages = {
       "faq": [
         {
           "q": "Berapa biaya sistem operasional custom?",
-          "a": "Tergantung pada berapa banyak pekerjaan yang ditangani sistem, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Jadi harga yang diberikan sebelum ada yang melihat hal-hal ini hanyalah tebakan. Di PRIONATION, Anda mulai dengan Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan Anda mendapat harga tetap untuk versi pertama setelah demo itu."
+          "a": "Tergantung pada berapa banyak pekerjaan yang ditangani sistem, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Jadi harga yang diberikan sebelum ada yang melihat hal-hal ini hanyalah tebakan. Di PRIONATION, Anda mulai dengan Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan Anda mendapat harga tetap untuk versi pertama setelah demo itu. Sebagai gambaran, Clutch melaporkan bahwa proyek software custom yang diulas di situsnya umumnya berbiaya $10.000 sampai $49.999."
         },
         {
           "q": "Apakah sistem custom lebih mahal daripada aplikasi siap pakai?",
@@ -522,7 +571,7 @@ export const pagesId: LocalePages = {
         },
         {
           "q": "Berapa harga jasa pembuatan software custom untuk perusahaan?",
-          "a": "Tidak ada satu harga jujur yang berlaku untuk semua, karena biaya bergantung pada jumlah pekerjaan yang ditangani, tool yang dihubungkan, dan kondisi data. Anda membayar tiga hal: rencana, versi pertama, lalu biaya menjalankannya. Di PRIONATION rencananya adalah Blueprint Sprint dua minggu seharga €300, dan harga tetap versi pertama diberikan setelah demo."
+          "a": "Tidak ada satu harga jujur yang berlaku untuk semua, karena biaya bergantung pada jumlah pekerjaan yang ditangani, tool yang dihubungkan, dan kondisi data. Anda membayar tiga hal: rencana, versi pertama, lalu biaya menjalankannya. Di PRIONATION rencananya adalah Blueprint Sprint dua minggu seharga €300, dan harga tetap versi pertama diberikan setelah demo. Clutch mencatat perusahaan pengembang software yang terdaftar di situsnya rata-rata mengenakan $25 sampai $49 per jam."
         },
         {
           "q": "Apakah tarif per hari atau per jam cara yang baik untuk membandingkan penawaran?",
@@ -640,104 +689,104 @@ export const pagesId: LocalePages = {
     },
 
     "fixed-price-vs-hourly-custom-software": {
-      navLabel: "Harga tetap vs per jam",
-      seoTitle: "Harga tetap atau per jam untuk software custom: siapa tanggung molor? · PRIONATION",
-      metaDescription:
-        "Siapa yang menanggung risiko saat proyek molor, kapan tarif per jam adil, apa yang membuat harga tetap bisa dipercaya, dan cara menangani perubahan. Mulai dari sprint €300.",
-      badge: "Panduan · Model harga",
-      tldr: "Dengan tarif per jam, Anda yang membayar lebih saat pekerjaan memakan waktu lebih lama. Dengan harga tetap, developer yang menanggungnya. Harga tetap adalah pilihan yang lebih aman untuk versi pertama yang bisa Anda jelaskan, tetapi hanya jika diberikan setelah developer melihat data dan tool Anda. Tagihan per jam atau bulanan cocok untuk perbaikan kecil dan perubahan berkelanjutan, saat tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
-      h1: "Harga tetap vs tarif per jam untuk software custom",
-      intro: [
+      "navLabel": "Harga tetap vs per jam",
+      "seoTitle": "Harga tetap atau per jam untuk software custom: siapa tanggung molor? · PRIONATION",
+      "metaDescription": "Siapa yang menanggung risiko saat proyek molor, kapan tarif per jam adil, apa yang membuat harga tetap bisa dipercaya, dan cara menangani perubahan. Mulai dari sprint €300.",
+      "badge": "Panduan · Model harga",
+      "tldr": "Dengan tarif per jam, Anda yang membayar lebih saat pekerjaan memakan waktu lebih lama. Dengan harga tetap, developer yang menanggungnya. Harga tetap adalah pilihan yang lebih aman untuk versi pertama yang bisa Anda jelaskan, tetapi hanya jika diberikan setelah developer melihat data dan tool Anda. Tagihan per jam atau bulanan cocok untuk perbaikan kecil dan perubahan berkelanjutan, saat tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
+      "h1": "Harga tetap vs tarif per jam untuk software custom",
+      "intro": [
         "Saat Anda meminta developer atau agensi membangun sistem untuk bisnis Anda, mereka akan menagih dengan salah satu dari dua cara: untuk waktu yang mereka habiskan, atau untuk hasil yang mereka serahkan. Penawarannya terlihat mirip. Yang terjadi saat pekerjaan ternyata lebih sulit dari perkiraan sangat berbeda.",
-        "Panduan ini menjelaskan arti setiap cara pembayaran bagi Anda sebagai pemilik bisnis, kapan masing-masing menjadi pilihan yang tepat, dan apa yang perlu diperiksa sebelum Anda memercayai harga tetap.",
+        "Panduan ini menjelaskan arti setiap cara pembayaran bagi Anda sebagai pemilik bisnis, kapan masing-masing menjadi pilihan yang tepat, dan apa yang perlu diperiksa sebelum Anda memercayai harga tetap."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "Perbedaan yang sebenarnya: siapa yang membayar saat pekerjaan lebih lama",
-          body: [
+          "h2": "Perbedaan yang sebenarnya: siapa yang membayar saat pekerjaan lebih lama",
+          "body": [
             "Pekerjaan software hampir selalu bertemu hal yang tidak direncanakan siapa pun: tool yang tidak mau membagikan datanya, aturan dengan sepuluh pengecualian, file yang ternyata tidak seperti kelihatannya. Cara Anda membayar menentukan siapa yang menanggungnya.",
             "Dengan tarif per jam, yang juga disebut time and materials, Anda yang menanggung. Setiap jam tambahan masuk ke tagihan Anda. Developer bisa saja sepenuhnya jujur, dan Anda tetap membayar setiap kejutan.",
             "Dengan harga tetap, developer yang menanggung. Mereka sepakat menyerahkan hasil dengan jumlah yang sudah ditentukan, jadi jam tambahan mengurangi margin mereka. Itu memberi mereka alasan untuk merencanakan dengan cermat dan menyelesaikannya.",
-          ],
+            "Tarif per jam sangat beragam, sehingga sulit menilai argonya. Clutch, direktori perusahaan pengembang software, melaporkan rata-rata $25 sampai $49 per jam untuk perusahaan yang terdaftar di situsnya; tabelnya menunjukkan angka yang sama untuk India dan Filipina, dan $100 sampai $149 untuk Australia. Codeur.com, marketplace freelancer di Prancis, menyebut rata-rata €37 per jam untuk developer freelance-nya. Tarif yang lebih rendah tidak berarti apa-apa sampai Anda tahu berapa jam yang dibutuhkan."
+          ]
         },
         {
-          h2: "Kapan tarif per jam adalah pilihan yang tepat",
-          body: [
+          "h2": "Kapan tarif per jam adalah pilihan yang tepat",
+          "body": [
             "Tarif per jam adil jika tidak ada yang bisa menjelaskan hasilnya sebelumnya. Perbaikan kecil adalah kasus yang paling umum: ada yang rusak, belum ada yang tahu sebabnya, dan mencari tahu itulah pekerjaannya.",
             "Tarif ini juga cocok untuk perubahan berkelanjutan setelah sistem tayang. Bisnis Anda akan meminta hal-hal yang belum bisa Anda daftar hari ini, dan membayar untuk waktu, atau untuk kapasitas satu tim selama sebulan, sesuai dengan kebutuhan itu.",
-            "Tarif ini pilihan yang salah untuk versi pertama yang bisa Anda jelaskan. Jika Anda tahu apa yang harus dikerjakan sistem, argo yang terus berjalan hanya memindahkan risikonya kepada Anda.",
-          ],
+            "Tarif ini pilihan yang salah untuk versi pertama yang bisa Anda jelaskan. Jika Anda tahu apa yang harus dikerjakan sistem, argo yang terus berjalan hanya memindahkan risikonya kepada Anda."
+          ]
         },
         {
-          h2: "Kapan harga tetap adalah pilihan yang tepat",
-          body: [
+          "h2": "Kapan harga tetap adalah pilihan yang tepat",
+          "body": [
             "Harga tetap cocok untuk hasil yang jelas dengan tanggal yang jelas: versi pertama yang mengurus satu pekerjaan dari awal sampai akhir, terhubung ke tool yang Anda sebutkan, dan sudah dipakai tim Anda pada hari yang ditentukan.",
             "Harga tetap membuat Anda bisa menyusun anggaran. Anda tahu jumlahnya sebelum mulai, bisa membandingkannya dengan kerugian akibat masalah itu setiap bulan, lalu memutuskan.",
-            "Batasnya, harga tetap hanya mencakup apa yang tertulis. Apa pun yang tidak tertulis tidak termasuk, dan itulah sebabnya apa yang tertulis sangat penting.",
-          ],
+            "Batasnya, harga tetap hanya mencakup apa yang tertulis. Apa pun yang tidak tertulis tidak termasuk, dan itulah sebabnya apa yang tertulis sangat penting."
+          ]
         },
         {
-          h2: "Apa yang membuat harga tetap bisa dipercaya",
-          body: [
+          "h2": "Apa yang membuat harga tetap bisa dipercaya",
+          "body": [
             "Periksa kapan harga itu diberikan. Harga tetap yang ditawarkan setelah satu kali panggilan diberikan sebelum developer melihat data Anda atau mencoba menghubungkan tool Anda. Harga itu sudah digelembungkan untuk menutup hal yang belum diketahui, atau akan dinegosiasikan ulang nanti.",
             "Periksa apa dasarnya. Harga tetap yang bisa dipercaya datang dengan daftar tertulis tentang apa yang dikerjakan versi pertama, dan daftar kedua tentang apa yang tidak dikerjakan. Jika Anda tidak menemukan daftar kedua, bersiaplah untuk perdebatan.",
-            "Periksa apa yang bisa Anda lihat sebelum membayar pembangunannya. Demo yang berfungsi dan bisa Anda coba memberi tahu lebih banyak daripada proposal. Demo itu menunjukkan bahwa developer memahami pekerjaannya, dan memberi kedua pihak gambaran yang sama tentang arti 'selesai'.",
-          ],
+            "Periksa apa yang bisa Anda lihat sebelum membayar pembangunannya. Demo yang berfungsi dan bisa Anda coba memberi tahu lebih banyak daripada proposal. Demo itu menunjukkan bahwa developer memahami pekerjaannya, dan memberi kedua pihak gambaran yang sama tentang arti 'selesai'."
+          ]
         },
         {
-          h2: "Bagaimana perubahan seharusnya ditangani",
-          body: [
+          "h2": "Bagaimana perubahan seharusnya ditangani",
+          "body": [
             "Anda akan terpikir hal-hal baru selama pembangunan. Itu tanda yang baik, karena artinya sistem itu mulai terasa nyata bagi Anda. Pertanyaannya, apa yang terjadi setelah itu.",
             "Dalam proyek harga tetap yang sehat, permintaan baru dicatat, dihitung harganya sebagai pekerjaan kecil tersendiri, lalu ditambahkan dengan persetujuan Anda atau dipindahkan ke fase berikutnya. Tanggal dan harga versi pertama tidak berubah tanpa persetujuan Anda.",
-            "Hati-hati dengan dua sisi ekstrem. Developer yang mengiyakan semuanya secara gratis tidak mencatat apa pun, dan tanggalnya akan mundur. Developer yang menagih setiap pertanyaan sebagai perubahan sengaja menulis lingkupnya secara longgar.",
-          ],
+            "Hati-hati dengan dua sisi ekstrem. Developer yang mengiyakan semuanya secara gratis tidak mencatat apa pun, dan tanggalnya akan mundur. Developer yang menagih setiap pertanyaan sebagai perubahan sengaja menulis lingkupnya secara longgar."
+          ]
         },
         {
-          h2: "Apa yang Anda pegang di akhir lebih penting daripada cara Anda membayar",
-          body: [
+          "h2": "Apa yang Anda pegang di akhir lebih penting daripada cara Anda membayar",
+          "body": [
             "Harga tetap untuk sistem yang tidak bisa Anda jalankan tanpa developernya bukan kesepakatan yang baik. Tanyakan di mana kodenya disimpan, atas nama siapa akun hosting dan akun layanannya, dan siapa yang memegang login.",
-            "Jika jawabannya 'kami yang meng-hosting untuk Anda', harga yang ditawarkan kepada Anda adalah biaya masuk, dan biaya sebenarnya adalah tagihan bulanan yang tidak bisa Anda tinggalkan. Jika jawabannya semuanya diserahkan, Anda bisa tetap memakai tim yang sama, merekrut tim sendiri, atau ganti developer.",
-          ],
+            "Jika jawabannya 'kami yang meng-hosting untuk Anda', harga yang ditawarkan kepada Anda adalah biaya masuk, dan biaya sebenarnya adalah tagihan bulanan yang tidak bisa Anda tinggalkan. Jika jawabannya semuanya diserahkan, Anda bisa tetap memakai tim yang sama, merekrut tim sendiri, atau ganti developer."
+          ]
         },
         {
-          h2: "Bagaimana PRIONATION menetapkan harga",
-          body: [
+          "h2": "Bagaimana PRIONATION menetapkan harga",
+          "body": [
             "Kami memakai kedua model, masing-masing di tempat yang cocok. Blueprint Sprint berharga tetap €300 untuk dua minggu: blueprint, roadmap, dan demo yang berfungsi. Anda membayar setengah di awal dan setengah saat demo siap, dan ketiganya tetap milik Anda meskipun Anda berhenti.",
             "MVP Launch berharga tetap untuk satu bulan pekerjaan, dan Anda mendapat harga itu setelah demo, jadi dasarnya adalah data dan tool Anda yang sebenarnya. €300 itu dipotong dari biayanya.",
-            "Langkah Development Partner ditagih bulanan selama tiga sampai enam bulan, karena dukungan, perbaikan dari masukan Anda, dan fitur baru tidak bisa didaftar sebelumnya. Kode Anda, akun Anda, semua login diserahkan.",
-          ],
-        },
+            "Langkah Development Partner ditagih bulanan selama tiga sampai enam bulan, karena dukungan, perbaikan dari masukan Anda, dan fitur baru tidak bisa didaftar sebelumnya. Kode Anda, akun Anda, semua login diserahkan."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Mana yang lebih baik untuk software custom, harga tetap atau per jam?",
-          a: "Untuk versi pertama yang bisa Anda jelaskan, harga tetap lebih aman bagi Anda, karena developer yang menanggung kejutannya. Untuk perbaikan kecil dan perubahan berkelanjutan, tagihan per jam atau bulanan lebih adil, karena tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
+          "q": "Mana yang lebih baik untuk software custom, harga tetap atau per jam?",
+          "a": "Untuk versi pertama yang bisa Anda jelaskan, harga tetap lebih aman bagi Anda, karena developer yang menanggung kejutannya. Untuk perbaikan kecil dan perubahan berkelanjutan, tagihan per jam atau bulanan lebih adil, karena tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan."
         },
         {
-          q: "Mengapa banyak developer lebih suka menagih per jam?",
-          a: "Karena pekerjaan software penuh kejutan, dan dengan tarif per jam klien yang membayarnya. Itu pilihan yang aman bagi developer yang belum melihat data dan tool Anda. Itu bukan tidak jujur, tetapi risikonya tetap ada pada Anda.",
+          "q": "Mengapa banyak developer lebih suka menagih per jam?",
+          "a": "Karena pekerjaan software penuh kejutan, dan dengan tarif per jam klien yang membayarnya. Itu pilihan yang aman bagi developer yang belum melihat data dan tool Anda. Itu bukan tidak jujur, tetapi risikonya tetap ada pada Anda."
         },
         {
-          q: "Bagaimana harga tetap bisa diandalkan jika pekerjaan software sulit diprediksi?",
-          a: "Dengan mengerjakan bagian yang sulit diprediksi lebih dulu. Setelah developer memetakan data dan tool Anda serta membangun demo yang berfungsi, sebagian besar kejutan sudah ditemukan, dan harganya didasarkan pada pekerjaan yang sudah diketahui. Untuk itulah Blueprint Sprint dua minggu ada.",
+          "q": "Bagaimana harga tetap bisa diandalkan jika pekerjaan software sulit diprediksi?",
+          "a": "Dengan mengerjakan bagian yang sulit diprediksi lebih dulu. Setelah developer memetakan data dan tool Anda serta membangun demo yang berfungsi, sebagian besar kejutan sudah ditemukan, dan harganya didasarkan pada pekerjaan yang sudah diketahui. Untuk itulah Blueprint Sprint dua minggu ada."
         },
         {
-          q: "Apa yang terjadi jika kami ingin perubahan selama pembangunan dengan harga tetap?",
-          a: "Permintaan baru seharusnya dicatat dan dihitung harganya sebagai pekerjaan tersendiri, lalu ditambahkan dengan persetujuan Anda atau dipindahkan ke fase berikutnya. Harga dan tanggal versi pertama seharusnya tidak berubah tanpa keputusan Anda.",
+          "q": "Apa yang terjadi jika kami ingin perubahan selama pembangunan dengan harga tetap?",
+          "a": "Permintaan baru seharusnya dicatat dan dihitung harganya sebagai pekerjaan tersendiri, lalu ditambahkan dengan persetujuan Anda atau dipindahkan ke fase berikutnya. Harga dan tanggal versi pertama seharusnya tidak berubah tanpa keputusan Anda."
         },
         {
-          q: "Apa yang perlu kami periksa sebelum menandatangani penawaran harga tetap?",
-          a: "Tiga hal: harganya diberikan setelah developer melihat data dan tool Anda, ada daftar tertulis tentang apa yang termasuk dan apa yang tidak, serta kode, akun, dan login diserahkan kepada Anda di akhir.",
+          "q": "Apa yang perlu kami periksa sebelum menandatangani penawaran harga tetap?",
+          "a": "Tiga hal: harganya diberikan setelah developer melihat data dan tool Anda, ada daftar tertulis tentang apa yang termasuk dan apa yang tidak, serta kode, akun, dan login diserahkan kepada Anda di akhir."
         },
         {
-          q: "Mengapa mulai dengan pilot kecil berharga tetap, bukan kerja per jam?",
-          a: "Karena pilot membatasi kerugian yang mungkin Anda tanggung selama Anda memastikan apakah tim dan rencananya tepat. Langkah pertama yang singkat dan berbayar, dengan harga dan hasil yang sudah ditetapkan, menunjukkan cara kerja tim, apa yang harus dilakukan sistem, dan berapa biaya pembangunan penuhnya, sebelum Anda berkomitmen. Kerja per jam tidak punya titik berhenti seperti itu: tagihan terus bertambah selama lingkup kerja masih dicari. Di PRIONATION, langkah pertama itu adalah Blueprint Sprint 2 minggu seharga €300. Sprint ini berakhir dengan blueprint, roadmap, dan demo yang berfungsi, €300 itu dipotong dari biaya proyek Anda, dan Anda bisa berhenti setelah sprint.",
+          "q": "Mengapa mulai dengan pilot kecil berharga tetap, bukan kerja per jam?",
+          "a": "Karena pilot membatasi kerugian yang mungkin Anda tanggung selama Anda memastikan apakah tim dan rencananya tepat. Langkah pertama yang singkat dan berbayar, dengan harga dan hasil yang sudah ditetapkan, menunjukkan cara kerja tim, apa yang harus dilakukan sistem, dan berapa biaya pembangunan penuhnya, sebelum Anda berkomitmen. Kerja per jam tidak punya titik berhenti seperti itu: tagihan terus bertambah selama lingkup kerja masih dicari. Di PRIONATION, langkah pertama itu adalah Blueprint Sprint 2 minggu seharga €300. Sprint ini berakhir dengan blueprint, roadmap, dan demo yang berfungsi, €300 itu dipotong dari biaya proyek Anda, dan Anda bisa berhenti setelah sprint."
         },
         {
-          q: "Bagaimana cara PRIONATION menagih?",
-          a: "Blueprint Sprint dua minggu dengan harga tetap €300, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu langkah Development Partner yang opsional, ditagih bulanan selama tiga sampai enam bulan.",
-        },
-      ],
+          "q": "Bagaimana cara PRIONATION menagih?",
+          "a": "Blueprint Sprint dua minggu dengan harga tetap €300, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu langkah Development Partner yang opsional, ditagih bulanan selama tiga sampai enam bulan."
+        }
+      ]
     },
 
     "move-off-airtable-to-your-own-system": {
@@ -1031,7 +1080,7 @@ export const pagesId: LocalePages = {
         },
         {
           "q": "Berapa harga jasa pembuatan software custom?",
-          "a": "Harganya bergantung pada jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang disebut sebelum ada yang melihatnya hanyalah tebakan. Di PRIONATION, Anda mulai dari Blueprint Sprint selama dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan harga tetap untuk versi pertama diberikan setelah demo itu."
+          "a": "Harganya bergantung pada jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang disebut sebelum ada yang melihatnya hanyalah tebakan. Di PRIONATION, Anda mulai dari Blueprint Sprint selama dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan harga tetap untuk versi pertama diberikan setelah demo itu. Sebagai gambaran, Clutch, yang mengumpulkan ulasan dari klien terverifikasi, melaporkan sebagian besar proyek software custom yang diulas di situsnya berbiaya $10.000 sampai $49.999."
         },
         {
           "q": "Apa bedanya software custom dengan aplikasi siap pakai?",
@@ -1394,7 +1443,8 @@ export const pagesId: LocalePages = {
           "h2": "Berapa biaya pembuatan software custom?",
           "body": [
             "Di setiap tahap, biayanya ditentukan oleh tiga hal yang sama: jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda. Karena itu harga yang wajar baru muncul setelah tahap 3, ketika seseorang sudah melihat file Anda dan mencoba tool Anda. Panduan kami tentang biaya pembuatan software custom menjelaskan setiap faktor dan cara membandingkan penawaran.",
-            "Bagi biayanya per tahap, jangan bayar semuanya di depan: pertama rencana dan demo, lalu versi pertama dengan harga tetap, lalu pekerjaan lanjutan per bulan. Memilih harga tetap atau per jam membawa risiko yang berbeda, dan Anda bisa berhenti di antara dua tahap dengan tetap memegang hasilnya."
+            "Bagi biayanya per tahap, jangan bayar semuanya di depan: pertama rencana dan demo, lalu versi pertama dengan harga tetap, lalu pekerjaan lanjutan per bulan. Memilih harga tetap atau per jam membawa risiko yang berbeda, dan Anda bisa berhenti di antara dua tahap dengan tetap memegang hasilnya.",
+            "Sebagai gambaran, ulasan klien terverifikasi di Clutch menunjukkan sebagian besar proyek software custom berbiaya $10.000 sampai $49.999. Kolonell, agensi yang menerbitkan kisaran harganya dalam bahasa Prancis, menyebut MVP sekitar €30.000 sampai €60.000 di luar pajak, dibuat dalam 8 sampai 16 minggu. Ini angka dari pihak lain, dan panduan biaya kami membandingkannya."
           ]
         },
         {
@@ -1439,7 +1489,7 @@ export const pagesId: LocalePages = {
         },
         {
           "q": "Berapa biaya membuat software custom?",
-          "a": "Tergantung jumlah pekerjaan, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang wajar diberikan setelah demo yang berfungsi. Di PRIONATION, rencana dan demo berbiaya €300 selama dua minggu, dan versi pertama mendapat harga tetap setelah demo."
+          "a": "Tergantung jumlah pekerjaan, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang wajar diberikan setelah demo yang berfungsi. Di PRIONATION, rencana dan demo berbiaya €300 selama dua minggu, dan versi pertama mendapat harga tetap setelah demo. Sebagai gambaran, Clutch melaporkan sebagian besar proyek software custom yang diulas di situsnya berbiaya $10.000 sampai $49.999, dan Kolonell menyebut MVP sekitar €30.000 sampai €60.000 di luar pajak."
         }
       ]
     },
@@ -1725,13 +1775,14 @@ export const pagesId: LocalePages = {
       "h1": "Berapa biaya ERP untuk perusahaan: semua pos dalam tagihannya",
       "intro": [
         "Tanyakan harga kepada vendor ERP dan biasanya Anda akan mendapat biaya langganan per pengguna. Itu angka yang paling mudah diberikan, dan jarang menjadi bagian terbesar dari yang Anda bayar.",
-        "Panduan ini mendaftar pos yang Anda bayar, kapan masing-masing datang, dan apa yang perlu ditanyakan. Kami tidak mengutip harga vendor di sini: harga sering berubah dan bergantung pada cakupan Anda. Tujuannya adalah mengetahui pertanyaan mana yang membuat sebuah penawaran lengkap."
+        "Panduan ini mendaftar pos yang Anda bayar, kapan masing-masing datang, dan apa yang perlu ditanyakan. Jika vendor menerbitkan harganya, kami tunjukkan apa yang dicakup, tetapi harga sering berubah dan bergantung pada cakupan Anda, jadi tujuannya adalah mengetahui pertanyaan mana yang membuat sebuah penawaran lengkap."
       ],
       "sections": [
         {
           "h2": "Enam pos dalam tagihan",
           "body": [
-            "Setiap pos datang pada waktu yang berbeda. Mintalah masing-masing secara terpisah dan tertulis."
+            "Setiap pos datang pada waktu yang berbeda. Mintalah masing-masing secara terpisah dan tertulis.",
+            "Odoo menunjukkan bahwa langganan hanyalah satu baris. Untuk pengunjung di Indonesia, pada 14 Desember 2026 halaman harganya mencantumkan paket Standar Rp 137.500 per user per bulan jika ditagih tahunan, atau Rp 170.000 jika bulanan, dengan diskon selama 12 bulan untuk user yang dipesan di awal. Untuk 30 pengguna dengan harga normal, langganannya saja sekitar Rp 49,5 juta per tahun. Layanan implementasi tidak termasuk: manajemen proyek, analisis kebutuhan, impor data, kustomisasi, dan pelatihan. Menurut Odoo, perusahaan dengan kurang dari 50 karyawan biasanya membelinya langsung dari Odoo dalam bentuk Success Pack, dan yang lebih besar bekerja dengan partner."
           ],
           "table": {
             "head": [
@@ -1805,7 +1856,7 @@ export const pagesId: LocalePages = {
       "faq": [
         {
           "q": "Berapa biaya ERP untuk perusahaan kecil dan menengah?",
-          "a": "Bergantung pada vendor, jumlah pengguna dan modul, pengaturan, data yang dipindahkan, pelatihan, integrasi, dan perubahan setelah rilis. Bandingkan total selama tiga tahun berdasarkan proses Anda sendiri, bukan biaya langganan saja."
+          "a": "Bergantung pada vendor, jumlah pengguna dan modul, pengaturan, data yang dipindahkan, pelatihan, integrasi, dan perubahan setelah rilis. Bandingkan total selama tiga tahun berdasarkan proses Anda sendiri, bukan biaya langganan saja. Sebagai contoh, paket Standar Odoo tercatat Rp 137.500 per user per bulan jika ditagih tahunan (dicek 14 Desember 2026), dan implementasi ditagih terpisah."
         },
         {
           "q": "Apa saja biaya tersembunyi ERP?",
