@@ -24,9 +24,9 @@ export function BuildReadinessChecklist({ t }: { t: ReadinessText }) {
       <div className="font-pixel text-[8px] tracking-[0.15em] text-accent uppercase mb-2">
         Interactive
       </div>
-      <h3 className="font-sans font-bold text-white text-[16px] sm:text-[18px] md:text-[20px] mb-2">
+      <h2 className="font-sans font-bold text-white text-[16px] sm:text-[18px] md:text-[20px] mb-2">
         {t.title}
-      </h3>
+      </h2>
       <p className="text-soft text-[14px] leading-[1.6] mb-6">{t.intro}</p>
 
       <div className="flex flex-col gap-4">

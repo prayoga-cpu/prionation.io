@@ -1,15 +1,15 @@
 {
   "Meta": {
-    "homeTitle": "PRIONATION | Des systèmes de gestion qui remplacent vos tableurs",
-    "homeDescription": "Nous construisons le système de gestion, le tableau de bord et l'application que votre équipe utilise chaque jour. Moins d'erreurs humaines, moins de travail manuel. Commencez par un Blueprint Sprint de 2 semaines pour 300 €.",
-    "discordTitle": "Rejoignez notre communauté Discord · PRIONATION.io",
-    "discordDescription": "Connectez-vous avec des ingénieurs produits IA, des testeurs QA et des créateurs de contenu. Participez aux lancements, aux défis graphiques et intégrez notre vivier de talents.",
-    "blueprintTitle": "Blueprint Sprint : un plan et une démo fonctionnelle en 2 semaines, pour 300 € · PRIONATION",
-    "blueprintDescription": "Pour les dirigeants d'entreprises de 20 à 200 salariés qui travaillent avec des tableurs et trop d'outils. Semaine 1 : plan et feuille de route. Semaine 2 : une démo fonctionnelle. 300 €, déduits de votre MVP."
+    "homeTitle": "Logiciel sur mesure pour remplacer vos tableurs · PRIONATION",
+    "homeDescription": "Le système de gestion, le tableau de bord et l'application de votre équipe, à la place des tableurs. Moins d'erreurs, moins de saisie. Sprint de 2 semaines : 300 €.",
+    "discordTitle": "Rejoignez notre communauté Discord · PRIONATION",
+    "discordDescription": "Rejoignez des ingénieurs produit IA, des testeurs QA et des créateurs de contenu : lancements, défis graphiques et accès à notre vivier de talents.",
+    "blueprintTitle": "Blueprint Sprint : plan et démo en 2 semaines, 300 € · PRIONATION",
+    "blueprintDescription": "Pour les entreprises de 20 à 200 salariés qui tournent sur des tableurs. Semaine 1 : plan et feuille de route. Semaine 2 : démo fonctionnelle. 300 €, déduits du MVP."
   },
   "Glossary": {
-    "seoTitle": "Glossaire de l'ingénierie IA · PRIONATION.io",
-    "metaDescription": "Définitions claires des termes d'ingénierie IA qui comptent lorsqu'on construit un système de production : evals, télémétrie, RAG, inférence, agents, infrastructure possédée, et plus.",
+    "seoTitle": "Glossaire de l'ingénierie IA : définitions claires · PRIONATION",
+    "metaDescription": "Définitions claires des termes d'IA qui comptent pour construire un vrai système : evals, télémétrie, RAG, inférence, agents, infrastructure possédée.",
     "badge": "Référence · Glossaire",
     "h1": "Glossaire de l'ingénierie IA",
     "backToHome": "← Retour à l'accueil",
@@ -88,8 +88,8 @@
     "ctaButton": "Démarrer pour 300 €"
   },
   "Manifesto": {
-    "seoTitle": "Le manifeste de l'ingénierie de produit IA · PRIONATION.io",
-    "metaDescription": "Les cabinets qui vous ont vendu la transformation digitale vous vendent maintenant l'IA. La plupart des projets échouent en production. Voici pourquoi, et comment y remédier.",
+    "seoTitle": "Le manifeste de l'ingénierie de produit IA · PRIONATION",
+    "metaDescription": "Les cabinets qui vous ont vendu la transformation digitale vous vendent l'IA. La plupart des projets échouent en production. Pourquoi, et comment l'éviter.",
     "breadcrumbHome": "Accueil",
     "breadcrumbAnchor": "Ingénierie Produit IA",
     "breadcrumbManifesto": "Manifeste",
@@ -501,7 +501,7 @@
   },
   "Anchor": {
     "seoTitle": "Ingénierie produit IA pour le mid-market · PRIONATION",
-    "metaDescription": "Ce que l'ingénierie produit IA signifie pour les entreprises de 20 à 200 salariés dirigées par leur propriétaire : périmètre fixe, infrastructure possédée, evals dès le premier jour. Le guide PRIONATION.",
+    "metaDescription": "Ce que l'ingénierie produit IA change pour une entreprise de 20 à 200 salariés : périmètre fixe, infrastructure qui vous appartient, evals dès le premier jour.",
     "badge": "Guide thématique",
     "backToHome": "← Retour à l'accueil",
     "tldr": "L'ingénierie produit IA consiste à construire une infrastructure IA de production — des logiciels qui tournent au cœur des opérations réelles de l'entreprise — plutôt que des présentations ou des preuves de concept. Pour les entreprises de 20 à 200 salariés dirigées par leur propriétaire, en France, en Australie et en Asie du Sud-Est, PRIONATION la livre à périmètre fixe, prix fixe et horloge fixe — une démo fonctionnelle en deux semaines, une première version en ligne en six semaines environ — et remet à la fin chaque ligne de code, chaque accès et l'ensemble des données. Les missions commencent par un Blueprint Sprint de deux semaines à 300 €.",
@@ -665,7 +665,7 @@
     }
   },
   "Sales": {
-    "metaTitle": "Un outil sur mesure à la place de vos fichiers Excel · PRIONATION.io",
+    "metaTitle": "Un outil sur mesure à la place de vos fichiers Excel · PRIONATION",
     "metaDescription": "Pour les TPE et PME : un Blueprint Sprint de 2 semaines pour 300 €, avec une démo fonctionnelle, puis votre première version en ligne en 6 semaines environ. Écrivez à Evan sur WhatsApp.",
     "refLabel": "réf.",
     "whatsappMessage": "Bonjour Evan, je viens de votre page PRIONATION. J'aimerais savoir si une partie de notre travail fait à la main peut être automatisée, et à quel prix.",
@@ -907,7 +907,7 @@
     "body_clarity": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite), Microsoft Clarity (utilisation des pages) et le pixel Meta (mesure de nos publicités Facebook et Instagram).",
     "decline": "Refuser",
     "accept": "Accepter",
-    "more": "En savoir plus",
+    "more": "Politique de confidentialité",
     "manage": "Gérer les cookies"
   },
   "Lab": {

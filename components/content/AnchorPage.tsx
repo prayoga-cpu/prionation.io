@@ -113,7 +113,7 @@ function DiagramPrinciples() {
 
 function DiagramTimeline() {
   const steps = [
-    { phase: "Blueprint Sprint", duration: "2 weeks", price: "€300", desc: "A blueprint, a roadmap and a working demo you can click.", color: "#5865f2" },
+    { phase: "Blueprint Sprint", duration: "2 weeks", price: "€300", desc: "A blueprint, a roadmap and a working demo you can click.", color: "var(--c-accent-text)" },
     { phase: "MVP Launch", duration: "1 month", price: "fixed price", desc: "Set up the system, connect your tools, launch the first version.", color: "#eb459f" },
     { phase: "Development Partner", duration: "3–6 months", price: "billed monthly", desc: "Support, fixes from feedback, new features.", color: "#57f287" },
   ];

@@ -43,7 +43,9 @@ export default function MetaPixel() {
     <>
       <Script
         id="fb-pixel"
-        strategy="afterInteractive"
+        // Ads pixel: load once the page is idle so it never competes with the
+        // first render (Lighthouse: long tasks, unused JS). PageView still fires.
+        strategy="lazyOnload"
         dangerouslySetInnerHTML={{
           __html: `
             !function(f,b,e,v,n,t,s)

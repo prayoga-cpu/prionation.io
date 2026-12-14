@@ -4,6 +4,12 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
+  experimental: {
+    // Inline the (small, Tailwind-purged) stylesheet into the HTML so the first
+    // paint does not wait on a separate render-blocking CSS request
+    // (PageSpeed "render-blocking requests" / "network dependency tree").
+    inlineCss: true,
+  },
   images: {
     // Serve AVIF/WebP automatically to supporting browsers (smaller LCP assets).
     formats: ["image/avif", "image/webp"],

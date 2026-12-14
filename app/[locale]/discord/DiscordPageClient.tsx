@@ -130,7 +130,7 @@ function LabIllustration() {
       </m.div>
 
       {/* 8-bit text label */}
-      <div className="absolute bottom-2 text-[8px] font-pixel tracking-widest text-[#73767d] uppercase">
+      <div className="absolute bottom-2 text-[8px] font-pixel tracking-widest text-muted uppercase">
         SYS.ACTIVE
       </div>
     </div>
@@ -243,16 +243,16 @@ export function DiscordPageClient() {
                 <span className="w-2 h-2 rounded-full bg-[#39e17b] shadow-[0_0_10px_#39e17b]" />
                 {t("bugHunt.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
+              <span className="font-pixel text-[9px] text-muted tracking-wider max-sm:shrink-0">
                 BUG-01
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
+            <h2 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("bugHunt.title", { span: "" })}
               <br />
               <span className="text-[#39e17b]">{t("bugHunt.span")}</span>
-            </h3>
+            </h2>
 
             <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3 flex-grow">
               {t("bugHunt.description")}
@@ -271,10 +271,10 @@ export function DiscordPageClient() {
 
             {/* Role Badges */}
             <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-3">
-              <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
+              <span className="px-3 py-1 rounded-full border border-line-soft text-muted text-[10px] font-pixel uppercase tracking-wide">
                 {t("bugHunt.role1")}
               </span>
-              <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
+              <span className="px-3 py-1 rounded-full border border-line-soft text-muted text-[10px] font-pixel uppercase tracking-wide">
                 {t("bugHunt.role2")}
               </span>
             </div>
@@ -298,16 +298,16 @@ export function DiscordPageClient() {
                 <span className="w-2 h-2 rounded-full bg-[#eb459f] shadow-[0_0_10px_#eb459f]" />
                 {t("motion.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
+              <span className="font-pixel text-[9px] text-muted tracking-wider max-sm:shrink-0">
                 MOTION-02
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
+            <h2 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("motion.title", { span: "" })}
               <br />
               <span className="text-[#eb459f]">{t("motion.span")}</span>
-            </h3>
+            </h2>
 
             <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3 flex-grow">
               {t("motion.description")}
@@ -315,7 +315,7 @@ export function DiscordPageClient() {
 
             {/* Prize block */}
             <div className="flex items-stretch rounded-xl border border-line-soft overflow-hidden mb-6 max-sm:mb-3 bg-[#11131a] max-w-xs">
-              <div className="bg-[#eb459f] text-white font-pixel text-[8px] tracking-wider font-extrabold px-3 flex items-center justify-center uppercase select-none text-center leading-none">
+              <div className="bg-[#c93484] text-white font-pixel text-[8px] tracking-wider font-extrabold px-3 flex items-center justify-center uppercase select-none text-center leading-none">
                 {t("motion.prizeLabel")}
               </div>
               <div className="p-3 pl-4 flex flex-col justify-center">
@@ -326,10 +326,10 @@ export function DiscordPageClient() {
 
             {/* Role Badges */}
             <div className="flex gap-2 flex-wrap mb-8 max-sm:mb-3">
-              <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
+              <span className="px-3 py-1 rounded-full border border-line-soft text-muted text-[10px] font-pixel uppercase tracking-wide">
                 {t("motion.role1")}
               </span>
-              <span className="px-3 py-1 rounded-full border border-line-soft text-[#73767d] text-[10px] font-pixel uppercase tracking-wide">
+              <span className="px-3 py-1 rounded-full border border-line-soft text-muted text-[10px] font-pixel uppercase tracking-wide">
                 {t("motion.role2")}
               </span>
             </div>
@@ -353,16 +353,16 @@ export function DiscordPageClient() {
                 <span className="w-2 h-2 rounded-full bg-[#e2b714] shadow-[0_0_10px_#e2b714]" />
                 {t("pool.tagline")}
               </div>
-              <span className="font-pixel text-[9px] text-[#73767d] tracking-wider max-sm:shrink-0">
+              <span className="font-pixel text-[9px] text-muted tracking-wider max-sm:shrink-0">
                 POOL-03
               </span>
             </div>
 
-            <h3 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
+            <h2 className="font-sans font-extrabold text-white text-2xl max-sm:text-base md:text-[26px] leading-tight mb-4 max-sm:mb-2 tracking-tight">
               {t("pool.title", { span: "" })}
               <br />
               <span className="text-[#e2b714]">{t("pool.span")}</span>
-            </h3>
+            </h2>
 
             <p className="text-soft text-[13px] max-sm:text-[14px] leading-relaxed mb-6 max-sm:mb-3">
               {t("pool.description")}
@@ -370,7 +370,7 @@ export function DiscordPageClient() {
 
             {/* Custom mapping roles table */}
             <div className="border border-line-soft rounded-xl overflow-hidden mb-6 max-sm:mb-3 bg-[#11131a] text-[11px] max-sm:text-[14px] leading-relaxed max-sm:leading-snug flex-grow">
-              <div className="grid grid-cols-2 max-sm:gap-3 bg-[#0c0d12] px-4 max-sm:px-3 py-2 border-b border-line-soft font-pixel text-[7px] text-[#73767d] uppercase tracking-wider">
+              <div className="grid grid-cols-2 max-sm:gap-3 bg-[#0c0d12] px-4 max-sm:px-3 py-2 border-b border-line-soft font-pixel text-[7px] text-muted uppercase tracking-wider">
                 <div>{t("pool.tableCol1")}</div>
                 <div>{t("pool.tableCol2")}</div>
               </div>
@@ -382,7 +382,7 @@ export function DiscordPageClient() {
                       key={idx}
                       className="grid grid-cols-2 max-sm:gap-3 px-4 max-sm:px-3 py-2 hover:bg-white/5 transition-colors items-center"
                     >
-                      <div className="text-[#73767d] max-sm:text-[12px] line-through decoration-[#73767d]/40 truncate max-sm:whitespace-normal">
+                      <div className="text-muted max-sm:text-[12px] line-through decoration-[#73767d]/40 truncate max-sm:whitespace-normal">
                         {t(`pool.trad${num}`)}
                       </div>
                       <div className="text-[#e2b714] font-medium flex items-center justify-between gap-1 pl-1 max-sm:pl-0 truncate max-sm:whitespace-normal">

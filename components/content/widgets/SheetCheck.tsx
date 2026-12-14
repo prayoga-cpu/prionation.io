@@ -147,7 +147,7 @@ export function SheetCheck({ locale }: { locale: string }) {
 
   return (
     <div className="bg-card border border-line-soft rounded-[20px] p-3 sm:p-6 md:p-7">
-      <h3 className="font-sans font-bold text-white text-[16px] sm:text-[18px] md:text-[20px] mb-2">{t.title}</h3>
+      <h2 className="font-sans font-bold text-white text-[16px] sm:text-[18px] md:text-[20px] mb-2">{t.title}</h2>
       <p className="text-soft text-[14px] leading-[1.6] mb-4 sm:mb-6">{t.intro}</p>
 
       <div className="flex flex-col gap-3 sm:gap-4">

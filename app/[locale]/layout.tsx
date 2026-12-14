@@ -88,7 +88,7 @@ export async function generateMetadata({
 
   return {
     metadataBase: new URL(SITE_URL),
-    title: { default: title, template: "%s · PRIONATION.io" },
+    title: { default: title, template: "%s · PRIONATION" },
     description,
     alternates: {
       canonical,

@@ -12,7 +12,9 @@
   --c-card-soft: #11131a;
   --c-line: #1c1d22;
   --c-line-soft: #36383d;
-  --c-muted: #73767d;
+  /* #878a91: >= 4.8:1 on every dark surface (bg, card, card-soft, white/5 chips).
+     #73767d failed WCAG AA (4.0-4.4:1) on the small grey labels. */
+  --c-muted: #878a91;
   --c-soft: #babbbe;
   --c-fg: #ffffff;
 
@@ -21,6 +23,10 @@
   --c-accent-glow: rgba(88, 101, 242, 0.55);
   --c-accent-10: #5865f21a;
   --c-accent-30: #5865f24d;
+  /* Accent for TEXT on dark surfaces (text-accent). #5865f2 stays the fill for
+     buttons (white on it = 4.6:1) but as text on #08090d it was only 4.3:1;
+     #7480f5 is >= 4.9:1 on every dark surface. */
+  --c-accent-text: #7480f5;
 
   /* Fonts, wired to next/font CSS variables */
   --font-sans: var(--font-rubik, "Rubik"), system-ui, sans-serif;
@@ -133,7 +139,7 @@ select option {
     text-shadow: none;
   }
   50% {
-    color: var(--c-accent);
+    color: var(--c-accent-text);
     text-shadow: 0 0 14px var(--c-accent-glow);
   }
 }

@@ -4,7 +4,7 @@ import { getPublishedPages } from "@/lib/content/pages";
 import { ContentHeader } from "@/components/content/ContentHeader";
 import { SectionIndex } from "@/components/content/SectionIndex";
 import { SiteFooter } from "@/components/sections/SiteFooter";
-import { SITE_URL } from "@/lib/seo/site";
+import { buildHubMetadata } from "@/lib/content/meta";
 
 const SECTION = "guides" as const;
 
@@ -14,20 +14,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return {
-    title: { absolute: "Guides · PRIONATION.io" },
-    description:
-      "Plain answers for owners replacing spreadsheets with their own system: what it costs, how to scope it on one page, custom vs. no-code vs. off-the-shelf, and fixed price vs. hourly.",
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/guides`,
-      languages: {
-        en: `${SITE_URL}/en/guides`,
-        fr: `${SITE_URL}/fr/guides`,
-        id: `${SITE_URL}/id/guides`,
-        "x-default": `${SITE_URL}/en/guides`,
-      },
-    },
-  };
+  return buildHubMetadata(SECTION, locale);
 }
 
 export default async function Page({

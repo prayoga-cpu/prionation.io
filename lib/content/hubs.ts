@@ -1,0 +1,339 @@
+// Localized text for the four content hubs (/guides, /showcases, /frameworks,
+// /intelligence) and the small UI labels shared by the hub and article views.
+//
+// Until v3.30.1 the hubs rendered English titles, labels and card text on the
+// French and Indonesian URLs too, so /fr/guides and /id/guides were English
+// pages with the same <title> as /en/guides. Everything a reader or a search
+// engine sees on a hub now comes from here (labels, metadata) or from the page's
+// own locale text (card titles and descriptions).
+
+import type { PageSection } from "./pages";
+
+export type HubLocale = "en" | "fr" | "id";
+
+export function hubLocale(locale: string): HubLocale {
+  return locale === "fr" || locale === "id" ? locale : "en";
+}
+
+type HubText = {
+  label: string; // short name: breadcrumb, sidebar, "other categories"
+  h1: string;
+  intro: string;
+  metaTitle: string; // carries the brand; used as an absolute <title>
+  metaDescription: string;
+};
+
+export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
+  en: {
+    guides: {
+      label: "Guides",
+      h1: "Guides for owners replacing spreadsheets",
+      intro:
+        "Plain answers before you spend: what custom software and an ERP cost, whether to build or buy, how to leave Excel or Airtable, and how a project runs step by step.",
+      metaTitle: "Custom software and ERP guides for business owners · PRIONATION",
+      metaDescription:
+        "Plain guides for owners of businesses with 20 to 200 people: what custom software and ERPs cost, build or buy, leaving Excel or Airtable, how a project runs.",
+    },
+    showcases: {
+      label: "Showcases",
+      h1: "Systems we built, and what they changed",
+      intro:
+        "Real projects: a POS used every day by 12 cafés and restaurants, a transport marketplace that left Airtable, a lead platform and local business sites. The problem, what we built and what changed.",
+      metaTitle: "Case studies: custom systems built for real businesses · PRIONATION",
+      metaDescription:
+        "Real builds: a POS used daily by 12 cafés and restaurants, a transport marketplace moved off Airtable and n8n, a lead platform and local business sites.",
+    },
+    frameworks: {
+      label: "Free tools",
+      h1: "Free calculators and checklists before you build",
+      intro:
+        "Interactive tools that settle one decision each: build or buy, hire or use an outside team, and whether you are ready for a fixed-price build.",
+      metaTitle: "Free calculators: build or buy, hire or outsource · PRIONATION",
+      metaDescription:
+        "Three free interactive tools: build or buy AI software, hire an engineer or use an outside team, and check whether you are ready for a fixed-price build.",
+    },
+    intelligence: {
+      label: "Field notes",
+      h1: "What AI fixes, and what it can't, by industry",
+      intro:
+        "Notes from real projects: where AI pays off in logistics and lead generation, what it cannot fix, and what to measure before you automate.",
+      metaTitle: "AI in logistics and lead generation: field notes · PRIONATION",
+      metaDescription:
+        "Notes from real projects: where AI pays off in logistics and lead generation, what it cannot fix, and what to measure before you automate anything.",
+    },
+  },
+  fr: {
+    guides: {
+      label: "Guides",
+      h1: "Guides pour les dirigeants qui veulent quitter leurs tableurs",
+      intro:
+        "Des réponses claires avant de dépenser : le prix d'un logiciel sur mesure et d'un ERP, construire ou acheter, quitter Excel ou Airtable, et les étapes d'un projet.",
+      metaTitle: "Guides logiciel sur mesure et ERP pour les PME · PRIONATION",
+      metaDescription:
+        "Des guides clairs pour les entreprises de 20 à 200 personnes : prix d'un logiciel sur mesure et d'un ERP, construire ou acheter, quitter Excel ou Airtable.",
+    },
+    showcases: {
+      label: "Réalisations",
+      h1: "Les systèmes que nous avons construits, et ce qu'ils ont changé",
+      intro:
+        "Des projets réels : une caisse utilisée chaque jour par 12 cafés et restaurants, une marketplace de transport sortie d'Airtable, une plateforme de leads et des sites d'entreprises locales.",
+      metaTitle: "Réalisations : logiciels sur mesure pour de vraies entreprises · PRIONATION",
+      metaDescription:
+        "Des projets réels : une caisse utilisée chaque jour par 12 établissements, une marketplace de transport sortie d'Airtable et n8n, des sites d'entreprises locales.",
+    },
+    frameworks: {
+      label: "Outils gratuits",
+      h1: "Calculateurs et check-lists gratuits avant de lancer un projet",
+      intro:
+        "Des outils interactifs, une décision chacun : construire ou acheter, embaucher ou passer par une équipe externe, et savoir si vous êtes prêt pour un projet à prix fixe.",
+      metaTitle: "Calculateurs gratuits pour décider avant de construire · PRIONATION",
+      metaDescription:
+        "Trois outils interactifs gratuits : construire ou acheter une IA, embaucher un ingénieur ou une équipe externe, et savoir si vous êtes prêt pour un prix fixe.",
+    },
+    intelligence: {
+      label: "Retours de terrain",
+      h1: "Ce que l'IA règle, et ce qu'elle ne règle pas, par secteur",
+      intro:
+        "Des retours de projets réels : où l'IA est rentable en logistique et en génération de leads, ce qu'elle ne corrige pas, et quoi mesurer avant d'automatiser.",
+      metaTitle: "IA en logistique et génération de leads : retours de terrain · PRIONATION",
+      metaDescription:
+        "Des retours de projets réels : où l'IA est rentable en logistique et en génération de leads, ce qu'elle ne corrige pas, et quoi mesurer avant d'automatiser.",
+    },
+  },
+  id: {
+    guides: {
+      label: "Panduan",
+      h1: "Panduan untuk pemilik bisnis yang ingin lepas dari spreadsheet",
+      intro:
+        "Jawaban jelas sebelum Anda membayar: biaya software custom dan ERP, bangun atau beli, pindah dari Excel atau Airtable, dan tahapan sebuah proyek.",
+      metaTitle: "Panduan software custom dan ERP untuk pemilik bisnis · PRIONATION",
+      metaDescription:
+        "Panduan jelas untuk bisnis 20 sampai 200 orang: biaya software custom dan ERP, bangun atau beli, pindah dari Excel atau Airtable, dan tahapan proyek.",
+    },
+    showcases: {
+      label: "Portofolio",
+      h1: "Sistem yang kami bangun, dan apa yang berubah",
+      intro:
+        "Proyek nyata: aplikasi kasir yang dipakai setiap hari oleh 12 kafe dan restoran, marketplace transportasi yang lepas dari Airtable, platform lead, dan situs bisnis lokal.",
+      metaTitle: "Portofolio: sistem custom untuk bisnis nyata · PRIONATION",
+      metaDescription:
+        "Proyek nyata: aplikasi kasir yang dipakai setiap hari oleh 12 outlet, marketplace transportasi yang lepas dari Airtable dan n8n, platform lead, dan situs bisnis lokal.",
+    },
+    frameworks: {
+      label: "Alat gratis",
+      h1: "Kalkulator dan checklist gratis sebelum membangun",
+      intro:
+        "Alat interaktif, satu keputusan per alat: bangun atau beli, rekrut atau pakai tim luar, dan apakah Anda siap untuk proyek berharga tetap.",
+      metaTitle: "Kalkulator gratis: bangun atau beli, rekrut atau outsourcing · PRIONATION",
+      metaDescription:
+        "Tiga alat interaktif gratis: bangun atau beli software AI, rekrut insinyur atau pakai tim luar, dan cek apakah Anda siap untuk proyek berharga tetap.",
+    },
+    intelligence: {
+      label: "Catatan lapangan",
+      h1: "Apa yang bisa diatasi AI, dan yang tidak, per industri",
+      intro:
+        "Catatan dari proyek nyata: di mana AI menguntungkan di logistik dan generasi lead, apa yang tak bisa diperbaikinya, dan apa yang diukur sebelum otomasi.",
+      metaTitle: "AI untuk logistik dan generasi lead: catatan lapangan · PRIONATION",
+      metaDescription:
+        "Catatan dari proyek nyata: di mana AI menguntungkan di logistik dan generasi lead, apa yang tak bisa diperbaikinya, dan apa yang diukur sebelum otomasi.",
+    },
+  },
+};
+
+// Small labels used on the hubs and inside articles.
+export const UI: Record<
+  HubLocale,
+  {
+    home: string;
+    featured: string;
+    readArticle: string;
+    read: string;
+    more: string; // "More" before a hub label in the article sidebar
+    otherCategories: string;
+    categories: string;
+    noArticles: string;
+    onThisPage: string;
+    summary: string;
+    updated: string;
+    byTeam: string;
+    otherGuides: string;
+    sidebarCta: string;
+    share: string;
+    shareOn: string;
+    copyLink: string;
+  }
+> = {
+  en: {
+    home: "Home",
+    featured: "Featured",
+    readArticle: "Read article",
+    read: "Read",
+    more: "More",
+    otherCategories: "Explore other categories",
+    categories: "Categories",
+    noArticles: "No articles published yet. Check back soon.",
+    onThisPage: "On this page",
+    summary: "In short",
+    updated: "Updated",
+    byTeam: "By the PRIONATION team",
+    otherGuides: "More guides",
+    sidebarCta: "A blueprint and a working demo in 2 weeks.",
+    share: "Share",
+    shareOn: "Share on",
+    copyLink: "Copy link",
+  },
+  fr: {
+    home: "Accueil",
+    featured: "À la une",
+    readArticle: "Lire l'article",
+    read: "Lire",
+    more: "Autres",
+    otherCategories: "Explorer les autres rubriques",
+    categories: "Rubriques",
+    noArticles: "Aucun article publié pour l'instant. Revenez bientôt.",
+    onThisPage: "Sur cette page",
+    summary: "En bref",
+    updated: "Mis à jour le",
+    byTeam: "Par l'équipe PRIONATION",
+    otherGuides: "Autres guides",
+    sidebarCta: "Un plan et une démo fonctionnelle en 2 semaines.",
+    share: "Partager",
+    shareOn: "Partager sur",
+    copyLink: "Copier le lien",
+  },
+  id: {
+    home: "Beranda",
+    featured: "Pilihan",
+    readArticle: "Baca artikel",
+    read: "Baca",
+    more: "Lainnya:",
+    otherCategories: "Jelajahi kategori lain",
+    categories: "Kategori",
+    noArticles: "Belum ada artikel. Kembali lagi nanti.",
+    onThisPage: "Di halaman ini",
+    summary: "Ringkasnya",
+    updated: "Diperbarui",
+    byTeam: "Oleh tim PRIONATION",
+    otherGuides: "Panduan lainnya",
+    sidebarCta: "Blueprint dan demo yang berfungsi dalam 2 minggu.",
+    share: "Bagikan",
+    shareOn: "Bagikan ke",
+    copyLink: "Salin tautan",
+  },
+};
+
+// Guides grouped by the question a buyer is asking, in the order they usually
+// ask it. Each group renders as its own <h2> on the /guides hub. A published
+// guide missing from every group still shows, under "More guides"
+// (tests/content/hubs.test.ts keeps the list complete).
+export const GUIDE_CLUSTERS: {
+  id: string;
+  title: Record<HubLocale, string>;
+  blurb: Record<HubLocale, string>;
+  slugs: string[];
+}[] = [
+  {
+    id: "spreadsheets",
+    title: {
+      en: "Leaving Excel or Airtable",
+      fr: "Quitter Excel ou Airtable",
+      id: "Lepas dari Excel atau Airtable",
+    },
+    blurb: {
+      en: "The signs a spreadsheet has become a system, and the ways out.",
+      fr: "Les signes qu'un tableur est devenu un système, et comment en sortir.",
+      id: "Tanda spreadsheet sudah menjadi sistem, dan cara keluarnya.",
+    },
+    slugs: [
+      "turn-excel-spreadsheet-into-web-app",
+      "replace-excel-with-web-app",
+      "move-off-airtable-to-your-own-system",
+    ],
+  },
+  {
+    id: "choose",
+    title: {
+      en: "Build, buy or both?",
+      fr: "Construire, acheter ou combiner ?",
+      id: "Bangun, beli, atau gabungkan?",
+    },
+    blurb: {
+      en: "Custom software, an ERP, no-code or a ready-made app: what fits a business of 20 to 200 people.",
+      fr: "Logiciel sur mesure, ERP, no-code ou logiciel standard : ce qui convient entre 20 et 200 personnes.",
+      id: "Software custom, ERP, no-code, atau aplikasi siap pakai: mana yang cocok untuk bisnis 20 sampai 200 orang.",
+    },
+    slugs: [
+      "custom-system-vs-no-code-vs-off-the-shelf",
+      "custom-software-for-small-business",
+      "erp-or-custom-software-for-small-business",
+      "custom-erp-for-small-business",
+      "custom-business-management-software",
+    ],
+  },
+  {
+    id: "costs",
+    title: {
+      en: "What it costs",
+      fr: "Combien ça coûte",
+      id: "Berapa biayanya",
+    },
+    blurb: {
+      en: "The bills to expect, before and after launch, and how to pay without carrying the risk.",
+      fr: "Les factures à prévoir, avant et après le lancement, et comment payer sans porter le risque.",
+      id: "Tagihan yang perlu disiapkan, sebelum dan sesudah rilis, dan cara membayar tanpa menanggung risiko.",
+    },
+    slugs: [
+      "custom-operations-system-cost",
+      "erp-cost-for-small-business",
+      "fixed-price-vs-hourly-custom-software",
+    ],
+  },
+  {
+    id: "project",
+    title: {
+      en: "Running the project",
+      fr: "Mener le projet",
+      id: "Menjalankan proyek",
+    },
+    blurb: {
+      en: "From a one-page brief to a first version your team uses.",
+      fr: "D'un cahier des charges d'une page à une première version utilisée par votre équipe.",
+      id: "Dari brief satu halaman sampai versi pertama yang dipakai tim Anda.",
+    },
+    slugs: [
+      "custom-software-development-steps",
+      "scope-system-to-replace-spreadsheets",
+      "mvp-first-version-of-your-system",
+    ],
+  },
+  {
+    id: "industries",
+    title: {
+      en: "By industry",
+      fr: "Par secteur",
+      id: "Per industri",
+    },
+    blurb: {
+      en: "What cafés, restaurants and delivery businesses need from their software.",
+      fr: "Ce que les cafés, restaurants et entreprises de livraison attendent de leur logiciel.",
+      id: "Yang dibutuhkan kafe, restoran, dan bisnis pengiriman dari software-nya.",
+    },
+    slugs: ["cafe-bakery-restaurant-software", "custom-delivery-transport-software"],
+  },
+];
+
+const MONTHS: Record<HubLocale, string[]> = {
+  en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  fr: ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+  id: ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"],
+};
+
+// "2026-12-14" → "14 December 2026" / "14 décembre 2026" / "14 Desember 2026".
+// Done by hand rather than with Intl so the server and the browser always print
+// the same string (no hydration mismatch from differing ICU data).
+export function formatDay(iso: string, locale: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso);
+  if (!m) return iso;
+  const [, y, mo, d] = m;
+  return `${Number(d)} ${MONTHS[hubLocale(locale)][Number(mo) - 1]} ${y}`;
+}

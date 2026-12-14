@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { useLocale } from "next-intl";
+import { UI, hubLocale } from "@/lib/content/hubs";
 
 function LinkedInIcon() {
   return (
@@ -45,6 +47,7 @@ function usePageUrl() {
 
 // Desktop-only: sticky left column icons. Renders nothing on mobile.
 export function FloatingShareDesktop({ title }: { title: string }) {
+  const ui = UI[hubLocale(useLocale())];
   const url = usePageUrl();
   const [copied, setCopied] = useState(false);
   const encoded = encodeURIComponent(url);
@@ -63,18 +66,18 @@ export function FloatingShareDesktop({ title }: { title: string }) {
   return (
     <aside className="hidden lg:flex flex-col items-center gap-2 sticky top-[140px] self-start pt-2 shrink-0">
       <span className="font-pixel text-[7px] tracking-[0.2em] text-muted uppercase mb-1">
-        Share
+        {ui.share}
       </span>
-      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn" className={BTN}>
+      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} LinkedIn`} className={BTN}>
         <LinkedInIcon />
       </a>
-      <a href={`https://twitter.com/intent/tweet?url=${encoded}&text=${encodedTitle}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X" className={BTN}>
+      <a href={`https://twitter.com/intent/tweet?url=${encoded}&text=${encodedTitle}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} X`} className={BTN}>
         <XIcon />
       </a>
-      <a href={`https://wa.me/?text=${encodedTitle}%20${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp" className={BTN}>
+      <a href={`https://wa.me/?text=${encodedTitle}%20${encoded}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} WhatsApp`} className={BTN}>
         <WhatsAppIcon />
       </a>
-      <button onClick={handleCopy} aria-label="Copy link" className={BTN}>
+      <button onClick={handleCopy} aria-label={ui.copyLink} className={BTN}>
         {copied ? (
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <polyline points="20 6 9 17 4 12"/>
@@ -89,6 +92,7 @@ export function FloatingShareDesktop({ title }: { title: string }) {
 
 // Mobile-only: inline bar, renders below the article title on small screens.
 export function FloatingShareMobile({ title }: { title: string }) {
+  const ui = UI[hubLocale(useLocale())];
   const url = usePageUrl();
   const [copied, setCopied] = useState(false);
   const encoded = encodeURIComponent(url);
@@ -106,17 +110,17 @@ export function FloatingShareMobile({ title }: { title: string }) {
 
   return (
     <div className="flex lg:hidden items-center gap-2 mb-8">
-      <span className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mr-1">Share:</span>
-      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn" className={BTN}>
+      <span className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mr-1">{ui.share}</span>
+      <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${encoded}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} LinkedIn`} className={BTN}>
         <LinkedInIcon />
       </a>
-      <a href={`https://twitter.com/intent/tweet?url=${encoded}&text=${encodedTitle}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X" className={BTN}>
+      <a href={`https://twitter.com/intent/tweet?url=${encoded}&text=${encodedTitle}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} X`} className={BTN}>
         <XIcon />
       </a>
-      <a href={`https://wa.me/?text=${encodedTitle}%20${encoded}`} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp" className={BTN}>
+      <a href={`https://wa.me/?text=${encodedTitle}%20${encoded}`} target="_blank" rel="noopener noreferrer" aria-label={`${ui.shareOn} WhatsApp`} className={BTN}>
         <WhatsAppIcon />
       </a>
-      <button onClick={handleCopy} aria-label="Copy link" className={BTN}>
+      <button onClick={handleCopy} aria-label={ui.copyLink} className={BTN}>
         {copied ? (
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
             <polyline points="20 6 9 17 4 12"/>

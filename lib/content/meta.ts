@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { SITE_URL, SITE_NAME } from "@/lib/seo/site";
+import { HUBS, hubLocale } from "./hubs";
 import {
   ANCHOR_PATH,
   getPageBySlug,
@@ -56,6 +57,36 @@ export async function buildContentMetadata({
       type: "article",
     },
     twitter: { card: "summary_large_image", title, description },
+  };
+}
+
+// Metadata for a section hub (/guides, /showcases, /frameworks, /intelligence),
+// localized from lib/content/hubs.ts. Each locale gets its own title and
+// description (they were identical English strings on all three before v3.30.1).
+export function buildHubMetadata(section: PageSection, locale: string): Metadata {
+  const hub = HUBS[hubLocale(locale)][section];
+  const canonical = `${SITE_URL}/${locale}/${section}`;
+  return {
+    title: { absolute: hub.metaTitle },
+    description: hub.metaDescription,
+    alternates: {
+      canonical,
+      languages: {
+        en: `${SITE_URL}/en/${section}`,
+        fr: `${SITE_URL}/fr/${section}`,
+        id: `${SITE_URL}/id/${section}`,
+        "x-default": `${SITE_URL}/en/${section}`,
+      },
+    },
+    openGraph: {
+      title: hub.metaTitle,
+      description: hub.metaDescription,
+      url: canonical,
+      siteName: SITE_NAME,
+      locale: OG_LOCALE[locale] ?? "en_US",
+      type: "website",
+    },
+    twitter: { card: "summary_large_image", title: hub.metaTitle, description: hub.metaDescription },
   };
 }
 

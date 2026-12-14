@@ -4,7 +4,7 @@ import { getPublishedPages } from "@/lib/content/pages";
 import { ContentHeader } from "@/components/content/ContentHeader";
 import { SectionIndex } from "@/components/content/SectionIndex";
 import { SiteFooter } from "@/components/sections/SiteFooter";
-import { SITE_URL } from "@/lib/seo/site";
+import { buildHubMetadata } from "@/lib/content/meta";
 
 const SECTION = "intelligence" as const;
 
@@ -14,20 +14,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  return {
-    title: { absolute: "Intelligence · PRIONATION.io" },
-    description:
-      "First-party observations from real engagements by vertical, starting with AI bottlenecks in mid-market logistics and lead generation.",
-    alternates: {
-      canonical: `${SITE_URL}/${locale}/intelligence`,
-      languages: {
-        en: `${SITE_URL}/en/intelligence`,
-        fr: `${SITE_URL}/fr/intelligence`,
-        id: `${SITE_URL}/id/intelligence`,
-        "x-default": `${SITE_URL}/en/intelligence`,
-      },
-    },
-  };
+  return buildHubMetadata(SECTION, locale);
 }
 
 export default async function Page({

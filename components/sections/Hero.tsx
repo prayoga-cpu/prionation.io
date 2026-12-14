@@ -264,12 +264,12 @@ type Phase = "idle" | "loading" | "done";
 type Path = "intake" | "chat";
 type Msg = { role: "ai" | "user"; text: string };
 
-const eyebrowStyle: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.12em", color: "var(--c-accent)", textTransform: "uppercase", lineHeight: 2.6 };
+const eyebrowStyle: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.12em", color: "var(--c-accent-text)", textTransform: "uppercase", lineHeight: 2.6 };
 const bodyStyle: CSSProperties = { color: "var(--c-soft)", fontSize: 14, lineHeight: 1.7 };
 const mutedStyle: CSSProperties = { color: "var(--c-muted)", fontSize: 14, lineHeight: 1.8 };
 const monoStyle: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 7, letterSpacing: "0.03em", lineHeight: 2.0, color: "var(--c-muted)" };
 const pixelLabel: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.1em", color: "var(--c-muted)" };
-const errorLabel: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.1em", color: "var(--c-accent)", textTransform: "uppercase" };
+const errorLabel: CSSProperties = { fontFamily: "var(--font-pixel)", fontSize: 8, letterSpacing: "0.1em", color: "var(--c-accent-text)", textTransform: "uppercase" };
 // Shared by the visible headline and the hidden ScaleToFit gauge so both measure
 // to exactly the same width.
 const headlineStyle: CSSProperties = { fontWeight: 400, fontSize: "clamp(32px,6.6vw,86px)", lineHeight: 1.04, letterSpacing: "0.01em", color: "var(--c-fg)", margin: "0 0 22px", padding: "0.18em 0.5em 0.24em", whiteSpace: "nowrap" };
@@ -611,7 +611,7 @@ export function Hero() {
       {/* ruler-tick frame */}
       <div className="absolute pointer-events-none" style={{ inset: 16, border: "1px solid rgba(128,158,220,0.09)" }} />
 
-      <m.main
+      <m.div
         className="pio-hero-main relative z-[4] mx-auto flex flex-col items-center text-center"
         style={{ maxWidth: 900, padding: "120px 28px 88px" }}
         variants={staggerFast}
@@ -969,7 +969,7 @@ export function Hero() {
             href="#engage?tab=diagnostic"
             onClick={(e) => { e.preventDefault(); goEngage("diagnostic"); }}
             className="pio-hero-link"
-            style={{ display: "inline-flex", alignItems: "center", gap: 7, color: "var(--c-accent)", fontFamily: "var(--font-sans)", fontWeight: 600, fontSize: 14, textDecoration: "none" }}
+            style={{ display: "inline-flex", alignItems: "center", gap: 7, color: "var(--c-accent-text)", fontFamily: "var(--font-sans)", fontWeight: 600, fontSize: 14, textDecoration: "none" }}
           >
             {t("cta_diagnostic")} <span style={{ fontSize: 12, opacity: 0.8 }}>→</span>
           </a>
@@ -982,7 +982,7 @@ export function Hero() {
             {t("cta_meet")} <span style={{ fontSize: 12, opacity: 0.8 }}>→</span>
           </a>
         </m.div>
-      </m.main>
+      </m.div>
     </section>
   );
 }

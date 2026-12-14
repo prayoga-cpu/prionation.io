@@ -22,6 +22,11 @@ const config: Config = {
         "accent-10": "var(--c-accent-10)",
         "accent-30": "var(--c-accent-30)",
       },
+      // text-accent uses the lighter text tone (WCAG AA on the dark surfaces);
+      // bg-accent / border-accent keep the brand fill. See globals.css.
+      textColor: {
+        accent: "var(--c-accent-text)",
+      },
       fontFamily: {
         sans: ["var(--font-sans)"],
         pixel: ["var(--font-pixel)"],

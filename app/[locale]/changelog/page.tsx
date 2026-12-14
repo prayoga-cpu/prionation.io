@@ -10,7 +10,7 @@ const OG_LOCALE: Record<string, string> = {
   id: "id_ID",
 };
 
-const TITLE = "Changelog · PRIONATION.io";
+const TITLE = "Changelog · PRIONATION";
 const DESCRIPTION =
   "What shipped, when — a real, dated history of this site's development, plus the archived v1 and v2 iterations that came before it.";
 

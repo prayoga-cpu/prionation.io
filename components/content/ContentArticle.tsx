@@ -12,16 +12,10 @@ import type { RelatedLink } from "@/lib/content/meta";
 import { FloatingShareDesktop, FloatingShareMobile } from "./FloatingShare";
 import { ArticleSidebar } from "./ArticleSidebar";
 import { INTERLINKS } from "@/lib/content/interlink";
+import { HUBS, UI, formatDay, hubLocale } from "@/lib/content/hubs";
 
 type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
 type Faq = { q: string; a: string };
-
-const SECTION_LABEL: Record<PageSection, string> = {
-  showcases:    "Showcases",
-  frameworks:   "Frameworks",
-  guides:       "Guides",
-  intelligence: "Intelligence",
-};
 
 // schema.org has no "CaseStudy" type, and a HowTo without a step[] array is
 // invalid markup. Normalise the authoring intent from pages.ts to a valid
@@ -32,8 +26,6 @@ const VALID_ARTICLE_TYPE: Record<SchemaType, "Article" | "TechArticle"> = {
   CaseStudy: "Article",
   HowTo: "Article",
 };
-
-const ANCHOR_PATH = "/ai-product-engineering-for-mid-market-companies";
 
 function slugify(text: string) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -124,6 +116,9 @@ export function ContentArticle({
   const t = useTranslations(`Pages.${section}.${slug}`);
   const common = useTranslations("Pages.common");
   const locale = useLocale();
+  const ui = UI[hubLocale(locale)];
+  const sectionLabel = HUBS[hubLocale(locale)][section].label;
+  const shownDate = dateModified ?? datePublished;
 
   // Active interlinks for this locale, minus any self-link to the current page.
   const interlinks = INTERLINKS.map((l) => ({
@@ -156,7 +151,7 @@ export function ContentArticle({
     ...(dateModified ? { dateModified } : {}),
     speakable: {
       "@type": "SpeakableSpecification",
-      cssSelector: ["h1", '[aria-label="Summary"]'],
+      cssSelector: ["h1", "[data-summary]"],
     },
     mainEntityOfPage: canonical,
     // Reference the shared Organization/WebSite nodes (emitted site-wide in
@@ -186,10 +181,9 @@ export function ContentArticle({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/${locale}` },
-      { "@type": "ListItem", position: 2, name: "AI Product Engineering", item: `${SITE_URL}/${locale}${ANCHOR_PATH}` },
-      { "@type": "ListItem", position: 3, name: SECTION_LABEL[section], item: `${SITE_URL}/${locale}/${section}` },
-      { "@type": "ListItem", position: 4, name: shortTitle, item: canonical },
+      { "@type": "ListItem", position: 1, name: ui.home, item: `${SITE_URL}/${locale}` },
+      { "@type": "ListItem", position: 2, name: sectionLabel, item: `${SITE_URL}/${locale}/${section}` },
+      { "@type": "ListItem", position: 3, name: shortTitle, item: canonical },
     ],
   };
 
@@ -203,18 +197,16 @@ export function ContentArticle({
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
-      <div className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
-        {/* 4-level breadcrumb: Home / AI Product Engineering / Section / Title */}
+      <main className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
+        {/* Breadcrumb mirrors the URL and the BreadcrumbList above: Home / Section / Title */}
         <nav className="flex items-center flex-wrap gap-1.5 text-[12px] text-muted mb-6 sm:mb-10 font-sans" aria-label="Breadcrumb">
-          <Link href="/" className="hover:text-white transition-colors">Home</Link>
-          <span className="opacity-40">/</span>
-          <Link href={ANCHOR_PATH} className="hover:text-white transition-colors">AI Product Engineering</Link>
-          <span className="opacity-40">/</span>
-          <Link href={`/${section}`} className="hover:text-white transition-colors capitalize">
-            {SECTION_LABEL[section]}
+          <Link href="/" className="hover:text-white transition-colors">{ui.home}</Link>
+          <span aria-hidden="true" className="opacity-40">/</span>
+          <Link href={`/${section}`} className="hover:text-white transition-colors">
+            {sectionLabel}
           </Link>
-          <span className="opacity-40">/</span>
-          <span className="text-soft truncate max-w-[28ch]">{shortTitle}</span>
+          <span aria-hidden="true" className="opacity-40">/</span>
+          <span className="text-soft truncate max-w-[28ch]" aria-current="page">{shortTitle}</span>
         </nav>
 
         {/* 3-column: desktop share | article | sidebar */}
@@ -233,19 +225,26 @@ export function ContentArticle({
               {h1}
             </h1>
 
+            {/* Visible freshness + who wrote it (matches dateModified / author in the JSON-LD). */}
+            {shownDate && (
+              <p className="text-[12px] text-muted font-sans -mt-3 mb-5 sm:mb-6">
+                {ui.updated} <time dateTime={shownDate}>{formatDay(shownDate, locale)}</time> · {ui.byTeam}
+              </p>
+            )}
+
             {/* Mobile-only inline share bar */}
             <FloatingShareMobile title={h1} />
 
             {/* TL;DR */}
-            <div role="note" aria-label="Summary" className="bg-card border border-line-soft rounded-[20px] p-4 sm:p-6 md:p-7 mb-8 sm:mb-12">
-              <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-2">TL;DR</div>
+            <div role="note" aria-label={ui.summary} data-summary className="bg-card border border-line-soft rounded-[20px] p-4 sm:p-6 md:p-7 mb-8 sm:mb-12">
+              <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-2">{ui.summary}</div>
               <p className="text-soft text-[15px] md:text-[16px] leading-[1.7]">{t("tldr")}</p>
             </div>
 
             {/* Inline table of contents */}
             {sections.length > 2 && (
-              <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-12 bg-card/40" aria-label="On this page">
-                <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">On this page</div>
+              <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-12 bg-card/40" aria-label={ui.onThisPage}>
+                <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">{ui.onThisPage}</div>
                 <ol className="flex flex-col gap-2 max-sm:gap-0">
                   {sections.map((s, i) => (
                     <li key={i}>
@@ -383,7 +382,7 @@ export function ContentArticle({
           {/* Right: sidebar */}
           <ArticleSidebar section={section} currentSlug={slug} />
         </div>
-      </div>
+      </main>
     </>
   );
 }

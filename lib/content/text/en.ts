@@ -16,9 +16,9 @@ export const pagesEn: LocalePages = {
   frameworks: {
     "ai-build-vs-buy-calculator": {
       navLabel: "Build vs buy calculator",
-      seoTitle: "AI build vs buy calculator · PRIONATION.io",
+      seoTitle: "Build or buy AI software? Free 6-question calculator · PRIONATION",
       metaDescription:
-        "A decision framework for mid-market operators: six inputs that tell you whether to build custom AI, buy SaaS, or run a hybrid.",
+        "Six inputs (cost, volume, how specific the job is, data sensitivity, current tools, time horizon) tell you whether to build custom AI, buy SaaS or mix both.",
       badge: "Framework · Build vs buy",
       tldr: "The build-vs-buy decision for AI comes down to six variables: how much the workflow costs you, its volume, how specific it is to your business, your data sensitivity, your existing tooling, and your time horizon. This framework turns those into a clear recommendation — build, buy, or hybrid — instead of a gut call.",
       h1: "AI build vs buy: a decision framework for mid-market operators",
@@ -130,9 +130,9 @@ export const pagesEn: LocalePages = {
 
     "pod-vs-hire-cost-model": {
       navLabel: "Pod vs hire cost model",
-      seoTitle: "Pod vs hire — real cost model · PRIONATION.io",
+      seoTitle: "Hire an AI engineer or an outside team? The real cost · PRIONATION",
       metaDescription:
-        "The full loaded cost of a lean AI pod versus an in-house AI engineer hire — salary, benefits, recruitment, ramp, and risk, compared honestly.",
+        "Salary, benefits, recruitment, ramp-up and the risk of a bad hire: the full cost of an in-house AI engineer next to a fixed-price outside team, with a calculator.",
       badge: "Framework · Pod vs hire",
       tldr: "Comparing a PRIONATION pod to an in-house AI hire on day rate alone is misleading. The honest comparison includes salary, benefits, recruitment, ramp time, and the risk of a bad hire. On a single defined build, a fixed-price pod is almost always cheaper and faster than hiring; over years, an internal team eventually wins. This model shows where the line is.",
       h1: "Pod vs hire: the real cost of building AI",
@@ -244,9 +244,9 @@ export const pagesEn: LocalePages = {
 
     "8-week-build-readiness-checklist": {
       navLabel: "Build readiness checklist",
-      seoTitle: "8-week build readiness checklist · PRIONATION",
+      seoTitle: "Ready for a fixed-price build? A 5-area readiness check · PRIONATION",
       metaDescription:
-        "A self-assessment across data, stakeholders, success criteria, infrastructure, and commitment — find out whether your company is ready for a fixed-price AI build.",
+        "Score yourself on data, people, success criteria, system access and commitment. Weak on two or more? Start with a €300 Blueprint Sprint before you build.",
       badge: "Framework · Readiness",
       tldr: "Most AI builds that fail were not ready to start. This checklist assesses readiness across five areas — data, stakeholder alignment, success criteria, infrastructure access, and commercial commitment. If you are weak on more than one, a Blueprint Sprint comes first; if you are strong across all five, you are ready to build.",
       h1: "Are you ready for an 8-week AI build? A readiness checklist",
@@ -1913,9 +1913,9 @@ export const pagesEn: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "How we built a POS that 12 cafés and restaurants use every day · PRIONATION",
+      seoTitle: "Café and restaurant POS used daily by 12 venues: how we built it · PRIONATION",
       metaDescription:
-        "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day.",
+        "Epidom began as one café's broken spreadsheet. Today 12 cafés, bakeries and restaurants in France and Indonesia run orders, stock and staff on it every day.",
       badge: "Showcase · 🇫🇷 France · F&B · Our product",
       tldr: "Epidom is PRIONATION's own product, not a client engagement: an all-in-one system for cafés, restaurants and bakeries that starts with a free ordering page and grows into a web POS, kitchen display, stock, staff scheduling and finance reports. Our team builds it and runs it in production — 44 releases between mid-October and late November 2026 alone — and since November 2026 an owner can connect it to their own Claude and ask about sales, stock, staff and finance in plain words.",
       h1: "How we built a POS that 12 cafés and restaurants use every day",
@@ -2037,9 +2037,9 @@ export const pagesEn: LocalePages = {
     },
     expeditop: {
       navLabel: "Expeditop",
-      seoTitle: "Expeditop: from Airtable and n8n to its own platform · PRIONATION",
+      seoTitle: "Leaving Airtable and n8n: a transport marketplace's own platform · PRIONATION",
       metaDescription:
-        "Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form. About 70 updates shipped between 23 September and 26 November 2026.",
+        "How a French transport marketplace moved off Airtable and n8n to its own platform, with Stripe payments and an AI request form. About 70 updates, Sep to Nov 2026.",
       badge: "Showcase · 🇫🇷 France · Logistics",
       tldr: "One French logistics group runs two brands. Expedion ships lots won at auction to the buyer's door. Expeditop — called Expeditoo until November 2026 — is a transport marketplace where anyone can post an item, furniture or a home move and vetted carriers send offers, and where the group's paid auction jobs go when its own drivers cannot take them. PRIONATION built both on one database: an LLM vision model reads the auction invoice, a shared pricing service quotes it, a paid job with no driver after 48 hours is posted to the marketplace automatically, and a second model turns a one-sentence request into a filled-in form.",
       h1: "From Airtable and n8n to its own platform, with about 70 updates in 2 months",
@@ -2168,9 +2168,9 @@ export const pagesEn: LocalePages = {
     },
     "the-lead-agent": {
       navLabel: "The Lead Agent",
-      seoTitle: "The Lead Agent — real estate lead gen, Australia · PRIONATION",
+      seoTitle: "Real estate lead automation: The Lead Agent case study · PRIONATION",
       metaDescription:
-        "How PRIONATION built a lead generation and appointment-setting platform for The Lead Agent, automating pipeline management for Australian estate agents — and the transferable lesson.",
+        "A platform that automates lead generation and appointment setting for Australian estate agents, and how to tell if your pipeline has the same bottleneck.",
       badge: "Showcase · 🇦🇺 Australia · Real estate",
       tldr: "The Lead Agent, an Australian real estate operation, ran lead generation and appointment setting through manual pipeline work that capped how many agents it could support. PRIONATION built a production platform that automates the pipeline. This page profiles the engagement and the lesson for sales-driven operators.",
       h1: "The Lead Agent: automating the real estate lead pipeline",
@@ -2280,9 +2280,9 @@ export const pagesEn: LocalePages = {
     },
     "serrurier-paris-express": {
       navLabel: "Serrurier Paris Express",
-      seoTitle: "Serrurier Paris Express — locksmith lead site, Paris · PRIONATION",
+      seoTitle: "Locksmith website in Paris: public prices, no fake reviews · PRIONATION",
       metaDescription:
-        "How PRIONATION built a bilingual, price-first lead site for an independent Paris locksmith: a public price grid, 68 pages per language for real searches, a hardened quote form and no invented reviews.",
+        "A bilingual, price-first site for an independent Paris locksmith: a public price grid, 68 pages per language for real searches and a hardened quote form.",
       badge: "Showcase · 🇫🇷 Paris · Local services",
       tldr: "In emergency locksmithing, customers fear the bill more than the broken lock. PRIONATION built Serrurier Paris Express around that fear: the price grid is public, every price is confirmed in writing before work starts, and no review is invented. The site has 68 pages per language in French and English, a quote form that emails the artisan directly, a postcode and location check, and structured data that search engines and AI assistants can read.",
       h1: "Serrurier Paris Express: a locksmith site that leads with the price",
@@ -2372,9 +2372,9 @@ export const pagesEn: LocalePages = {
     },
     "glvitr-clean": {
       navLabel: "GLVitr'Clean",
-      seoTitle: "GLVitr'Clean — local cleaning company site, Essonne · PRIONATION",
+      seoTitle: "Cleaning company website: 224 local pages, real jobs shown · PRIONATION",
       metaDescription:
-        "How PRIONATION built GLVitr'Clean's bilingual site: 224 pages for local searches, real before-and-after jobs, a quote form on an edge function, and tax-credit claims that a compliance check keeps honest.",
+        "GLVitr'Clean's bilingual site in Essonne: 224 pages for local searches, real before-and-after jobs, a quote form and tax-credit claims checked for compliance.",
       badge: "Showcase · 🇫🇷 Essonne · Home services",
       tldr: "GLVitr'Clean cleans windows, terraces, shutters, façades, solar panels and homes in Essonne and Seine-et-Marne. PRIONATION built its site as a static export in French and English — 224 pages, most of them answering “[service] in [town]” — with a quote form on an edge function, real before-and-after photos of client jobs, and a compliance check that only lets the 50% tax-credit claim appear where it is actually allowed. Lighthouse mobile scores 97–99 for performance and 100 for accessibility, best practices and SEO.",
       h1: "GLVitr'Clean: a local cleaning business, findable town by town",
@@ -2466,8 +2466,8 @@ export const pagesEn: LocalePages = {
     // PRIONATION's own product (homepage Lab dock), not a client case study.
     clipbored: {
       navLabel: "Clipbored",
-      seoTitle: "Clipbored — free clipboard and to-do app, built in-house · PRIONATION",
-      metaDescription: "Clipbored is PRIONATION's own free app: a clipboard with history and a to-do list in one place. It works offline and without an account, in 5 languages. Try it on this page.",
+      seoTitle: "Clipbored: free clipboard history and to-do app, no account · PRIONATION",
+      metaDescription: "Our own free app: clipboard history and a to-do list in one place. It works offline, needs no account and speaks 5 languages. Try it right on this page.",
       badge: "Showcase · Our own product · Free",
       tldr: "Clipbored is a free web app made and run by PRIONATION. It is our own product, not a client project. It keeps what you copy and what you need to do in one place: a clipboard with a searchable history, and a to-do list that understands “Call Evan tomorrow 4pm”. It works offline and without an account, installs on a phone or a computer, and comes in 5 languages and 25 themes. Cloud sync between devices is the paid option.",
       h1: "Clipbored: our own clipboard and to-do app, free to use",
@@ -2554,9 +2554,9 @@ export const pagesEn: LocalePages = {
   intelligence: {
     "ai-bottlenecks-mid-market-logistics": {
       navLabel: "AI bottlenecks in logistics",
-      seoTitle: "AI bottlenecks in mid-market logistics · PRIONATION",
+      seoTitle: "AI in logistics: 3 bottlenecks it fixes, and what it can't · PRIONATION",
       metaDescription:
-        "The operational bottlenecks AI consistently breaks in mid-market logistics — and the ones it can't — drawn from PRIONATION's logistics engagements.",
+        "Scattered visibility, manual coordination and stale data: where AI earns its place in a logistics business, what it cannot fix and where automation should stop.",
       badge: "Intelligence · Logistics",
       tldr: "In mid-market logistics, AI earns its place against a few recurring operational bottlenecks: fragmented visibility across sites and systems, manual coordination that does not scale, and decisions made on stale data. This briefing names those patterns, the architecture that addresses each, and the limits — drawn from PRIONATION's work in logistics operations and marketplaces.",
       h1: "AI bottlenecks in mid-market logistics: what actually breaks",
@@ -2664,9 +2664,9 @@ export const pagesEn: LocalePages = {
 
     "ai-lead-generation-mid-market": {
       navLabel: "AI for lead generation",
-      seoTitle: "AI for mid-market lead generation · PRIONATION",
+      seoTitle: "AI for lead generation: what works, and what it can't fix · PRIONATION",
       metaDescription:
-        "What actually works when AI meets mid-market lead generation — and what it can't fix — drawn from PRIONATION's lead-gen engagement.",
+        "AI's real gain sits between the lead and the booked call: qualification and coordination, not more leads. What works, what does not and what to measure first.",
       badge: "Intelligence · Lead generation",
       tldr: "In mid-market lead generation, AI's real leverage is on the pipeline — qualification and coordination — not on manufacturing more leads. The bottleneck is almost always the manual work between a lead and a booked conversation. This briefing names what works, what doesn't, and the transferable framework, drawn from PRIONATION's lead-gen work.",
       h1: "AI for mid-market lead generation: what actually works",

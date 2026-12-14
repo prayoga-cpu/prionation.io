@@ -1,15 +1,15 @@
 {
   "Meta": {
-    "homeTitle": "PRIONATION | Sistem operasional yang menggantikan spreadsheet Anda",
-    "homeDescription": "Kami membangun sistem operasional, dashboard, dan aplikasi yang dipakai tim Anda setiap hari. Lebih sedikit kesalahan manusia, lebih sedikit kerja manual. Mulai dengan Blueprint Sprint 2 minggu seharga €300.",
-    "discordTitle": "Gabung Komunitas Discord Kami · PRIONATION.io",
+    "homeTitle": "Jasa pembuatan software custom pengganti spreadsheet · PRIONATION",
+    "homeDescription": "Sistem operasional, dashboard, dan aplikasi custom yang dipakai tim Anda setiap hari, pengganti spreadsheet. Mulai dengan Blueprint Sprint 2 minggu seharga €300.",
+    "discordTitle": "Gabung komunitas Discord kami · PRIONATION",
     "discordDescription": "Terhubung dengan insinyur produk AI, penguji QA, dan pembuat konten. Ikuti acara peluncuran, tantangan grafis, dan amankan posisi Anda di pusat kumpulan talenta kami.",
-    "blueprintTitle": "Blueprint Sprint: rencana dan demo yang berfungsi dalam 2 minggu, seharga €300 · PRIONATION",
-    "blueprintDescription": "Untuk pemilik bisnis dengan 20 sampai 200 karyawan yang masih bergantung pada spreadsheet dan terlalu banyak tool. Minggu 1: blueprint dan roadmap. Minggu 2: demo yang berfungsi. €300, dipotong dari biaya MVP Anda."
+    "blueprintTitle": "Blueprint Sprint: rencana dan demo dalam 2 minggu, €300 · PRIONATION",
+    "blueprintDescription": "Untuk bisnis 20 sampai 200 karyawan yang bergantung pada spreadsheet. Minggu 1: blueprint dan roadmap. Minggu 2: demo yang berfungsi. €300, dipotong dari biaya MVP."
   },
   "Glossary": {
-    "seoTitle": "Glosarium rekayasa AI · PRIONATION.io",
-    "metaDescription": "Definisi sederhana istilah rekayasa AI yang penting ketika membangun sistem produksi: eval, telemetri, RAG, inferensi, agen, infrastruktur yang dimiliki, dan lainnya.",
+    "seoTitle": "Glosarium rekayasa AI: definisi sederhana · PRIONATION",
+    "metaDescription": "Definisi sederhana istilah AI yang penting saat membangun sistem nyata: eval, telemetri, RAG, inferensi, agen, infrastruktur milik sendiri, dan lainnya.",
     "badge": "Referensi · Glosarium",
     "h1": "Glosarium rekayasa AI",
     "backToHome": "← Kembali ke beranda",
@@ -88,7 +88,7 @@
     "ctaButton": "Mulai dengan €300"
   },
   "Manifesto": {
-    "seoTitle": "Manifesto Rekayasa Produk AI · PRIONATION.io",
+    "seoTitle": "Manifesto Rekayasa Produk AI · PRIONATION",
     "metaDescription": "Firma yang menjual transformasi digital kini menjual AI kepada Anda. Sebagian besar proyek AI gagal di produksi. Inilah alasannya, dan cara mengatasinya.",
     "breadcrumbHome": "Beranda",
     "breadcrumbAnchor": "Rekayasa Produk AI",
@@ -501,7 +501,7 @@
   },
   "Anchor": {
     "seoTitle": "Rekayasa Produk AI untuk Mid-Market · PRIONATION",
-    "metaDescription": "Apa arti rekayasa produk AI bagi bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan: build ruang lingkup tetap, infrastruktur yang dimiliki, eval sejak hari pertama. Panduan lengkap PRIONATION.",
+    "metaDescription": "Arti rekayasa produk AI bagi bisnis 20 sampai 200 karyawan: ruang lingkup tetap, infrastruktur milik Anda sendiri, dan eval sejak hari pertama.",
     "badge": "Panduan topik",
     "backToHome": "← Kembali ke beranda",
     "tldr": "Rekayasa produk AI adalah praktik membangun infrastruktur AI produksi — perangkat lunak yang berjalan di dalam operasi bisnis nyata — bukan presentasi atau proof-of-concept. Untuk bisnis yang dipimpin pemiliknya dengan 20 hingga 200 karyawan di Prancis, Australia, dan Asia Tenggara, PRIONATION mengirimkannya dengan ruang lingkup tetap, harga tetap, dan jam tetap — demo yang berfungsi dalam dua minggu, versi pertama tayang dalam sekitar enam minggu — lalu menyerahkan setiap baris kode, setiap kredensial, dan seluruh data di akhir. Proyek dimulai dengan Blueprint Sprint dua minggu seharga €300.",
@@ -665,7 +665,7 @@
     }
   },
   "Sales": {
-    "metaTitle": "Alat khusus untuk menggantikan spreadsheet Anda · PRIONATION.io",
+    "metaTitle": "Alat khusus untuk menggantikan spreadsheet Anda · PRIONATION",
     "metaDescription": "Untuk usaha kecil dan menengah: Blueprint Sprint 2 minggu seharga €300, dengan demo yang berfungsi, lalu versi pertama Anda tayang dalam sekitar 6 minggu. Kirim pesan WhatsApp ke Evan.",
     "refLabel": "ref.",
     "whatsappMessage": "Halo Evan, saya datang dari halaman PRIONATION Anda. Saya ingin tahu apakah sebagian pekerjaan manual kami bisa diotomatisasi, dan berapa biayanya.",
@@ -907,7 +907,7 @@
     "body_clarity": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan), Microsoft Clarity (cara halaman digunakan) dan piksel Meta (pengukuran iklan Facebook dan Instagram kami).",
     "decline": "Tolak",
     "accept": "Terima",
-    "more": "Selengkapnya",
+    "more": "Kebijakan privasi",
     "manage": "Pengaturan cookie"
   },
   "Lab": {

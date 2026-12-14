@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.0";
+export const CURRENT_VERSION = "3.30.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.1",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Hubs in your language, clearer case-study titles, and accessibility fixes",
+    items: [
+      "The Guides, Showcases, Free tools and Field notes pages now have their own title, heading, introduction and card text in French and Indonesian. Before, all three languages showed the same English page.",
+      "The Guides page groups guides by the question you are asking: leaving Excel or Airtable, build or buy, what it costs, running the project, and by industry.",
+      "Case studies, free tools and field notes have new titles and descriptions that say what you will find, in all three languages, using only facts already published on those pages.",
+      "Articles show when they were last updated, and the breadcrumb (Home / Guides / article), the summary and contents labels and the share buttons are in your language instead of English.",
+      "Accessibility: small grey and blue labels are brighter so they meet WCAG AA contrast on every dark surface, articles and the homepage each have exactly one main region, tool headings follow the right order, and the cookie banner link now says \"Privacy policy\". These colour fixes apply at every screen width.",
+      "Speed: the stylesheet is now part of the page instead of a separate request, logos and images are cached for 30 days, and the ads pixel loads once the page is idle.",
+      "Shorter homepage and Blueprint Sprint descriptions in French and Indonesian, and one brand ending (\"· PRIONATION\") on every public page title.",
+    ],
+  },
   {
     version: "3.30.0",
     bump: "minor",

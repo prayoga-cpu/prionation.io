@@ -1,15 +1,15 @@
 {
   "Meta": {
-    "homeTitle": "PRIONATION | Operations systems that replace your spreadsheets",
+    "homeTitle": "Custom software to replace your spreadsheets · PRIONATION",
     "homeDescription": "We build the operations system, dashboard and app your team uses every day. Fewer human errors, less manual work. Start with a 2-week Blueprint Sprint for €300.",
-    "discordTitle": "Join our Discord Community · PRIONATION.io",
+    "discordTitle": "Join our Discord community · PRIONATION",
     "discordDescription": "Connect with AI product engineers, QA testers, and content creators. Take part in launch events, graphics challenges, and secure your place in our core talent pool.",
     "blueprintTitle": "Blueprint Sprint: a 2-week discovery sprint and demo, €300 · PRIONATION",
-    "blueprintDescription": "A two-week discovery sprint for owners of businesses with 20 to 200 staff who run on spreadsheets and too many tools. Week 1: blueprint and roadmap. Week 2: a working demo. €300, counted toward your MVP."
+    "blueprintDescription": "For owners of businesses with 20 to 200 staff who run on spreadsheets. Week 1: blueprint and roadmap. Week 2: a working demo. €300, counted toward your MVP."
   },
   "Glossary": {
-    "seoTitle": "AI engineering glossary · PRIONATION.io",
-    "metaDescription": "Plain-English definitions of the AI engineering terms that matter when you build a production system: evals, telemetry, RAG, inference, agents, owned infrastructure, and more.",
+    "seoTitle": "AI engineering glossary: plain-English definitions · PRIONATION",
+    "metaDescription": "Plain-English definitions of the AI terms that matter when you build a real system: evals, telemetry, RAG, inference, agents, owned infrastructure and more.",
     "badge": "Reference · Glossary",
     "h1": "AI engineering glossary",
     "backToHome": "← Back to home",
@@ -88,7 +88,7 @@
     "ctaButton": "Start for €300"
   },
   "Manifesto": {
-    "seoTitle": "The AI Product Engineering Manifesto · PRIONATION.io",
+    "seoTitle": "The AI Product Engineering Manifesto · PRIONATION",
     "metaDescription": "The firms that sold you digital transformation are now selling you AI. Most AI projects fail in production. Here is why, and how to fix it.",
     "breadcrumbHome": "Home",
     "breadcrumbAnchor": "AI Product Engineering",
@@ -500,8 +500,8 @@
     ]
   },
   "Anchor": {
-    "seoTitle": "AI Product Engineering for Mid-Market Companies · PRIONATION.io",
-    "metaDescription": "What AI product engineering means for owner-led businesses with 20 to 200 staff: fixed-scope builds, owned infrastructure, and evals from day one. PRIONATION's complete guide.",
+    "seoTitle": "AI Product Engineering for Mid-Market Companies · PRIONATION",
+    "metaDescription": "What AI product engineering means for owner-led businesses with 20 to 200 staff: fixed-scope builds, infrastructure you own and evals from day one.",
     "badge": "Topical guide",
     "backToHome": "← Back to home",
     "tldr": "AI product engineering is the practice of building production AI infrastructure — software that runs inside real business operations — rather than slide decks or proofs-of-concept. For owner-led businesses with 20 to 200 staff in France, Australia and Southeast Asia, PRIONATION ships it on a fixed scope, a fixed price, and a fixed clock — a working demo in two weeks, a first version live in about six — and hands over every line of code, every credential, and all the data at the end. Engagements start with a €300 two-week Blueprint Sprint.",
@@ -665,7 +665,7 @@
     }
   },
   "Sales": {
-    "metaTitle": "A custom tool to replace your spreadsheets · PRIONATION.io",
+    "metaTitle": "A custom tool to replace your spreadsheets · PRIONATION",
     "metaDescription": "For small and mid-sized businesses: a 2-week Blueprint Sprint for €300, with a working demo, then your first version live in about 6 weeks. Message Evan on WhatsApp.",
     "refLabel": "ref.",
     "whatsappMessage": "Hi Evan, I'm coming from your PRIONATION page. I'd like to know whether some of our manual work could be automated, and at what price.",
@@ -907,7 +907,7 @@
     "body_clarity": "With your consent, we use Google Analytics (visit statistics), Microsoft Clarity (how pages are used) and the Meta pixel (measuring our Facebook and Instagram ads).",
     "decline": "Decline",
     "accept": "Accept",
-    "more": "Learn more",
+    "more": "Privacy policy",
     "manage": "Cookie settings"
   },
   "Lab": {

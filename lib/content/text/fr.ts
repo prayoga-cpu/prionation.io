@@ -16,9 +16,9 @@ export const pagesFr: LocalePages = {
   frameworks: {
     "ai-build-vs-buy-calculator": {
       navLabel: "Calculateur build vs buy",
-      seoTitle: "Calculateur IA build vs buy · PRIONATION",
+      seoTitle: "Construire ou acheter une IA ? Calculateur gratuit en 6 questions · PRIONATION",
       metaDescription:
-        "Un cadre de décision pour les opérateurs mid-market : six variables qui indiquent s'il faut construire une IA sur mesure, acheter du SaaS ou opter pour l'hybride.",
+        "Six critères (coût, volume, spécificité, données sensibles, outils actuels, horizon) pour savoir s'il faut construire une IA sur mesure, acheter un SaaS ou combiner.",
       badge: "Cadre · Build vs buy",
       tldr: "La décision build-vs-buy en IA tient à six variables : le coût du flux de travail, son volume, sa spécificité à votre entreprise, la sensibilité des données, l'outillage existant et l'horizon de temps. Ce cadre les transforme en une recommandation claire — construire, acheter ou hybride — plutôt qu'une intuition.",
       h1: "IA build vs buy : un cadre de décision pour les opérateurs mid-market",
@@ -130,9 +130,9 @@ export const pagesFr: LocalePages = {
 
     "pod-vs-hire-cost-model": {
       navLabel: "Modèle de coût pod vs embauche",
-      seoTitle: "Pod vs embauche — modèle de coût · PRIONATION",
+      seoTitle: "Embaucher un ingénieur IA ou une équipe externe ? Le vrai coût · PRIONATION",
       metaDescription:
-        "Le coût complet d'un pod IA réduit face à l'embauche d'un ingénieur IA interne — salaire, charges, recrutement, montée en compétence et risque, comparés honnêtement.",
+        "Salaire, charges, recrutement, montée en compétence et risque d'erreur : le coût complet d'une embauche face à une équipe externe à prix fixe, avec un calculateur.",
       badge: "Cadre · Pod vs embauche",
       tldr: "Comparer un pod PRIONATION à une embauche IA interne sur le seul taux journalier est trompeur. La comparaison honnête inclut salaire, charges, recrutement, montée en compétence et risque de mauvaise embauche. Sur un seul build défini, un pod à prix fixe est presque toujours moins cher et plus rapide ; sur des années, une équipe interne finit par l'emporter. Ce modèle montre où se situe la limite.",
       h1: "Pod vs embauche : le vrai coût de construire de l'IA",
@@ -244,9 +244,9 @@ export const pagesFr: LocalePages = {
 
     "8-week-build-readiness-checklist": {
       navLabel: "Liste de préparation au build",
-      seoTitle: "Liste de préparation au build de 8 semaines · PRIONATION",
+      seoTitle: "Prêt pour un développement à prix fixe ? Check-list en 5 points · PRIONATION",
       metaDescription:
-        "Une auto-évaluation sur les données, les parties prenantes, les critères de succès, l'accès à l'infrastructure et l'engagement — êtes-vous prêt pour un build IA à prix fixe ?",
+        "Évaluez données, parties prenantes, critères de réussite, accès aux systèmes et engagement. Faible sur deux points ? Commencez par un Blueprint Sprint à 300 €.",
       badge: "Cadre · Préparation",
       tldr: "La plupart des builds IA qui échouent n'étaient pas prêts à démarrer. Cette liste évalue la préparation sur cinq domaines — données, alignement des parties prenantes, critères de succès, accès à l'infrastructure et engagement commercial. Faible sur plus d'un : un Blueprint Sprint d'abord ; fort sur les cinq : vous êtes prêt à construire.",
       h1: "Êtes-vous prêt pour un build IA de 8 semaines ? Une liste de préparation",
@@ -1935,9 +1935,9 @@ export const pagesFr: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "Comment nous avons construit une caisse que 12 cafés et restaurants utilisent chaque jour · PRIONATION",
+      seoTitle: "Logiciel de caisse café et restaurant : utilisé par 12 établissements · PRIONATION",
       metaDescription:
-        "Epidom a commencé avec un café et un tableur qui plantait sans cesse. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent chaque jour sa caisse et son système de stock et de personnel.",
+        "Parti du tableur d'un café qui plantait, Epidom sert chaque jour 12 cafés, boulangeries et restaurants en France et en Indonésie : caisse, stock et équipe.",
       badge: "Réalisation · 🇫🇷 France · F&B · Notre produit",
       tldr: "Epidom est le produit maison de PRIONATION, pas une mission client : un système tout-en-un pour les cafés, restaurants et boulangeries, qui commence par une page de commande gratuite et s'étend à une caisse web, un écran cuisine, la gestion du stock, les plannings du personnel et des rapports financiers. Notre équipe le développe et l'exploite en production — 44 versions publiées rien qu'entre mi-octobre et fin novembre 2026 — et depuis novembre 2026, un propriétaire peut le connecter à son propre Claude et l'interroger en langage courant sur les ventes, le stock, le personnel et les finances.",
       h1: "Comment nous avons construit une caisse que 12 cafés et restaurants utilisent chaque jour",
@@ -2060,9 +2060,9 @@ export const pagesFr: LocalePages = {
 
     expeditop: {
       navLabel: "Expeditop",
-      seoTitle: "Expeditop : d'Airtable et n8n à sa propre plateforme · PRIONATION",
+      seoTitle: "Quitter Airtable et n8n : une marketplace de transport chez elle · PRIONATION",
       metaDescription:
-        "Expeditop, une marketplace de transport française, a quitté Airtable et n8n pour sa propre plateforme, avec les paiements Stripe et un formulaire de demande assisté par IA. Environ 70 mises à jour livrées entre le 23 septembre et le 26 novembre 2026.",
+        "Une marketplace de transport française quitte Airtable et n8n : paiements Stripe, demande assistée par IA, environ 70 mises à jour de septembre à novembre 2026.",
       badge: "Réalisation · 🇫🇷 France · Logistique",
       tldr: "Un groupe logistique français exploite deux marques. Expedion livre jusqu'à la porte de l'acheteur les lots remportés aux enchères. Expeditop — qui s'appelait Expeditoo jusqu'en novembre 2026 — est une marketplace de transport où chacun peut publier un objet, un meuble ou un déménagement et où des transporteurs vérifiés envoient leurs offres ; c'est aussi là que partent les missions d'enchères payées du groupe quand ses propres chauffeurs ne peuvent pas les prendre. PRIONATION a construit les deux sur une seule base de données : un modèle de vision LLM lit le bordereau d'adjudication, un service de tarification partagé en établit le devis, une mission payée toujours sans chauffeur au bout de 48 heures est publiée automatiquement sur la marketplace, et un second modèle transforme une demande d'une phrase en formulaire rempli.",
       h1: "D'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en 2 mois",
@@ -2192,9 +2192,9 @@ export const pagesFr: LocalePages = {
     "the-lead-agent": {
       navLabel: "The Lead Agent",
       seoTitle:
-        "The Lead Agent — génération de leads immobiliers, Australie · PRIONATION",
+        "Automatiser la prospection immobilière : le cas The Lead Agent · PRIONATION",
       metaDescription:
-        "Comment PRIONATION a construit une plateforme de génération de leads et de prise de rendez-vous pour The Lead Agent, automatisant la gestion du pipeline pour les agents immobiliers australiens — et la leçon transférable.",
+        "Une plateforme qui automatise leads et prise de rendez-vous pour des agents immobiliers australiens, et comment savoir si votre pipeline bloque au même endroit.",
       badge: "Réalisation · 🇦🇺 Australie · Immobilier",
       tldr: "The Lead Agent, une opération immobilière australienne, gérait la génération de leads et la prise de rendez-vous par un travail de pipeline manuel qui plafonnait le nombre d'agents qu'elle pouvait soutenir. PRIONATION a construit une plateforme de production qui automatise le pipeline. Cette page profile la mission et la leçon pour les opérateurs orientés vente.",
       h1: "The Lead Agent : automatiser le pipeline de leads immobiliers",
@@ -2304,9 +2304,9 @@ export const pagesFr: LocalePages = {
     },
     "serrurier-paris-express": {
       navLabel: "Serrurier Paris Express",
-      seoTitle: "Serrurier Paris Express — le prix d'abord, Paris · PRIONATION",
+      seoTitle: "Site de serrurier à Paris : prix affichés, zéro faux avis · PRIONATION",
       metaDescription:
-        "Comment PRIONATION a construit pour un serrurier indépendant à Paris un site bilingue de génération de leads, centré sur le prix : une grille tarifaire publique, 68 pages par langue pour de vraies recherches, un formulaire de devis sécurisé et aucun avis inventé.",
+        "Un site bilingue pour un serrurier indépendant à Paris : grille tarifaire publique, 68 pages par langue pour de vraies recherches et un formulaire de devis sécurisé.",
       badge: "Réalisation · 🇫🇷 Paris · Services de proximité",
       tldr: "En serrurerie d'urgence, les clients craignent la facture plus que la serrure cassée. PRIONATION a construit Serrurier Paris Express autour de cette crainte : la grille tarifaire est publique, chaque prix est confirmé par écrit avant le début de l'intervention, et aucun avis n'est inventé. Le site compte 68 pages par langue en français et en anglais, un formulaire de devis qui envoie un e-mail directement à l'artisan, une vérification par code postal et par géolocalisation, et des données structurées lisibles par les moteurs de recherche et les assistants IA.",
       h1: "Serrurier Paris Express : un site de serrurier qui annonce le prix d'emblée",
@@ -2396,9 +2396,9 @@ export const pagesFr: LocalePages = {
     },
     "glvitr-clean": {
       navLabel: "GLVitr'Clean",
-      seoTitle: "GLVitr'Clean — nettoyage en Essonne · PRIONATION",
+      seoTitle: "Site d'entreprise de nettoyage : 224 pages locales en Essonne · PRIONATION",
       metaDescription:
-        "Comment PRIONATION a construit le site bilingue de GLVitr'Clean : 224 pages pour les recherches locales, de vrais chantiers avant/après, un formulaire de devis sur une edge function, et des mentions de crédit d'impôt qu'un contrôle de conformité garde honnêtes.",
+        "Le site bilingue de GLVitr'Clean : 224 pages pour les recherches locales, de vrais chantiers avant/après, un formulaire de devis et des mentions fiscales contrôlées.",
       badge: "Réalisation · 🇫🇷 Essonne · Services à domicile",
       tldr: "GLVitr'Clean nettoie vitres, terrasses, volets, façades, panneaux solaires et logements en Essonne et en Seine-et-Marne. PRIONATION a construit son site en export statique en français et en anglais — 224 pages, dont la plupart répondent à « [service] à [ville] » — avec un formulaire de devis sur une edge function, de vraies photos avant/après de chantiers clients, et un contrôle de conformité qui ne laisse apparaître la mention du crédit d'impôt de 50 % que là où elle est réellement autorisée. Lighthouse mobile affiche 97–99 en performance et 100 en accessibilité, bonnes pratiques et SEO.",
       h1: "GLVitr'Clean : une entreprise de nettoyage locale, trouvable ville par ville",
@@ -2490,8 +2490,8 @@ export const pagesFr: LocalePages = {
     // PRIONATION's own product (homepage Lab dock), not a client case study.
     clipbored: {
       navLabel: "Clipbored",
-      seoTitle: "Clipbored — presse-papiers et tâches, application gratuite maison · PRIONATION",
-      metaDescription: "Clipbored est l'application gratuite de PRIONATION : un presse-papiers avec historique et une liste de tâches au même endroit. Hors ligne, sans compte, en 5 langues. Essayez-la sur cette page.",
+      seoTitle: "Clipbored : presse-papiers avec historique et to-do, gratuit · PRIONATION",
+      metaDescription: "Notre application gratuite : un presse-papiers avec historique et une liste de tâches au même endroit. Hors ligne, sans compte, en 5 langues. Essayez-la sur la page.",
       badge: "Showcase · Notre propre produit · Gratuit",
       tldr: "Clipbored est une application web gratuite, créée et exploitée par PRIONATION. C'est notre propre produit, pas un projet client. Elle garde au même endroit ce que vous copiez et ce que vous devez faire : un presse-papiers avec un historique consultable, et une liste de tâches qui comprend « Call Evan tomorrow 4pm ». Elle fonctionne hors ligne et sans compte, s'installe sur un téléphone ou un ordinateur, et existe en 5 langues et 25 thèmes. La synchronisation cloud entre appareils est l'option payante.",
       h1: "Clipbored : notre propre application de presse-papiers et de tâches, gratuite",
@@ -2579,9 +2579,9 @@ export const pagesFr: LocalePages = {
     "ai-bottlenecks-mid-market-logistics": {
       navLabel: "Goulots IA en logistique",
       seoTitle:
-        "Goulots d'étranglement IA en logistique mid-market · PRIONATION",
+        "IA et logistique : 3 blocages qu'elle résout, et ses limites · PRIONATION",
       metaDescription:
-        "Les goulots opérationnels que l'IA brise systématiquement en logistique mid-market — et ceux qu'elle ne peut pas — issus des missions logistiques de PRIONATION.",
+        "Visibilité éclatée, coordination manuelle, données périmées : où l'IA se rentabilise en logistique, ce qu'elle ne règle pas et où l'automatisation doit s'arrêter.",
       badge: "Intelligence · Logistique",
       tldr: "En logistique mid-market, l'IA gagne sa place contre quelques goulots opérationnels récurrents : visibilité fragmentée entre sites et systèmes, coordination manuelle qui ne passe pas à l'échelle, et décisions prises sur des données périmées. Cette note nomme ces schémas, l'architecture qui répond à chacun, et les limites — issues du travail de PRIONATION en opérations logistiques et marketplaces.",
       h1: "Goulots d'étranglement IA en logistique mid-market : ce qui casse vraiment",
@@ -2689,9 +2689,9 @@ export const pagesFr: LocalePages = {
 
     "ai-lead-generation-mid-market": {
       navLabel: "IA pour la génération de leads",
-      seoTitle: "IA pour la génération de leads mid-market · PRIONATION",
+      seoTitle: "IA et génération de leads : ce qui marche, et ses limites · PRIONATION",
       metaDescription:
-        "Ce qui fonctionne vraiment quand l'IA rencontre la génération de leads mid-market — et ce qu'elle ne peut pas corriger — issu de la mission lead-gen de PRIONATION.",
+        "Le vrai gain de l'IA se situe entre le lead et le rendez-vous : qualification et coordination, pas plus de leads. Ce qui marche, ce qui échoue, quoi mesurer d'abord.",
       badge: "Intelligence · Génération de leads",
       tldr: "En génération de leads mid-market, le vrai levier de l'IA est le pipeline — qualification et coordination — pas la fabrication de plus de leads. Le goulot est presque toujours le travail manuel entre un lead et une conversation prise. Cette note nomme ce qui marche, ce qui ne marche pas, et le cadre transférable, issu du travail lead-gen de PRIONATION.",
       h1: "IA pour la génération de leads mid-market : ce qui fonctionne vraiment",

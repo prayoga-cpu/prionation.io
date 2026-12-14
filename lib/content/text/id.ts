@@ -16,9 +16,9 @@ export const pagesId: LocalePages = {
   frameworks: {
     "ai-build-vs-buy-calculator": {
       navLabel: "Kalkulator build vs buy",
-      seoTitle: "Kalkulator AI build vs buy · PRIONATION",
+      seoTitle: "Bangun atau beli AI? Kalkulator gratis 6 pertanyaan · PRIONATION",
       metaDescription:
-        "Kerangka keputusan untuk operator mid-market: enam masukan yang menentukan apakah membangun AI khusus, membeli SaaS, atau hibrida.",
+        "Enam faktor (biaya, volume, kekhususan, sensitivitas data, tool yang ada, jangka waktu) untuk memutuskan: bangun AI custom, beli SaaS, atau gabungkan keduanya.",
       badge: "Kerangka · Build vs buy",
       tldr: "Keputusan build-vs-buy untuk AI bermuara pada enam variabel: berapa biaya alur kerja, volumenya, seberapa spesifik ke bisnis Anda, sensitivitas data, perkakas yang ada, dan horizon waktu. Kerangka ini mengubahnya menjadi rekomendasi jelas — bangun, beli, atau hibrida — alih-alih firasat.",
       h1: "AI build vs buy: kerangka keputusan untuk operator mid-market",
@@ -130,9 +130,9 @@ export const pagesId: LocalePages = {
 
     "pod-vs-hire-cost-model": {
       navLabel: "Model biaya pod vs rekrut",
-      seoTitle: "Pod vs rekrut — model biaya · PRIONATION",
+      seoTitle: "Rekrut insinyur AI atau pakai tim luar? Biaya sebenarnya · PRIONATION",
       metaDescription:
-        "Biaya penuh pod AI ramping versus merekrut insinyur AI internal — gaji, tunjangan, rekrutmen, waktu adaptasi, dan risiko, dibandingkan dengan jujur.",
+        "Gaji, tunjangan, rekrutmen, masa adaptasi, dan risiko salah rekrut: biaya penuh insinyur AI internal dibandingkan tim luar berharga tetap, lengkap dengan kalkulator.",
       badge: "Kerangka · Pod vs rekrut",
       tldr: "Membandingkan pod PRIONATION dengan rekrutan AI internal hanya berdasarkan tarif harian itu menyesatkan. Perbandingan jujur mencakup gaji, tunjangan, rekrutmen, waktu adaptasi, dan risiko salah rekrut. Pada satu build terdefinisi, pod berharga tetap hampir selalu lebih murah dan cepat; selama bertahun-tahun, tim internal akhirnya menang. Model ini menunjukkan di mana batasnya.",
       h1: "Pod vs rekrut: biaya sebenarnya membangun AI",
@@ -244,9 +244,9 @@ export const pagesId: LocalePages = {
 
     "8-week-build-readiness-checklist": {
       navLabel: "Daftar kesiapan build",
-      seoTitle: "Daftar kesiapan build 8 minggu · PRIONATION",
+      seoTitle: "Siap membangun dengan harga tetap? Cek kesiapan 5 area · PRIONATION",
       metaDescription:
-        "Penilaian mandiri atas data, pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen — apakah perusahaan Anda siap untuk build AI berharga tetap?",
+        "Nilai data, pemangku kepentingan, kriteria sukses, akses sistem, dan komitmen Anda. Lemah di dua area atau lebih? Mulai dengan Blueprint Sprint €300.",
       badge: "Kerangka · Kesiapan",
       tldr: "Sebagian besar build AI yang gagal memang belum siap dimulai. Daftar ini menilai kesiapan di lima area — data, keselarasan pemangku kepentingan, kriteria sukses, akses infrastruktur, dan komitmen komersial. Lemah di lebih dari satu: Blueprint Sprint dulu; kuat di kelimanya: Anda siap membangun.",
       h1: "Apakah Anda siap untuk build AI 8 minggu? Daftar kesiapan",
@@ -1925,9 +1925,9 @@ export const pagesId: LocalePages = {
   showcases: {
     epidom: {
       navLabel: "Epidom",
-      seoTitle: "Cara kami membangun POS yang dipakai 12 kafe dan restoran setiap hari · PRIONATION",
+      seoTitle: "Aplikasi kasir kafe dan restoran: dipakai 12 outlet setiap hari · PRIONATION",
       metaDescription:
-        "Epidom berawal dari satu kafe dan satu spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem POS, stok, dan stafnya setiap hari.",
+        "Berawal dari spreadsheet satu kafe yang terus rusak, kini Epidom dipakai setiap hari oleh 12 kafe, toko roti, dan restoran di Prancis dan Indonesia: kasir, stok, staf.",
       badge: "Showcase · 🇫🇷 Prancis · F&B · Produk kami",
       tldr: "Epidom adalah produk milik PRIONATION sendiri, bukan proyek klien: sistem serba ada untuk kafe, restoran, dan toko roti yang dimulai dari halaman pemesanan gratis dan bisa berkembang menjadi POS web, layar dapur, stok, penjadwalan staf, dan laporan keuangan. Tim kami membangunnya dan menjalankannya di produksi — 44 rilis antara pertengahan Oktober dan akhir November 2026 saja — dan sejak November 2026 pemilik usaha bisa menghubungkannya ke Claude miliknya sendiri lalu bertanya tentang penjualan, stok, staf, dan keuangan dengan bahasa sehari-hari.",
       h1: "Cara kami membangun POS yang dipakai 12 kafe dan restoran setiap hari",
@@ -2050,9 +2050,9 @@ export const pagesId: LocalePages = {
 
     expeditop: {
       navLabel: "Expeditop",
-      seoTitle: "Expeditop: dari Airtable dan n8n ke platform sendiri · PRIONATION",
+      seoTitle: "Pindah dari Airtable dan n8n: platform sendiri marketplace logistik · PRIONATION",
       metaDescription:
-        "Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI. Sekitar 70 pembaruan dirilis antara 23 September dan 26 November 2026.",
+        "Marketplace transportasi di Prancis pindah dari Airtable dan n8n ke platform sendiri: pembayaran Stripe, formulir berbantuan AI, sekitar 70 pembaruan (Sep–Nov 2026).",
       badge: "Showcase · 🇫🇷 Prancis · Logistik",
       tldr: "Satu grup logistik Prancis menjalankan dua merek. Expedion mengirim lot yang dimenangkan di lelang sampai ke pintu pembeli. Expeditop — bernama Expeditoo hingga November 2026 — adalah marketplace transportasi tempat siapa pun bisa memasang permintaan untuk sebuah barang, perabot, atau pindahan rumah lalu pengangkut terverifikasi mengirim tawaran, sekaligus tempat pekerjaan lelang grup yang sudah dibayar diteruskan ketika pengemudi grup sendiri tak bisa mengambilnya. PRIONATION membangun keduanya di atas satu basis data: model LLM berkemampuan vision membaca faktur lelang, layanan penetapan harga bersama membuat penawaran harganya, pekerjaan yang sudah dibayar tetapi belum punya pengemudi setelah 48 jam otomatis dipasang ke marketplace, dan model kedua mengubah permintaan satu kalimat menjadi formulir yang sudah terisi.",
       h1: "Dari Airtable dan n8n ke platform sendiri, dengan sekitar 70 pembaruan dalam 2 bulan",
@@ -2181,9 +2181,9 @@ export const pagesId: LocalePages = {
     },
     "the-lead-agent": {
       navLabel: "The Lead Agent",
-      seoTitle: "The Lead Agent — lead gen real estate, Australia · PRIONATION",
+      seoTitle: "Otomasi lead properti: studi kasus The Lead Agent · PRIONATION",
       metaDescription:
-        "Bagaimana PRIONATION membangun platform generasi lead dan penjadwalan janji untuk The Lead Agent, mengotomatiskan manajemen pipeline bagi agen properti Australia — dan pelajaran yang dapat dialihkan.",
+        "Platform yang mengotomatiskan generasi lead dan penjadwalan janji untuk agen properti Australia, dan cara mengetahui apakah pipeline Anda punya hambatan yang sama.",
       badge: "Showcase · 🇦🇺 Australia · Real estate",
       tldr: "The Lead Agent, operasi real estate Australia, menjalankan generasi lead dan penjadwalan janji lewat pekerjaan pipeline manual yang membatasi berapa banyak agen yang bisa didukung. PRIONATION membangun platform produksi yang mengotomatiskan pipeline. Halaman ini memprofilkan proyek dan pelajaran bagi operator yang digerakkan penjualan.",
       h1: "The Lead Agent: mengotomatiskan pipeline lead real estate",
@@ -2293,9 +2293,9 @@ export const pagesId: LocalePages = {
     },
     "serrurier-paris-express": {
       navLabel: "Serrurier Paris Express",
-      seoTitle: "Serrurier Paris Express — situs tukang kunci, Paris · PRIONATION",
+      seoTitle: "Website tukang kunci di Paris: harga terbuka, tanpa ulasan palsu · PRIONATION",
       metaDescription:
-        "Bagaimana PRIONATION membangun situs lead dwibahasa yang mendahulukan harga untuk tukang kunci independen di Paris: tabel harga publik, 68 halaman per bahasa untuk pencarian nyata, formulir penawaran harga yang diperkuat keamanannya, dan tanpa ulasan rekaan.",
+        "Situs dwibahasa untuk tukang kunci independen di Paris: tabel harga publik, 68 halaman per bahasa untuk pencarian nyata, dan formulir penawaran yang aman.",
       badge: "Showcase · 🇫🇷 Paris · Layanan lokal",
       tldr: "Dalam layanan kunci darurat, pelanggan lebih takut pada tagihannya ketimbang pada kunci yang rusak. PRIONATION membangun Serrurier Paris Express di sekitar ketakutan itu: tabel harganya publik, setiap harga dikonfirmasi tertulis sebelum pekerjaan dimulai, dan tak ada ulasan yang direka. Situsnya memiliki 68 halaman per bahasa dalam bahasa Prancis dan Inggris, formulir penawaran harga yang langsung mengirim email ke sang artisan, pengecekan kode pos dan lokasi, serta data terstruktur yang bisa dibaca mesin pencari dan asisten AI.",
       h1: "Serrurier Paris Express: situs tukang kunci yang mengedepankan harga",
@@ -2385,9 +2385,9 @@ export const pagesId: LocalePages = {
     },
     "glvitr-clean": {
       navLabel: "GLVitr'Clean",
-      seoTitle: "GLVitr'Clean — jasa kebersihan Essonne · PRIONATION",
+      seoTitle: "Website jasa kebersihan: 224 halaman lokal, hasil kerja nyata · PRIONATION",
       metaDescription:
-        "Bagaimana PRIONATION membangun situs dwibahasa GLVitr'Clean: 224 halaman untuk pencarian lokal, pekerjaan sebelum-sesudah yang nyata, formulir penawaran harga di edge function, dan klaim kredit pajak yang dijaga tetap jujur oleh pengecekan kepatuhan.",
+        "Situs dwibahasa GLVitr'Clean di Essonne: 224 halaman untuk pencarian lokal, foto sebelum-sesudah dari pekerjaan nyata, formulir penawaran, dan klaim pajak yang dicek.",
       badge: "Showcase · 🇫🇷 Essonne · Layanan rumah tangga",
       tldr: "GLVitr'Clean membersihkan jendela, teras, daun jendela, fasad, panel surya, dan rumah di Essonne dan Seine-et-Marne. PRIONATION membangun situsnya sebagai static export dalam bahasa Prancis dan Inggris — 224 halaman, sebagian besar menjawab “[layanan] di [kota]” — dengan formulir penawaran harga di edge function, foto sebelum-sesudah nyata dari pekerjaan klien, dan pengecekan kepatuhan yang hanya membiarkan klaim kredit pajak 50% muncul di tempat yang memang diizinkan. Lighthouse mobile mencetak skor 97–99 untuk performa dan 100 untuk aksesibilitas, best practices, dan SEO.",
       h1: "GLVitr'Clean: bisnis kebersihan lokal yang mudah ditemukan, kota demi kota",
@@ -2479,8 +2479,8 @@ export const pagesId: LocalePages = {
     // PRIONATION's own product (homepage Lab dock), not a client case study.
     clipbored: {
       navLabel: "Clipbored",
-      seoTitle: "Clipbored — aplikasi clipboard dan to-do gratis buatan kami · PRIONATION",
-      metaDescription: "Clipbored adalah aplikasi gratis milik PRIONATION: clipboard dengan riwayat dan daftar tugas di satu tempat. Bekerja offline, tanpa akun, dalam 5 bahasa. Coba langsung di halaman ini.",
+      seoTitle: "Clipbored: riwayat clipboard dan to-do gratis, tanpa akun · PRIONATION",
+      metaDescription: "Aplikasi gratis buatan kami: clipboard dengan riwayat dan daftar tugas di satu tempat. Bekerja offline, tanpa akun, dalam 5 bahasa. Coba langsung di halaman ini.",
       badge: "Showcase · Produk kami sendiri · Gratis",
       tldr: "Clipbored adalah aplikasi web gratis yang dibuat dan dijalankan oleh PRIONATION. Ini produk kami sendiri, bukan proyek klien. Aplikasi ini menyimpan apa yang Anda salin dan apa yang perlu Anda kerjakan di satu tempat: clipboard dengan riwayat yang bisa dicari, dan daftar tugas yang mengerti “Call Evan tomorrow 4pm”. Aplikasi ini bekerja offline dan tanpa akun, bisa dipasang di ponsel atau komputer, dan tersedia dalam 5 bahasa dan 25 tema. Sinkronisasi cloud antarperangkat adalah opsi berbayar.",
       h1: "Clipbored: aplikasi clipboard dan to-do milik kami sendiri, gratis dipakai",
@@ -2567,9 +2567,9 @@ export const pagesId: LocalePages = {
   intelligence: {
     "ai-bottlenecks-mid-market-logistics": {
       navLabel: "Hambatan AI di logistik",
-      seoTitle: "Hambatan AI di logistik mid-market · PRIONATION",
+      seoTitle: "AI untuk logistik: 3 hambatan yang diatasi, dan batasnya · PRIONATION",
       metaDescription:
-        "Hambatan operasional yang secara konsisten dibuka AI di logistik mid-market — dan yang tak bisa — diambil dari proyek logistik PRIONATION.",
+        "Visibilitas yang terpecah, koordinasi manual, dan data basi: di mana AI menguntungkan bisnis logistik, apa yang tak bisa diatasi, dan kapan otomasi harus berhenti.",
       badge: "Intelligence · Logistik",
       tldr: "Di logistik mid-market, AI berperan melawan beberapa hambatan operasional yang berulang: visibilitas terfragmentasi antar lokasi dan sistem, koordinasi manual yang tak menskala, dan keputusan atas data usang. Briefing ini menamai pola-pola itu, arsitektur yang menangani masing-masing, dan batasnya — diambil dari pekerjaan PRIONATION di operasi logistik dan marketplace.",
       h1: "Hambatan AI di logistik mid-market: apa yang sebenarnya rusak",
@@ -2677,9 +2677,9 @@ export const pagesId: LocalePages = {
 
     "ai-lead-generation-mid-market": {
       navLabel: "AI untuk generasi lead",
-      seoTitle: "AI untuk generasi lead mid-market · PRIONATION",
+      seoTitle: "AI untuk generasi lead: yang berhasil, dan yang tidak · PRIONATION",
       metaDescription:
-        "Apa yang sebenarnya berhasil saat AI bertemu generasi lead mid-market — dan apa yang tak bisa diperbaikinya — diambil dari proyek lead-gen PRIONATION.",
+        "Manfaat nyata AI ada di antara lead dan janji temu: kualifikasi dan koordinasi, bukan menambah lead. Apa yang berhasil, apa yang tidak, dan apa yang diukur dulu.",
       badge: "Intelligence · Generasi lead",
       tldr: "Di generasi lead mid-market, daya ungkit nyata AI ada pada pipeline — kualifikasi dan koordinasi — bukan memproduksi lebih banyak lead. Hambatannya hampir selalu pekerjaan manual antara sebuah lead dan percakapan yang terjadwal. Briefing ini menamai apa yang berhasil, apa yang tidak, dan kerangka yang dapat dialihkan, diambil dari pekerjaan lead-gen PRIONATION.",
       h1: "AI untuk generasi lead mid-market: apa yang sebenarnya berhasil",
