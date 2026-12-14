@@ -1,4 +1,4 @@
-# PRIONATION.io — v.3.28.1
+# PRIONATION.io — v.3.28.2
 
 **Operations systems that replace spreadsheets · Start with a 2-week Blueprint Sprint for €300.**
 

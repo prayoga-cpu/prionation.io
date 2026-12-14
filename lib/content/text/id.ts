@@ -444,6 +444,10 @@ export const pagesId: LocalePages = {
           q: "Siapa pemilik sistemnya pada akhirnya?",
           a: "Anda. Kode Anda, akun Anda, semua login diserahkan. Jadi Anda bisa menjalankannya dengan tim sendiri, tetap bersama kami sebagai Development Partner, atau pindah ke developer lain.",
         },
+        {
+          q: "Berapa harga jasa pembuatan software custom untuk perusahaan?",
+          a: "Tidak ada satu harga jujur yang berlaku untuk semua, karena biaya bergantung pada jumlah pekerjaan yang ditangani, tool yang dihubungkan, dan kondisi data. Anda membayar tiga hal: rencana, versi pertama, lalu biaya menjalankannya. Di PRIONATION rencananya adalah Blueprint Sprint dua minggu seharga €300, dan harga tetap versi pertama diberikan setelah demo.",
+        },
       ],
     },
 
@@ -810,15 +814,23 @@ export const pagesId: LocalePages = {
           q: "Bisakah terhubung dengan tool yang sudah kami pakai?",
           a: "Bisa. Versi pertama yang baik mempertahankan tool yang berfungsi, seperti akuntansi atau pembayaran, dan terhubung dengannya. Tool yang tidak pernah dirancang untuk berbagi data memakan waktu lebih lama, itulah sebabnya demo datang sebelum harga tetap.",
         },
+        {
+          q: "Berapa harga jasa pembuatan software custom?",
+          a: "Harganya bergantung pada jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang disebut sebelum ada yang melihatnya hanyalah tebakan. Di PRIONATION, Anda mulai dari Blueprint Sprint selama dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan harga tetap untuk versi pertama diberikan setelah demo itu.",
+        },
+        {
+          q: "Apa bedanya software custom dengan aplikasi siap pakai?",
+          a: "Aplikasi siap pakai dibuat untuk cara kerja kebanyakan bisnis dan ditagih langganan, sering per pengguna. Software custom dibangun untuk cara kerja Anda sendiri, biayanya lebih besar di awal dan lebih kecil untuk dijalankan. Jika aplikasi siap pakai sudah cocok, belilah. Bangun sendiri ketika tim Anda terus menyiasatinya dengan spreadsheet.",
+        },
       ],
     },
 
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel jadi aplikasi",
-      seoTitle: "Ubah Excel menjadi aplikasi web · PRIONATION",
+      seoTitle: "Ubah Excel jadi aplikasi web: 3 cara dan apa yang dipindah dulu · PRIONATION",
       metaDescription:
-        "Apa yang berubah saat spreadsheet menjadi aplikasi web, tiga caranya, dan apa yang dipindahkan lebih dulu. Mulai dari sprint €300.",
+        "Excel ke aplikasi web: tanda spreadsheet Anda sudah melampaui Excel, tiga cara mengubahnya, dan apa yang dipindahkan lebih dulu.",
       badge: "Panduan · Excel ke aplikasi",
       tldr: "Anda bisa mengubah spreadsheet menjadi aplikasi web dengan tiga cara: konverter yang memasang layar di atas file Anda, database no-code, atau sistem yang dibangun di sekitar pekerjaan yang ditangani file itu. Dua yang pertama cepat dan cocok untuk daftar satu orang. Yang ketiga cocok ketika beberapa orang, aturan, dan tool bergantung pada file tersebut. Apa pun pilihan Anda, jangan menyalin kolom layar demi layar. Tuliskan pekerjaan yang ditangani file itu, pindahkan pekerjaan itu beserta aturannya, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
       h1: "Ubah file Excel menjadi aplikasi web: tiga cara, dan apa yang dipindahkan dulu",
@@ -858,6 +870,20 @@ export const pagesId: LocalePages = {
           ],
         },
         {
+          h2: "Tanda spreadsheet Anda sudah melampaui Excel",
+          body: [
+            "Dua orang saling menimpa perubahan satu sama lain. Ada salinan bernama \"final_v7\" di suatu tempat. Formula rusak begitu seseorang menyisipkan baris. Rekan baru butuh penjelasan dulu sebelum berani mengetik. Tidak ada yang tahu siapa yang mengubah suatu angka, atau kapan. File lama dibuka dan tidak bisa dipakai di ponsel.",
+            "Satu tanda saja hanyalah gangguan. Tiga atau empat sekaligus berarti file itu sudah menjadi sebuah sistem, dan saatnya memperlakukannya sebagai sistem.",
+          ],
+        },
+        {
+          h2: "Bisakah spreadsheet saya langsung dipakai online?",
+          body: [
+            "Sering kali bisa, dan Anda mungkin tidak butuh aplikasi web sama sekali. Jika orang hanya perlu melihat data, atau mengisi formulir sederhana, spreadsheet online yang dibagikan atau formulir yang terhubung ke file Anda sudah cukup. Gratis atau murah, dan selesai dalam satu sore.",
+            "Aplikasi web mulai sepadan ketika setiap orang butuh layar sendiri, ketika isian harus ditolak jika melanggar aturan, ketika Anda perlu catatan siapa mengubah apa, atau ketika file harus terhubung dengan tool lain seperti akuntansi atau pembayaran Anda.",
+          ],
+        },
+        {
           h2: "Cara kami melakukannya di PRIONATION",
           body: [
             "Langkah pertamanya adalah Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi berdasarkan spreadsheet Anda sendiri. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan, dan jika berhenti Anda tetap memegang hasilnya. Kode, akun, dan semua login diserahkan kepada Anda.",
@@ -877,6 +903,18 @@ export const pagesId: LocalePages = {
         {
           q: "Bisakah staf tetap memakai Excel untuk laporan?",
           a: "Bisa. Sistem yang baik mengekspor ke Excel, jadi mereka yang menyukainya untuk laporan tetap bisa memakainya. Bedanya, data diisi dan diperiksa di satu tempat.",
+        },
+        {
+          q: "Bagaimana cara mengubah file Excel menjadi aplikasi web?",
+          a: "Pilih satu pekerjaan yang ditangani file itu, daftar formulanya, dan bersihkan datanya (satu format tanggal, satu ejaan per pelanggan, tanpa sel yang digabung). Lalu pilih jalurnya: konverter untuk daftar sederhana, database no-code untuk tabel tim, atau sistem yang dibangun di sekitar pekerjaan itu ketika beberapa orang dan aturan bergantung padanya. Salin datanya, periksa totalnya terhadap file, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
+        },
+        {
+          q: "Apa bedanya spreadsheet dengan aplikasi web?",
+          a: "Spreadsheet adalah satu kisi yang bisa diedit siapa pun yang memegang filenya. Aplikasi web memberi setiap orang layar untuk pekerjaannya, menolak isian yang melanggar aturan Anda, menjaga satu versi data bersama, dan mencatat siapa mengubah apa. Aplikasi web juga berjalan di browser pada perangkat apa pun.",
+        },
+        {
+          q: "Bagaimana cara membuat spreadsheet saya bisa diakses online?",
+          a: "Untuk melihat atau mengisi data sederhana, spreadsheet online yang dibagikan atau formulir yang terhubung ke file sudah cukup. Jika Anda butuh layar berbeda untuk orang berbeda, aturan yang menolak isian salah, atau sambungan ke tool lain, di titik itulah aplikasi web layak dibangun.",
         },
         {
           q: "Bagaimana cara memulai?",

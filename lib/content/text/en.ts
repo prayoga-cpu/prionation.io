@@ -816,9 +816,9 @@ export const pagesEn: LocalePages = {
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel to web app",
-      seoTitle: "Turn an Excel spreadsheet into a web app · PRIONATION",
+      seoTitle: "Excel to web app: 3 ways, and what to move first · PRIONATION",
       metaDescription:
-        "What changes when a spreadsheet becomes a web app, the three ways to do it, and what to move first. Starts with a €300 sprint.",
+        "Excel to web app: the signs your spreadsheet has outgrown Excel, three ways to turn it into a web app, and what to move first.",
       badge: "Guide · Excel to app",
       tldr: "You can turn a spreadsheet into a web app in three ways: a converter that puts screens on your existing sheet, a no-code database, or a system built around the job the sheet does. The first two are quick and fit one person's lists. The third fits when several people, rules and tools depend on the sheet. Whichever you choose, do not copy the columns screen by screen. Write down the job the sheet does, move that job with its rules, and keep the old sheet read-only until the numbers match.",
       h1: "Turn your Excel spreadsheet into a web app: three ways, and what to move first",
@@ -858,6 +858,20 @@ export const pagesEn: LocalePages = {
           ],
         },
         {
+          h2: "Signs your spreadsheet has outgrown Excel",
+          body: [
+            "Two people save over each other's changes. There is a copy called \"final_v7\" somewhere. A formula breaks when someone inserts a row. A new colleague needs a walkthrough before they dare to type in it. Nobody can tell who changed a number, or when. The file takes a long time to open, and it does not work on a phone.",
+            "One of these is an annoyance. Three or four together mean the sheet has become a system, and it is time to treat it like one.",
+          ],
+        },
+        {
+          h2: "Can I just put my spreadsheet online?",
+          body: [
+            "Often, yes, and you may not need a web app at all. If people only need to look at the data, or to fill in a simple form, a shared online spreadsheet or a form that feeds your sheet is enough. It is free or cheap, and it takes an afternoon.",
+            "A web app starts to pay for itself when each person needs their own screen, when entries must be refused if they break a rule, when you need a record of who changed what, or when the sheet has to talk to other tools such as your accounting or your payments.",
+          ],
+        },
+        {
           h2: "How we do it at PRIONATION",
           body: [
             "The first step is the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo built on your own spreadsheet. The €300 counts toward your MVP if you continue, and if you stop you keep what was made. Your code, your accounts and all logins are handed over.",
@@ -877,6 +891,18 @@ export const pagesEn: LocalePages = {
         {
           q: "Can staff keep using Excel for reports?",
           a: "Yes. A good system exports to Excel, so people who like it for reports can keep using it there. The difference is that the data is entered and checked in one place.",
+        },
+        {
+          q: "How do I convert an Excel file to a web application?",
+          a: "Pick the one job the file does, list its formulas, and clean the data (one date format, one spelling per customer, no merged cells). Then choose the route: a converter for a simple list, a no-code database for a team's tables, or a system built around the job when several people and rules depend on it. Copy the data across, check the totals against the sheet, and keep the old sheet read-only until the numbers match.",
+        },
+        {
+          q: "What is the difference between a spreadsheet and a web app?",
+          a: "A spreadsheet is one grid that anyone with the file can edit. A web app gives each person a screen for their job, refuses entries that break your rules, keeps one shared version of the data and records who changed what. It also works in a browser on any device.",
+        },
+        {
+          q: "How can I make my spreadsheet available online?",
+          a: "For viewing or simple data entry, a shared online spreadsheet or a form connected to it is enough. If you need separate screens for different people, rules that refuse bad entries, or a link to your other tools, that is the point at which a web app is worth building.",
         },
         {
           q: "How do we start?",

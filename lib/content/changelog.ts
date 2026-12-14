@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.28.1";
+export const CURRENT_VERSION = "3.28.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.28.2",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Search: one hreflang signal, a stronger Excel guide, guide clicks tracked",
+    items: [
+      "Fixed a conflict in the language signals Google reads: the server's Link header declared a second x-default (without a language) next to the one in the page. Only the in-page set remains, pointing to /en.",
+      "The Excel-to-web-app guide (en, fr, id) has a new title and description, a section on the signs a spreadsheet has outgrown Excel, a section on whether you can simply put a spreadsheet online, and three new questions: how to convert an Excel file, spreadsheet versus web app, and making a spreadsheet available online. It is now the guide shown on the homepage and is linked from five other guides.",
+      "French ERP guide: new sections on what \"ERP sur mesure\" means and how to choose an ERP for a small business, and three new questions (what an ERP sur mesure is, what an ERP costs, how to complete an existing ERP). The French cost guide answers two more price questions.",
+      "Indonesian guides: new questions on the price of custom software services and on custom software versus ready-made apps.",
+      "The call-to-action at the end of every guide now sends a guide_cta_click event (section, page, language) so guide visits that lead to the contact form can be counted.",
+    ],
+  },
   {
     version: "3.28.1",
     bump: "patch",

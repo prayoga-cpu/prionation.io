@@ -3,6 +3,7 @@
 import { type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
+import { trackEvent } from "@/lib/analytics/events";
 import { Icon } from "../icons";
 import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/site";
 import { SHOWCASE_IMAGES } from "@/lib/content/pages";
@@ -334,7 +335,7 @@ export function ContentArticle({
               <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">
                 {common("ctaBody")}
               </p>
-              <Link href="/#engage" className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
+              <Link href="/#engage" onClick={() => trackEvent("guide_cta_click", { section, slug, locale })} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
                 {common("ctaButton")} <span className="text-[12px] opacity-80">→</span>
               </Link>
             </div>

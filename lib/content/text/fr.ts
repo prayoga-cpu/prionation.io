@@ -444,6 +444,14 @@ export const pagesFr: LocalePages = {
           q: "À qui appartient le système à la fin ?",
           a: "À vous. Votre code, vos comptes, tous les accès remis. Vous pouvez donc le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur.",
         },
+        {
+          q: "Pourquoi les prix d'un logiciel sur mesure varient-ils autant ?",
+          a: "Parce que deux projets qui ont le même nom ne contiennent pas la même chose : le nombre de processus, les outils à connecter, l'état des données et le nombre de personnes qui s'en servent changent tout. Comparez ce que chaque devis comprend (reprise des données, connexions, formation, remise du code et des accès) avant de comparer les totaux.",
+        },
+        {
+          q: "Peut-on obtenir un prix fixe pour un logiciel sur mesure ?",
+          a: "Oui, mais seulement après que quelqu'un a vu vos données et essayé de se connecter à vos outils. Chez PRIONATION, le prix fixe de la première version est donné après la démo du Blueprint Sprint, pas avant.",
+        },
       ],
     },
 
@@ -816,9 +824,9 @@ export const pagesFr: LocalePages = {
 
     "turn-excel-spreadsheet-into-web-app": {
       navLabel: "Excel vers application web",
-      seoTitle: "Transformer Excel en application web · PRIONATION",
+      seoTitle: "Excel en application web : 3 façons, et quoi déplacer d'abord · PRIONATION",
       metaDescription:
-        "Ce qui change quand un tableur devient une application web, les trois façons de le faire et quoi déplacer d'abord. Dès 300 €.",
+        "Excel en application web : les signes que votre tableur a dépassé Excel, trois façons de le transformer et quoi déplacer d'abord.",
       badge: "Guide · Excel vers appli",
       tldr: "Vous pouvez transformer un tableur en application web de trois façons : un convertisseur qui pose des écrans sur votre fichier, une base de données no-code, ou un système construit autour du processus que le fichier porte. Les deux premières sont rapides et conviennent aux listes d'une personne. La troisième convient quand plusieurs personnes, des règles et des outils dépendent du fichier. Quel que soit votre choix, ne recopiez pas les colonnes écran par écran. Écrivez le processus que le fichier porte, déplacez-le avec ses règles, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
       h1: "Transformer votre fichier Excel en application web : trois façons, et quoi déplacer d'abord",
@@ -858,6 +866,20 @@ export const pagesFr: LocalePages = {
           ],
         },
         {
+          h2: "Les signes que votre tableur a dépassé Excel",
+          body: [
+            "Deux personnes écrasent les modifications l'une de l'autre. Il existe quelque part une copie appelée « final_v7 ». Une formule casse dès que quelqu'un insère une ligne. Un nouveau collègue a besoin d'une explication avant d'oser saisir quoi que ce soit. Personne ne sait qui a changé un chiffre, ni quand. Le fichier met longtemps à s'ouvrir et ne fonctionne pas sur un téléphone.",
+            "Un seul de ces signes est un désagrément. Trois ou quatre ensemble signifient que le fichier est devenu un système, et qu'il est temps de le traiter comme tel.",
+          ],
+        },
+        {
+          h2: "Peut-on simplement mettre son tableur en ligne ?",
+          body: [
+            "Souvent oui, et vous n'avez peut-être pas besoin d'une application web. Si les gens doivent seulement consulter les données, ou remplir un formulaire simple, un tableur partagé en ligne ou un formulaire relié à votre fichier suffit. C'est gratuit ou peu cher, et cela se fait en un après-midi.",
+            "Une application web devient rentable quand chacun a besoin de son propre écran, quand des saisies doivent être refusées parce qu'elles enfreignent une règle, quand il faut garder la trace de qui a changé quoi, ou quand le fichier doit communiquer avec d'autres outils comme votre comptabilité ou vos paiements.",
+          ],
+        },
+        {
           h2: "Comment nous faisons chez PRIONATION",
           body: [
             "La première étape est le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle construite sur votre propre tableur. Les 300 € sont déduits de votre MVP si vous continuez, et si vous vous arrêtez vous gardez ce qui a été fait. Votre code, vos comptes et tous les accès vous sont remis.",
@@ -877,6 +899,18 @@ export const pagesFr: LocalePages = {
         {
           q: "Le personnel peut-il garder Excel pour les rapports ?",
           a: "Oui. Un bon système exporte vers Excel, donc ceux qui l'aiment pour leurs rapports peuvent continuer à l'utiliser. La différence est que les données sont saisies et contrôlées à un seul endroit.",
+        },
+        {
+          q: "Comment convertir un fichier Excel en application web ?",
+          a: "Choisissez le processus que le fichier porte, listez ses formules et nettoyez les données (un seul format de date, une seule orthographe par client, pas de cellules fusionnées). Choisissez ensuite la voie : un convertisseur pour une liste simple, une base de données no-code pour les tables d'une équipe, ou un système construit autour du processus quand plusieurs personnes et des règles en dépendent. Copiez les données, vérifiez les totaux par rapport au fichier, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
+        },
+        {
+          q: "Quelle différence entre un tableur et une application web ?",
+          a: "Un tableur est une grille unique que toute personne possédant le fichier peut modifier. Une application web donne à chacun un écran pour son travail, refuse les saisies qui enfreignent vos règles, garde une seule version partagée des données et enregistre qui a changé quoi. Elle fonctionne aussi dans un navigateur, sur n'importe quel appareil.",
+        },
+        {
+          q: "Comment rendre mon tableur accessible en ligne ?",
+          a: "Pour consulter ou saisir des données simples, un tableur partagé en ligne ou un formulaire relié au fichier suffit. Si vous avez besoin d'écrans distincts selon les personnes, de règles qui refusent les mauvaises saisies, ou d'un lien avec vos autres outils, c'est le moment où une application web vaut la peine d'être construite.",
         },
         {
           q: "Comment commencer ?",
@@ -1004,6 +1038,20 @@ export const pagesFr: LocalePages = {
           ],
         },
         {
+          h2: "ERP sur mesure : ce que l'expression veut dire",
+          body: [
+            "Quand on cherche un « ERP sur mesure » ou un « ERP personnalisé », on désigne en général l'une de deux choses. Soit un ERP du marché que l'on paramètre et complète pour qu'il colle à son métier. Soit un système construit de zéro pour son propre processus. Ce sont deux projets très différents, qui n'ont ni le même coût ni les mêmes risques.",
+            "Construire un ERP complet de zéro est rarement raisonnable pour une entreprise de 20 à 200 personnes : la comptabilité, la paie et la conformité existent déjà, et bien faites. Ce qui se justifie, c'est de construire seulement la partie qui vous est propre (commandes, interventions, planning, stock) et de la relier à la comptabilité que vous gardez. C'est ce que nous appelons un système sur mesure à côté de vos outils.",
+          ],
+        },
+        {
+          h2: "Comment choisir un ERP pour une PME",
+          body: [
+            "Partez de vos processus, pas de la liste de fonctions du fournisseur. Décrivez en une page comment une commande, une intervention ou un achat circule chez vous, puis demandez à chaque éditeur de vous le montrer sur vos propres cas, pas sur sa démo standard.",
+            "Regardez ensuite le coût total plutôt que la licence : abonnement par utilisateur ou par module, paramétrage, formation, intégrations, et ce que coûte chaque évolution ensuite. Pour comprendre ce qui fait varier le prix d'un système sur mesure, notre guide sur le coût d'un logiciel sur mesure détaille les trois postes.",
+          ],
+        },
+        {
           h2: "Les questions à poser avant d'acheter un ERP",
           body: [
             "Qui le personnalise, et combien coûte un changement ? Peut-on exporter toutes nos données si nous partons ? Au nom de qui sont les comptes ? Combien de temps avant que l'équipe l'utilise vraiment ? Et lesquels de nos tableurs resteraient nécessaires après le lancement ?",
@@ -1027,6 +1075,18 @@ export const pagesFr: LocalePages = {
         {
           q: "Comment commencer ?",
           a: "Avec un Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Il montre à quoi ressemblerait votre propre système à côté des outils que vous gardez, avant de vous engager.",
+        },
+        {
+          q: "Qu'est-ce qu'un ERP sur mesure ?",
+          a: "L'expression désigne soit un ERP du marché paramétré et complété pour votre métier, soit un système construit pour votre propre processus. Pour une entreprise de 20 à 200 personnes, la seconde voie fonctionne mieux quand elle ne recrée pas la comptabilité : le système sur mesure gère ce qui vous est propre et se relie à l'outil que vous gardez.",
+        },
+        {
+          q: "Combien coûte un ERP pour une PME ?",
+          a: "Cela dépend de l'éditeur, du nombre d'utilisateurs ou de modules, du paramétrage, de la formation et des intégrations, puis des évolutions. Comparez le coût total sur plusieurs années, pas seulement la licence. Un prix donné avant que quelqu'un ait regardé vos processus est une estimation au hasard.",
+        },
+        {
+          q: "Comment compléter un ERP existant avec du sur mesure ?",
+          a: "On garde l'ERP pour ce qu'il fait bien, comme la comptabilité, et l'on construit à côté le système qui gère votre processus propre, relié à l'ERP par ses échanges de données. Le Blueprint Sprint (deux semaines, 300 €) permet de voir à quoi cela ressemblerait avant de vous engager.",
         },
       ],
     },

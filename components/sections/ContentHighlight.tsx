@@ -18,11 +18,18 @@ const SCHEMA_HUE: Record<string, string> = {
 // target small-business owners), so skip pages whose card summary lists them.
 const noPrice = (p: { metaDescription: string }) => !/€/.test(p.metaDescription);
 
+const FEATURED_GUIDE = "turn-excel-spreadsheet-into-web-app";
+
 // Pick a handful of representative published pages across sections.
 function getFeatured() {
+  const guides = getPublishedPages("guides");
+  // The Excel-to-web-app guide is the guide with the most search demand
+  // (Search Console, Dec 2026): give it the homepage link, then fall back.
+  const pinned = guides.find((p) => p.slug === FEATURED_GUIDE);
+  const guide = pinned && noPrice(pinned) ? [pinned] : guides.filter(noPrice).slice(0, 1);
   const all = [
     ...getPublishedPages("frameworks").filter(noPrice).slice(0, 1),
-    ...getPublishedPages("guides").filter(noPrice).slice(0, 1),
+    ...guide,
     ...getPublishedPages("showcases").filter(noPrice).slice(0, 1),
     ...getPublishedPages("intelligence").filter(noPrice).slice(0, 1),
   ];

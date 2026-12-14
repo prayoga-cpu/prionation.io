@@ -6,7 +6,12 @@ export const routing = defineRouting({
   locales: ['en', 'fr', 'id'],
  
   // Used when no locale matches
-  defaultLocale: 'en'
+  defaultLocale: 'en',
+
+  // Every page already declares its own hreflang set (incl. x-default → /en/…)
+  // in generateMetadata. The middleware's Link header would add a second,
+  // conflicting x-default (/guides/… with no locale), so it is switched off.
+  alternateLinks: false
 });
  
 // Lightweight wrappers around Next.js' navigation APIs

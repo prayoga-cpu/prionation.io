@@ -337,7 +337,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -346,6 +346,7 @@ export const pages: PageMeta[] = [
       "custom business software price small business",
     ],
     interlinkTo: [
+      "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/fixed-price-vs-hourly-custom-software",
       "/guides/scope-system-to-replace-spreadsheets",
       "/showcases/expeditop",
@@ -362,7 +363,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "HowTo",
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.8,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -371,6 +372,7 @@ export const pages: PageMeta[] = [
       "custom software requirements small business",
     ],
     interlinkTo: [
+      "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/custom-operations-system-cost",
       "/frameworks/8-week-build-readiness-checklist",
       "/showcases/epidom",
@@ -465,7 +467,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -474,6 +476,7 @@ export const pages: PageMeta[] = [
       "jasa pembuatan software custom",
     ],
     interlinkTo: [
+      "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/custom-operations-system-cost",
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/showcases/epidom",
@@ -484,14 +487,14 @@ export const pages: PageMeta[] = [
     slug: "turn-excel-spreadsheet-into-web-app",
     section: "guides",
     status: "published",
-    seoTitle: "Turn an Excel spreadsheet into a web app · PRIONATION",
+    seoTitle: "Excel to web app: 3 ways, and what to move first · PRIONATION",
     metaDescription:
-      "What changes when a spreadsheet becomes a web app, the three ways to do it, and what to move first. Starts with a €300 sprint.",
-    ogTitle: "Turn an Excel spreadsheet into a web app · PRIONATION",
+      "Excel to web app: the signs your spreadsheet has outgrown Excel, three ways to turn it into a web app, and what to move first.",
+    ogTitle: "Excel to web app: 3 ways, and what to move first · PRIONATION",
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -516,7 +519,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -525,6 +528,7 @@ export const pages: PageMeta[] = [
       "apa itu MVP",
     ],
     interlinkTo: [
+      "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/custom-operations-system-cost",
       "/guides/scope-system-to-replace-spreadsheets",
       "/showcases/epidom",
@@ -541,7 +545,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -550,6 +554,7 @@ export const pages: PageMeta[] = [
       "ERP untuk UMKM",
     ],
     interlinkTo: [
+      "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/custom-software-for-small-business",
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/showcases/epidom",
