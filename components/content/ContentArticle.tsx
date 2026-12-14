@@ -5,7 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/analytics/events";
 import { Icon } from "../icons";
-import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/site";
+import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID, TEAM } from "@/lib/seo/site";
 import { SHOWCASE_IMAGES } from "@/lib/content/pages";
 import type { PageSection, SchemaType } from "@/lib/content/pages";
 import type { RelatedLink } from "@/lib/content/meta";
@@ -119,6 +119,9 @@ export function ContentArticle({
   const ui = UI[hubLocale(locale)];
   const sectionLabel = HUBS[hubLocale(locale)][section].label;
   const shownDate = dateModified ?? datePublished;
+  // The founder leads every project and signs the articles (public on the
+  // homepage team section and in the Organization JSON-LD).
+  const author = TEAM[0];
 
   // Active interlinks for this locale, minus any self-link to the current page.
   const interlinks = INTERLINKS.map((l) => ({
@@ -159,7 +162,14 @@ export function ContentArticle({
     // The publisher logo lives on that single Organization node; engines merge
     // the @id-matched blocks across the page into one entity.
     isPartOf: { "@id": WEBSITE_ID },
-    author: { "@id": ORGANIZATION_ID },
+    author: {
+      "@type": "Person",
+      name: author.name,
+      jobTitle: author.jobTitle,
+      url: author.linkedin,
+      sameAs: [author.linkedin],
+      worksFor: { "@id": ORGANIZATION_ID },
+    },
     publisher: { "@id": ORGANIZATION_ID },
   };
 
@@ -228,7 +238,11 @@ export function ContentArticle({
             {/* Visible freshness + who wrote it (matches dateModified / author in the JSON-LD). */}
             {shownDate && (
               <p className="text-[12px] text-muted font-sans -mt-3 mb-5 sm:mb-6">
-                {ui.updated} <time dateTime={shownDate}>{formatDay(shownDate, locale)}</time> · {ui.byTeam}
+                {ui.updated} <time dateTime={shownDate}>{formatDay(shownDate, locale)}</time> · {ui.by}{" "}
+                <a href={author.linkedin} target="_blank" rel="noopener noreferrer author" className="text-soft underline decoration-line-soft underline-offset-2 hover:text-white">
+                  {author.name}
+                </a>
+                , {ui.founder}
               </p>
             )}
 
@@ -365,8 +379,19 @@ export function ContentArticle({
               </div>
             </div>
 
+            {/* About the author: a named, real person behind the article. */}
+            <aside aria-label={ui.aboutAuthor} className="mt-10 sm:mt-14 border-t border-line-soft pt-5 sm:pt-6">
+              <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-2">{ui.aboutAuthor}</div>
+              <p className="text-soft text-[13px] sm:text-[14px] leading-[1.7] m-0">
+                {ui.authorBio}{" "}
+                <a href={author.linkedin} target="_blank" rel="noopener noreferrer author" className="text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent">
+                  LinkedIn
+                </a>
+              </p>
+            </aside>
+
             {/* CTA */}
-            <div className="mt-12 sm:mt-20 bg-card border border-accent/30 rounded-[24px] p-5 sm:p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
+            <div className="mt-8 sm:mt-12 bg-card border border-accent/30 rounded-[24px] p-5 sm:p-8 md:p-10 text-center bg-[radial-gradient(circle_at_50%_0%,rgba(88,101,242,0.1)_0%,transparent_70%)]">
               <h2 className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] mb-3">
                 {common("ctaTitle")}
               </h2>

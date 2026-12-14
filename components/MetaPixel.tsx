@@ -5,8 +5,10 @@ import { usePathname, useSearchParams } from "next/navigation";
 import Script from "next/script";
 import { captureAttribution } from "@/lib/analytics/attribution";
 import { usePixelAllowed } from "@/lib/analytics/consent";
+import { META_PIXEL_ENABLED } from "@/lib/analytics/meta";
 
-const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+// Off while no Meta ads run: see lib/analytics/meta.ts.
+const pixelId = META_PIXEL_ENABLED ? process.env.NEXT_PUBLIC_META_PIXEL_ID : undefined;
 
 export default function MetaPixel() {
   const pathname = usePathname();

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.1";
+export const CURRENT_VERSION = "3.30.2";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.2",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Meta Pixel switched off, and articles signed by their author",
+    items: [
+      "The Meta Pixel and the server-side Meta events are switched off while no Facebook or Instagram ads run. One setting turns them back on before the next campaign. The site no longer sets any third-party cookies.",
+      "The cookie banner and the privacy policy now describe only what is in use: Google Analytics, and the Meta Pixel only when ads run.",
+      "Guides, case studies and tools show their author, Darwin Prayoga, founder, with a short note about him and a link to his LinkedIn, and the article data names him as the author.",
+    ],
+  },
   {
     version: "3.30.1",
     bump: "patch",

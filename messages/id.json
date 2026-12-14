@@ -905,6 +905,8 @@
     "label": "Persetujuan cookie",
     "body": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan) dan piksel Meta (pengukuran iklan Facebook dan Instagram kami).",
     "body_clarity": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan), Microsoft Clarity (cara halaman digunakan) dan piksel Meta (pengukuran iklan Facebook dan Instagram kami).",
+    "body_nometa": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan).",
+    "body_clarity_nometa": "Dengan persetujuan Anda, kami menggunakan Google Analytics (statistik kunjungan) dan Microsoft Clarity (cara halaman digunakan).",
     "decline": "Tolak",
     "accept": "Terima",
     "more": "Kebijakan privasi",

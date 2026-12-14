@@ -7,6 +7,7 @@
 // Inert unless META_CAPI_ACCESS_TOKEN is set, and the caller only invokes it
 // when the visitor has allowed advertising measurement (see the intake route).
 
+import { META_PIXEL_ENABLED } from "./meta";
 import { createHash } from "node:crypto";
 
 const GRAPH_VERSION = "v27.0";
@@ -36,7 +37,8 @@ export type MetaLead = {
 };
 
 export function metaCapiEnabled(): boolean {
-  return Boolean(process.env.META_CAPI_ACCESS_TOKEN && process.env.NEXT_PUBLIC_META_PIXEL_ID);
+  // Same switch as the browser Pixel (lib/analytics/meta.ts).
+  return META_PIXEL_ENABLED && Boolean(process.env.META_CAPI_ACCESS_TOKEN && process.env.NEXT_PUBLIC_META_PIXEL_ID);
 }
 
 /** The request body for one Lead event. Exported for the unit test. */

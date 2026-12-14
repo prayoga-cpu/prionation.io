@@ -33,15 +33,15 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
       {
         h: "Analytics & cookies",
         blocks: [
-          { p: "We use Google Analytics 4 to measure how the site is used, and the Meta Pixel to measure and improve our Facebook and Instagram ads. Both set cookies. We also use Vercel Analytics and our own first-party counters, which set no cookies (see below)." },
-          { p: "If you visit from the EEA (including France's overseas departments), the UK, or Switzerland, neither Google Analytics nor the Meta Pixel loads until you accept via the banner, and nothing is sent to Google or Meta if you refuse. Elsewhere they are enabled by default. You can change your choice at any time with the \"Cookie settings\" link at the bottom of every page." },
+          { p: "We use Google Analytics 4 to measure how the site is used; it sets cookies. When we run Facebook or Instagram ads, we may also use the Meta Pixel to measure them, which also sets cookies. We also use Vercel Analytics and our own first-party counters, which set no cookies (see below)." },
+          { p: "If you visit from the EEA (including France's overseas departments), the UK, or Switzerland, neither Google Analytics nor the Meta Pixel (when we use it) loads until you accept via the banner, and nothing is sent to Google or Meta if you refuse. Elsewhere they are enabled by default. You can change your choice at any time with the \"Cookie settings\" link at the bottom of every page." },
           { p: "We may also use Microsoft Clarity, which records how pages are used (clicks, scrolling, anonymised session replays, with what you type into forms masked) so we can fix what is confusing. It follows the same rule: in the regions above it loads only after you accept. Where advertising measurement is allowed, an enquiry you send may also be reported to Meta from our server, with your email address and phone number hashed (SHA-256) before they leave us, so that Meta counts the enquiry once." },
           { p: "Cookies and local storage we use:" },
           {
             list: [
               "pn_consent — remembers your cookie choice (functional).",
               "pn_eu — your broad region, used only to decide whether the consent banner is required (functional).",
-              "Google Analytics cookies (audience measurement) and Meta cookies (advertising measurement) — set only after consent where consent is required.",
+              "Google Analytics cookies (audience measurement) and, when we run ads, Meta cookies (advertising measurement) — set only after consent where consent is required.",
               "Marketing attribution (UTM parameters, referrer, landing page) is held in your browser's session storage so we can understand which channel an inquiry came from. Where consent is required, it is stored only after you accept. It is cleared when you close the tab.",
             ],
           },
@@ -123,15 +123,15 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
       {
         h: "Analyse d'audience & cookies",
         blocks: [
-          { p: "Nous utilisons Google Analytics 4 pour mesurer l'audience du site, et le pixel Meta pour mesurer et améliorer nos publicités Facebook et Instagram. Tous deux déposent des cookies. Nous utilisons aussi Vercel Analytics et nos propres compteurs internes, qui ne déposent aucun cookie (voir ci-dessous)." },
-          { p: "Si vous nous consultez depuis l'EEE (départements et régions d'outre-mer compris), le Royaume-Uni ou la Suisse, ni Google Analytics ni le pixel Meta ne se chargent tant que vous n'avez pas accepté via la bannière, et rien n'est envoyé à Google ou à Meta si vous refusez. Ailleurs, ils sont activés par défaut. Vous pouvez modifier votre choix à tout moment avec le lien « Gérer les cookies » en bas de chaque page." },
+          { p: "Nous utilisons Google Analytics 4 pour mesurer l'audience du site ; il dépose des cookies. Lorsque nous diffusons des publicités Facebook ou Instagram, nous pouvons aussi utiliser le pixel Meta pour les mesurer, qui dépose lui aussi des cookies. Nous utilisons aussi Vercel Analytics et nos propres compteurs internes, qui ne déposent aucun cookie (voir ci-dessous)." },
+          { p: "Si vous nous consultez depuis l'EEE (départements et régions d'outre-mer compris), le Royaume-Uni ou la Suisse, ni Google Analytics ni le pixel Meta (lorsque nous l'utilisons) ne se chargent tant que vous n'avez pas accepté via la bannière, et rien n'est envoyé à Google ou à Meta si vous refusez. Ailleurs, ils sont activés par défaut. Vous pouvez modifier votre choix à tout moment avec le lien « Gérer les cookies » en bas de chaque page." },
           { p: "Nous pouvons aussi utiliser Microsoft Clarity, qui enregistre la façon dont les pages sont utilisées (clics, défilement, rediffusions de session anonymisées, la saisie dans les formulaires étant masquée) afin de corriger ce qui prête à confusion. La même règle s'applique : dans les régions ci-dessus, il ne se charge qu'après votre accord. Lorsque la mesure publicitaire est autorisée, une demande que vous envoyez peut aussi être signalée à Meta depuis notre serveur, votre adresse e-mail et votre numéro de téléphone étant hachés (SHA-256) avant de quitter nos systèmes, afin que Meta ne compte la demande qu'une fois." },
           { p: "Cookies et stockage local que nous utilisons :" },
           {
             list: [
               "pn_consent — mémorise votre choix concernant les cookies (fonctionnel).",
               "pn_eu — votre région générale, utilisée uniquement pour déterminer si la bannière de consentement est requise (fonctionnel).",
-              "Cookies Google Analytics (mesure d'audience) et Meta (mesure publicitaire) — déposés uniquement après consentement lorsque celui-ci est requis.",
+              "Cookies Google Analytics (mesure d'audience) et, lorsque nous diffusons des publicités, Meta (mesure publicitaire) — déposés uniquement après consentement lorsque celui-ci est requis.",
               "L'attribution marketing (paramètres UTM, référent, page d'arrivée) est conservée dans le stockage de session de votre navigateur afin de comprendre par quel canal une demande nous est parvenue. Lorsque le consentement est requis, elle n'est enregistrée qu'après votre accord. Elle est effacée à la fermeture de l'onglet.",
             ],
           },
@@ -213,15 +213,15 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
       {
         h: "Analitik & cookie",
         blocks: [
-          { p: "Kami menggunakan Google Analytics 4 untuk mengukur penggunaan situs, dan Meta Pixel untuk mengukur serta meningkatkan iklan Facebook dan Instagram kami. Keduanya menyetel cookie. Kami juga menggunakan Vercel Analytics dan penghitung internal kami sendiri, yang tidak menyetel cookie (lihat di bawah)." },
-          { p: "Jika Anda mengunjungi dari EEA (termasuk wilayah seberang laut Prancis), Inggris (UK), atau Swiss, Google Analytics dan Meta Pixel tidak dimuat sampai Anda menyetujui melalui banner, dan tidak ada data yang dikirim ke Google atau Meta jika Anda menolak. Di wilayah lain, keduanya aktif secara default. Anda dapat mengubah pilihan kapan saja melalui tautan \"Pengaturan cookie\" di bagian bawah setiap halaman." },
+          { p: "Kami menggunakan Google Analytics 4 untuk mengukur penggunaan situs; layanan ini menyetel cookie. Saat kami menjalankan iklan Facebook atau Instagram, kami juga dapat menggunakan Meta Pixel untuk mengukurnya, yang juga menyetel cookie. Kami juga menggunakan Vercel Analytics dan penghitung internal kami sendiri, yang tidak menyetel cookie (lihat di bawah)." },
+          { p: "Jika Anda mengunjungi dari EEA (termasuk wilayah seberang laut Prancis), Inggris (UK), atau Swiss, Google Analytics dan Meta Pixel (saat kami menggunakannya) tidak dimuat sampai Anda menyetujui melalui banner, dan tidak ada data yang dikirim ke Google atau Meta jika Anda menolak. Di wilayah lain, keduanya aktif secara default. Anda dapat mengubah pilihan kapan saja melalui tautan \"Pengaturan cookie\" di bagian bawah setiap halaman." },
           { p: "Kami juga dapat menggunakan Microsoft Clarity, yang merekam cara halaman digunakan (klik, guliran, tayangan ulang sesi yang dianonimkan, dengan isian formulir disamarkan) agar kami dapat memperbaiki bagian yang membingungkan. Aturan yang sama berlaku: di wilayah di atas, Clarity hanya dimuat setelah Anda menyetujui. Jika pengukuran iklan diizinkan, permintaan yang Anda kirim juga dapat dilaporkan ke Meta dari server kami, dengan alamat email dan nomor telepon yang di-hash (SHA-256) sebelum dikirim, agar Meta menghitung permintaan itu satu kali." },
           { p: "Cookie dan penyimpanan lokal yang kami gunakan:" },
           {
             list: [
               "pn_consent — mengingat pilihan cookie Anda (fungsional).",
               "pn_eu — wilayah umum Anda, hanya digunakan untuk menentukan apakah banner persetujuan diperlukan (fungsional).",
-              "Cookie Google Analytics (pengukuran audiens) dan Meta (pengukuran iklan) — disetel hanya setelah persetujuan jika persetujuan diperlukan.",
+              "Cookie Google Analytics (pengukuran audiens) dan, saat kami menjalankan iklan, Meta (pengukuran iklan) — disetel hanya setelah persetujuan jika persetujuan diperlukan.",
               "Atribusi pemasaran (parameter UTM, perujuk, halaman pendaratan) disimpan di penyimpanan sesi browser Anda agar kami memahami dari saluran mana sebuah permintaan berasal. Jika persetujuan diperlukan, data ini baru disimpan setelah Anda menyetujui. Data ini terhapus saat Anda menutup tab.",
             ],
           },

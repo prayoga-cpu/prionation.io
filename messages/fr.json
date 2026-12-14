@@ -905,6 +905,8 @@
     "label": "Consentement aux cookies",
     "body": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite) et le pixel Meta (mesure de nos publicités Facebook et Instagram).",
     "body_clarity": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite), Microsoft Clarity (utilisation des pages) et le pixel Meta (mesure de nos publicités Facebook et Instagram).",
+    "body_nometa": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite).",
+    "body_clarity_nometa": "Avec votre accord, nous utilisons Google Analytics (statistiques de visite) et Microsoft Clarity (utilisation des pages).",
     "decline": "Refuser",
     "accept": "Accepter",
     "more": "Politique de confidentialité",

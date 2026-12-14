@@ -155,7 +155,10 @@ export const UI: Record<
     onThisPage: string;
     summary: string;
     updated: string;
-    byTeam: string;
+    by: string;
+    founder: string;
+    aboutAuthor: string;
+    authorBio: string;
     otherGuides: string;
     sidebarCta: string;
     share: string;
@@ -175,7 +178,10 @@ export const UI: Record<
     onThisPage: "On this page",
     summary: "In short",
     updated: "Updated",
-    byTeam: "By the PRIONATION team",
+    by: "By",
+    founder: "founder",
+    aboutAuthor: "About the author",
+    authorBio: "Darwin Prayoga founded PRIONATION and leads every project himself. The team has shipped more than 20 systems in 2026, including Epidom, the POS that 12 cafés, bakeries and restaurants use every day.",
     otherGuides: "More guides",
     sidebarCta: "A blueprint and a working demo in 2 weeks.",
     share: "Share",
@@ -194,7 +200,10 @@ export const UI: Record<
     onThisPage: "Sur cette page",
     summary: "En bref",
     updated: "Mis à jour le",
-    byTeam: "Par l'équipe PRIONATION",
+    by: "Par",
+    founder: "fondateur",
+    aboutAuthor: "L'auteur",
+    authorBio: "Darwin Prayoga a fondé PRIONATION et dirige lui-même chaque projet. L'équipe a livré plus de 20 systèmes en 2026, dont Epidom, la caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
     otherGuides: "Autres guides",
     sidebarCta: "Un plan et une démo fonctionnelle en 2 semaines.",
     share: "Partager",
@@ -213,7 +222,10 @@ export const UI: Record<
     onThisPage: "Di halaman ini",
     summary: "Ringkasnya",
     updated: "Diperbarui",
-    byTeam: "Oleh tim PRIONATION",
+    by: "Oleh",
+    founder: "pendiri",
+    aboutAuthor: "Tentang penulis",
+    authorBio: "Darwin Prayoga mendirikan PRIONATION dan memimpin sendiri setiap proyek. Timnya telah merilis lebih dari 20 sistem pada 2026, termasuk Epidom, aplikasi kasir yang dipakai setiap hari oleh 12 kafe, toko roti, dan restoran.",
     otherGuides: "Panduan lainnya",
     sidebarCta: "Blueprint dan demo yang berfungsi dalam 2 minggu.",
     share: "Bagikan",
