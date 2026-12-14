@@ -359,94 +359,180 @@ export const pagesEn: LocalePages = {
 
   guides: {
     "custom-operations-system-cost": {
-      navLabel: "What a custom system costs",
-      seoTitle: "How much does custom software cost? The 3 bills to expect · PRIONATION",
-      metaDescription:
-        "What you pay for in custom business software, what pushes the price up, what you pay after launch, and how to get a fixed price first. Start with a €300 sprint.",
-      badge: "Guide · Cost",
-      tldr: "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before.",
-      h1: "What custom software costs: a custom operations system, explained",
-      intro: [
+      "navLabel": "What a custom system costs",
+      "seoTitle": "How much does custom software cost? The 3 bills to expect · PRIONATION",
+      "metaDescription": "What you pay for in custom business software, what pushes the price up, what you pay after launch, and how to get a fixed price first. Start with a €300 sprint.",
+      "badge": "Guide · Cost",
+      "tldr": "There is no honest single price for a custom operations system, because the price depends on how many jobs it handles, how many tools it connects to and the state of your data. You pay for three things: the plan, the first version, and running it afterwards. At PRIONATION the plan is a two-week Blueprint Sprint for €300 that ends with a working demo, and the fixed price for the first version is given after that demo, not before.",
+      "h1": "What custom software costs: a custom operations system, explained",
+      "intro": [
         "If your orders, stock or jobs live in Excel, WhatsApp and a handful of apps, you have probably asked what it would cost to replace them with one system built for your business. Most answers you find are either a range too wide to plan with, or a number from someone who has not seen how you work.",
-        "This guide explains what you are paying for, what makes the price go up or down, what you keep paying after launch, and how to get a number you can rely on before you commit to a build.",
+        "This guide explains what you are paying for, what makes the price go up or down, what you keep paying after launch, and how to get a number you can rely on before you commit to a build."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "The three things you pay for",
-          body: [
+          "h2": "The three things you pay for",
+          "body": [
             "A custom system has three costs, and they arrive at different times. The first is the plan: someone has to understand how your business runs today and decide what the system should do. The second is the first version: the system is built, connected to your tools and put in front of your team. The third is running it: hosting, the services it uses, and changes as your business grows.",
             "Most bad surprises come from mixing these up. A low build price can hide a plan nobody wrote, or a monthly fee that never ends. Ask for the three costs one by one.",
-            "At PRIONATION they are separate steps. The Blueprint Sprint is €300 for two weeks and gives you a blueprint, a roadmap and a working demo. The MVP Launch takes one month at a fixed price that you get after the demo. The Development Partner step runs three to six months and is billed monthly.",
-          ],
+            "At PRIONATION they are separate steps. The Blueprint Sprint is €300 for two weeks and gives you a blueprint, a roadmap and a working demo. The MVP Launch takes one month at a fixed price that you get after the demo. The Development Partner step runs three to six months and is billed monthly."
+          ]
         },
         {
-          h2: "What makes the price go up or down",
-          body: [
+          "h2": "What makes the price go up or down",
+          "body": [
             "The number of jobs the system handles matters most. A system that takes an order from the first message to the invoice is one job. Add stock, staff schedules and reports, and it becomes four. Each job has its own screens, rules and exceptions.",
             "The tools it has to connect to come next. Connecting to a payment service or an accounting tool that is built for it is usually simple. Connecting to an old tool that was never meant to share its data takes longer, and nobody knows how long until they have tried.",
             "The state of your data is the third factor. Five years of orders in one clean sheet is easy to move. The same orders spread across many files, each with its own columns, need cleaning first. This is normal, and it is work that has to be counted.",
             "Last come the people. A system used by the owner and two office staff is simpler than one where drivers, managers and customers each see different things on different devices.",
+            "The table puts these four factors side by side, with a fifth that hides in most projects: the exceptions to your rules."
           ],
+          "table": {
+            "head": [
+              "Factor",
+              "The price goes up when",
+              "The price goes down when"
+            ],
+            "rows": [
+              [
+                "Jobs the system runs",
+                "It covers orders, stock, staff rotas and reports at once",
+                "The first version runs one job from start to finish"
+              ],
+              [
+                "Tools to connect",
+                "An old tool was never built to share its data",
+                "Your payment and accounting tools are built to connect"
+              ],
+              [
+                "State of your data",
+                "Years of records are spread across many files with different columns",
+                "Your records sit in one clean sheet"
+              ],
+              [
+                "People and devices",
+                "Drivers, managers and customers each see different screens",
+                "The owner and two office staff use it"
+              ],
+              [
+                "Rules and exceptions",
+                "Each customer has its own prices, approvals or tax cases",
+                "The same rules apply to most orders"
+              ]
+            ]
+          }
         },
         {
-          h2: "What you keep paying after launch",
-          body: [
+          "h2": "What you keep paying after launch",
+          "body": [
             "A system that is yours still has running costs. There is hosting, which is the computer it runs on. There are the services it uses, such as payments, text messages or AI, and these usually charge by use. And there is the time of whoever fixes and improves it.",
             "The important question is whose name these accounts are in. If they are in your name, you see every bill and you can change supplier. If they are in your developer's name, you pay whatever they decide to charge, and leaving means starting again. With PRIONATION your code, your accounts and all logins are handed over.",
             "Support after launch should be a choice. Our Development Partner step covers support, fixes from your feedback and new features, month by month. You can also run the system with your own team.",
-          ],
+            "Ask for these running costs in writing, one line each: hosting, paid services, and the hours of support included each month. A monthly figure with no breakdown is hard to compare and hard to leave."
+          ]
         },
         {
-          h2: "Custom system, off-the-shelf app, or more admin staff",
-          body: [
+          "h2": "Custom system, off-the-shelf app, or more admin staff",
+          "body": [
             "These are the three ways owners usually solve the problem, and each has a different cost shape. More admin staff is a salary every month, and the mistakes that come from typing the same data twice stay. An off-the-shelf app is a monthly fee, often per user, that grows as your team grows. A custom system costs more at the start and less to run.",
             "An off-the-shelf app is the right choice when your process is the same as everyone else's. Payroll and accounting are good examples: buy them. A custom system earns its cost when the way you work is what makes your business different, and every ready-made app forces your team to work around it. When that happens, the team quietly goes back to Excel and you pay for both.",
-            "A custom system also does not have to replace everything. A good first version keeps the tools that work, such as your accounting tool, and connects to them.",
-          ],
+            "A custom system also does not have to replace everything. A good first version keeps the tools that work, such as your accounting tool, and connects to them."
+          ]
         },
         {
-          h2: "Why a price without a demo is a guess",
-          body: [
+          "h2": "Why a price without a demo is a guess",
+          "body": [
             "Anyone who gives you a fixed build price after one call is guessing. They have not seen your data, they have not tried to connect to your tools, and they do not yet know which of your rules have exceptions. Either the guess includes a large margin for what they do not know, or the price will change once the work starts.",
             "This is the reason the Blueprint Sprint exists. In week one we map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click. The fixed price for the MVP Launch is based on that, so there are no surprises.",
-            "The sprint costs €300, paid half to start and half when the demo is ready. The €300 counts toward your MVP if you continue. If you stop, you keep the blueprint, the roadmap and the demo. Today 62% of Blueprint Sprints become an MVP Launch.",
-          ],
+            "The sprint costs €300, paid half to start and half when the demo is ready. The €300 counts toward your MVP if you continue. If you stop, you keep the blueprint, the roadmap and the demo. Today 62% of Blueprint Sprints become an MVP Launch."
+          ]
         },
         {
-          h2: "How to compare two quotes",
-          body: [
+          "h2": "How to compare two quotes",
+          "body": [
             "Two quotes for the same project often describe different things. One covers a first version your team can use. The other covers screens with no real data behind them. Comparing the totals tells you nothing until both developers price the same thing.",
             "Write one page that says what the system must do, and send the same page to each developer. Then check what each price includes: moving your existing data, connecting your tools, training your team, and handing over the code and the logins.",
-            "A quote far below the others is usually missing one of these. Ask which one before you sign.",
+            "A quote far below the others is usually missing one of these. Ask which one before you sign."
           ],
-        },
+          "table": {
+            "head": [
+              "Line in the quote",
+              "What to ask",
+              "Warning sign"
+            ],
+            "rows": [
+              [
+                "Scope",
+                "Which jobs does the first version run from start to finish?",
+                "A list of screens with no job described"
+              ],
+              [
+                "Data transfer",
+                "Who moves our existing data, and how are the totals checked?",
+                "Not mentioned, or “you can re-enter it”"
+              ],
+              [
+                "Connections",
+                "Which tools does it connect to, and has anyone tried yet?",
+                "“Integrations” with no tool named"
+              ],
+              [
+                "Training and launch",
+                "Who trains the team, and when?",
+                "The work ends when the code is delivered"
+              ],
+              [
+                "Ownership",
+                "In whose name are the code, hosting and logins?",
+                "The accounts stay in the developer's name"
+              ],
+              [
+                "Running costs",
+                "What do we pay each month after launch, line by line?",
+                "One monthly figure with no breakdown"
+              ]
+            ]
+          }
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "How much does a custom operations system cost?",
-          a: "It depends on how many jobs the system handles, how many tools it connects to and the state of your data, so a price given before anyone has looked at these is a guess. At PRIONATION you start with a two-week Blueprint Sprint for €300 that ends with a working demo, and you get a fixed price for the first version after that demo.",
+          "q": "How much does a custom operations system cost?",
+          "a": "It depends on how many jobs the system handles, how many tools it connects to and the state of your data, so a price given before anyone has looked at these is a guess. At PRIONATION you start with a two-week Blueprint Sprint for €300 that ends with a working demo, and you get a fixed price for the first version after that demo."
         },
         {
-          q: "Is a custom system more expensive than an off-the-shelf app?",
-          a: "At the start, usually yes. Over time it depends: an off-the-shelf app charges a monthly fee, often per user, for as long as you use it, while a custom system costs more to build and less to run. If a ready-made app fits how you work, buy it. Build your own when your team keeps working around the app in Excel.",
+          "q": "Is a custom system more expensive than an off-the-shelf app?",
+          "a": "At the start, usually yes. Over time it depends: an off-the-shelf app charges a monthly fee, often per user, for as long as you use it, while a custom system costs more to build and less to run. If a ready-made app fits how you work, buy it. Build your own when your team keeps working around the app in Excel."
         },
         {
-          q: "What do we pay after the system is live?",
-          a: "Hosting, the services the system uses such as payments or messages, and the time of whoever maintains it. With PRIONATION these accounts are in your name, so you see every bill. Ongoing support is the Development Partner step, billed monthly for three to six months, and it is optional.",
+          "q": "What do we pay after the system is live?",
+          "a": "Hosting, the services the system uses such as payments or messages, and the time of whoever maintains it. With PRIONATION these accounts are in your name, so you see every bill. Ongoing support is the Development Partner step, billed monthly for three to six months, and it is optional."
         },
         {
-          q: "Can we start small?",
-          a: "Yes. A good first version handles one job from start to finish, such as an order from the first message to the invoice, and keeps the tools that already work. The Blueprint Sprint is the smallest step: €300 and two weeks for a blueprint, a roadmap and a working demo.",
+          "q": "Can we start small?",
+          "a": "Yes. A good first version handles one job from start to finish, such as an order from the first message to the invoice, and keeps the tools that already work. The Blueprint Sprint is the smallest step: €300 and two weeks for a blueprint, a roadmap and a working demo."
         },
         {
-          q: "What happens if we stop after the Blueprint Sprint?",
-          a: "You keep the blueprint, the roadmap and the demo, and you owe nothing more. If you continue, the €300 counts toward your MVP.",
+          "q": "What happens if we stop after the Blueprint Sprint?",
+          "a": "You keep the blueprint, the roadmap and the demo, and you owe nothing more. If you continue, the €300 counts toward your MVP."
         },
         {
-          q: "Who owns the system at the end?",
-          a: "You do. Your code, your accounts and all logins are handed over, so you can run it with your own team, keep us as your Development Partner, or move to another developer.",
+          "q": "Who owns the system at the end?",
+          "a": "You do. Your code, your accounts and all logins are handed over, so you can run it with your own team, keep us as your Development Partner, or move to another developer."
         },
-      ],
+        {
+          "q": "Is the day rate a good way to compare quotes?",
+          "a": "Not on its own. A lower day rate over more days can cost more than a higher rate over fewer days, and the number of days is exactly what nobody can check before seeing your data. Compare what each quote covers: a fixed price given after a working demo tells you more than any rate."
+        },
+        {
+          "q": "Should we pay a fixed price or by the hour?",
+          "a": "A fixed price suits a scoped first version: you know the cost, and the developer carries the risk of overrunning. Paying by the hour suits open-ended work such as support and small changes after launch. At PRIONATION the first version has a fixed price, given after the Blueprint Sprint demo, and ongoing work is billed monthly."
+        },
+        {
+          "q": "How do we stop the budget from overrunning?",
+          "a": "Scope one job first, see a working demo before agreeing a fixed price, and check progress every week instead of at the end. Most overruns come from work nobody priced: moving the data, connecting an old tool, or exceptions found late. A plan that lists them up front keeps them out of the surprises."
+        }
+      ]
     },
 
     "scope-system-to-replace-spreadsheets": {
@@ -741,84 +827,213 @@ export const pagesEn: LocalePages = {
 
 
     "custom-software-for-small-business": {
-      navLabel: "Custom software for small business",
-      seoTitle: "Custom software for a small business: when it pays off · PRIONATION",
-      metaDescription:
-        "When custom software is worth it for a business of 20 to 200 people, when it is not, what you should receive and what to ask any developer. Start with a €300 sprint.",
-      badge: "Guide · Getting started",
-      tldr: "Custom software for a business of 20 to 200 people is a system built around how you already work: one place for orders, stock, jobs, staff and reports, instead of spreadsheets and too many tools. It is worth it when your way of working is what makes you different. It should come in steps you can stop at, with your code and accounts handed over. At PRIONATION the steps are a two-week Blueprint Sprint for €300, a one-month MVP Launch at a fixed price given after the demo, and an optional Development Partner step.",
-      h1: "Custom software for a business of 20 to 200 people: what you get and how it works",
-      intro: [
+      "navLabel": "Custom software for small business",
+      "seoTitle": "Custom software for a small business: when it pays off · PRIONATION",
+      "metaDescription": "When custom software is worth it for a business of 20 to 200 people, when it is not, what you should receive and what to ask any developer. Start with a €300 sprint.",
+      "badge": "Guide · Getting started",
+      "tldr": "Custom software for a business of 20 to 200 people is a system built around how you already work: one place for orders, stock, jobs, staff and reports, instead of spreadsheets and too many tools. It is worth it when your way of working is what makes you different. It should come in steps you can stop at, with your code and accounts handed over. At PRIONATION the steps are a two-week Blueprint Sprint for €300, a one-month MVP Launch at a fixed price given after the demo, and an optional Development Partner step.",
+      "h1": "Custom software for a business of 20 to 200 people: what you get and how it works",
+      "intro": [
         "If you run a business of 20 to 200 people, you probably have orders, stock, jobs or staff spread across Excel, WhatsApp and a handful of apps. Custom software means one system built around how your business really works. This guide explains what that means, when it is worth it and what to ask before you hire anyone.",
-        "We build these systems, so we say plainly when you do not need one.",
+        "We build these systems, so we say plainly when you do not need one."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "What custom software means at your size",
-          body: [
+          "h2": "What custom software means at your size",
+          "body": [
             "It is not a bigger version of an app. It is a system with your screens, your rules and your data: an order goes from the first message to the invoice, stock updates by itself, and each person sees what they need on their own device.",
             "The people who use it every day are usually your staff, and sometimes your customers or partners. That is why it is built around how they work, not the other way round.",
-            "For scale: in the European Commission's definition, a small enterprise has fewer than 50 staff and a medium-sized one fewer than 250. A business of 20 to 200 people sits across that line, between the tools made for very small firms and those made for large ones.",
-          ],
+            "For scale: in the European Commission's definition, a small enterprise has fewer than 50 staff and a medium-sized one fewer than 250. A business of 20 to 200 people sits across that line, between the tools made for very small firms and those made for large ones."
+          ]
         },
         {
-          h2: "When it is worth it, and when it is not",
-          body: [
+          "h2": "When it is worth it, and when it is not",
+          "body": [
             "It is worth it when your way of working is what makes your business different, and every ready-made app forces your team to work around it. A common sign is that people quietly go back to Excel and you pay for both.",
             "It is not worth it when your process is the same as everyone else's. Payroll and accounting are good examples: buy them. It is also too early if your process still changes every month.",
-            "Many businesses end up with a mix: their own system for the core of the business, connected to standard tools for the rest.",
-          ],
+            "Many businesses end up with a mix: their own system for the core of the business, connected to standard tools for the rest."
+          ]
         },
         {
-          h2: "What you should receive",
-          body: [
+          "h2": "Custom software vs an off-the-shelf app",
+          "body": [
+            "The difference is not quality: it is whose way of working the software follows."
+          ],
+          "table": {
+            "head": [
+              "Aspect",
+              "Off-the-shelf app",
+              "Custom software"
+            ],
+            "rows": [
+              [
+                "Built for",
+                "How most businesses work",
+                "How your business works"
+              ],
+              [
+                "Cost",
+                "A monthly subscription, often per user, for as long as you use it",
+                "More up front, less to run, no per-user fee"
+              ],
+              [
+                "Time to start",
+                "Days",
+                "Weeks: at PRIONATION, two for a plan and a demo, then a month for a first version"
+              ],
+              [
+                "When your process changes",
+                "You wait for the vendor, or work around it",
+                "You change the system"
+              ],
+              [
+                "Who owns it",
+                "The vendor",
+                "You: code, accounts and logins"
+              ],
+              [
+                "Main risk",
+                "The team keeps spreadsheets on the side",
+                "Choosing the wrong builder, or building too early"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Advantages and disadvantages of custom software",
+          "body": [
+            "Most pages list only the advantages. Here are both, so you can weigh them for your own business."
+          ],
+          "table": {
+            "head": [
+              "Advantages",
+              "Disadvantages"
+            ],
+            "rows": [
+              [
+                "Screens and rules follow your process, so the team stops working around the tool",
+                "It costs more up front than a subscription"
+              ],
+              [
+                "One place for orders, stock, jobs and staff instead of several apps",
+                "It needs your time: someone has to explain the work and test it"
+              ],
+              [
+                "No per-user fee as the team grows",
+                "Someone has to maintain it after launch, your team or a developer"
+              ],
+              [
+                "You own the code and data, so you can change developer",
+                "A poor builder or a vague plan can waste the budget, which is why the demo comes first"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What you should receive",
+          "body": [
             "A written plan of what the system does and in what order it will be built. A working system your team can use, not only screens. And everything that makes it yours: the code, the accounts it runs on and all logins.",
-            "If any of these is missing, you are renting a system, not owning one.",
-          ],
+            "If any of these is missing, you are renting a system, not owning one."
+          ]
         },
         {
-          h2: "How it works with PRIONATION",
-          body: [
+          "h2": "How it works with PRIONATION",
+          "body": [
             "Work comes in three steps, and you can stop after any of them. The Blueprint Sprint takes two weeks and costs €300: a blueprint, a roadmap and a working demo. The MVP Launch takes one month at a fixed price that you get after the demo. The Development Partner step runs three to six months and is billed monthly, for support and new features.",
-            "Darwin Prayoga leads every project and a senior team in Bali builds it. Automation and AI do the repetitive work.",
-          ],
+            "Darwin Prayoga leads every project and a senior team in Bali builds it. Automation and AI do the repetitive work."
+          ]
         },
         {
-          h2: "Questions to ask any developer",
-          body: [
+          "h2": "How to choose a custom software company: 7 questions",
+          "body": [
+            "Choosing who builds it matters more than the technology. Ask every company the same seven questions and compare the answers, not only the prices.",
             "Who owns the code and the accounts at the end? What will I see in the first two weeks? A fixed price after what: a call, or a working demo? Who maintains the system after launch, and can I stop after the first step?",
             "The answers tell you more than the price does. A fixed price given after one call is a guess, and a system whose accounts are in the developer's name is hard to leave.",
+            "Companies usually work in one of three ways: a fixed price per project, a day or hourly rate, or a dedicated team paid monthly. A fixed price suits a scoped first version; hourly or monthly work suits what comes after. Our guide on fixed price or hourly work explains when each one protects you."
           ],
+          "table": {
+            "head": [
+              "Question",
+              "A good answer",
+              "A warning sign"
+            ],
+            "rows": [
+              [
+                "Who owns the code, hosting and logins at the end?",
+                "Your company, written in the contract",
+                "“We host it, you just pay monthly”"
+              ],
+              [
+                "What will I see in the first two weeks?",
+                "A written plan and a demo I can try",
+                "Only screen designs or slides"
+              ],
+              [
+                "When do you give a fixed price?",
+                "After seeing our data and trying our tools",
+                "After one call"
+              ],
+              [
+                "Which similar systems have you built, and can I see one?",
+                "A running system or a detailed case study",
+                "Client logos only"
+              ],
+              [
+                "Who does the work, and who is my contact?",
+                "Named people and one steady contact",
+                "An unnamed team and a changing contact"
+              ],
+              [
+                "How is our existing data moved?",
+                "A transfer step, with totals checked against the old file",
+                "“You can re-enter it”"
+              ],
+              [
+                "Can we stop after the first step?",
+                "Yes, and we keep what was made",
+                "A long contract from day one"
+              ]
+            ]
+          }
         },
         {
-          h2: "Examples",
-          body: [
-            "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day. Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform. Both have a full page in our showcases.",
-          ],
-        },
+          "h2": "Examples by type of business",
+          "body": [
+            "What custom software looks like depends on the business. A distributor tracks orders from the first message to delivery and invoice, with stock by warehouse. A café or restaurant group runs the till, stock by recipe and staff rotas across outlets. A field-service company plans jobs, sends technicians their day and collects photos as proof of work. A transport company plans routes and records proof of delivery.",
+            "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day. Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform. Both have a full page in our showcases."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "What is custom software for a small business?",
-          a: "A system built around how your business already works, instead of spreadsheets and several apps. It handles your orders, stock, jobs, staff and reports in one place, with screens and rules that match your process.",
+          "q": "What is custom software for a small business?",
+          "a": "A system built around how your business already works, instead of spreadsheets and several apps. It handles your orders, stock, jobs, staff and reports in one place, with screens and rules that match your process."
         },
         {
-          q: "Is custom software only for large companies?",
-          a: "No. Businesses of 20 to 200 people are often the ones that feel the cost of spreadsheets most, because they have outgrown them but are too small for a large ERP. We work with owner-led businesses of that size.",
+          "q": "Is custom software only for large companies?",
+          "a": "No. Businesses of 20 to 200 people are often the ones that feel the cost of spreadsheets most, because they have outgrown them but are too small for a large ERP. We work with owner-led businesses of that size."
         },
         {
-          q: "How do we get started without a big commitment?",
-          a: "With the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. The €300 counts toward your MVP if you continue. If you stop, you keep what was made.",
+          "q": "How do we get started without a big commitment?",
+          "a": "With the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. The €300 counts toward your MVP if you continue. If you stop, you keep what was made."
         },
         {
-          q: "Do we own the software?",
-          a: "Yes. Your code, your accounts and all logins are handed over, so you can run it with your own team, keep us as your Development Partner, or move to another developer.",
+          "q": "Do we own the software?",
+          "a": "Yes. Your code, your accounts and all logins are handed over, so you can run it with your own team, keep us as your Development Partner, or move to another developer."
         },
         {
-          q: "Can it connect to the tools we already use?",
-          a: "Yes. A good first version keeps the tools that work, such as accounting or payments, and connects to them. Tools that were never built to share data take longer, which is why the demo comes before the fixed price.",
+          "q": "Can it connect to the tools we already use?",
+          "a": "Yes. A good first version keeps the tools that work, such as accounting or payments, and connects to them. Tools that were never built to share data take longer, which is why the demo comes before the fixed price."
         },
-      ],
+        {
+          "q": "How long does it take to build custom software for a business?",
+          "a": "It depends on how many jobs the system runs. At PRIONATION the plan and a working demo take two weeks, and a first version that runs one job from start to finish takes a month. More jobs are added after that, one at a time."
+        },
+        {
+          "q": "What should I ask a custom software company before signing?",
+          "a": "Who owns the code and accounts at the end, what you will see in the first two weeks, when the fixed price is given, which similar systems they have built, who does the work, how your data is moved, and whether you can stop after the first step."
+        }
+      ]
     },
 
 
@@ -1152,7 +1367,8 @@ export const pagesEn: LocalePages = {
           "h2": "Steps 4 and 5: build one job, then move the data",
           "body": [
             "A good first version does one job completely and keeps the tools that already work, such as your accounting. You should see progress every week and test it yourself.",
-            "Moving the data is real work. Clean it first: one date format, one spelling per customer. Copy it across, check the totals against the old file, and keep the old file read-only until the numbers match. Plan time for the team to learn the new screens."
+            "Moving the data is real work. Clean it first: one date format, one spelling per customer. Copy it across, check the totals against the old file, and keep the old file read-only until the numbers match. Plan time for the team to learn the new screens.",
+            "Before launch, you test the system yourself on real cases: this acceptance check is your job, not the developer's. Write down what has to work, such as one real order from the first message to the invoice, and sign off only when it does."
           ]
         },
         {
@@ -1160,6 +1376,20 @@ export const pagesEn: LocalePages = {
           "body": [
             "After launch you pay for hosting, the services the system uses, and the time of whoever improves it. Ask in whose name those accounts are. If they are in yours, you see every invoice and you can change developer.",
             "Support should be a choice. Some owners keep a developer month by month, others hand the system to their own team."
+          ]
+        },
+        {
+          "h2": "What creating custom software costs",
+          "body": [
+            "At every step the cost follows the same three things: how many jobs the system runs, how many tools it connects to, and the state of your data. That is why a fair price comes after step 3, once someone has seen your files and tried your tools. Our guide on what custom software costs explains each factor and how to compare quotes.",
+            "Spread the cost across the steps rather than paying for everything up front: first the plan and the demo, then the first version at a fixed price, then ongoing work month by month. A fixed price or hourly work carry different risks, and you can stop between any two steps and keep what was made."
+          ]
+        },
+        {
+          "h2": "Can you build it without a developer?",
+          "body": [
+            "Sometimes. If the job is a shared list, a form or a simple approval, a no-code tool such as Airtable, Glide or Softr can be live in days, and that is the right answer. Our comparison of custom, no-code and off-the-shelf options shows where each one stops.",
+            "No-code stops fitting when the rules multiply, when several roles need different screens, or when the per-user bill grows with the team. At that point the steps above apply, and the no-code version you built becomes a useful first draft of the plan."
           ]
         },
         {
@@ -1186,6 +1416,18 @@ export const pagesEn: LocalePages = {
         {
           "q": "Who owns the software at the end?",
           "a": "It should be you: the code, the accounts and every login. Ask for this in writing before the project starts."
+        },
+        {
+          "q": "Can I create custom software without coding?",
+          "a": "For a simple job, yes: no-code tools such as Airtable, Glide or Softr cover shared lists, forms and approvals. When the rules, roles or data grow beyond them, a developer builds the system, and your no-code version becomes the starting point of the plan."
+        },
+        {
+          "q": "Do I need a written specification before starting?",
+          "a": "You need one page, not a long document: who uses the system, what data it holds, which tools it works with and which rules it applies. The rest is mapped with you in the first two steps. At PRIONATION that is the first week of the Blueprint Sprint."
+        },
+        {
+          "q": "How much does it cost to create custom software?",
+          "a": "It depends on how many jobs the system runs, how many tools it connects to and the state of your data, so a fair price comes after a working demo. At PRIONATION the plan and the demo cost €300 over two weeks, and the first version has a fixed price given after the demo."
         }
       ]
     },
@@ -1206,7 +1448,7 @@ export const pagesEn: LocalePages = {
           "h2": "Three things a custom ERP can mean",
           "body": [
             "The three routes differ in cost, in risk and in who maintains the result.",
-            "For scale: Eurostat's 2025 survey found ERP software in 41% of small EU businesses (10 to 49 people) and in 89% of large ones (250 or more). Between those two sizes, the choice is genuinely open.",
+            "For scale: Eurostat's 2025 survey found ERP software in 41% of small EU businesses (10 to 49 people) and in 89% of large ones (250 or more). Between those two sizes, the choice is genuinely open."
           ],
           "table": {
             "head": [
@@ -1218,7 +1460,7 @@ export const pagesEn: LocalePages = {
             "rows": [
               [
                 "Configure a standard ERP",
-                "A ready-made ERP set up for your business",
+                "A ready-made ERP set up for your business (for example Odoo, NetSuite or Business Central)",
                 "Your way of working is close to the standard one",
                 "Staff keep spreadsheets beside it"
               ],
@@ -1255,8 +1497,37 @@ export const pagesEn: LocalePages = {
           "h2": "Questions that decide it",
           "body": [
             "Which of our spreadsheets would still be needed after a standard ERP is installed? Who changes the system when our way of working changes, and what does a change cost? Can we export all our data if we leave? In whose name are the accounts?",
-            "If most spreadsheets would stay, a standard ERP alone will not solve the problem."
-          ]
+            "If most spreadsheets would stay, a standard ERP alone will not solve the problem.",
+            "The grid below turns those questions into a first answer."
+          ],
+          "table": {
+            "head": [
+              "Your situation",
+              "What usually fits"
+            ],
+            "rows": [
+              [
+                "Most of your processes look like others in your sector",
+                "Configure a market ERP and train the team on it"
+              ],
+              [
+                "One or two processes make your difference and live in spreadsheets",
+                "Keep the ERP or accounting tool, build those processes and connect them"
+              ],
+              [
+                "Your ERP works, but the team re-enters the same data elsewhere",
+                "Build a connection or one module around the ERP"
+              ],
+              [
+                "Your processes still change every month",
+                "Wait: settle the process in a shared sheet first"
+              ],
+              [
+                "You want to rebuild accounting and payroll",
+                "Don't: buy them, and build around them"
+              ]
+            ]
+          }
         },
         {
           "h2": "How we approach it at PRIONATION",
@@ -1282,6 +1553,14 @@ export const pagesEn: LocalePages = {
         {
           "q": "How do we start?",
           "a": "Write one page about the job your current tools handle badly. A Blueprint Sprint then turns it into a blueprint, a roadmap and a working demo in two weeks, for €300."
+        },
+        {
+          "q": "How much does a custom ERP cost?",
+          "a": "It depends on the route. Configuring a market ERP is mostly licences and set-up time; building your own processes around it depends on how many processes, tools and data sources are involved. At PRIONATION a fair price for the part worth building comes after a two-week, €300 Blueprint Sprint that ends with a working demo."
+        },
+        {
+          "q": "Custom ERP or Odoo?",
+          "a": "If your processes fit Odoo's modules once it is configured, use Odoo: it covers sales, stock and accounting and is built to be set up for each business. If your team still keeps spreadsheets beside it for one or two processes, build those processes and connect them to Odoo rather than replacing it."
         }
       ]
     },

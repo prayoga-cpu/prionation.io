@@ -1,5 +1,3 @@
-"use client";
-
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { HUBS, UI, hubLocale } from "@/lib/content/hubs";

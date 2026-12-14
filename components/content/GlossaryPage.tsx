@@ -1,5 +1,3 @@
-"use client";
-
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/site";

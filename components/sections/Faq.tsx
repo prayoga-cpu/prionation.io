@@ -1,5 +1,3 @@
-"use client";
-
 import { useTranslations } from "next-intl";
 import { SectionHead } from "../ui/Atoms";
 import { Icon } from "../icons";

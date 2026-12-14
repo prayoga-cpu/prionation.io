@@ -1,14 +1,33 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
+import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { m, AnimatePresence } from "framer-motion";
 import { Icon } from "../icons";
 import { SectionHead, Btn } from "../ui/Atoms";
-import { MeetUsTab } from "./engage/MeetUsTab";
-import { CareersTab } from "./engage/CareersTab";
-import { BlueprintForm } from "./engage/BlueprintForm";
+
+/* The three forms (Turnstile, phone field, validation) are the heaviest client
+   code on the homepage, and nobody sees them on load: the section is far below
+   the fold and on phones they only open in a sheet. They are fetched and
+   rendered only when needed: on desktop once the section comes near the
+   screen, on phones when the sheet opens. */
+function FormLoading() {
+  return <div className="min-h-[480px]" aria-hidden="true" />;
+}
+const MeetUsTab = dynamic(() => import("./engage/MeetUsTab").then((mod) => mod.MeetUsTab), {
+  ssr: false,
+  loading: FormLoading,
+});
+const CareersTab = dynamic(() => import("./engage/CareersTab").then((mod) => mod.CareersTab), {
+  ssr: false,
+  loading: FormLoading,
+});
+const BlueprintForm = dynamic(() => import("./engage/BlueprintForm").then((mod) => mod.BlueprintForm), {
+  ssr: false,
+  loading: FormLoading,
+});
 import { slideUp, backdrop, fadeUp, fadeIn } from "@/lib/motion";
 
 type Tab = "Meet Us" | "Diagnostic" | "Careers";
@@ -32,6 +51,36 @@ export function Engage() {
   const [submitted, setSubmitted] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  // Desktop panel: render the forms only at lg+ and once the section is near.
+  const sectionRef = useRef<HTMLElement>(null);
+  const [desktopForms, setDesktopForms] = useState(false);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    const mq = window.matchMedia("(min-width: 1024px)");
+    if (!el || !("IntersectionObserver" in window)) {
+      setDesktopForms(mq.matches); // fallback for very old browsers
+      return;
+    }
+    let near = false;
+    const sync = () => setDesktopForms(near && mq.matches);
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          near = true;
+          sync();
+          io.disconnect();
+        }
+      },
+      { rootMargin: "800px 0px" },
+    );
+    io.observe(el);
+    mq.addEventListener("change", sync);
+    return () => {
+      io.disconnect();
+      mq.removeEventListener("change", sync);
+    };
+  }, []);
 
   useEffect(() => {
     // Client-only flag gating the portal render below; document.body is unavailable during SSR.
@@ -101,7 +150,7 @@ export function Engage() {
   const mobileCta   = activeTab === "Careers" ? t("mobile_ctas.careers")   : activeTab === "Meet Us" ? t("mobile_ctas.meet")   : t("mobile_ctas.diagnostic");
 
   return (
-    <section id="engage" className="relative px-page-x pt-24 sm:pt-[110px] pb-14 sm:pb-[140px] max-w-max-w mx-auto">
+    <section ref={sectionRef} id="engage" className="relative px-page-x pt-24 sm:pt-[110px] pb-14 sm:pb-[140px] max-w-max-w mx-auto">
       <SectionHead n="07" label={t("label")} title={t("title")} />
       <p className="text-soft text-[16px] md:text-[18px] leading-[1.6] max-w-[60ch] -mt-6 mb-10">{t("desc")}</p>
 
@@ -132,11 +181,11 @@ export function Engage() {
 
         {/* Desktop tab content */}
         <div className="hidden lg:block relative z-20">
-          <AnimatePresence mode="wait">
+          {!desktopForms ? <FormLoading /> : <AnimatePresence mode="wait">
             {activeTab === "Meet Us"    && <TabPanel key="meet"       tabKey="meet"><MeetUsTab /></TabPanel>}
             {activeTab === "Diagnostic" && <TabPanel key="diagnostic" tabKey="diagnostic"><BlueprintForm placement="home" onSubmitted={() => setSubmitted(true)} /></TabPanel>}
             {activeTab === "Careers"    && <TabPanel key="careers"    tabKey="careers"><CareersTab /></TabPanel>}
-          </AnimatePresence>
+          </AnimatePresence>}
         </div>
 
         {/* Mobile CTA */}

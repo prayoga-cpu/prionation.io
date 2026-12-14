@@ -5,9 +5,11 @@ const turnstileToken = z.string().min(1, 'Turnstile token required');
 const honeypot = z.string().max(0, 'Bot detected').optional();
 
 // Blueprint Sprint enquiry: four things to fill in (name, a way to reach the
-// person, company + team size, what slows them down). TEAM_SIZES are the
-// canonical values sent by every locale; the labels are translated client-side.
-export const TEAM_SIZES = ['Under 20', '20–50', '50–200', '200+'] as const;
+// person, company + team size, what slows them down). TEAM_SIZES (in
+// ./team-sizes, zod-free so client forms can import it without bundling zod)
+// are the canonical values sent by every locale.
+import { TEAM_SIZES } from './team-sizes';
+export { TEAM_SIZES };
 
 export const intakeSchema = z.object({
   type: z.literal('intake'),

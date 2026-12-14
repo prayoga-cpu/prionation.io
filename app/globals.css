@@ -229,6 +229,33 @@ select option {
     background-position: -220% center;
   }
 }
+/* Hero headline shimmer: background-position cannot run on the compositor, so
+   it repaints the LCP text every frame. Animate it only on wide screens with
+   motion allowed; phones keep the same gradient, still. */
+@media (min-width: 901px) and (prefers-reduced-motion: no-preference) {
+  .pio-hero-shimmer {
+    animation: aiShimmer 3.6s linear infinite;
+  }
+}
+/* Scroll-progress bar driven by the scroll position itself (no JS). Browsers
+   without scroll-driven animations simply don't show the bar. */
+.pn-scroll-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  .pn-scroll-progress {
+    display: block;
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: pn-scroll-grow linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+@keyframes pn-scroll-grow {
+  to {
+    transform: scaleX(1);
+  }
+}
 /* AI-thinking spark in the chat path */
 @keyframes aiSpark {
   0% {

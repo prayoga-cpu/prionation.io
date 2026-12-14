@@ -11,7 +11,7 @@ import { EMPTY_PHONE, isPlausible, toInternational, type PhoneValue } from "@/li
 import { trackEvent } from "@/lib/analytics/events";
 import { getAttribution } from "@/lib/analytics/attribution";
 import { trackingAllowed } from "@/lib/analytics/consent";
-import { TEAM_SIZES } from "@/lib/forms/schemas";
+import { TEAM_SIZES } from "@/lib/forms/team-sizes";
 import { CONTACT_EMAIL } from "@/lib/seo/site";
 
 const isDev = process.env.NODE_ENV !== "production";

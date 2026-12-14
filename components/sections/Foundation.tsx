@@ -1,3 +1,5 @@
+"use client";
+
 import { useRef } from "react";
 import { m } from "framer-motion";
 import { useTranslations } from "next-intl";

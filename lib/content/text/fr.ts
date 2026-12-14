@@ -359,102 +359,188 @@ export const pagesFr: LocalePages = {
 
   guides: {
     "custom-operations-system-cost": {
-      navLabel: "Le coût d'un système sur mesure",
-      seoTitle: "Prix d'un logiciel sur mesure : combien ça coûte pour une PME ? · PRIONATION",
-      metaDescription:
-        "Ce que vous payez pour un logiciel métier sur mesure, ce qui fait varier le prix, ce qui reste après le lancement, et comment obtenir un prix fixe. Dès 300 €.",
-      badge: "Guide · Coût",
-      tldr: "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
-      h1: "Prix d'un logiciel sur mesure : combien coûte un logiciel métier pour une PME",
-      intro: [
+      "navLabel": "Le coût d'un système sur mesure",
+      "seoTitle": "Prix d'un logiciel sur mesure : combien ça coûte pour une PME ? · PRIONATION",
+      "metaDescription": "Ce que vous payez pour un logiciel métier sur mesure, ce qui fait varier le prix, ce qui reste après le lancement, et comment obtenir un prix fixe. Dès 300 €.",
+      "badge": "Guide · Coût",
+      "tldr": "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
+      "h1": "Prix d'un logiciel sur mesure : combien coûte un logiciel métier pour une PME",
+      "intro": [
         "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
-        "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager.",
+        "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "Les trois choses que vous payez",
-          body: [
+          "h2": "Les trois choses que vous payez",
+          "body": [
             "Un système sur mesure a trois coûts, qui arrivent à des moments différents. Le premier est le plan : quelqu'un doit comprendre comment votre entreprise fonctionne aujourd'hui et décider ce que le système doit faire. Le deuxième est la première version : le système est construit, connecté à vos outils et mis entre les mains de votre équipe. Le troisième est le fonctionnement : l'hébergement, les services utilisés par le système et les évolutions à mesure que vous grandissez.",
             "La plupart des mauvaises surprises viennent d'un mélange entre les trois. Un prix de construction bas peut cacher un plan que personne n'a écrit, ou un abonnement mensuel sans fin. Demandez les trois coûts un par un.",
-            "Chez PRIONATION, ce sont des étapes séparées. Le Blueprint Sprint coûte 300 € pour deux semaines et vous donne un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois, à un prix fixe que vous recevez après la démo. L'étape Development Partner dure trois à six mois et se facture au mois.",
-          ],
+            "Chez PRIONATION, ce sont des étapes séparées. Le Blueprint Sprint coûte 300 € pour deux semaines et vous donne un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois, à un prix fixe que vous recevez après la démo. L'étape Development Partner dure trois à six mois et se facture au mois."
+          ]
         },
         {
-          h2: "Ce qui fait monter ou baisser le prix",
-          body: [
+          "h2": "Ce qui fait monter ou baisser le prix",
+          "body": [
             "Le nombre de processus que le système gère compte le plus. Un système qui suit une commande du premier message jusqu'à la facture gère un processus. Ajoutez le stock, les plannings du personnel et les rapports, et il en gère quatre. Chaque processus a ses écrans, ses règles et ses exceptions.",
             "Viennent ensuite les outils à connecter. Se connecter à un service de paiement ou à un outil de comptabilité prévu pour cela est en général simple. Se connecter à un vieil outil qui n'a jamais été conçu pour partager ses données prend plus de temps, et personne ne sait combien avant d'avoir essayé.",
             "L'état de vos données est le troisième facteur. Cinq ans de commandes dans une seule feuille propre se transfèrent facilement. Les mêmes commandes réparties dans de nombreux fichiers, chacun avec ses propres colonnes, doivent d'abord être nettoyées. C'est normal, et c'est un travail qu'il faut compter.",
             "Enfin, il y a les personnes. Un système utilisé par le dirigeant et deux personnes au bureau est plus simple qu'un système où les livreurs, les responsables et les clients voient chacun des choses différentes sur des appareils différents.",
+            "Le tableau met ces quatre facteurs côte à côte, avec un cinquième qui se cache dans la plupart des projets : les exceptions à vos règles."
           ],
+          "table": {
+            "head": [
+              "Facteur",
+              "Le prix monte quand",
+              "Le prix baisse quand"
+            ],
+            "rows": [
+              [
+                "Processus gérés",
+                "Le système gère à la fois les commandes, le stock, les plannings et les rapports",
+                "La première version gère un seul processus du début à la fin"
+              ],
+              [
+                "Outils à connecter",
+                "Un vieil outil n'a jamais été conçu pour partager ses données",
+                "Vos outils de paiement et de comptabilité sont prévus pour se connecter"
+              ],
+              [
+                "État des données",
+                "Des années de données sont réparties dans de nombreux fichiers aux colonnes différentes",
+                "Vos données tiennent dans une seule feuille propre"
+              ],
+              [
+                "Utilisateurs et appareils",
+                "Livreurs, responsables et clients voient chacun des écrans différents",
+                "Le dirigeant et deux personnes au bureau s'en servent"
+              ],
+              [
+                "Règles et exceptions",
+                "Chaque client a ses propres prix, validations ou cas de TVA",
+                "Les mêmes règles s'appliquent à la plupart des commandes"
+              ]
+            ]
+          }
         },
         {
-          h2: "Ce que vous continuez à payer après le lancement",
-          body: [
+          "h2": "Ce que vous continuez à payer après le lancement",
+          "body": [
             "Un système qui vous appartient a quand même des coûts de fonctionnement. Il y a l'hébergement, c'est-à-dire l'ordinateur sur lequel il tourne. Il y a les services qu'il utilise, comme les paiements, les SMS ou l'IA, qui se facturent en général à l'usage. Et il y a le temps de la personne qui le corrige et l'améliore.",
             "La question importante est de savoir à quel nom sont ces comptes. S'ils sont à votre nom, vous voyez chaque facture et vous pouvez changer de fournisseur. S'ils sont au nom de votre développeur, vous payez ce qu'il décide de facturer, et partir revient à tout recommencer. Avec PRIONATION : votre code, vos comptes, tous les accès remis.",
             "Le support après le lancement doit rester un choix. Notre étape Development Partner couvre le support, les corrections à partir de vos retours et les nouvelles fonctionnalités, mois après mois. Vous pouvez aussi faire tourner le système avec votre propre équipe.",
-          ],
+            "Les prestataires appellent souvent ce suivi la TMA, pour tierce maintenance applicative. Demandez ces coûts par écrit, ligne par ligne : l'hébergement, les services payants et le nombre d'heures de support compris chaque mois. Un montant mensuel sans détail est difficile à comparer et difficile à quitter."
+          ]
         },
         {
-          h2: "Système sur mesure, logiciel standard ou plus d'administratifs",
-          body: [
+          "h2": "Système sur mesure, logiciel standard ou plus d'administratifs",
+          "body": [
             "Ce sont les trois solutions que les dirigeants choisissent le plus souvent, et chacune coûte d'une manière différente. Recruter plus d'administratifs, c'est un salaire chaque mois, et les erreurs dues à la double saisie des mêmes données restent. Un logiciel standard, c'est un abonnement mensuel, souvent par utilisateur, qui grossit avec votre équipe. Un système sur mesure coûte plus cher au départ et moins cher à faire tourner.",
             "Un logiciel standard est le bon choix quand votre façon de faire est la même que celle de tout le monde. La paie et la comptabilité sont de bons exemples : achetez-les. Un système sur mesure se justifie quand votre façon de travailler est ce qui distingue votre entreprise, et que chaque logiciel tout prêt oblige votre équipe à le contourner. Dans ce cas, l'équipe retourne discrètement sur Excel et vous payez les deux.",
-            "Un système sur mesure n'a pas non plus à tout remplacer. Une bonne première version garde les outils qui marchent, comme votre outil de comptabilité, et s'y connecte.",
-          ],
+            "Un système sur mesure n'a pas non plus à tout remplacer. Une bonne première version garde les outils qui marchent, comme votre outil de comptabilité, et s'y connecte."
+          ]
         },
         {
-          h2: "Pourquoi un prix sans démo n'est qu'une estimation au hasard",
-          body: [
+          "h2": "Pourquoi un prix sans démo n'est qu'une estimation au hasard",
+          "body": [
             "Celui qui vous donne un prix fixe après un seul appel devine. Il n'a pas vu vos données, il n'a pas essayé de se connecter à vos outils, et il ne sait pas encore lesquelles de vos règles ont des exceptions. Soit son chiffre inclut une grosse marge pour tout ce qu'il ignore, soit le prix changera une fois le travail commencé.",
             "C'est la raison d'être du Blueprint Sprint. La première semaine, nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Le prix fixe du MVP Launch s'appuie sur cela, donc sans surprise.",
-            "Le sprint coûte 300 € : la moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez. Si vous arrêtez, vous gardez le plan, la feuille de route et la démo. Aujourd'hui, 62 % des Blueprint Sprints deviennent un MVP Launch.",
-          ],
+            "Le sprint coûte 300 € : la moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez. Si vous arrêtez, vous gardez le plan, la feuille de route et la démo. Aujourd'hui, 62 % des Blueprint Sprints deviennent un MVP Launch."
+          ]
         },
         {
-          h2: "Comment comparer deux devis",
-          body: [
+          "h2": "Comment comparer deux devis",
+          "body": [
             "Deux devis pour le même projet décrivent souvent des choses différentes. L'un couvre une première version que votre équipe peut utiliser. L'autre couvre des écrans sans vraies données derrière. Comparer les totaux ne vous apprend rien tant que les deux développeurs ne chiffrent pas la même chose.",
             "Écrivez une page qui dit ce que le système doit faire, et envoyez la même page à chaque développeur. Vérifiez ensuite ce que chaque prix comprend : le transfert de vos données existantes, la connexion de vos outils, la formation de votre équipe, et la remise du code et des accès.",
-            "Un devis très inférieur aux autres oublie en général l'un de ces points. Demandez lequel avant de signer.",
+            "Un devis très inférieur aux autres oublie en général l'un de ces points. Demandez lequel avant de signer."
           ],
-        },
+          "table": {
+            "head": [
+              "Ligne du devis",
+              "La question à poser",
+              "Le signal d'alerte"
+            ],
+            "rows": [
+              [
+                "Périmètre",
+                "Quels processus la première version gère-t-elle du début à la fin ?",
+                "Une liste d'écrans sans processus décrit"
+              ],
+              [
+                "Reprise des données",
+                "Qui transfère nos données existantes, et comment les totaux sont-ils vérifiés ?",
+                "Rien n'est prévu, ou « vous pourrez ressaisir »"
+              ],
+              [
+                "Connexions",
+                "À quels outils se connecte-t-il, et quelqu'un a-t-il déjà essayé ?",
+                "Des « intégrations » sans outil nommé"
+              ],
+              [
+                "Formation et mise en service",
+                "Qui forme l'équipe, et quand ?",
+                "La prestation s'arrête à la livraison du code"
+              ],
+              [
+                "Propriété",
+                "Au nom de qui sont le code, l'hébergement et les accès ?",
+                "Les comptes restent au nom du prestataire"
+              ],
+              [
+                "Coûts récurrents",
+                "Que paie-t-on chaque mois après le lancement, ligne par ligne ?",
+                "Un montant mensuel sans détail"
+              ]
+            ]
+          }
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Combien coûte un logiciel métier sur mesure ?",
-          a: "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo.",
+          "q": "Combien coûte un logiciel métier sur mesure ?",
+          "a": "Cela dépend du nombre de processus que le système gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Un prix donné avant que quelqu'un ait regardé tout cela est donc une estimation au hasard. Chez PRIONATION, vous commencez par un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle, et vous recevez un prix fixe pour la première version après cette démo."
         },
         {
-          q: "Un système sur mesure coûte-t-il plus cher qu'un logiciel standard ?",
-          a: "Au départ, en général oui. Dans la durée, cela dépend : un logiciel standard facture un abonnement mensuel, souvent par utilisateur, aussi longtemps que vous l'utilisez, alors qu'un système sur mesure coûte plus cher à construire et moins cher à faire tourner. Si un logiciel tout prêt correspond à votre façon de travailler, achetez-le. Construisez le vôtre quand votre équipe continue de contourner le logiciel avec Excel.",
+          "q": "Un système sur mesure coûte-t-il plus cher qu'un logiciel standard ?",
+          "a": "Au départ, en général oui. Dans la durée, cela dépend : un logiciel standard facture un abonnement mensuel, souvent par utilisateur, aussi longtemps que vous l'utilisez, alors qu'un système sur mesure coûte plus cher à construire et moins cher à faire tourner. Si un logiciel tout prêt correspond à votre façon de travailler, achetez-le. Construisez le vôtre quand votre équipe continue de contourner le logiciel avec Excel."
         },
         {
-          q: "Que payons-nous une fois le système en service ?",
-          a: "L'hébergement, les services que le système utilise, comme les paiements ou les messages, et le temps de la personne qui l'entretient. Avec PRIONATION, ces comptes sont à votre nom, donc vous voyez chaque facture. Le suivi dans la durée correspond à l'étape Development Partner, facturée au mois pendant trois à six mois, et elle est facultative.",
+          "q": "Que payons-nous une fois le système en service ?",
+          "a": "L'hébergement, les services que le système utilise, comme les paiements ou les messages, et le temps de la personne qui l'entretient. Avec PRIONATION, ces comptes sont à votre nom, donc vous voyez chaque facture. Le suivi dans la durée correspond à l'étape Development Partner, facturée au mois pendant trois à six mois, et elle est facultative."
         },
         {
-          q: "Peut-on commencer petit ?",
-          a: "Oui. Une bonne première version gère un seul processus du début à la fin, par exemple une commande du premier message jusqu'à la facture, et garde les outils qui marchent déjà. Le Blueprint Sprint est la plus petite étape : 300 € et deux semaines pour un plan, une feuille de route et une démo fonctionnelle.",
+          "q": "Peut-on commencer petit ?",
+          "a": "Oui. Une bonne première version gère un seul processus du début à la fin, par exemple une commande du premier message jusqu'à la facture, et garde les outils qui marchent déjà. Le Blueprint Sprint est la plus petite étape : 300 € et deux semaines pour un plan, une feuille de route et une démo fonctionnelle."
         },
         {
-          q: "Que se passe-t-il si nous arrêtons après le Blueprint Sprint ?",
-          a: "Vous gardez le plan, la feuille de route et la démo, et vous ne devez rien de plus. Si vous continuez, les 300 € sont déduits de votre MVP.",
+          "q": "Que se passe-t-il si nous arrêtons après le Blueprint Sprint ?",
+          "a": "Vous gardez le plan, la feuille de route et la démo, et vous ne devez rien de plus. Si vous continuez, les 300 € sont déduits de votre MVP."
         },
         {
-          q: "À qui appartient le système à la fin ?",
-          a: "À vous. Votre code, vos comptes, tous les accès remis. Vous pouvez donc le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur.",
+          "q": "À qui appartient le système à la fin ?",
+          "a": "À vous. Votre code, vos comptes, tous les accès remis. Vous pouvez donc le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur."
         },
         {
-          q: "Pourquoi les prix d'un logiciel sur mesure varient-ils autant ?",
-          a: "Parce que deux projets qui ont le même nom ne contiennent pas la même chose : le nombre de processus, les outils à connecter, l'état des données et le nombre de personnes qui s'en servent changent tout. Comparez ce que chaque devis comprend (reprise des données, connexions, formation, remise du code et des accès) avant de comparer les totaux.",
+          "q": "Pourquoi les prix d'un logiciel sur mesure varient-ils autant ?",
+          "a": "Parce que deux projets qui ont le même nom ne contiennent pas la même chose : le nombre de processus, les outils à connecter, l'état des données et le nombre de personnes qui s'en servent changent tout. Comparez ce que chaque devis comprend (reprise des données, connexions, formation, remise du code et des accès) avant de comparer les totaux."
         },
         {
-          q: "Peut-on obtenir un prix fixe pour un logiciel sur mesure ?",
-          a: "Oui, mais seulement après que quelqu'un a vu vos données et essayé de se connecter à vos outils. Chez PRIONATION, le prix fixe de la première version est donné après la démo du Blueprint Sprint, pas avant.",
+          "q": "Peut-on obtenir un prix fixe pour un logiciel sur mesure ?",
+          "a": "Oui, mais seulement après que quelqu'un a vu vos données et essayé de se connecter à vos outils. Chez PRIONATION, le prix fixe de la première version est donné après la démo du Blueprint Sprint, pas avant."
         },
-      ],
+        {
+          "q": "Le TJM est-il le bon indicateur pour comparer des devis ?",
+          "a": "Pas à lui seul. Un taux journalier moyen plus bas sur plus de jours peut coûter plus cher qu'un TJM plus élevé sur moins de jours, et le nombre de jours est justement ce que personne ne peut vérifier avant d'avoir vu vos données. Comparez ce que chaque devis comprend : un prix fixe donné après une démo fonctionnelle vous en dit plus que n'importe quel TJM."
+        },
+        {
+          "q": "Forfait ou régie : que choisir pour un logiciel sur mesure ?",
+          "a": "Le forfait convient à une première version bien cadrée : vous connaissez le prix, et le prestataire porte le risque de dépassement. La régie, payée au temps passé, convient au travail ouvert, comme le support et les petites évolutions après le lancement. Chez PRIONATION, la première version est au forfait, avec un prix donné après la démo du Blueprint Sprint, et le suivi se facture au mois."
+        },
+        {
+          "q": "Comment éviter que le budget dérape ?",
+          "a": "Commencez par un seul processus, voyez une démo fonctionnelle avant d'accepter un prix fixe, et suivez l'avancement chaque semaine plutôt qu'à la fin. La plupart des dérapages viennent d'un travail que personne n'a chiffré : la reprise des données, la connexion à un vieil outil, ou des exceptions découvertes tard. Un plan qui les liste dès le départ les sort des mauvaises surprises."
+        }
+      ]
     },
 
     "scope-system-to-replace-spreadsheets": {
@@ -749,84 +835,213 @@ export const pagesFr: LocalePages = {
 
 
     "custom-software-for-small-business": {
-      navLabel: "Logiciel sur mesure pour PME",
-      seoTitle: "Logiciel sur mesure pour PME : quand ça vaut vraiment le coup · PRIONATION",
-      metaDescription:
-        "Quand un logiciel sur mesure se justifie pour une entreprise de 20 à 200 personnes, quand il ne se justifie pas, ce que vous devez recevoir et quoi demander. Dès 300 €.",
-      badge: "Guide · Démarrer",
-      tldr: "Un logiciel sur mesure pour une entreprise de 20 à 200 personnes est un système construit autour de votre façon de travailler : un seul endroit pour les commandes, le stock, les chantiers, le personnel et les rapports, à la place des tableurs et de trop d'outils. Il vaut le coup quand votre façon de travailler est ce qui vous distingue. Il doit arriver par étapes où vous pouvez vous arrêter, avec votre code et vos comptes remis. Chez PRIONATION, les étapes sont un Blueprint Sprint de deux semaines pour 300 €, un MVP Launch d'un mois à prix fixe donné après la démo, et une étape Development Partner facultative.",
-      h1: "Logiciel sur mesure pour une entreprise de 20 à 200 personnes : ce que vous obtenez et comment ça marche",
-      intro: [
+      "navLabel": "Logiciel sur mesure pour PME",
+      "seoTitle": "Logiciel sur mesure pour PME : quand ça vaut vraiment le coup · PRIONATION",
+      "metaDescription": "Quand un logiciel sur mesure se justifie pour une entreprise de 20 à 200 personnes, quand il ne se justifie pas, ce que vous devez recevoir et quoi demander. Dès 300 €.",
+      "badge": "Guide · Démarrer",
+      "tldr": "Un logiciel sur mesure pour une entreprise de 20 à 200 personnes est un système construit autour de votre façon de travailler : un seul endroit pour les commandes, le stock, les chantiers, le personnel et les rapports, à la place des tableurs et de trop d'outils. Il vaut le coup quand votre façon de travailler est ce qui vous distingue. Il doit arriver par étapes où vous pouvez vous arrêter, avec votre code et vos comptes remis. Chez PRIONATION, les étapes sont un Blueprint Sprint de deux semaines pour 300 €, un MVP Launch d'un mois à prix fixe donné après la démo, et une étape Development Partner facultative.",
+      "h1": "Logiciel sur mesure pour une entreprise de 20 à 200 personnes : ce que vous obtenez et comment ça marche",
+      "intro": [
         "Si vous dirigez une entreprise de 20 à 200 personnes, vos commandes, votre stock, vos interventions ou votre personnel sont sans doute répartis entre Excel, WhatsApp et quelques applications. Un logiciel sur mesure, c'est un système unique construit autour de la façon dont votre entreprise travaille vraiment. Ce guide explique ce que cela veut dire, quand cela vaut le coup et quoi demander avant d'engager qui que ce soit.",
-        "Nous construisons ces systèmes, et nous disons clairement quand vous n'en avez pas besoin.",
+        "Nous construisons ces systèmes, et nous disons clairement quand vous n'en avez pas besoin."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "Ce que signifie le sur mesure à votre taille",
-          body: [
+          "h2": "Ce que signifie le sur mesure à votre taille",
+          "body": [
             "Ce n'est pas une version agrandie d'une application. C'est un système avec vos écrans, vos règles et vos données : une commande va du premier message à la facture, le stock se met à jour tout seul, et chacun voit ce dont il a besoin sur son propre appareil.",
             "Les personnes qui s'en servent chaque jour sont en général vos équipes, et parfois vos clients ou vos partenaires. C'est pourquoi il est construit autour de leur façon de travailler, et non l'inverse.",
-            "Pour situer : selon la définition de la Commission européenne, une petite entreprise compte moins de 50 salariés et une entreprise moyenne moins de 250. Une entreprise de 20 à 200 personnes est à cheval sur cette limite, entre les outils pensés pour les toutes petites structures et ceux pensés pour les grandes.",
-          ],
+            "Pour situer : selon la définition de la Commission européenne, une petite entreprise compte moins de 50 salariés et une entreprise moyenne moins de 250. Une entreprise de 20 à 200 personnes est à cheval sur cette limite, entre les outils pensés pour les toutes petites structures et ceux pensés pour les grandes."
+          ]
         },
         {
-          h2: "Quand cela vaut le coup, et quand non",
-          body: [
+          "h2": "Quand cela vaut le coup, et quand non",
+          "body": [
             "Cela vaut le coup quand votre façon de travailler est ce qui distingue votre entreprise et que chaque application toute faite oblige votre équipe à la contourner. Un signe fréquent : les gens reviennent discrètement à Excel et vous payez les deux.",
             "Cela ne vaut pas le coup quand votre processus est le même que celui de tout le monde. La paie et la comptabilité en sont de bons exemples : achetez-les. C'est aussi trop tôt si votre processus change encore chaque mois.",
-            "Beaucoup d'entreprises finissent avec un mélange : leur propre système pour le cœur du métier, relié à des outils standard pour le reste.",
-          ],
+            "Beaucoup d'entreprises finissent avec un mélange : leur propre système pour le cœur du métier, relié à des outils standard pour le reste."
+          ]
         },
         {
-          h2: "Ce que vous devez recevoir",
-          body: [
+          "h2": "Logiciel sur mesure ou logiciel standard : les différences",
+          "body": [
+            "La différence n'est pas la qualité : c'est la façon de travailler que le logiciel suit."
+          ],
+          "table": {
+            "head": [
+              "Critère",
+              "Logiciel standard",
+              "Logiciel sur mesure"
+            ],
+            "rows": [
+              [
+                "Conçu pour",
+                "La façon de travailler de la plupart des entreprises",
+                "La façon de travailler de votre entreprise"
+              ],
+              [
+                "Coût",
+                "Un abonnement mensuel, souvent par utilisateur, tant que vous l'utilisez",
+                "Plus cher au départ, moins cher à faire tourner, sans frais par utilisateur"
+              ],
+              [
+                "Délai de démarrage",
+                "Quelques jours",
+                "Quelques semaines : chez PRIONATION, deux pour un plan et une démo, puis un mois pour une première version"
+              ],
+              [
+                "Quand votre processus change",
+                "Vous attendez l'éditeur, ou vous contournez l'outil",
+                "Vous faites évoluer le système"
+              ],
+              [
+                "Propriété",
+                "L'éditeur",
+                "Vous : code, comptes et accès"
+              ],
+              [
+                "Risque principal",
+                "L'équipe garde des tableurs à côté",
+                "Choisir le mauvais prestataire, ou construire trop tôt"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Avantages et inconvénients du logiciel sur mesure",
+          "body": [
+            "La plupart des pages ne listent que les avantages. Voici les deux, pour que vous puissiez les peser pour votre entreprise."
+          ],
+          "table": {
+            "head": [
+              "Avantages",
+              "Inconvénients"
+            ],
+            "rows": [
+              [
+                "Les écrans et les règles suivent votre processus, l'équipe cesse de contourner l'outil",
+                "Il coûte plus cher au départ qu'un abonnement"
+              ],
+              [
+                "Un seul endroit pour les commandes, le stock, les interventions et le personnel, au lieu de plusieurs applications",
+                "Il demande de votre temps : quelqu'un doit expliquer le travail et tester"
+              ],
+              [
+                "Pas de frais par utilisateur quand l'équipe grandit",
+                "Quelqu'un doit le maintenir après le lancement, votre équipe ou un prestataire"
+              ],
+              [
+                "Le code et les données vous appartiennent, vous pouvez changer de prestataire",
+                "Un mauvais prestataire ou un plan flou peut gaspiller le budget, d'où la démo d'abord"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Ce que vous devez recevoir",
+          "body": [
             "Un plan écrit de ce que fait le système et de l'ordre dans lequel il sera construit. Un système qui fonctionne et que votre équipe peut utiliser, pas seulement des écrans. Et tout ce qui le rend vôtre : le code, les comptes sur lesquels il tourne et tous les accès.",
-            "S'il en manque un, vous louez un système, vous n'en êtes pas propriétaire.",
-          ],
+            "S'il en manque un, vous louez un système, vous n'en êtes pas propriétaire."
+          ]
         },
         {
-          h2: "Comment cela se passe avec PRIONATION",
-          body: [
+          "h2": "Comment cela se passe avec PRIONATION",
+          "body": [
             "Le travail se fait en trois étapes, et vous pouvez vous arrêter après chacune. Le Blueprint Sprint dure deux semaines et coûte 300 € : un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois à un prix fixe que vous obtenez après la démo. L'étape Development Partner dure de trois à six mois, facturée au mois, pour le support et les nouvelles fonctions.",
-            "Darwin Prayoga dirige chaque projet et une équipe senior à Bali le construit. L'automatisation et l'IA font le travail répétitif.",
-          ],
+            "Darwin Prayoga dirige chaque projet et une équipe senior à Bali le construit. L'automatisation et l'IA font le travail répétitif."
+          ]
         },
         {
-          h2: "Les questions à poser à tout développeur",
-          body: [
+          "h2": "Comment choisir un prestataire de logiciel sur mesure : 7 questions",
+          "body": [
+            "Le choix du prestataire compte plus que la technologie. Posez les sept mêmes questions à chacun et comparez les réponses, pas seulement les prix.",
             "À qui appartiennent le code et les comptes à la fin ? Que verrai-je dans les deux premières semaines ? Un prix fixe après quoi : un appel, ou une démo fonctionnelle ? Qui maintient le système après le lancement, et puis-je m'arrêter après la première étape ?",
             "Les réponses en disent plus que le prix. Un prix fixe donné après un seul appel est une estimation au hasard, et un système dont les comptes sont au nom du développeur est difficile à quitter.",
+            "Les prestataires travaillent en général de trois façons : au forfait, en régie (au temps passé, souvent sur la base d'un TJM), ou avec une équipe dédiée payée au mois. Le forfait convient à une première version bien cadrée ; la régie ou le mois conviennent à la suite. Notre guide forfait ou en régie explique quand chacun vous protège."
           ],
+          "table": {
+            "head": [
+              "Question",
+              "Une bonne réponse",
+              "Un signal d'alerte"
+            ],
+            "rows": [
+              [
+                "À qui appartiennent le code, l'hébergement et les accès à la fin ?",
+                "À votre entreprise, écrit dans le contrat",
+                "« Nous l'hébergeons, vous payez au mois »"
+              ],
+              [
+                "Que verrai-je dans les deux premières semaines ?",
+                "Un plan écrit et une démo que je peux essayer",
+                "Seulement des maquettes ou des slides"
+              ],
+              [
+                "Quand donnez-vous un prix fixe ?",
+                "Après avoir vu nos données et essayé nos outils",
+                "Après un seul appel"
+              ],
+              [
+                "Quels systèmes similaires avez-vous construits, et puis-je en voir un ?",
+                "Un système en service ou une étude de cas détaillée",
+                "Seulement des logos de clients"
+              ],
+              [
+                "Qui fait le travail, et qui est mon interlocuteur ?",
+                "Des personnes nommées et un interlocuteur stable",
+                "Une équipe anonyme et un interlocuteur qui change"
+              ],
+              [
+                "Comment nos données existantes sont-elles reprises ?",
+                "Une étape de reprise, avec les totaux vérifiés par rapport à l'ancien fichier",
+                "« Vous pourrez les ressaisir »"
+              ],
+              [
+                "Peut-on s'arrêter après la première étape ?",
+                "Oui, et nous gardons ce qui a été fait",
+                "Un long contrat dès le premier jour"
+              ]
+            ]
+          }
         },
         {
-          h2: "Exemples",
-          body: [
-            "Epidom est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour. Expeditop, une place de marché française de transport, a quitté Airtable et n8n pour sa propre plateforme. Les deux ont une page complète dans nos études de cas.",
-          ],
-        },
+          "h2": "Exemples par type d'entreprise",
+          "body": [
+            "Un logiciel sur mesure ne ressemble pas au même outil d'une entreprise à l'autre. Un distributeur suit les commandes du premier message à la livraison et à la facture, avec le stock par entrepôt. Un groupe de cafés ou de restaurants gère la caisse, le stock par recette et les plannings sur plusieurs sites. Une entreprise d'interventions planifie les chantiers, envoie leur journée aux techniciens et récupère des photos comme preuve du travail fait. Un transporteur planifie les tournées et enregistre les preuves de livraison.",
+            "Epidom est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour. Expeditop, une place de marché française de transport, a quitté Airtable et n8n pour sa propre plateforme. Les deux ont une page complète dans nos études de cas."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Qu'est-ce qu'un logiciel sur mesure pour une PME ?",
-          a: "Un système construit autour de la façon dont votre entreprise travaille déjà, à la place des tableurs et de plusieurs applications. Il gère vos commandes, votre stock, vos interventions, votre personnel et vos rapports au même endroit, avec des écrans et des règles qui suivent votre processus.",
+          "q": "Qu'est-ce qu'un logiciel sur mesure pour une PME ?",
+          "a": "Un système construit autour de la façon dont votre entreprise travaille déjà, à la place des tableurs et de plusieurs applications. Il gère vos commandes, votre stock, vos interventions, votre personnel et vos rapports au même endroit, avec des écrans et des règles qui suivent votre processus."
         },
         {
-          q: "Le sur mesure est-il réservé aux grandes entreprises ?",
-          a: "Non. Les entreprises de 20 à 200 personnes sont souvent celles qui ressentent le plus le coût des tableurs, parce qu'elles les ont dépassés sans être assez grandes pour un gros ERP. Nous travaillons avec des entreprises dirigées par leur propriétaire de cette taille.",
+          "q": "Le sur mesure est-il réservé aux grandes entreprises ?",
+          "a": "Non. Les entreprises de 20 à 200 personnes sont souvent celles qui ressentent le plus le coût des tableurs, parce qu'elles les ont dépassés sans être assez grandes pour un gros ERP. Nous travaillons avec des entreprises dirigées par leur propriétaire de cette taille."
         },
         {
-          q: "Comment démarrer sans gros engagement ?",
-          a: "Avec le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Les 300 € sont déduits de votre MVP si vous continuez. Si vous vous arrêtez, vous gardez ce qui a été fait.",
+          "q": "Comment démarrer sans gros engagement ?",
+          "a": "Avec le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Les 300 € sont déduits de votre MVP si vous continuez. Si vous vous arrêtez, vous gardez ce qui a été fait."
         },
         {
-          q: "Le logiciel nous appartient-il ?",
-          a: "Oui. Votre code, vos comptes et tous les accès vous sont remis : vous pouvez le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur.",
+          "q": "Le logiciel nous appartient-il ?",
+          "a": "Oui. Votre code, vos comptes et tous les accès vous sont remis : vous pouvez le faire tourner avec votre propre équipe, nous garder comme Development Partner ou passer à un autre développeur."
         },
         {
-          q: "Peut-il se connecter aux outils que nous utilisons déjà ?",
-          a: "Oui. Une bonne première version garde les outils qui fonctionnent, comme la comptabilité ou les paiements, et s'y connecte. Les outils qui n'ont jamais été conçus pour partager leurs données prennent plus de temps, c'est pourquoi la démo vient avant le prix fixe.",
+          "q": "Peut-il se connecter aux outils que nous utilisons déjà ?",
+          "a": "Oui. Une bonne première version garde les outils qui fonctionnent, comme la comptabilité ou les paiements, et s'y connecte. Les outils qui n'ont jamais été conçus pour partager leurs données prennent plus de temps, c'est pourquoi la démo vient avant le prix fixe."
         },
-      ],
+        {
+          "q": "Combien de temps faut-il pour créer un logiciel sur mesure pour une PME ?",
+          "a": "Cela dépend du nombre de processus que le système gère. Chez PRIONATION, le plan et une démo fonctionnelle prennent deux semaines, et une première version qui gère un processus du début à la fin prend un mois. Les autres processus s'ajoutent ensuite, un par un."
+        },
+        {
+          "q": "Quelles questions poser à un prestataire avant de signer ?",
+          "a": "À qui appartiennent le code et les comptes à la fin, ce que vous verrez dans les deux premières semaines, quand le prix fixe est donné, quels systèmes similaires il a construits, qui fait le travail, comment vos données sont reprises, et si vous pouvez vous arrêter après la première étape."
+        }
+      ]
     },
 
 
@@ -1094,11 +1309,11 @@ export const pagesFr: LocalePages = {
 
     "custom-software-development-steps": {
       "navLabel": "Les étapes du sur mesure",
-      "seoTitle": "Création de logiciel sur mesure : les 6 étapes côté dirigeant · PRIONATION",
-      "metaDescription": "Ce que vous faites, ce que vous recevez et ce qu'il faut vérifier à chacune des 6 étapes d'un logiciel sur mesure, pour ne jamais payer l'étape suivante à l'aveugle.",
+      "seoTitle": "Création de logiciel sur mesure : les 6 étapes, délais et coût · PRIONATION",
+      "metaDescription": "Les 6 étapes de la création d'un logiciel sur mesure côté dirigeant : quoi faire, quoi recevoir, les délais, le coût et quoi vérifier avant de payer la suite.",
       "badge": "Guide · Étapes",
       "tldr": "La création d'un logiciel sur mesure se fait en six étapes : décrire le processus, cartographier les données et les outils, voir une démo fonctionnelle, construire la première version, reprendre les données et former l'équipe, puis faire tourner et améliorer le système. La plupart des guides décrivent ces étapes pour le développeur. Celui-ci les décrit pour le dirigeant : ce que vous faites, ce que vous recevez et ce qu'il faut vérifier avant de payer l'étape suivante. L'étape qui vous protège le plus est la démo, parce qu'elle vient avant le gros engagement.",
-      "h1": "Création de logiciel sur mesure : les six étapes, vues par le dirigeant",
+      "h1": "Création de logiciel sur mesure : les six étapes, les délais et le coût, vus par le dirigeant",
       "intro": [
         "La plupart des guides sur la création d'un logiciel s'adressent à celui qui va écrire le code. Ils vous disent de choisir un langage et une architecture. Si vous dirigez une entreprise de 20 à 200 personnes, ce ne sont pas vos décisions.",
         "Vos décisions sont autres : ce que le système doit faire, à qui le confier, quand payer et quand arrêter. Ce guide suit un projet étape par étape de ce point de vue."
@@ -1174,7 +1389,8 @@ export const pagesFr: LocalePages = {
           "h2": "Étapes 4 et 5 : construire un processus, puis reprendre les données",
           "body": [
             "Une bonne première version traite un processus en entier et garde les outils qui fonctionnent déjà, comme votre comptabilité. Vous devez voir l'avancement chaque semaine et le tester vous-même.",
-            "La reprise des données est un vrai travail. Nettoyez-les d'abord : un seul format de date, une seule orthographe par client. Copiez-les, vérifiez les totaux par rapport à l'ancien fichier, et gardez celui-ci en lecture seule jusqu'à ce que les chiffres concordent. Prévoyez du temps pour que l'équipe apprenne les nouveaux écrans."
+            "La reprise des données est un vrai travail. Nettoyez-les d'abord : un seul format de date, une seule orthographe par client. Copiez-les, vérifiez les totaux par rapport à l'ancien fichier, et gardez celui-ci en lecture seule jusqu'à ce que les chiffres concordent. Prévoyez du temps pour que l'équipe apprenne les nouveaux écrans.",
+            "Avant la mise en service vient la recette : vous testez le système vous-même sur de vrais cas. C'est votre rôle, pas celui du prestataire. Écrivez ce qui doit fonctionner, par exemple une vraie commande du premier message à la facture, et ne validez que lorsque c'est le cas."
           ]
         },
         {
@@ -1182,6 +1398,20 @@ export const pagesFr: LocalePages = {
           "body": [
             "Après le lancement, vous payez l'hébergement, les services que le système utilise et le temps de la personne qui l'améliore. Demandez au nom de qui sont ces comptes. S'ils sont au vôtre, vous voyez chaque facture et vous pouvez changer de prestataire.",
             "Le support doit rester un choix. Certains dirigeants gardent un prestataire au mois, d'autres confient le système à leur propre équipe."
+          ]
+        },
+        {
+          "h2": "Combien coûte la création d'un logiciel sur mesure ?",
+          "body": [
+            "À chaque étape, le coût dépend des trois mêmes choses : le nombre de processus que le système gère, le nombre d'outils à connecter et l'état de vos données. C'est pourquoi un prix juste arrive après l'étape 3, une fois que quelqu'un a vu vos fichiers et essayé vos outils. Notre guide sur le prix d'un logiciel sur mesure détaille chaque facteur et la façon de comparer les devis.",
+            "Répartissez le coût sur les étapes plutôt que de tout payer d'avance : d'abord le plan et la démo, puis la première version au forfait, puis le suivi au mois. Payer au forfait ou en régie ne fait pas porter les mêmes risques, et vous pouvez vous arrêter entre deux étapes en gardant ce qui a été fait."
+          ]
+        },
+        {
+          "h2": "Peut-on créer un logiciel sans développeur ?",
+          "body": [
+            "Parfois. Si le besoin est une liste partagée, un formulaire ou une validation simple, un outil no-code comme Airtable, Glide ou Softr peut être en service en quelques jours, et c'est la bonne réponse. Notre comparatif sur mesure, no-code ou standard montre où chacun s'arrête.",
+            "Le no-code ne suffit plus quand les règles se multiplient, quand plusieurs rôles ont besoin d'écrans différents, ou quand la facture par utilisateur grossit avec l'équipe. Les étapes ci-dessus s'appliquent alors, et la version no-code devient un premier brouillon utile du plan."
           ]
         },
         {
@@ -1208,6 +1438,18 @@ export const pagesFr: LocalePages = {
         {
           "q": "À qui appartient le logiciel à la fin ?",
           "a": "Il doit vous appartenir : le code, les comptes et tous les accès. Demandez-le par écrit avant le début du projet."
+        },
+        {
+          "q": "Peut-on créer un logiciel sur mesure sans savoir coder ?",
+          "a": "Pour un besoin simple, oui : des outils no-code comme Airtable, Glide ou Softr gèrent des listes partagées, des formulaires et des validations. Quand les règles, les rôles ou les données dépassent ces outils, un développeur construit le système, et votre version no-code sert de point de départ au plan."
+        },
+        {
+          "q": "Faut-il un cahier des charges pour créer un logiciel sur mesure ?",
+          "a": "Il faut une page, pas un long document : qui utilise le système, quelles données il contient, avec quels outils il fonctionne et quelles règles il applique. Le reste se précise avec vous pendant les deux premières étapes. Chez PRIONATION, c'est la première semaine du Blueprint Sprint."
+        },
+        {
+          "q": "Combien coûte la création d'un logiciel sur mesure ?",
+          "a": "Cela dépend du nombre de processus, du nombre d'outils à connecter et de l'état de vos données, donc un prix juste arrive après une démo fonctionnelle. Chez PRIONATION, le plan et la démo coûtent 300 € sur deux semaines, et la première version a un prix fixe donné après la démo."
         }
       ]
     },
@@ -1228,7 +1470,7 @@ export const pagesFr: LocalePages = {
           "h2": "Les trois sens de « ERP sur mesure »",
           "body": [
             "Les trois voies diffèrent par le coût, par le risque et par celui qui maintient le résultat.",
-            "Pour situer : selon l'enquête 2025 d'Eurostat, 41 % des petites entreprises de l'UE (10 à 49 personnes) utilisent un ERP, contre 89 % des grandes (250 personnes et plus). Entre ces deux tailles, le choix reste vraiment ouvert.",
+            "Pour situer : selon l'enquête 2025 d'Eurostat, 41 % des petites entreprises de l'UE (10 à 49 personnes) utilisent un ERP, contre 89 % des grandes (250 personnes et plus). Entre ces deux tailles, le choix reste vraiment ouvert."
           ],
           "table": {
             "head": [
@@ -1240,7 +1482,7 @@ export const pagesFr: LocalePages = {
             "rows": [
               [
                 "Paramétrer un ERP standard",
-                "Un ERP du marché réglé pour votre entreprise",
+                "Un ERP du marché réglé pour votre entreprise (par exemple Odoo, Sage ou Cegid)",
                 "Votre façon de travailler est proche du standard",
                 "L'équipe garde des tableurs à côté"
               ],
@@ -1277,8 +1519,37 @@ export const pagesFr: LocalePages = {
           "h2": "Les questions qui tranchent",
           "body": [
             "Lesquels de nos tableurs resteraient nécessaires après l'installation d'un ERP standard ? Qui modifie le système quand notre façon de travailler change, et combien coûte une modification ? Peut-on exporter toutes nos données si nous partons ? Au nom de qui sont les comptes ?",
-            "Si la plupart des tableurs restent, un ERP standard seul ne réglera pas le problème."
-          ]
+            "Si la plupart des tableurs restent, un ERP standard seul ne réglera pas le problème.",
+            "La grille ci-dessous transforme ces questions en première réponse."
+          ],
+          "table": {
+            "head": [
+              "Votre situation",
+              "Ce qui convient en général"
+            ],
+            "rows": [
+              [
+                "La plupart de vos processus ressemblent à ceux de votre secteur",
+                "Paramétrer un ERP du marché et former l'équipe"
+              ],
+              [
+                "Un ou deux processus font votre différence et vivent dans des tableurs",
+                "Garder l'ERP ou la comptabilité, construire ces processus et les relier"
+              ],
+              [
+                "Votre ERP fonctionne, mais l'équipe ressaisit les mêmes données ailleurs",
+                "Construire une connexion ou un module autour de l'ERP"
+              ],
+              [
+                "Vos processus changent encore chaque mois",
+                "Attendre : stabiliser d'abord le processus dans un tableur partagé"
+              ],
+              [
+                "Vous voulez refaire la comptabilité et la paie",
+                "Ne pas le faire : les acheter, et construire autour"
+              ]
+            ]
+          }
         },
         {
           "h2": "Notre approche chez PRIONATION",
@@ -1304,6 +1575,14 @@ export const pagesFr: LocalePages = {
         {
           "q": "Comment commencer ?",
           "a": "Écrivez une page sur le processus que vos outils actuels traitent mal. Un Blueprint Sprint la transforme ensuite en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €."
+        },
+        {
+          "q": "Combien coûte un ERP sur mesure ?",
+          "a": "Cela dépend de la voie. Paramétrer un ERP du marché, ce sont surtout des licences et du temps de paramétrage ; construire vos propres processus autour dépend du nombre de processus, d'outils et de sources de données concernés. Chez PRIONATION, le prix de la partie qui mérite d'être construite est donné après un Blueprint Sprint de deux semaines à 300 €, qui se termine par une démo fonctionnelle."
+        },
+        {
+          "q": "ERP sur mesure ou Odoo ?",
+          "a": "Si vos processus entrent dans les modules d'Odoo une fois paramétrés, prenez Odoo : il couvre les ventes, le stock et la comptabilité, et il est fait pour être paramétré pour chaque entreprise. Si votre équipe garde des tableurs à côté pour un ou deux processus, construisez ces processus et reliez-les à Odoo plutôt que de le remplacer."
         }
       ]
     },

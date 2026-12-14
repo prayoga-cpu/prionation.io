@@ -359,98 +359,184 @@ export const pagesId: LocalePages = {
 
   guides: {
     "custom-operations-system-cost": {
-      navLabel: "Biaya sistem custom",
-      seoTitle: "Biaya pembuatan aplikasi custom: berapa dan untuk apa saja? · PRIONATION",
-      metaDescription:
-        "Tiga hal yang Anda bayar untuk aplikasi bisnis custom, apa yang membuat harga naik, biaya setelah rilis, dan cara mendapat harga tetap lebih dulu. Mulai dari sprint €300.",
-      badge: "Panduan · Biaya",
-      tldr: "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
-      h1: "Biaya pembuatan aplikasi custom: berapa harga sistem operasional pengganti spreadsheet",
-      intro: [
+      "navLabel": "Biaya sistem custom",
+      "seoTitle": "Biaya pembuatan software dan aplikasi custom: 5 faktor penentu harga · PRIONATION",
+      "metaDescription": "Biaya pembuatan software custom untuk perusahaan 20–200 orang: tiga hal yang Anda bayar, 5 faktor penentu harga, biaya bulanan, dan cara membaca penawaran.",
+      "badge": "Panduan · Biaya",
+      "tldr": "Tidak ada satu harga yang jujur untuk sistem operasional custom, karena harganya bergantung pada berapa banyak pekerjaan yang ditangani, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Anda membayar tiga hal: rencana, versi pertama, dan biaya menjalankannya setelah itu. Di PRIONATION, rencananya adalah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi. Harga tetap untuk versi pertama diberikan setelah demo itu, bukan sebelumnya.",
+      "h1": "Biaya pembuatan software dan aplikasi custom untuk perusahaan: apa yang Anda bayar dan apa yang menentukan harganya",
+      "intro": [
         "Jika pesanan, stok, atau pekerjaan Anda masih ada di Excel, WhatsApp, dan beberapa aplikasi lain, Anda mungkin pernah bertanya berapa biaya untuk menggantinya dengan satu sistem yang dibangun khusus untuk bisnis Anda. Kebanyakan jawaban yang Anda temukan berupa rentang harga yang terlalu lebar untuk dijadikan dasar rencana, atau angka dari orang yang belum melihat cara kerja Anda.",
-        "Panduan ini menjelaskan apa yang Anda bayar, apa yang membuat harga naik atau turun, apa yang terus Anda bayar setelah rilis, dan cara mendapat angka yang bisa diandalkan sebelum Anda berkomitmen membangun.",
+        "Panduan ini menjelaskan apa yang Anda bayar, apa yang membuat harga naik atau turun, apa yang terus Anda bayar setelah rilis, dan cara mendapat angka yang bisa diandalkan sebelum Anda berkomitmen membangun."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "Tiga hal yang Anda bayar",
-          body: [
+          "h2": "Tiga hal yang Anda bayar",
+          "body": [
             "Sistem custom punya tiga biaya, dan ketiganya datang pada waktu yang berbeda. Pertama, rencana: harus ada yang memahami cara bisnis Anda berjalan hari ini dan memutuskan apa yang perlu dikerjakan sistem. Kedua, versi pertama: sistem dibangun, dihubungkan ke tool Anda, dan dipakai oleh tim Anda. Ketiga, biaya menjalankannya: hosting, layanan yang dipakai sistem, dan perubahan seiring bisnis Anda tumbuh.",
             "Kebanyakan kejutan yang tidak enak muncul karena ketiganya tercampur. Harga pembangunan yang murah bisa menyembunyikan rencana yang tidak pernah ditulis, atau biaya bulanan yang tidak pernah berakhir. Minta ketiga biaya itu satu per satu.",
-            "Di PRIONATION, ketiganya adalah langkah yang terpisah. Blueprint Sprint seharga €300 selama dua minggu, dan Anda mendapat blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Langkah Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan.",
-          ],
+            "Di PRIONATION, ketiganya adalah langkah yang terpisah. Blueprint Sprint seharga €300 selama dua minggu, dan Anda mendapat blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Langkah Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan."
+          ]
         },
         {
-          h2: "Apa yang membuat harga naik atau turun",
-          body: [
+          "h2": "Apa yang membuat harga naik atau turun",
+          "body": [
             "Yang paling berpengaruh adalah jumlah pekerjaan yang ditangani sistem. Sistem yang mengurus pesanan dari pesan pertama sampai faktur adalah satu pekerjaan. Tambahkan stok, jadwal karyawan, dan laporan, maka jadinya empat. Setiap pekerjaan punya layar, aturan, dan pengecualiannya sendiri.",
             "Berikutnya adalah tool yang harus dihubungkan. Menghubungkan ke layanan pembayaran atau tool akuntansi yang memang dirancang untuk itu biasanya mudah. Menghubungkan ke tool lama yang tidak pernah dirancang untuk membagikan datanya butuh waktu lebih lama, dan tidak ada yang tahu berapa lama sebelum mencobanya.",
             "Faktor ketiga adalah kondisi data Anda. Pesanan lima tahun dalam satu sheet yang rapi mudah dipindahkan. Pesanan yang sama, tetapi tersebar di banyak file dengan kolom yang berbeda-beda, perlu dibersihkan dulu. Ini hal yang wajar, dan ini pekerjaan yang harus dihitung.",
             "Terakhir adalah orangnya. Sistem yang dipakai pemilik dan dua staf kantor lebih sederhana daripada sistem tempat sopir, manajer, dan pelanggan masing-masing melihat hal yang berbeda di perangkat yang berbeda.",
+            "Tabel di bawah menaruh keempat faktor itu berdampingan, ditambah faktor kelima yang tersembunyi di kebanyakan proyek: pengecualian dari aturan Anda."
           ],
+          "table": {
+            "head": [
+              "Faktor",
+              "Harga naik jika",
+              "Harga turun jika"
+            ],
+            "rows": [
+              [
+                "Pekerjaan yang ditangani",
+                "Sistem menangani pesanan, stok, jadwal staf, dan laporan sekaligus",
+                "Versi pertama menangani satu pekerjaan dari awal sampai akhir"
+              ],
+              [
+                "Tool yang dihubungkan",
+                "Tool lama tidak pernah dirancang untuk berbagi data",
+                "Tool pembayaran dan akuntansi Anda memang dibuat untuk terhubung"
+              ],
+              [
+                "Kondisi data",
+                "Data bertahun-tahun tersebar di banyak file dengan kolom berbeda",
+                "Data Anda ada di satu spreadsheet yang rapi"
+              ],
+              [
+                "Pengguna dan perangkat",
+                "Kurir, manajer, dan pelanggan masing-masing melihat layar berbeda",
+                "Pemilik dan dua staf kantor yang memakainya"
+              ],
+              [
+                "Aturan dan pengecualian",
+                "Setiap pelanggan punya harga, persetujuan, atau aturan pajak sendiri",
+                "Aturannya sama untuk sebagian besar pesanan"
+              ]
+            ]
+          }
         },
         {
-          h2: "Apa yang terus Anda bayar setelah rilis",
-          body: [
+          "h2": "Apa yang terus Anda bayar setelah rilis",
+          "body": [
             "Sistem milik Anda sendiri tetap punya biaya berjalan. Ada hosting, yaitu komputer tempat sistem itu berjalan. Ada layanan yang dipakainya, seperti pembayaran, SMS, atau AI, dan layanan ini biasanya menagih sesuai pemakaian. Lalu ada waktu orang yang memperbaiki dan mengembangkannya.",
             "Pertanyaan yang penting adalah atas nama siapa akun-akun ini dibuat. Jika atas nama Anda, Anda melihat setiap tagihan dan bisa ganti penyedia. Jika atas nama developer Anda, Anda membayar berapa pun yang mereka tentukan, dan pindah berarti mulai dari awal lagi. Bersama PRIONATION, kode Anda, akun Anda, semua login diserahkan.",
             "Dukungan setelah rilis seharusnya menjadi pilihan. Langkah Development Partner kami mencakup dukungan, perbaikan dari masukan Anda, dan fitur baru, bulan demi bulan. Anda juga bisa menjalankan sistem itu dengan tim Anda sendiri.",
-          ],
+            "Minta biaya berjalan ini secara tertulis, satu baris per item: hosting, layanan berbayar, dan jumlah jam dukungan yang termasuk setiap bulan. Angka bulanan tanpa rincian sulit dibandingkan dan sulit ditinggalkan."
+          ]
         },
         {
-          h2: "Sistem custom, aplikasi siap pakai, atau menambah staf admin",
-          body: [
+          "h2": "Sistem custom, aplikasi siap pakai, atau menambah staf admin",
+          "body": [
             "Ini tiga cara yang biasa dipakai pemilik bisnis untuk menyelesaikan masalahnya, dan pola biayanya berbeda-beda. Menambah staf admin berarti gaji setiap bulan, dan kesalahan karena mengetik data yang sama dua kali tetap ada. Aplikasi siap pakai berarti biaya bulanan, sering kali per pengguna, yang naik seiring tim Anda bertambah. Sistem custom lebih mahal di awal dan lebih murah untuk dijalankan.",
             "Aplikasi siap pakai adalah pilihan yang tepat jika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi adalah contoh yang baik: beli saja. Sistem custom sepadan dengan biayanya jika cara kerja Anda adalah hal yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim Anda mencari jalan memutar. Saat itu terjadi, tim diam-diam kembali ke Excel dan Anda membayar dua-duanya.",
-            "Sistem custom juga tidak harus mengganti semuanya. Versi pertama yang baik mempertahankan tool yang sudah berjalan baik, misalnya tool akuntansi Anda, dan terhubung ke tool itu.",
-          ],
+            "Sistem custom juga tidak harus mengganti semuanya. Versi pertama yang baik mempertahankan tool yang sudah berjalan baik, misalnya tool akuntansi Anda, dan terhubung ke tool itu."
+          ]
         },
         {
-          h2: "Mengapa harga tanpa demo hanyalah tebakan",
-          body: [
+          "h2": "Mengapa harga tanpa demo hanyalah tebakan",
+          "body": [
             "Siapa pun yang memberi Anda harga tetap setelah satu kali panggilan sedang menebak. Mereka belum melihat data Anda, belum mencoba menghubungkan tool Anda, dan belum tahu aturan mana yang punya pengecualian. Tebakan itu sudah ditambah margin besar untuk hal yang belum mereka ketahui, atau harganya akan berubah begitu pekerjaan dimulai.",
             "Inilah alasan Blueprint Sprint ada. Di minggu pertama, kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba. Harga tetap untuk MVP Launch didasarkan pada itu, jadi tidak ada kejutan.",
-            "Sprint ini seharga €300, dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan. Jika Anda berhenti, blueprint, roadmap, dan demo tetap milik Anda. Saat ini 62% Blueprint Sprint berlanjut menjadi MVP Launch.",
-          ],
+            "Sprint ini seharga €300, dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan. Jika Anda berhenti, blueprint, roadmap, dan demo tetap milik Anda. Saat ini 62% Blueprint Sprint berlanjut menjadi MVP Launch."
+          ]
         },
         {
-          h2: "Cara membandingkan dua penawaran",
-          body: [
+          "h2": "Cara membandingkan dua penawaran",
+          "body": [
             "Dua penawaran untuk proyek yang sama sering kali menggambarkan hal yang berbeda. Yang satu mencakup versi pertama yang bisa dipakai tim Anda. Yang lain mencakup layar tanpa data asli di baliknya. Membandingkan totalnya tidak memberi tahu apa-apa sebelum kedua developer menghitung harga untuk hal yang sama.",
             "Tulis satu halaman tentang apa yang harus dikerjakan sistem, lalu kirim halaman yang sama ke setiap developer. Setelah itu, periksa apa saja yang termasuk dalam setiap harga: memindahkan data yang sudah ada, menghubungkan tool Anda, melatih tim Anda, serta menyerahkan kode dan login.",
-            "Penawaran yang jauh lebih murah daripada yang lain biasanya tidak mencakup salah satunya. Tanyakan yang mana sebelum Anda tanda tangan.",
+            "Penawaran yang jauh lebih murah daripada yang lain biasanya tidak mencakup salah satunya. Tanyakan yang mana sebelum Anda tanda tangan."
           ],
-        },
+          "table": {
+            "head": [
+              "Bagian penawaran",
+              "Pertanyaan yang diajukan",
+              "Tanda bahaya"
+            ],
+            "rows": [
+              [
+                "Lingkup",
+                "Pekerjaan apa yang ditangani versi pertama dari awal sampai akhir?",
+                "Daftar layar tanpa penjelasan pekerjaannya"
+              ],
+              [
+                "Pemindahan data",
+                "Siapa yang memindahkan data lama, dan bagaimana totalnya dicek?",
+                "Tidak disebut, atau “nanti diinput ulang saja”"
+              ],
+              [
+                "Koneksi",
+                "Tool apa yang dihubungkan, dan apakah sudah ada yang mencobanya?",
+                "“Integrasi” tanpa nama tool"
+              ],
+              [
+                "Pelatihan dan peluncuran",
+                "Siapa yang melatih tim, dan kapan?",
+                "Pekerjaan selesai saat kode diserahkan"
+              ],
+              [
+                "Kepemilikan",
+                "Atas nama siapa kode, hosting, dan login-nya?",
+                "Akun tetap atas nama developer"
+              ],
+              [
+                "Biaya bulanan",
+                "Apa yang dibayar setiap bulan setelah rilis, per baris?",
+                "Satu angka bulanan tanpa rincian"
+              ]
+            ]
+          }
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Berapa biaya sistem operasional custom?",
-          a: "Tergantung pada berapa banyak pekerjaan yang ditangani sistem, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Jadi harga yang diberikan sebelum ada yang melihat hal-hal ini hanyalah tebakan. Di PRIONATION, Anda mulai dengan Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan Anda mendapat harga tetap untuk versi pertama setelah demo itu.",
+          "q": "Berapa biaya sistem operasional custom?",
+          "a": "Tergantung pada berapa banyak pekerjaan yang ditangani sistem, berapa banyak tool yang dihubungkan, dan kondisi data Anda. Jadi harga yang diberikan sebelum ada yang melihat hal-hal ini hanyalah tebakan. Di PRIONATION, Anda mulai dengan Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan Anda mendapat harga tetap untuk versi pertama setelah demo itu."
         },
         {
-          q: "Apakah sistem custom lebih mahal daripada aplikasi siap pakai?",
-          a: "Di awal, biasanya ya. Dalam jangka panjang, tergantung: aplikasi siap pakai menagih biaya bulanan, sering kali per pengguna, selama Anda memakainya, sedangkan sistem custom lebih mahal untuk dibangun dan lebih murah untuk dijalankan. Jika aplikasi siap pakai cocok dengan cara kerja Anda, beli saja. Bangun sistem sendiri jika tim Anda terus mengakali aplikasi itu lewat Excel.",
+          "q": "Apakah sistem custom lebih mahal daripada aplikasi siap pakai?",
+          "a": "Di awal, biasanya ya. Dalam jangka panjang, tergantung: aplikasi siap pakai menagih biaya bulanan, sering kali per pengguna, selama Anda memakainya, sedangkan sistem custom lebih mahal untuk dibangun dan lebih murah untuk dijalankan. Jika aplikasi siap pakai cocok dengan cara kerja Anda, beli saja. Bangun sistem sendiri jika tim Anda terus mengakali aplikasi itu lewat Excel."
         },
         {
-          q: "Apa yang kami bayar setelah sistem tayang?",
-          a: "Hosting, layanan yang dipakai sistem seperti pembayaran atau pesan, dan waktu orang yang merawatnya. Bersama PRIONATION, akun-akun ini atas nama Anda, jadi Anda melihat setiap tagihan. Dukungan lanjutan adalah langkah Development Partner, ditagih bulanan selama tiga sampai enam bulan, dan sifatnya opsional.",
+          "q": "Apa yang kami bayar setelah sistem tayang?",
+          "a": "Hosting, layanan yang dipakai sistem seperti pembayaran atau pesan, dan waktu orang yang merawatnya. Bersama PRIONATION, akun-akun ini atas nama Anda, jadi Anda melihat setiap tagihan. Dukungan lanjutan adalah langkah Development Partner, ditagih bulanan selama tiga sampai enam bulan, dan sifatnya opsional."
         },
         {
-          q: "Bisakah kami mulai dari kecil?",
-          a: "Bisa. Versi pertama yang baik menangani satu pekerjaan dari awal sampai akhir, misalnya pesanan dari pesan pertama sampai faktur, dan mempertahankan tool yang sudah berjalan baik. Blueprint Sprint adalah langkah terkecil: €300 dan dua minggu untuk blueprint, roadmap, dan demo yang berfungsi.",
+          "q": "Bisakah kami mulai dari kecil?",
+          "a": "Bisa. Versi pertama yang baik menangani satu pekerjaan dari awal sampai akhir, misalnya pesanan dari pesan pertama sampai faktur, dan mempertahankan tool yang sudah berjalan baik. Blueprint Sprint adalah langkah terkecil: €300 dan dua minggu untuk blueprint, roadmap, dan demo yang berfungsi."
         },
         {
-          q: "Apa yang terjadi jika kami berhenti setelah Blueprint Sprint?",
-          a: "Blueprint, roadmap, dan demo tetap milik Anda, dan tidak ada lagi yang perlu Anda bayar. Jika Anda melanjutkan, €300 itu dipotong dari biaya MVP Anda.",
+          "q": "Apa yang terjadi jika kami berhenti setelah Blueprint Sprint?",
+          "a": "Blueprint, roadmap, dan demo tetap milik Anda, dan tidak ada lagi yang perlu Anda bayar. Jika Anda melanjutkan, €300 itu dipotong dari biaya MVP Anda."
         },
         {
-          q: "Siapa pemilik sistemnya pada akhirnya?",
-          a: "Anda. Kode Anda, akun Anda, semua login diserahkan. Jadi Anda bisa menjalankannya dengan tim sendiri, tetap bersama kami sebagai Development Partner, atau pindah ke developer lain.",
+          "q": "Siapa pemilik sistemnya pada akhirnya?",
+          "a": "Anda. Kode Anda, akun Anda, semua login diserahkan. Jadi Anda bisa menjalankannya dengan tim sendiri, tetap bersama kami sebagai Development Partner, atau pindah ke developer lain."
         },
         {
-          q: "Berapa harga jasa pembuatan software custom untuk perusahaan?",
-          a: "Tidak ada satu harga jujur yang berlaku untuk semua, karena biaya bergantung pada jumlah pekerjaan yang ditangani, tool yang dihubungkan, dan kondisi data. Anda membayar tiga hal: rencana, versi pertama, lalu biaya menjalankannya. Di PRIONATION rencananya adalah Blueprint Sprint dua minggu seharga €300, dan harga tetap versi pertama diberikan setelah demo.",
+          "q": "Berapa harga jasa pembuatan software custom untuk perusahaan?",
+          "a": "Tidak ada satu harga jujur yang berlaku untuk semua, karena biaya bergantung pada jumlah pekerjaan yang ditangani, tool yang dihubungkan, dan kondisi data. Anda membayar tiga hal: rencana, versi pertama, lalu biaya menjalankannya. Di PRIONATION rencananya adalah Blueprint Sprint dua minggu seharga €300, dan harga tetap versi pertama diberikan setelah demo."
         },
-      ],
+        {
+          "q": "Apakah tarif per hari atau per jam cara yang baik untuk membandingkan penawaran?",
+          "a": "Tidak jika berdiri sendiri. Tarif harian yang lebih murah dengan lebih banyak hari bisa lebih mahal daripada tarif lebih tinggi dengan lebih sedikit hari, dan jumlah hari justru bagian yang tidak bisa dicek sebelum ada yang melihat data Anda. Bandingkan apa saja yang tercakup: harga tetap yang diberikan setelah demo yang berfungsi lebih jelas daripada tarif apa pun."
+        },
+        {
+          "q": "Lebih baik harga tetap atau bayar per jam?",
+          "a": "Harga tetap cocok untuk versi pertama yang lingkupnya jelas: Anda tahu biayanya, dan developer menanggung risiko jika pekerjaannya molor. Bayar per jam cocok untuk pekerjaan yang terbuka, seperti dukungan dan perubahan kecil setelah rilis. Di PRIONATION, versi pertama memakai harga tetap yang diberikan setelah demo Blueprint Sprint, dan pekerjaan lanjutan ditagih bulanan."
+        },
+        {
+          "q": "Bagaimana mencegah biaya membengkak?",
+          "a": "Mulai dari satu pekerjaan, lihat demo yang berfungsi sebelum menyetujui harga tetap, dan pantau kemajuan setiap minggu, bukan di akhir. Kebanyakan pembengkakan datang dari pekerjaan yang tidak dihitung siapa pun: memindahkan data, menghubungkan tool lama, atau pengecualian yang baru ketahuan belakangan. Rencana yang mendaftarnya sejak awal mencegah kejutan itu."
+        }
+      ]
     },
 
     "scope-system-to-replace-spreadsheets": {
@@ -745,92 +831,221 @@ export const pagesId: LocalePages = {
 
 
     "custom-software-for-small-business": {
-      navLabel: "Software custom untuk bisnis",
-      seoTitle: "Jasa pembuatan software custom: kapan layak untuk bisnis Anda? · PRIONATION",
-      metaDescription:
-        "Kapan software custom layak untuk bisnis 20 sampai 200 orang, kapan tidak, apa yang harus Anda terima, dan pertanyaan untuk developer mana pun. Mulai dari sprint €300.",
-      badge: "Panduan · Memulai",
-      tldr: "Software custom untuk bisnis 20 sampai 200 orang adalah sistem yang dibangun di sekitar cara Anda sudah bekerja: satu tempat untuk pesanan, stok, pekerjaan, staf, dan laporan, sebagai pengganti spreadsheet dan terlalu banyak tool. Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda. Pengerjaannya harus bertahap sehingga Anda bisa berhenti kapan saja, dengan kode dan akun diserahkan kepada Anda. Di PRIONATION tahapannya adalah Blueprint Sprint dua minggu seharga €300, MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, dan tahap Development Partner yang opsional.",
-      h1: "Software custom untuk bisnis 20 sampai 200 orang: apa yang Anda dapat dan bagaimana cara kerjanya",
-      intro: [
+      "navLabel": "Software custom untuk bisnis",
+      "seoTitle": "Jasa pembuatan software custom perusahaan: kapan layak & cara memilih · PRIONATION",
+      "metaDescription": "Kapan software custom layak untuk perusahaan, bedanya dengan aplikasi siap pakai, kelebihan dan kekurangannya, dan 7 pertanyaan sebelum memilih jasa pembuatan software.",
+      "badge": "Panduan · Memulai",
+      "tldr": "Software custom untuk bisnis 20 sampai 200 orang adalah sistem yang dibangun di sekitar cara Anda sudah bekerja: satu tempat untuk pesanan, stok, pekerjaan, staf, dan laporan, sebagai pengganti spreadsheet dan terlalu banyak tool. Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda. Pengerjaannya harus bertahap sehingga Anda bisa berhenti kapan saja, dengan kode dan akun diserahkan kepada Anda. Di PRIONATION tahapannya adalah Blueprint Sprint dua minggu seharga €300, MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, dan tahap Development Partner yang opsional.",
+      "h1": "Software custom untuk perusahaan 20 sampai 200 orang: kapan layak, apa yang Anda terima, dan cara memilih jasanya",
+      "intro": [
         "Jika Anda menjalankan bisnis dengan 20 sampai 200 orang, pesanan, stok, pekerjaan, atau staf Anda kemungkinan tersebar di Excel, WhatsApp, dan beberapa aplikasi. Software custom berarti satu sistem yang dibangun di sekitar cara bisnis Anda benar-benar bekerja. Panduan ini menjelaskan artinya, kapan layak dibuat, dan apa yang perlu ditanyakan sebelum menyewa siapa pun.",
-        "Kami membangun sistem seperti ini, dan kami berterus terang kapan Anda tidak membutuhkannya.",
+        "Kami membangun sistem seperti ini, dan kami berterus terang kapan Anda tidak membutuhkannya."
       ],
-      sections: [
+      "sections": [
         {
-          h2: "Arti software custom untuk bisnis seukuran Anda",
-          body: [
+          "h2": "Arti software custom untuk bisnis seukuran Anda",
+          "body": [
             "Ini bukan versi lebih besar dari sebuah aplikasi. Ini sistem dengan layar, aturan, dan data Anda sendiri: pesanan berjalan dari pesan pertama sampai faktur, stok diperbarui sendiri, dan setiap orang melihat apa yang mereka butuhkan di perangkatnya sendiri.",
             "Yang memakainya setiap hari biasanya staf Anda, dan kadang pelanggan atau mitra. Karena itu sistemnya dibangun di sekitar cara mereka bekerja, bukan sebaliknya.",
-            "Sebagai gambaran: menurut definisi Komisi Eropa, usaha kecil memiliki kurang dari 50 karyawan dan usaha menengah kurang dari 250. Bisnis dengan 20 sampai 200 orang berada di sekitar batas itu, di antara aplikasi yang dibuat untuk usaha sangat kecil dan yang dibuat untuk perusahaan besar.",
-          ],
+            "Sebagai gambaran: menurut definisi Komisi Eropa, usaha kecil memiliki kurang dari 50 karyawan dan usaha menengah kurang dari 250. Bisnis dengan 20 sampai 200 orang berada di sekitar batas itu, di antara aplikasi yang dibuat untuk usaha sangat kecil dan yang dibuat untuk perusahaan besar."
+          ]
         },
         {
-          h2: "Kapan layak dibuat, dan kapan tidak",
-          body: [
+          "h2": "Kapan layak dibuat, dan kapan tidak",
+          "body": [
             "Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim mengakalinya. Tanda yang umum: orang diam-diam kembali ke Excel dan Anda membayar keduanya.",
             "Tidak layak ketika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi contoh yang baik: beli saja. Terlalu dini juga jika proses Anda masih berubah setiap bulan.",
-            "Banyak bisnis akhirnya memakai campuran: sistem sendiri untuk inti bisnis, terhubung dengan tool standar untuk sisanya.",
-          ],
+            "Banyak bisnis akhirnya memakai campuran: sistem sendiri untuk inti bisnis, terhubung dengan tool standar untuk sisanya."
+          ]
         },
         {
-          h2: "Apa yang harus Anda terima",
-          body: [
+          "h2": "Software custom vs aplikasi siap pakai",
+          "body": [
+            "Bedanya bukan soal kualitas, melainkan cara kerja siapa yang diikuti software itu."
+          ],
+          "table": {
+            "head": [
+              "Aspek",
+              "Aplikasi siap pakai",
+              "Software custom"
+            ],
+            "rows": [
+              [
+                "Dibuat untuk",
+                "Cara kerja kebanyakan bisnis",
+                "Cara kerja bisnis Anda"
+              ],
+              [
+                "Biaya",
+                "Langganan bulanan, sering per pengguna, selama dipakai",
+                "Lebih besar di awal, lebih kecil untuk dijalankan, tanpa biaya per pengguna"
+              ],
+              [
+                "Waktu mulai",
+                "Beberapa hari",
+                "Beberapa minggu: di PRIONATION, dua minggu untuk rencana dan demo, lalu satu bulan untuk versi pertama"
+              ],
+              [
+                "Saat proses Anda berubah",
+                "Menunggu vendor, atau mengakalinya",
+                "Sistemnya yang diubah"
+              ],
+              [
+                "Pemilik",
+                "Vendor",
+                "Anda: kode, akun, dan login"
+              ],
+              [
+                "Risiko utama",
+                "Tim tetap memakai spreadsheet di samping aplikasi",
+                "Salah memilih jasa pembuat, atau membangun terlalu dini"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Kelebihan dan kekurangan software custom",
+          "body": [
+            "Kebanyakan artikel hanya menyebut kelebihannya. Berikut keduanya, supaya Anda bisa menimbangnya untuk bisnis Anda sendiri."
+          ],
+          "table": {
+            "head": [
+              "Kelebihan",
+              "Kekurangan"
+            ],
+            "rows": [
+              [
+                "Layar dan aturannya mengikuti proses Anda, jadi tim berhenti mengakali tool",
+                "Biaya awalnya lebih besar daripada langganan"
+              ],
+              [
+                "Satu tempat untuk pesanan, stok, pekerjaan, dan staf, bukan beberapa aplikasi",
+                "Butuh waktu Anda: seseorang harus menjelaskan pekerjaannya dan mengujinya"
+              ],
+              [
+                "Tanpa biaya per pengguna saat tim bertambah",
+                "Harus ada yang merawatnya setelah rilis, tim Anda atau developer"
+              ],
+              [
+                "Kode dan data milik Anda, jadi Anda bisa berganti developer",
+                "Jasa yang buruk atau rencana yang kabur bisa menghabiskan anggaran, karena itu demo didahulukan"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Apa yang harus Anda terima",
+          "body": [
             "Rencana tertulis tentang apa yang dilakukan sistem dan urutan pembangunannya. Sistem yang berfungsi dan bisa dipakai tim Anda, bukan hanya tampilan layar. Dan semua yang membuatnya menjadi milik Anda: kode, akun tempat sistem berjalan, dan semua login.",
-            "Jika salah satunya tidak ada, Anda menyewa sistem, bukan memilikinya.",
-          ],
+            "Jika salah satunya tidak ada, Anda menyewa sistem, bukan memilikinya."
+          ]
         },
         {
-          h2: "Cara kerjanya dengan PRIONATION",
-          body: [
+          "h2": "Cara kerjanya dengan PRIONATION",
+          "body": [
             "Pekerjaan berjalan dalam tiga tahap, dan Anda bisa berhenti setelah tahap mana pun. Blueprint Sprint berlangsung dua minggu dan berbiaya €300: blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Tahap Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan, untuk dukungan dan fitur baru.",
-            "Darwin Prayoga memimpin setiap proyek dan tim senior di Bali yang membangunnya. Otomatisasi dan AI mengerjakan pekerjaan yang berulang.",
-          ],
+            "Darwin Prayoga memimpin setiap proyek dan tim senior di Bali yang membangunnya. Otomatisasi dan AI mengerjakan pekerjaan yang berulang."
+          ]
         },
         {
-          h2: "Pertanyaan untuk developer mana pun",
-          body: [
+          "h2": "Cara memilih jasa pembuatan software custom: 7 pertanyaan",
+          "body": [
+            "Memilih siapa yang membangun lebih penting daripada memilih teknologinya. Ajukan tujuh pertanyaan yang sama ke setiap jasa pembuatan software, lalu bandingkan jawabannya, bukan hanya harganya.",
             "Siapa yang memiliki kode dan akun di akhir? Apa yang akan saya lihat dalam dua minggu pertama? Harga tetap setelah apa: sekali telepon, atau demo yang berfungsi? Siapa yang merawat sistem setelah rilis, dan bolehkah saya berhenti setelah tahap pertama?",
             "Jawabannya lebih banyak memberi tahu daripada harganya. Harga tetap yang diberikan setelah satu kali telepon hanyalah tebakan, dan sistem yang akunnya atas nama developer sulit ditinggalkan.",
+            "Jasa pembuatan software biasanya bekerja dengan salah satu dari tiga model: harga tetap per proyek, tarif per jam atau per hari, atau tim dedicated yang dibayar bulanan. Harga tetap cocok untuk versi pertama yang lingkupnya jelas; per jam atau bulanan cocok untuk pekerjaan sesudahnya. Panduan kami tentang harga tetap atau per jam menjelaskan kapan masing-masing melindungi Anda."
           ],
+          "table": {
+            "head": [
+              "Pertanyaan",
+              "Jawaban yang baik",
+              "Tanda bahaya"
+            ],
+            "rows": [
+              [
+                "Siapa pemilik kode, hosting, dan login di akhir?",
+                "Perusahaan Anda, tertulis di kontrak",
+                "“Kami yang hosting, Anda cukup bayar bulanan”"
+              ],
+              [
+                "Apa yang saya lihat dalam dua minggu pertama?",
+                "Rencana tertulis dan demo yang bisa dicoba",
+                "Hanya desain layar atau presentasi"
+              ],
+              [
+                "Kapan harga tetap diberikan?",
+                "Setelah melihat data dan mencoba tool kami",
+                "Setelah satu kali telepon"
+              ],
+              [
+                "Sistem serupa apa yang pernah dibuat, dan bisakah saya melihatnya?",
+                "Sistem yang berjalan atau studi kasus yang rinci",
+                "Hanya deretan logo klien"
+              ],
+              [
+                "Siapa yang mengerjakan, dan siapa kontak saya?",
+                "Orang yang disebut namanya dan satu kontak tetap",
+                "Tim tanpa nama dan kontak yang berganti-ganti"
+              ],
+              [
+                "Bagaimana data lama kami dipindahkan?",
+                "Ada tahap pemindahan, dan totalnya dicek dengan file lama",
+                "“Nanti diinput ulang saja”"
+              ],
+              [
+                "Bolehkah kami berhenti setelah tahap pertama?",
+                "Boleh, dan hasilnya tetap milik kami",
+                "Kontrak panjang sejak hari pertama"
+              ]
+            ]
+          }
         },
         {
-          h2: "Contoh",
-          body: [
-            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari. Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri. Keduanya punya halaman lengkap di studi kasus kami.",
-          ],
-        },
+          "h2": "Contoh per jenis bisnis",
+          "body": [
+            "Bentuk software custom berbeda di setiap bisnis. Distributor atau grosir melacak pesanan dari chat WhatsApp pertama sampai pengiriman dan faktur, dengan stok per gudang. Grup kafe atau restoran menjalankan kasir dengan pembayaran QRIS, stok per resep, dan jadwal staf di beberapa outlet. Perusahaan jasa lapangan menjadwalkan pekerjaan, mengirim jadwal harian ke teknisi, dan mengumpulkan foto sebagai bukti kerja. Perusahaan pengiriman merencanakan rute dan mencatat bukti terima.",
+            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari. Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri. Keduanya punya halaman lengkap di studi kasus kami."
+          ]
+        }
       ],
-      faq: [
+      "faq": [
         {
-          q: "Apa itu software custom untuk bisnis kecil dan menengah?",
-          a: "Sistem yang dibangun di sekitar cara bisnis Anda sudah bekerja, sebagai pengganti spreadsheet dan beberapa aplikasi. Sistem ini menangani pesanan, stok, pekerjaan, staf, dan laporan di satu tempat, dengan layar dan aturan yang mengikuti proses Anda.",
+          "q": "Apa itu software custom untuk bisnis kecil dan menengah?",
+          "a": "Sistem yang dibangun di sekitar cara bisnis Anda sudah bekerja, sebagai pengganti spreadsheet dan beberapa aplikasi. Sistem ini menangani pesanan, stok, pekerjaan, staf, dan laporan di satu tempat, dengan layar dan aturan yang mengikuti proses Anda."
         },
         {
-          q: "Apakah software custom hanya untuk perusahaan besar?",
-          a: "Tidak. Bisnis dengan 20 sampai 200 orang sering kali yang paling merasakan biaya spreadsheet, karena sudah melampauinya tetapi belum cukup besar untuk ERP besar. Kami bekerja dengan bisnis yang dipimpin pemiliknya pada ukuran tersebut.",
+          "q": "Apakah software custom hanya untuk perusahaan besar?",
+          "a": "Tidak. Bisnis dengan 20 sampai 200 orang sering kali yang paling merasakan biaya spreadsheet, karena sudah melampauinya tetapi belum cukup besar untuk ERP besar. Kami bekerja dengan bisnis yang dipimpin pemiliknya pada ukuran tersebut."
         },
         {
-          q: "Bagaimana memulai tanpa komitmen besar?",
-          a: "Dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan. Jika berhenti, Anda tetap memegang hasilnya.",
+          "q": "Bagaimana memulai tanpa komitmen besar?",
+          "a": "Dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan. Jika berhenti, Anda tetap memegang hasilnya."
         },
         {
-          q: "Apakah software-nya menjadi milik kami?",
-          a: "Ya. Kode, akun, dan semua login diserahkan kepada Anda, sehingga Anda bisa menjalankannya dengan tim sendiri, tetap memakai kami sebagai Development Partner, atau pindah ke developer lain.",
+          "q": "Apakah software-nya menjadi milik kami?",
+          "a": "Ya. Kode, akun, dan semua login diserahkan kepada Anda, sehingga Anda bisa menjalankannya dengan tim sendiri, tetap memakai kami sebagai Development Partner, atau pindah ke developer lain."
         },
         {
-          q: "Bisakah terhubung dengan tool yang sudah kami pakai?",
-          a: "Bisa. Versi pertama yang baik mempertahankan tool yang berfungsi, seperti akuntansi atau pembayaran, dan terhubung dengannya. Tool yang tidak pernah dirancang untuk berbagi data memakan waktu lebih lama, itulah sebabnya demo datang sebelum harga tetap.",
+          "q": "Bisakah terhubung dengan tool yang sudah kami pakai?",
+          "a": "Bisa. Versi pertama yang baik mempertahankan tool yang berfungsi, seperti akuntansi atau pembayaran, dan terhubung dengannya. Tool yang tidak pernah dirancang untuk berbagi data memakan waktu lebih lama, itulah sebabnya demo datang sebelum harga tetap."
         },
         {
-          q: "Berapa harga jasa pembuatan software custom?",
-          a: "Harganya bergantung pada jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang disebut sebelum ada yang melihatnya hanyalah tebakan. Di PRIONATION, Anda mulai dari Blueprint Sprint selama dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan harga tetap untuk versi pertama diberikan setelah demo itu.",
+          "q": "Berapa harga jasa pembuatan software custom?",
+          "a": "Harganya bergantung pada jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang disebut sebelum ada yang melihatnya hanyalah tebakan. Di PRIONATION, Anda mulai dari Blueprint Sprint selama dua minggu seharga €300 yang berakhir dengan demo yang berfungsi, dan harga tetap untuk versi pertama diberikan setelah demo itu."
         },
         {
-          q: "Apa bedanya software custom dengan aplikasi siap pakai?",
-          a: "Aplikasi siap pakai dibuat untuk cara kerja kebanyakan bisnis dan ditagih langganan, sering per pengguna. Software custom dibangun untuk cara kerja Anda sendiri, biayanya lebih besar di awal dan lebih kecil untuk dijalankan. Jika aplikasi siap pakai sudah cocok, belilah. Bangun sendiri ketika tim Anda terus menyiasatinya dengan spreadsheet.",
+          "q": "Apa bedanya software custom dengan aplikasi siap pakai?",
+          "a": "Aplikasi siap pakai dibuat untuk cara kerja kebanyakan bisnis dan ditagih langganan, sering per pengguna. Software custom dibangun untuk cara kerja Anda sendiri, biayanya lebih besar di awal dan lebih kecil untuk dijalankan. Jika aplikasi siap pakai sudah cocok, belilah. Bangun sendiri ketika tim Anda terus menyiasatinya dengan spreadsheet."
         },
-      ],
+        {
+          "q": "Berapa lama membuat software custom untuk perusahaan?",
+          "a": "Tergantung jumlah pekerjaan yang ditangani sistem. Di PRIONATION, rencana dan demo yang berfungsi butuh dua minggu, dan versi pertama yang menangani satu pekerjaan dari awal sampai akhir butuh satu bulan. Pekerjaan lain ditambahkan setelahnya, satu per satu."
+        },
+        {
+          "q": "Apa yang harus ditanyakan ke jasa pembuatan software custom sebelum tanda tangan?",
+          "a": "Siapa pemilik kode dan akun di akhir, apa yang Anda lihat dalam dua minggu pertama, kapan harga tetap diberikan, sistem serupa apa yang pernah mereka buat, siapa yang mengerjakan, bagaimana data Anda dipindahkan, dan apakah Anda boleh berhenti setelah tahap pertama."
+        }
+      ]
     },
 
 
@@ -1084,11 +1299,11 @@ export const pagesId: LocalePages = {
 
     "custom-software-development-steps": {
       "navLabel": "Tahapan software custom",
-      "seoTitle": "6 tahapan pembuatan software custom, dari sisi pemilik bisnis · PRIONATION",
-      "metaDescription": "Apa yang Anda lakukan, terima, dan periksa di setiap 6 tahap proyek software custom, agar tidak pernah membayar tahap berikutnya tanpa bukti.",
+      "seoTitle": "Tahapan pembuatan software custom: 6 langkah, durasi, dan biaya · PRIONATION",
+      "metaDescription": "6 tahapan pembuatan software custom dari sisi pemilik bisnis: apa yang Anda lakukan dan terima, berapa lama, berapa biayanya, dan apa yang dicek sebelum membayar.",
       "badge": "Panduan · Tahapan",
       "tldr": "Proyek software custom punya enam tahap: menjelaskan pekerjaannya, memetakan data dan tool, melihat demo yang berfungsi, membangun versi pertama, memindahkan data dan melatih tim, lalu menjalankan dan memperbaikinya. Kebanyakan panduan menjelaskan tahap ini untuk developer. Panduan ini menjelaskannya untuk pemilik: apa yang Anda lakukan, apa yang Anda terima, dan apa yang diperiksa sebelum membayar tahap berikutnya. Tahap yang paling melindungi Anda adalah demo, karena datang sebelum komitmen besar.",
-      "h1": "Tahapan pembuatan software custom: enam langkah dari sisi pemilik bisnis",
+      "h1": "Tahapan pembuatan software custom: enam langkah, durasi, dan biaya dari sisi pemilik bisnis",
       "intro": [
         "Kebanyakan panduan membuat software ditulis untuk orang yang akan menulis kodenya. Isinya menyuruh memilih bahasa pemrograman dan arsitektur. Jika Anda memimpin bisnis dengan 20 sampai 200 orang, itu bukan keputusan Anda.",
         "Keputusan Anda berbeda: apa yang harus dikerjakan sistem, siapa yang dipercaya, kapan membayar, dan kapan berhenti. Panduan ini mengikuti sebuah proyek langkah demi langkah dari sisi itu."
@@ -1164,7 +1379,8 @@ export const pagesId: LocalePages = {
           "h2": "Tahap 4 dan 5: bangun satu pekerjaan, lalu pindahkan data",
           "body": [
             "Versi pertama yang baik menuntaskan satu pekerjaan dan mempertahankan tool yang sudah berjalan, seperti akuntansi Anda. Anda seharusnya melihat kemajuan tiap minggu dan mengujinya sendiri.",
-            "Memindahkan data adalah pekerjaan nyata. Bersihkan dulu: satu format tanggal, satu ejaan per pelanggan. Salin, periksa totalnya terhadap file lama, dan biarkan file lama dalam mode baca saja sampai angkanya cocok. Sediakan waktu agar tim mempelajari layar baru."
+            "Memindahkan data adalah pekerjaan nyata. Bersihkan dulu: satu format tanggal, satu ejaan per pelanggan. Salin, periksa totalnya terhadap file lama, dan biarkan file lama dalam mode baca saja sampai angkanya cocok. Sediakan waktu agar tim mempelajari layar baru.",
+            "Sebelum rilis, Anda sendiri yang menguji sistem dengan kasus nyata: uji terima ini tugas Anda, bukan developer. Tuliskan apa yang harus berjalan, misalnya satu pesanan nyata dari pesan pertama sampai faktur, dan setujui hanya jika memang berjalan."
           ]
         },
         {
@@ -1172,6 +1388,20 @@ export const pagesId: LocalePages = {
           "body": [
             "Setelah rilis Anda membayar hosting, layanan yang dipakai sistem, dan waktu orang yang memperbaikinya. Tanyakan atas nama siapa akun-akun itu. Jika atas nama Anda, Anda melihat setiap tagihan dan bisa berganti developer.",
             "Dukungan seharusnya pilihan. Sebagian pemilik mempertahankan developer per bulan, sebagian menyerahkan sistem ke tim sendiri."
+          ]
+        },
+        {
+          "h2": "Berapa biaya pembuatan software custom?",
+          "body": [
+            "Di setiap tahap, biayanya ditentukan oleh tiga hal yang sama: jumlah pekerjaan yang ditangani sistem, jumlah tool yang dihubungkan, dan kondisi data Anda. Karena itu harga yang wajar baru muncul setelah tahap 3, ketika seseorang sudah melihat file Anda dan mencoba tool Anda. Panduan kami tentang biaya pembuatan software custom menjelaskan setiap faktor dan cara membandingkan penawaran.",
+            "Bagi biayanya per tahap, jangan bayar semuanya di depan: pertama rencana dan demo, lalu versi pertama dengan harga tetap, lalu pekerjaan lanjutan per bulan. Memilih harga tetap atau per jam membawa risiko yang berbeda, dan Anda bisa berhenti di antara dua tahap dengan tetap memegang hasilnya."
+          ]
+        },
+        {
+          "h2": "Bisakah dibuat tanpa developer?",
+          "body": [
+            "Kadang bisa. Jika kebutuhannya daftar bersama, formulir, atau persetujuan sederhana, tool no-code seperti Airtable, Glide, atau Softr bisa berjalan dalam beberapa hari, dan itu jawaban yang tepat. Perbandingan kami antara custom, no-code, atau siap pakai menunjukkan batas masing-masing.",
+            "No-code tidak lagi cukup ketika aturannya bertambah, ketika beberapa peran butuh layar berbeda, atau ketika tagihan per pengguna ikut membesar bersama tim. Saat itu tahapan di atas berlaku, dan versi no-code yang sudah Anda buat menjadi draf awal yang berguna untuk rencananya."
           ]
         },
         {
@@ -1198,6 +1428,18 @@ export const pagesId: LocalePages = {
         {
           "q": "Siapa pemilik software-nya pada akhirnya?",
           "a": "Seharusnya Anda: kode, akun, dan semua login. Minta hal ini secara tertulis sebelum proyek dimulai."
+        },
+        {
+          "q": "Bisakah membuat software custom tanpa bisa coding?",
+          "a": "Untuk kebutuhan sederhana, bisa: tool no-code seperti Airtable, Glide, atau Softr menangani daftar bersama, formulir, dan persetujuan. Ketika aturan, peran, atau datanya melampaui tool itu, developer membangun sistemnya, dan versi no-code Anda menjadi titik awal rencana."
+        },
+        {
+          "q": "Apakah perlu dokumen kebutuhan yang panjang sebelum mulai?",
+          "a": "Cukup satu halaman: siapa yang memakai sistem, data apa yang disimpan, tool apa yang dipakai bersama, dan aturan apa yang berlaku. Sisanya dipetakan bersama Anda di dua tahap pertama. Di PRIONATION, itu minggu pertama Blueprint Sprint."
+        },
+        {
+          "q": "Berapa biaya membuat software custom?",
+          "a": "Tergantung jumlah pekerjaan, jumlah tool yang dihubungkan, dan kondisi data Anda, jadi harga yang wajar diberikan setelah demo yang berfungsi. Di PRIONATION, rencana dan demo berbiaya €300 selama dua minggu, dan versi pertama mendapat harga tetap setelah demo."
         }
       ]
     },
@@ -1218,7 +1460,7 @@ export const pagesId: LocalePages = {
           "h2": "Tiga arti ERP custom",
           "body": [
             "Ketiga jalur berbeda dalam biaya, risiko, dan siapa yang merawat hasilnya.",
-            "Sebagai gambaran: survei Eurostat 2025 mencatat 41% usaha kecil di Uni Eropa (10 sampai 49 orang) memakai software ERP, dibandingkan 89% perusahaan besar (250 orang atau lebih). Di antara dua ukuran itu, pilihannya benar-benar terbuka.",
+            "Sebagai gambaran: survei Eurostat 2025 mencatat 41% usaha kecil di Uni Eropa (10 sampai 49 orang) memakai software ERP, dibandingkan 89% perusahaan besar (250 orang atau lebih). Di antara dua ukuran itu, pilihannya benar-benar terbuka."
           ],
           "table": {
             "head": [
@@ -1230,7 +1472,7 @@ export const pagesId: LocalePages = {
             "rows": [
               [
                 "Mengatur ERP standar",
-                "ERP siap pakai yang disetel untuk bisnis Anda",
+                "ERP siap pakai yang disetel untuk bisnis Anda (misalnya Odoo atau SAP Business One)",
                 "Cara kerja Anda dekat dengan cara standar",
                 "Staf tetap memakai spreadsheet di sampingnya"
               ],
@@ -1267,8 +1509,37 @@ export const pagesId: LocalePages = {
           "h2": "Pertanyaan yang menentukan",
           "body": [
             "Spreadsheet mana yang masih dibutuhkan setelah ERP standar dipasang? Siapa yang mengubah sistem ketika cara kerja kami berubah, dan berapa biaya satu perubahan? Bisakah semua data diekspor jika kami pindah? Atas nama siapa akun-akunnya?",
-            "Jika sebagian besar spreadsheet tetap dipakai, ERP standar saja tidak akan menyelesaikan masalahnya."
-          ]
+            "Jika sebagian besar spreadsheet tetap dipakai, ERP standar saja tidak akan menyelesaikan masalahnya.",
+            "Tabel di bawah mengubah pertanyaan-pertanyaan itu menjadi jawaban awal."
+          ],
+          "table": {
+            "head": [
+              "Situasi Anda",
+              "Yang biasanya cocok"
+            ],
+            "rows": [
+              [
+                "Sebagian besar proses Anda mirip dengan bisnis lain di sektor Anda",
+                "Atur ERP siap pakai dan latih tim memakainya"
+              ],
+              [
+                "Satu atau dua proses menjadi pembeda Anda dan hidup di spreadsheet",
+                "Pertahankan ERP atau akuntansi, bangun proses itu, lalu hubungkan"
+              ],
+              [
+                "ERP Anda berjalan, tetapi tim menginput ulang data yang sama di tempat lain",
+                "Bangun koneksi atau satu modul di sekitar ERP"
+              ],
+              [
+                "Proses Anda masih berubah setiap bulan",
+                "Tunggu dulu: rapikan prosesnya di spreadsheet bersama"
+              ],
+              [
+                "Anda ingin membuat ulang akuntansi dan penggajian",
+                "Jangan: beli saja, lalu bangun di sekitarnya"
+              ]
+            ]
+          }
         },
         {
           "h2": "Pendekatan kami di PRIONATION",
@@ -1294,6 +1565,14 @@ export const pagesId: LocalePages = {
         {
           "q": "Bagaimana cara memulai?",
           "a": "Tulis satu halaman tentang pekerjaan yang ditangani buruk oleh tool Anda sekarang. Blueprint Sprint lalu mengubahnya menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300."
+        },
+        {
+          "q": "Berapa biaya ERP custom?",
+          "a": "Tergantung jalurnya. Mengatur ERP siap pakai sebagian besar berupa lisensi dan waktu pengaturan; membangun proses Anda sendiri di sekitarnya bergantung pada jumlah proses, tool, dan sumber data yang terlibat. Di PRIONATION, harga bagian yang layak dibangun diberikan setelah Blueprint Sprint dua minggu seharga €300 yang berakhir dengan demo yang berfungsi."
+        },
+        {
+          "q": "ERP custom atau Odoo?",
+          "a": "Jika proses Anda cocok dengan modul Odoo setelah diatur, pakai Odoo: modulnya mencakup penjualan, stok, dan akuntansi, dan memang dibuat untuk diatur per bisnis. Jika tim Anda masih memakai spreadsheet di sampingnya untuk satu atau dua proses, bangun proses itu dan hubungkan ke Odoo, jangan menggantinya."
         }
       ]
     },

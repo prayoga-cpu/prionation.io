@@ -1,6 +1,6 @@
 {
   "name": "prionation-io",
-  "version": "3.30.5",
+  "version": "3.30.6",
   "private": true,
   "browserslist": [
     "chrome >= 109",

@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.5";
+export const CURRENT_VERSION = "3.30.6";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.6",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "French and Indonesian guides answer what buyers compare, and every page loads lighter",
+    items: [
+      "Studied the pages that rank for “création logiciel sur mesure”, “logiciel sur mesure prix”, “ERP sur mesure”, “custom software perusahaan” and “jasa pembuatan software custom”, and upgraded the matching guides in English, French and Indonesian.",
+      "The cost guide gains a table of what makes the price go up or down, a table of questions to ask about each line of a quote, and answers on day rates, fixed price or hourly work, and budget overruns.",
+      "The steps guide covers acceptance testing, what creating custom software costs and when a no-code tool is enough. The custom ERP guide names common market ERPs and adds a decision grid and a “custom ERP or Odoo?” answer.",
+      "The custom software guide compares custom and off-the-shelf software, lists the disadvantages as well as the advantages, and gives seven questions to ask a software company, with good answers and warning signs.",
+      "New in-text links to the cost, fixed-price and no-code comparison guides. New French and Indonesian titles on the steps, cost and custom software guides.",
+      "Performance: Google Analytics now loads after the visitor's first scroll, tap or key press instead of during page load. The homepage forms (Turnstile, phone field, validation) load only when their section comes near the screen or the form sheet opens, and the form no longer pulls the whole validation library into the browser.",
+      "Performance: articles, section indexes, the glossary, the manifesto and the content header now render on the server only, so a guide no longer sends its full text a second time as JavaScript. On the homepage the logo strip and the FAQ no longer hydrate, the scroll-progress bar is pure CSS, the headline shimmer animates only on wide screens, and the hero's illustration timers run only on desktop.",
+    ],
+  },
   {
     version: "3.30.5",
     bump: "patch",

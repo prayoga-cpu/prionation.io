@@ -389,10 +389,8 @@ export function Hero() {
   const genTimers = useRef<ReturnType<typeof setTimeout>[]>([]);
   const genTick = useRef<ReturnType<typeof setInterval> | undefined>(undefined);
 
-  // cycle / road intervals + Escape-to-close
+  // Escape-to-close + timer cleanup
   useEffect(() => {
-    const iv = setInterval(() => setCycle((c) => c + 1), 9500);
-    const rp = setInterval(() => setRoadPhase((p) => (p ? 0 : 1)), 4200);
     const esc = (e: globalThis.KeyboardEvent) => {
       if (e.key === "Escape") setModalOpen(false);
     };
@@ -400,8 +398,6 @@ export function Hero() {
     const tm = timers.current;
     const gt = genTimers.current;
     return () => {
-      clearInterval(iv);
-      clearInterval(rp);
       clearTimeout(tm.t);
       clearTimeout(tm.ct);
       gt.forEach(clearTimeout);
@@ -421,6 +417,19 @@ export function Hero() {
     mq.addEventListener("change", sync);
     return () => mq.removeEventListener("change", sync);
   }, []);
+
+  // `cycle` / `roadPhase` only drive the desktop illustrations, so the intervals
+  // run only while those are shown: on phones the whole Hero no longer
+  // re-renders every 4.2 s for nothing (main-thread time on slow CPUs).
+  useEffect(() => {
+    if (!showIllustrations) return;
+    const iv = setInterval(() => setCycle((c) => c + 1), 9500);
+    const rp = setInterval(() => setRoadPhase((p) => (p ? 0 : 1)), 4200);
+    return () => {
+      clearInterval(iv);
+      clearInterval(rp);
+    };
+  }, [showIllustrations]);
 
   // Memoize the SVG element trees so they only rebuild when their phase/cycle
   // changes — not on every unrelated Hero re-render (e.g. the 100ms token tick).
@@ -668,11 +677,8 @@ export function Hero() {
                 backgroundClip: "text",
                 WebkitTextFillColor: "transparent",
                 color: "transparent",
-                animationName: "aiShimmer",
-                animationDuration: "3.6s",
-                animationTimingFunction: "linear",
-                animationIterationCount: "infinite",
               }}
+              className="pio-hero-shimmer"
             >
               {shimmerLines.map((line, i) => (
                 <span key={i} style={{ display: "block" }}>

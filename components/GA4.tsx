@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import Script from "next/script";
 import { useTrackingAllowed } from "@/lib/analytics/consent";
@@ -24,11 +24,51 @@ const GA_ID = RAW_GA_ID
     : `G-${RAW_GA_ID}`
   : undefined;
 
+// gtag.js costs ~0.5 s of main-thread time on a mid-range phone and is the
+// largest script on every page. Its inline stub (below) queues every command
+// in dataLayer from the start, so the library itself can wait for the first
+// sign of a real visitor (scroll, tap, key, mouse) and then load at the next
+// idle moment: nothing is lost, the queued page_view and events are sent then.
+// A visitor who leaves without any interaction is not counted.
+const FIRST_INTERACTION = ["scroll", "pointerdown", "keydown", "touchstart", "mousemove"] as const;
+let interacted = false;
+if (typeof window !== "undefined") {
+  const mark = () => {
+    interacted = true;
+    FIRST_INTERACTION.forEach((e) => window.removeEventListener(e, mark));
+  };
+  FIRST_INTERACTION.forEach((e) => window.addEventListener(e, mark, { passive: true }));
+}
+
+function useAfterFirstInteraction(enabled: boolean): boolean {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    if (!enabled || ready) return;
+    const idle = (cb: () => void) => {
+      if (typeof window.requestIdleCallback === "function") window.requestIdleCallback(cb, { timeout: 2000 });
+      else window.setTimeout(cb, 200);
+    };
+    const go = () => idle(() => setReady(true));
+    if (interacted) {
+      go();
+      return;
+    }
+    const onFirst = () => {
+      FIRST_INTERACTION.forEach((e) => window.removeEventListener(e, onFirst));
+      go();
+    };
+    FIRST_INTERACTION.forEach((e) => window.addEventListener(e, onFirst, { passive: true, once: true }));
+    return () => FIRST_INTERACTION.forEach((e) => window.removeEventListener(e, onFirst));
+  }, [enabled, ready]);
+  return ready;
+}
+
 export default function GA4() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const initialised = useRef(false);
   const allowed = useTrackingAllowed();
+  const loadLibrary = useAfterFirstInteraction(!!GA_ID && allowed);
 
   useEffect(() => {
     if (!GA_ID || !allowed) return;
@@ -47,7 +87,9 @@ export default function GA4() {
 
   return (
     <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      {loadLibrary && (
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      )}
       <Script
         id="ga4-init"
         strategy="afterInteractive"

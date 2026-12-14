@@ -1,9 +1,7 @@
-"use client";
-
 import { type ReactNode } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
-import { trackEvent } from "@/lib/analytics/events";
+import { TrackedLink } from "./TrackedLink";
 import { Icon } from "../icons";
 import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID, TEAM } from "@/lib/seo/site";
 import { SHOWCASE_IMAGES } from "@/lib/content/pages";
@@ -350,13 +348,14 @@ export function ContentArticle({
                   {section === "guides" && si === 1 && (
                     <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
                       {common("midCtaText")}{" "}
-                      <Link
+                      <TrackedLink
                         href="/#engage"
-                        onClick={() => trackEvent("guide_cta_click", { section, slug, locale, place: "mid" })}
+                        event="guide_cta_click"
+                        params={{ section, slug, locale, place: "mid" }}
                         className="text-white font-semibold underline underline-offset-4 decoration-accent hover:text-accent transition-colors"
                       >
                         {common("midCtaLink")} →
-                      </Link>
+                      </TrackedLink>
                     </p>
                   )}
                 </section>
@@ -430,9 +429,9 @@ export function ContentArticle({
               <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">
                 {common("ctaBody")}
               </p>
-              <Link href="/#engage" onClick={() => trackEvent("guide_cta_click", { section, slug, locale, place: "end" })} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
+              <TrackedLink href="/#engage" event="guide_cta_click" params={{ section, slug, locale, place: "end" }} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
                 {common("ctaButton")} <span className="text-[12px] opacity-80">→</span>
-              </Link>
+              </TrackedLink>
             </div>
           </article>
 
