@@ -1102,7 +1102,7 @@ export const pagesFr: LocalePages = {
       navLabel: "Excel vers application web",
       seoTitle: "Excel en application web : 3 façons et un test gratuit d'une minute · PRIONATION",
       metaDescription:
-        "8 questions pour savoir si votre tableur doit rester un tableur, passer à un convertisseur ou devenir une application. Puis les signes, 3 façons de faire et quoi déplacer.",
+        "8 questions pour savoir si votre tableur doit rester un tableur, passer à un convertisseur ou devenir une application, puis 3 façons de faire.",
       badge: "Guide · Excel vers appli",
       tldr: "Vous pouvez transformer un tableur en application web de trois façons : un convertisseur qui pose des écrans sur votre fichier, une base de données no-code, ou un système construit autour du processus que le fichier porte. Les deux premières sont rapides et conviennent aux listes d'une personne. La troisième convient quand plusieurs personnes, des règles et des outils dépendent du fichier. Quel que soit votre choix, ne recopiez pas les colonnes écran par écran. Écrivez le processus que le fichier porte, déplacez-le avec ses règles, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
       h1: "Transformer votre fichier Excel en application web : trois façons, et quoi déplacer d'abord",
@@ -1643,8 +1643,8 @@ export const pagesFr: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Remplacer Excel : 6 options",
-      "seoTitle": "Remplacer Excel en 2026 : 6 options comparées, d'Airtable au sur mesure · PRIONATION",
-      "metaDescription": "Six façons de remplacer un tableur en 2026, du fichier partagé et d'Airtable au logiciel sur mesure : à quoi chacune convient, où elle s'arrête et comment choisir en dix minutes.",
+      "seoTitle": "Remplacer Excel en 2026 : 6 options, d'Airtable au sur mesure · PRIONATION",
+      "metaDescription": "Six façons de remplacer un tableur en 2026, du fichier partagé et d'Airtable au sur mesure : à quoi chacune sert, ses limites, comment choisir en dix minutes.",
       "badge": "Guide · Remplacer Excel",
       "tldr": "Il y a six façons de remplacer un fichier Excel en 2026 : le partager en ligne, le publier avec un convertisseur, le passer dans une base no-code, y ajouter un constructeur d'applications, acheter un logiciel standard pour le métier, ou construire votre propre système. Les options légères sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez votre propre système quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
       "h1": "Remplacer Excel dans votre entreprise : six options comparées, du tableur partagé au logiciel sur mesure",

@@ -610,10 +610,10 @@ export const pages: PageMeta[] = [
     slug: "replace-excel-with-web-app",
     section: "guides",
     status: "published",
-    seoTitle: "Replace Excel in 2026: 6 options compared, from Airtable to custom software · PRIONATION",
+    seoTitle: "Replace Excel in 2026: 6 options, from Airtable to custom software · PRIONATION",
     metaDescription:
       "Six ways to replace a spreadsheet in 2026, from a shared sheet and Airtable to custom software: what each fits, where each stops and how to choose in ten minutes.",
-    ogTitle: "Replace Excel in 2026: 6 options compared, from Airtable to custom software · PRIONATION",
+    ogTitle: "Replace Excel in 2026: 6 options, from Airtable to custom software · PRIONATION",
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-14",

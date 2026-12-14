@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.7";
+export const CURRENT_VERSION = "3.30.8";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.8",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Site-wide check: shorter search titles and descriptions, a moved client link",
+    items: [
+      "Checked all 105 pages in the sitemap on production: every page answers, points its canonical to itself, links its English, French and Indonesian versions both ways, has one main heading and valid structured data, and no internal link is broken.",
+      "Titles longer than 65 characters drop the “· PRIONATION” ending in search results, so Google shows the page's own words instead of cutting them; social cards keep the full title. The “Replace Excel” guide titles are shorter in all three languages.",
+      "Four French and Indonesian descriptions that ran past 170 characters are now under 160.",
+      "The Serrurier Express demo link points to the client's new address, trouvetonserrurier.fr, instead of an old address that redirected.",
+    ],
+  },
   {
     version: "3.30.7",
     bump: "patch",

@@ -33,7 +33,7 @@ const CASE_DEMOS: (string | null)[] = [
   "https://www.epidom.fr/@your-cafe",
   "https://www.expeditop.fr/",
   "https://lead-agent-lac.vercel.app/",
-  "https://serrurier-paris-theta.vercel.app/",
+  "https://www.trouvetonserrurier.fr/",
   "https://www.glvitr-clean.com/",
 ];
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { SITE_URL, SITE_NAME } from "@/lib/seo/site";
+import { SITE_URL, SITE_NAME, serpTitle } from "@/lib/seo/site";
 import { HUBS, hubLocale } from "./hubs";
 import {
   ANCHOR_PATH,
@@ -37,7 +37,7 @@ export async function buildContentMetadata({
 
   return {
     // seoTitle already carries the brand; bypass the root layout title template.
-    title: { absolute: title },
+    title: { absolute: serpTitle(title) },
     description,
     alternates: {
       canonical,

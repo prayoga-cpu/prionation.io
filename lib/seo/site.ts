@@ -4,6 +4,17 @@
 
 export const SITE_URL = "https://www.prionation.io";
 export const SITE_NAME = "PRIONATION.io";
+
+const BRAND_SUFFIX = " · PRIONATION";
+// Google shows about 60 characters of a title and prints the site name above
+// each result anyway, so a title longer than 65 characters drops its brand
+// suffix rather than having its own words cut off. Social cards keep the full
+// title (v3.30.7 audit: 58 titles were over 70 characters).
+export function serpTitle(title: string): string {
+  return title.length > 65 && title.endsWith(BRAND_SUFFIX)
+    ? title.slice(0, -BRAND_SUFFIX.length)
+    : title;
+}
 export const LEGAL_NAME = "PRIORITY FOUNDATION";
 export const CONTACT_EMAIL = "consult@prionation.io";
 export const FOUNDING_DATE = "2026";

@@ -691,7 +691,7 @@ export const pagesId: LocalePages = {
     "fixed-price-vs-hourly-custom-software": {
       "navLabel": "Harga tetap vs per jam",
       "seoTitle": "Harga tetap atau per jam untuk software custom: siapa tanggung molor? · PRIONATION",
-      "metaDescription": "Siapa yang menanggung risiko saat proyek molor, kapan tarif per jam adil, apa yang membuat harga tetap bisa dipercaya, dan cara menangani perubahan. Mulai dari sprint €300.",
+      "metaDescription": "Siapa yang menanggung risiko saat proyek molor, kapan tarif per jam adil, apa yang membuat harga tetap bisa dipercaya, dan cara menangani perubahan.",
       "badge": "Panduan · Model harga",
       "tldr": "Dengan tarif per jam, Anda yang membayar lebih saat pekerjaan memakan waktu lebih lama. Dengan harga tetap, developer yang menanggungnya. Harga tetap adalah pilihan yang lebih aman untuk versi pertama yang bisa Anda jelaskan, tetapi hanya jika diberikan setelah developer melihat data dan tool Anda. Tagihan per jam atau bulanan cocok untuk perbaikan kecil dan perubahan berkelanjutan, saat tidak ada yang bisa memastikan sebelumnya apa yang akan dibutuhkan.",
       "h1": "Harga tetap vs tarif per jam untuk software custom",
@@ -1629,8 +1629,8 @@ export const pagesId: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Mengganti Excel: 6 pilihan",
-      "seoTitle": "Mengganti Excel 2026: 6 pilihan dibandingkan, dari Airtable sampai sistem custom · PRIONATION",
-      "metaDescription": "Enam cara mengganti spreadsheet di 2026, dari spreadsheet bersama dan Airtable sampai software custom: cocok untuk apa, di mana batasnya, dan cara memilih dalam sepuluh menit.",
+      "seoTitle": "Mengganti Excel 2026: 6 pilihan, dari Airtable sampai sistem custom · PRIONATION",
+      "metaDescription": "Enam cara mengganti spreadsheet di 2026, dari spreadsheet bersama dan Airtable sampai software custom: cocok untuk apa, batasnya, dan cara memilih.",
       "badge": "Panduan · Mengganti Excel",
       "tldr": "Ada enam cara mengganti file Excel di 2026: membagikannya secara online, menerbitkannya dengan konverter, memindahkannya ke database no-code, menambahkan app builder di atasnya, membeli software siap pakai untuk pekerjaan itu, atau membangun sistem sendiri. Pilihan yang ringan lebih sering tepat daripada yang diakui developer. Bangun sistem sendiri ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
       "h1": "Mengganti Excel dengan aplikasi untuk perusahaan: enam pilihan dibandingkan, dari spreadsheet bersama sampai software custom",

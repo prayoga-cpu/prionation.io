@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { BlueprintSprintPage } from "@/components/blueprint/BlueprintSprintPage";
-import { SITE_URL, SITE_NAME, ORGANIZATION_ID } from "@/lib/seo/site";
+import { SITE_URL, SITE_NAME, ORGANIZATION_ID, serpTitle } from "@/lib/seo/site";
 
 const PATH = "/blueprint-sprint";
 
@@ -23,7 +23,7 @@ export async function generateMetadata({
   const description = t("blueprintDescription");
 
   return {
-    title: { absolute: title },
+    title: { absolute: serpTitle(title) },
     description,
     alternates: {
       canonical,
