@@ -67,7 +67,7 @@ export function buildHubMetadata(section: PageSection, locale: string): Metadata
   const hub = HUBS[hubLocale(locale)][section];
   const canonical = `${SITE_URL}/${locale}/${section}`;
   return {
-    title: { absolute: hub.metaTitle },
+    title: { absolute: serpTitle(hub.metaTitle) },
     description: hub.metaDescription,
     alternates: {
       canonical,

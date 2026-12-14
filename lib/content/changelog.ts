@@ -35,7 +35,7 @@ export const V3_ENTRIES: ChangelogEntry[] = [
     title: "Site-wide check: shorter search titles and descriptions, a moved client link",
     items: [
       "Checked all 105 pages in the sitemap on production: every page answers, points its canonical to itself, links its English, French and Indonesian versions both ways, has one main heading and valid structured data, and no internal link is broken.",
-      "Titles longer than 65 characters drop the “· PRIONATION” ending in search results, so Google shows the page's own words instead of cutting them; social cards keep the full title. The “Replace Excel” guide titles are shorter in all three languages.",
+      "Titles longer than 65 characters, on guides, case studies, section pages and the Blueprint Sprint page, drop the “· PRIONATION” ending in search results, so Google shows the page's own words instead of cutting them; social cards keep the full title. The “Replace Excel” guide titles are shorter in all three languages.",
       "Four French and Indonesian descriptions that ran past 170 characters are now under 160.",
       "The Serrurier Express demo link points to the client's new address, trouvetonserrurier.fr, instead of an old address that redirected.",
     ],
