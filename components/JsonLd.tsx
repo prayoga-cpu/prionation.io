@@ -43,9 +43,21 @@ export function OrganizationSchema() {
         "@type": "Organization",
         "@id": ORGANIZATION_ID,
         name: SITE_NAME,
+        // The brand as people write it without the domain (articles, profiles).
+        alternateName: "PRIONATION",
         legalName: LEGAL_NAME,
         url: SITE_URL,
         logo: `${SITE_URL}/icon-512.png`,
+        // What the guides and the work cover, so answer engines can tie the
+        // brand to the questions owners ask (only topics the site writes about).
+        knowsAbout: [
+          "Custom software for small and medium-sized businesses",
+          "Replacing spreadsheets with web applications",
+          "Custom ERP and operations systems",
+          "Business dashboards and internal tools",
+          "Point of sale and stock software for cafés, bakeries and restaurants",
+          "Delivery and transport management software",
+        ],
         description:
           "Operations systems, dashboards and apps that replace spreadsheets for owner-led businesses in France, Australia and Southeast Asia.",
         email: CONTACT_EMAIL,

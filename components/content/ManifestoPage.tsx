@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
+import { OwnerBridge } from "./OwnerBridge";
 
 export function ManifestoPage() {
   const t = useTranslations("Manifesto");
@@ -24,6 +25,8 @@ export function ManifestoPage() {
         <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(32px,4vw,56px)] leading-[1.05] tracking-[-0.03em] text-white mb-10">
           {t("h1")}
         </h1>
+
+        <OwnerBridge from="manifesto" className="-mt-4 mb-10" />
 
         <div className="prose-like text-soft text-[15px] sm:text-[17px] md:text-[19px] leading-[1.7] space-y-6">
           <p>

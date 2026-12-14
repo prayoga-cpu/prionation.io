@@ -640,6 +640,10 @@ export const pagesEn: LocalePages = {
           a: "Three things: that the price was given after the developer saw your data and tools, that there is a written list of what is included and what is not, and that the code, the accounts and the logins are handed over to you at the end.",
         },
         {
+          q: "Why start with a small fixed-price pilot rather than hourly work?",
+          a: "Because it caps what you can lose while you find out whether the team and the plan are right. A short, paid first step with a fixed price and a fixed result shows you how the team works, what the system should do and what the full build would cost, before you commit to it. Hourly work has no such stopping point: the bill grows while the scope is still being discovered. At PRIONATION that first step is the 2-week Blueprint Sprint at €300. It ends with a blueprint, a roadmap and a working demo, the €300 counts toward your build, and you can stop after the sprint.",
+        },
+        {
           q: "How does PRIONATION charge?",
           a: "A two-week Blueprint Sprint at a fixed €300, then a one-month MVP Launch at a fixed price given after the demo, then an optional Development Partner step billed monthly for three to six months.",
         },
@@ -667,6 +671,7 @@ export const pagesEn: LocalePages = {
             "Other people need to use it. Customers, drivers or partners have to see or enter information, and you end up sending exports or building forms that never quite fit.",
             "The rules have become complicated. Pricing, approvals or payments follow rules with many exceptions, and those rules live in formulas and automations that only one person understands.",
             "None of these means you must leave. One of them is a reason to look. Several at once are a reason to plan.",
+            "There is also a hard ceiling. Airtable's own plans cap a base at 1,000 records on Free, 50,000 on Team and 125,000 on Business, counted across all its tables. A team that logs 100 orders a day adds about 36,500 records a year, before counting customers, deliveries or order lines.",
           ],
         },
         {
@@ -873,6 +878,7 @@ export const pagesEn: LocalePages = {
           body: [
             "Often, yes, and you may not need a web app at all. If people only need to look at the data, or to fill in a simple form, a shared online spreadsheet or a form that feeds your sheet is enough. It is free or cheap, and it takes an afternoon.",
             "A web app starts to pay for itself when each person needs their own screen, when entries must be refused if they break a rule, when you need a record of who changed what, or when the sheet has to talk to other tools such as your accounting or your payments.",
+            "Moving the file to Google Sheets solves sharing, not structure. Google's own limit is 20 million cells per spreadsheet, so size is rarely the issue; the same formulas, copies and manual checks move with the file.",
           ],
         },
         {
@@ -934,6 +940,7 @@ export const pagesEn: LocalePages = {
           body: [
             "MVP stands for minimum viable product. Minimum means it does not try to do everything. Viable means it works well enough that real people use it for real work, with real data.",
             "The point is to learn from real use early, instead of building a large system on guesses. After a few weeks of use, your team knows what is missing, and that is a better guide than any plan written before.",
+            "Eric Ries, who made the term popular, defined it in 2009 as “that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort”. In the same post he warns: “MVP, despite the name, is not about creating minimal products.” For an internal system, the learning comes from your own team doing real work in it.",
           ],
         },
         {
@@ -1198,7 +1205,8 @@ export const pagesEn: LocalePages = {
         {
           "h2": "Three things a custom ERP can mean",
           "body": [
-            "The three routes differ in cost, in risk and in who maintains the result."
+            "The three routes differ in cost, in risk and in who maintains the result.",
+            "For scale: Eurostat's 2025 survey found ERP software in 41% of small EU businesses (10 to 49 people) and in 89% of large ones (250 or more). Between those two sizes, the choice is genuinely open.",
           ],
           "table": {
             "head": [

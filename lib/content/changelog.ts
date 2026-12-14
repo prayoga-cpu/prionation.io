@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.3";
+export const CURRENT_VERSION = "3.30.4";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.4",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Older pages point owners to their guide, and more guides cite their sources",
+    items: [
+      "The framework, intelligence and AI-engineering pages, which Bing already shows for long questions, now open with a short note for business owners that links to the guide answering the same question and to the €300 Blueprint Sprint.",
+      "Four more guides cite primary sources: Eurostat's 2025 figures on ERP use by company size, Airtable's record limits per plan, Google's size limit for Google Sheets and Eric Ries's original definition of an MVP.",
+      "The fixed-price guide answers a new question: why start with a small fixed-price pilot rather than hourly work.",
+      "The site's organisation data now names the topics the guides cover and the brand as written without the domain.",
+    ],
+  },
   {
     version: "3.30.3",
     bump: "patch",

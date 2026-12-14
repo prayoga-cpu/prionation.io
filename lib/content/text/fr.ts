@@ -648,6 +648,10 @@ export const pagesFr: LocalePages = {
           a: "Trois choses : que le prix a été donné après que le développeur a vu vos données et vos outils, qu'il existe une liste écrite de ce qui est compris et de ce qui ne l'est pas, et que le code, les comptes et les accès vous sont remis à la fin.",
         },
         {
+          q: "Pourquoi commencer par un petit pilote à prix fixe plutôt que par du travail à l'heure ?",
+          a: "Parce qu'il plafonne ce que vous pouvez perdre pendant que vous vérifiez si l'équipe et le plan sont les bons. Une première étape courte et payante, avec un prix et un résultat fixés, vous montre comment l'équipe travaille, ce que le système doit faire et ce que coûterait le projet complet, avant de vous engager. Le travail à l'heure n'a pas ce point d'arrêt : la facture grossit pendant que le périmètre se découvre encore. Chez PRIONATION, cette première étape est le Blueprint Sprint de 2 semaines à 300 €. Il se termine par un plan, une feuille de route et une démo fonctionnelle, les 300 € sont déduits de votre projet, et vous pouvez arrêter après le sprint.",
+        },
+        {
           q: "Comment PRIONATION facture-t-il ?",
           a: "Un Blueprint Sprint de deux semaines à prix fixe, 300 €, puis un MVP Launch d'un mois à un prix fixe donné après la démo, puis une étape Development Partner facultative, facturée au mois pendant trois à six mois.",
         },
@@ -675,6 +679,7 @@ export const pagesFr: LocalePages = {
             "D'autres personnes doivent s'en servir. Des clients, des chauffeurs ou des partenaires doivent voir ou saisir des informations, et vous finissez par envoyer des exports ou par construire des formulaires qui ne conviennent jamais tout à fait.",
             "Les règles sont devenues compliquées. Les prix, les validations ou les paiements suivent des règles pleines d'exceptions, et ces règles vivent dans des formules et des automatisations que seule une personne comprend.",
             "Aucun de ces signes n'oblige à partir. L'un d'eux est une raison de regarder les options. Plusieurs en même temps sont une raison de préparer la migration.",
+            "Il existe aussi un plafond. Les offres d'Airtable limitent une base à 1 000 enregistrements en Free, 50 000 en Team et 125 000 en Business, toutes tables confondues. Une équipe qui saisit 100 commandes par jour ajoute environ 36 500 enregistrements par an, sans compter les clients, les livraisons ni les lignes de commande.",
           ],
         },
         {
@@ -881,6 +886,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Souvent oui, et vous n'avez peut-être pas besoin d'une application web. Si les gens doivent seulement consulter les données, ou remplir un formulaire simple, un tableur partagé en ligne ou un formulaire relié à votre fichier suffit. C'est gratuit ou peu cher, et cela se fait en un après-midi.",
             "Une application web devient rentable quand chacun a besoin de son propre écran, quand des saisies doivent être refusées parce qu'elles enfreignent une règle, quand il faut garder la trace de qui a changé quoi, ou quand le fichier doit communiquer avec d'autres outils comme votre comptabilité ou vos paiements.",
+            "Passer le fichier sur Google Sheets règle le partage, pas la structure. Google limite un fichier à 20 millions de cellules, donc la taille pose rarement problème ; les mêmes formules, copies et vérifications à la main suivent le fichier.",
           ],
         },
         {
@@ -942,6 +948,7 @@ export const pagesFr: LocalePages = {
           body: [
             "MVP veut dire produit minimum viable. Minimum, car il n'essaie pas de tout faire. Viable, car il fonctionne assez bien pour que de vraies personnes l'utilisent pour un vrai travail, avec de vraies données.",
             "L'intérêt est d'apprendre tôt de l'usage réel, au lieu de construire un grand système sur des suppositions. Après quelques semaines d'usage, votre équipe sait ce qui manque, et c'est un meilleur guide que n'importe quel plan écrit avant.",
+            "Eric Ries, qui a popularisé le terme, le définissait en 2009 comme la version d'un nouveau produit qui permet à une équipe d'apprendre le plus possible sur ses clients avec le moins d'effort (« that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort »). Dans le même article, il prévient que malgré son nom, un MVP ne consiste pas à créer des produits minimaux. Pour un système interne, ces apprentissages viennent de votre propre équipe, qui s'en sert pour du vrai travail.",
           ],
         },
         {
@@ -1220,7 +1227,8 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Les trois sens de « ERP sur mesure »",
           "body": [
-            "Les trois voies diffèrent par le coût, par le risque et par celui qui maintient le résultat."
+            "Les trois voies diffèrent par le coût, par le risque et par celui qui maintient le résultat.",
+            "Pour situer : selon l'enquête 2025 d'Eurostat, 41 % des petites entreprises de l'UE (10 à 49 personnes) utilisent un ERP, contre 89 % des grandes (250 personnes et plus). Entre ces deux tailles, le choix reste vraiment ouvert.",
           ],
           "table": {
             "head": [

@@ -35,12 +35,47 @@ const SME_DEFINITION: Source = {
   mention: "250",
 };
 
+// Checked 2026-12-14 (v3.30.4): the news release names 2025 as the reference
+// year and defines small as 10 to 49 and large as 250 or more people.
+const EUROSTAT_ERP: Source = {
+  title: "Larger enterprises used more e-business apps in 2025",
+  publisher: "Eurostat (20 May 2026)",
+  url: "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20260520-1",
+  mention: "Eurostat",
+};
+
+// Per base, cumulative across tables: Free 1,000, Team 50,000, Business 125,000.
+const AIRTABLE_PLANS: Source = {
+  title: "Airtable plans overview",
+  publisher: "Airtable Help Center",
+  url: "https://support.airtable.com/articles/2277136852-airtable-plans-overview",
+  mention: "Airtable",
+};
+
+// "Up to 20 million cells" for a Google Sheets file (it was 10 million before).
+const GOOGLE_SHEETS_LIMITS: Source = {
+  title: "Files you can store in Google Drive",
+  publisher: "Google Drive Help",
+  url: "https://support.google.com/drive/answer/37603?hl=en",
+  mention: "Google Sheets",
+};
+
+const RIES_MVP: Source = {
+  title: "Minimum Viable Product: a guide",
+  publisher: "Eric Ries, Startup Lessons Learned (3 August 2009)",
+  url: "https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html",
+  mention: "Ries",
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
-  "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO],
+  "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
   "guides/replace-excel-with-web-app": [PANKO],
   "guides/custom-software-for-small-business": [SME_DEFINITION],
-  "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION],
+  "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP],
+  "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
+  "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],
+  "guides/mvp-first-version-of-your-system": [RIES_MVP],
 };
 
 export function sourcesFor(section: string, slug: string): Source[] {

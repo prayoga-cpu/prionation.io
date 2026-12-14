@@ -14,6 +14,7 @@ import { ArticleSidebar } from "./ArticleSidebar";
 import { INTERLINKS } from "@/lib/content/interlink";
 import { HUBS, UI, formatDay, hubLocale } from "@/lib/content/hubs";
 import { sourcesFor } from "@/lib/content/sources";
+import { OwnerBridge } from "./OwnerBridge";
 
 type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
 type Faq = { q: string; a: string };
@@ -261,6 +262,11 @@ export function ContentArticle({
               <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-2">{ui.summary}</div>
               <p className="text-soft text-[15px] md:text-[16px] leading-[1.7]">{t("tldr")}</p>
             </div>
+
+            {/* Pages written for technical teams point owners to their guide. */}
+            {(section === "frameworks" || section === "intelligence") && (
+              <OwnerBridge from={`${section}/${slug}`} className="-mt-3 mb-8 sm:-mt-6 sm:mb-12" />
+            )}
 
             {/* Inline table of contents */}
             {sections.length > 2 && (

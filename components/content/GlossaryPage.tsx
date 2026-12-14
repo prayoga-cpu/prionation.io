@@ -3,6 +3,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/site";
+import { OwnerBridge } from "./OwnerBridge";
 
 type Term = { term: string; def: string };
 
@@ -74,6 +75,8 @@ export function GlossaryPage() {
           <h1 className="font-sans font-extrabold text-[20px] sm:text-[clamp(28px,3.8vw,46px)] leading-[1.07] tracking-[-0.03em] text-white mb-6">
             {h1}
           </h1>
+
+          <OwnerBridge from="glossary" className="mb-8" />
 
           {/* Intro */}
           <div className="flex flex-col gap-5 mb-12 max-w-[680px]">

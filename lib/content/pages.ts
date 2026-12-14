@@ -393,7 +393,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-02",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.8,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -446,7 +446,7 @@ export const pages: PageMeta[] = [
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-14",
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: [

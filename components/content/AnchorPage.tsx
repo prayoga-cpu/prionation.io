@@ -6,6 +6,7 @@ import { Link } from "@/i18n/routing";
 import { Icon } from "../icons";
 import { SITE_URL, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo/site";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
+import { OwnerBridge } from "./OwnerBridge";
 
 const ANCHOR_PATH = "/ai-product-engineering-for-mid-market-companies";
 
@@ -346,6 +347,8 @@ export function AnchorPage() {
             <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-3">TL;DR</div>
             <p className="text-soft text-[16px] md:text-[17px] leading-[1.75]">{t("tldr")}</p>
           </div>
+
+          <OwnerBridge from="anchor" className="-mt-3 mb-8 sm:-mt-6 sm:mb-12" />
 
           {/* Table of contents */}
           <nav className="border border-line-soft rounded-2xl p-4 sm:p-5 mb-8 sm:mb-14 bg-card/40" aria-label="On this page">

@@ -160,6 +160,10 @@ export const UI: Record<
     aboutAuthor: string;
     sources: string;
     authorBio: string;
+    bridgeLabel: string;
+    bridgeLead: string;
+    bridgeRead: string;
+    bridgeSprint: string;
     otherGuides: string;
     sidebarCta: string;
     share: string;
@@ -184,6 +188,10 @@ export const UI: Record<
     aboutAuthor: "About the author",
     sources: "Sources",
     authorBio: "Darwin Prayoga founded PRIONATION and leads every project himself. The team has shipped more than 20 systems in 2026, including Epidom, the POS that 12 cafés, bakeries and restaurants use every day.",
+    bridgeLabel: "For business owners",
+    bridgeLead: "Run a business of 20 to 200 people? This page is written for technical teams.",
+    bridgeRead: "The owner's version:",
+    bridgeSprint: "Or start with the €300 Blueprint Sprint",
     otherGuides: "More guides",
     sidebarCta: "A blueprint and a working demo in 2 weeks.",
     share: "Share",
@@ -207,6 +215,10 @@ export const UI: Record<
     aboutAuthor: "L'auteur",
     sources: "Sources",
     authorBio: "Darwin Prayoga a fondé PRIONATION et dirige lui-même chaque projet. L'équipe a livré plus de 20 systèmes en 2026, dont Epidom, la caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
+    bridgeLabel: "Pour les dirigeants",
+    bridgeLead: "Vous dirigez une entreprise de 20 à 200 personnes ? Cette page s'adresse aux équipes techniques.",
+    bridgeRead: "La version pour les dirigeants :",
+    bridgeSprint: "Ou commencez par le Blueprint Sprint à 300 €",
     otherGuides: "Autres guides",
     sidebarCta: "Un plan et une démo fonctionnelle en 2 semaines.",
     share: "Partager",
@@ -230,6 +242,10 @@ export const UI: Record<
     aboutAuthor: "Tentang penulis",
     sources: "Sumber",
     authorBio: "Darwin Prayoga mendirikan PRIONATION dan memimpin sendiri setiap proyek. Timnya telah merilis lebih dari 20 sistem pada 2026, termasuk Epidom, aplikasi kasir yang dipakai setiap hari oleh 12 kafe, toko roti, dan restoran.",
+    bridgeLabel: "Untuk pemilik bisnis",
+    bridgeLead: "Menjalankan bisnis dengan 20 sampai 200 karyawan? Halaman ini ditulis untuk tim teknis.",
+    bridgeRead: "Versi untuk pemilik bisnis:",
+    bridgeSprint: "Atau mulai dengan Blueprint Sprint €300",
     otherGuides: "Panduan lainnya",
     sidebarCta: "Blueprint dan demo yang berfungsi dalam 2 minggu.",
     share: "Bagikan",

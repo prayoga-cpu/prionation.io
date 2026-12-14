@@ -644,6 +644,10 @@ export const pagesId: LocalePages = {
           a: "Tiga hal: harganya diberikan setelah developer melihat data dan tool Anda, ada daftar tertulis tentang apa yang termasuk dan apa yang tidak, serta kode, akun, dan login diserahkan kepada Anda di akhir.",
         },
         {
+          q: "Mengapa mulai dengan pilot kecil berharga tetap, bukan kerja per jam?",
+          a: "Karena pilot membatasi kerugian yang mungkin Anda tanggung selama Anda memastikan apakah tim dan rencananya tepat. Langkah pertama yang singkat dan berbayar, dengan harga dan hasil yang sudah ditetapkan, menunjukkan cara kerja tim, apa yang harus dilakukan sistem, dan berapa biaya pembangunan penuhnya, sebelum Anda berkomitmen. Kerja per jam tidak punya titik berhenti seperti itu: tagihan terus bertambah selama lingkup kerja masih dicari. Di PRIONATION, langkah pertama itu adalah Blueprint Sprint 2 minggu seharga €300. Sprint ini berakhir dengan blueprint, roadmap, dan demo yang berfungsi, €300 itu dipotong dari biaya proyek Anda, dan Anda bisa berhenti setelah sprint.",
+        },
+        {
           q: "Bagaimana cara PRIONATION menagih?",
           a: "Blueprint Sprint dua minggu dengan harga tetap €300, lalu MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, lalu langkah Development Partner yang opsional, ditagih bulanan selama tiga sampai enam bulan.",
         },
@@ -671,6 +675,7 @@ export const pagesId: LocalePages = {
             "Orang lain perlu memakainya. Pelanggan, pengemudi, atau mitra harus melihat atau mengisi informasi, dan Anda akhirnya mengirim hasil ekspor atau membuat formulir yang tidak pernah benar-benar pas.",
             "Aturannya sudah rumit. Harga, persetujuan, atau pembayaran mengikuti aturan dengan banyak pengecualian, dan aturan itu hidup di formula dan otomatisasi yang hanya dipahami satu orang.",
             "Tidak satu pun dari ini berarti Anda harus pergi. Satu tanda adalah alasan untuk melihat pilihan. Beberapa sekaligus adalah alasan untuk merencanakan perpindahan.",
+            "Ada juga batas yang tegas. Paket Airtable membatasi satu base pada 1.000 record di Free, 50.000 di Team, dan 125.000 di Business, dihitung dari semua tabelnya. Tim yang mencatat 100 pesanan per hari menambah sekitar 36.500 record per tahun, belum termasuk pelanggan, pengiriman, atau baris pesanan.",
           ],
         },
         {
@@ -885,6 +890,7 @@ export const pagesId: LocalePages = {
           body: [
             "Sering kali bisa, dan Anda mungkin tidak butuh aplikasi web sama sekali. Jika orang hanya perlu melihat data, atau mengisi formulir sederhana, spreadsheet online yang dibagikan atau formulir yang terhubung ke file Anda sudah cukup. Gratis atau murah, dan selesai dalam satu sore.",
             "Aplikasi web mulai sepadan ketika setiap orang butuh layar sendiri, ketika isian harus ditolak jika melanggar aturan, ketika Anda perlu catatan siapa mengubah apa, atau ketika file harus terhubung dengan tool lain seperti akuntansi atau pembayaran Anda.",
+            "Memindahkan file ke Google Sheets menyelesaikan soal berbagi, bukan struktur. Google membatasi satu spreadsheet pada 20 juta sel, jadi ukuran jarang jadi masalah; rumus, salinan, dan pengecekan manual yang sama ikut pindah bersama file.",
           ],
         },
         {
@@ -946,6 +952,7 @@ export const pagesId: LocalePages = {
           body: [
             "MVP singkatan dari minimum viable product. Minimum, karena tidak berusaha melakukan segalanya. Viable, karena cukup baik untuk dipakai orang sungguhan untuk pekerjaan sungguhan, dengan data sungguhan.",
             "Tujuannya belajar dari pemakaian nyata sejak awal, bukan membangun sistem besar berdasarkan dugaan. Setelah beberapa minggu dipakai, tim Anda tahu apa yang kurang, dan itu panduan yang lebih baik daripada rencana apa pun yang ditulis sebelumnya.",
+            "Eric Ries, yang mempopulerkan istilah ini, pada 2009 mendefinisikannya sebagai versi produk baru yang memungkinkan tim belajar sebanyak mungkin tentang pelanggan dengan usaha sesedikit mungkin (“that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort”). Dalam tulisan yang sama ia mengingatkan bahwa, meski namanya begitu, MVP bukan soal membuat produk yang minim. Untuk sistem internal, pembelajaran itu datang dari tim Anda sendiri yang memakainya untuk pekerjaan nyata.",
           ],
         },
         {
@@ -1210,7 +1217,8 @@ export const pagesId: LocalePages = {
         {
           "h2": "Tiga arti ERP custom",
           "body": [
-            "Ketiga jalur berbeda dalam biaya, risiko, dan siapa yang merawat hasilnya."
+            "Ketiga jalur berbeda dalam biaya, risiko, dan siapa yang merawat hasilnya.",
+            "Sebagai gambaran: survei Eurostat 2025 mencatat 41% usaha kecil di Uni Eropa (10 sampai 49 orang) memakai software ERP, dibandingkan 89% perusahaan besar (250 orang atau lebih). Di antara dua ukuran itu, pilihannya benar-benar terbuka.",
           ],
           "table": {
             "head": [
