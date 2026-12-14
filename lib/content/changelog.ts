@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.28.2";
+export const CURRENT_VERSION = "3.29.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.29.0",
+    bump: "minor",
+    date: "2026-12-14",
+    title: "Guides: a spreadsheet checker, comparison tables and a new guide on the steps of a project",
+    items: [
+      "New guide, in English, French and Indonesian: the six steps of a custom software project seen from the owner's side, with what you do, what you receive and what to check at each step.",
+      "New tool on the Excel-to-web-app guide: eight yes/no questions that say whether a spreadsheet should stay a spreadsheet, move to a converter or no-code tool, or become a system. Nothing is sent or saved.",
+      "Guides can now show comparison tables, which scroll inside their own box on a phone.",
+      "Guides now have a second call-to-action after the second section, and the French cost guide is retitled around \"prix d'un logiciel sur mesure\".",
+      "Two more guides are written in all three languages and held as drafts (custom ERP for a small business, and replacing Excel with a web app); they go live one at a time.",
+    ],
+  },
   {
     version: "3.28.2",
     bump: "patch",

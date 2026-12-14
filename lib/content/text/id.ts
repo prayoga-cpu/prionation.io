@@ -8,6 +8,8 @@ export const pagesId: LocalePages = {
     ctaBody:
       "Dua minggu. €300. Blueprint, roadmap, dan demo yang berfungsi dan bisa Anda coba. €300 itu dipotong dari biaya proyek Anda, dan Anda bisa berhenti setelah sprint.",
     ctaButton: "Mulai dengan €300",
+    midCtaText: "Ingin melihatnya pada spreadsheet atau proses Anda sendiri? Blueprint Sprint berakhir dengan demo yang berfungsi dalam dua minggu.",
+    midCtaLink: "Mulai dengan Blueprint Sprint",
     anchorLabel: "Rekayasa produk AI",
   },
 
@@ -1069,6 +1071,328 @@ export const pagesId: LocalePages = {
       ],
     },
 
+
+    "custom-software-development-steps": {
+      "navLabel": "Tahapan software custom",
+      "seoTitle": "Tahapan pembuatan software custom, dari sisi pemilik · PRIONATION",
+      "metaDescription": "Enam tahap proyek pembuatan software custom dilihat dari sisi pemilik bisnis: apa yang Anda lakukan, apa yang Anda terima, dan apa yang perlu diperiksa.",
+      "badge": "Panduan · Tahapan",
+      "tldr": "Proyek software custom punya enam tahap: menjelaskan pekerjaannya, memetakan data dan tool, melihat demo yang berfungsi, membangun versi pertama, memindahkan data dan melatih tim, lalu menjalankan dan memperbaikinya. Kebanyakan panduan menjelaskan tahap ini untuk developer. Panduan ini menjelaskannya untuk pemilik: apa yang Anda lakukan, apa yang Anda terima, dan apa yang diperiksa sebelum membayar tahap berikutnya. Tahap yang paling melindungi Anda adalah demo, karena datang sebelum komitmen besar.",
+      "h1": "Tahapan pembuatan software custom: enam langkah dari sisi pemilik bisnis",
+      "intro": [
+        "Kebanyakan panduan membuat software ditulis untuk orang yang akan menulis kodenya. Isinya menyuruh memilih bahasa pemrograman dan arsitektur. Jika Anda memimpin bisnis dengan 20 sampai 200 orang, itu bukan keputusan Anda.",
+        "Keputusan Anda berbeda: apa yang harus dikerjakan sistem, siapa yang dipercaya, kapan membayar, dan kapan berhenti. Panduan ini mengikuti sebuah proyek langkah demi langkah dari sisi itu."
+      ],
+      "sections": [
+        {
+          "h2": "Enam tahap secara ringkas",
+          "body": [
+            "Setiap tahap berakhir dengan sesuatu yang bisa Anda pegang dan periksa. Jika sebuah tahap tidak menghasilkan apa pun untuk dilihat, tanyakan alasannya."
+          ],
+          "table": {
+            "head": [
+              "Tahap",
+              "Yang Anda lakukan",
+              "Yang Anda terima",
+              "Yang perlu diperiksa"
+            ],
+            "rows": [
+              [
+                "1. Jelaskan pekerjaannya",
+                "Tulis satu halaman: siapa, data apa, tool apa, aturan apa",
+                "Pemahaman yang sama",
+                "Bisakah karyawan baru mengikuti halaman itu?"
+              ],
+              [
+                "2. Petakan data dan tool",
+                "Beri akses ke file dan tool Anda",
+                "Blueprint dan roadmap",
+                "Apakah pengecualian Anda sudah tertulis?"
+              ],
+              [
+                "3. Demo yang berfungsi",
+                "Coba dengan kasus Anda sendiri",
+                "Demo yang bisa diklik",
+                "Apakah ia menangani pesanan nyata dari awal sampai akhir?"
+              ],
+              [
+                "4. Versi pertama",
+                "Jawab pertanyaan, uji tiap minggu",
+                "Sistem yang bisa dipakai tim",
+                "Apakah satu pekerjaan tuntas, bukan lima yang setengah jadi?"
+              ],
+              [
+                "5. Pindahkan data dan latih tim",
+                "Bersihkan data lama, sediakan waktu tim",
+                "Data Anda di sistem baru",
+                "Apakah totalnya cocok dengan file lama?"
+              ],
+              [
+                "6. Jalankan dan perbaiki",
+                "Laporkan apa yang memperlambat tim",
+                "Perbaikan dan fitur baru",
+                "Apakah akun-akunnya atas nama Anda?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Tahap 1 dan 2: jelaskan pekerjaannya sebelum ada kode",
+          "body": [
+            "Proyek lebih sering gagal karena permintaan yang kabur daripada karena kode yang buruk. Tulis satu halaman tentang pekerjaan yang harus ditangani sistem: siapa yang memakai, data apa, tool apa, aturan apa. Panduan kami tentang menulis brief proyek software menyediakan contohnya.",
+            "Lalu seseorang harus melihat file dan tool Anda yang sebenarnya. Di sinilah pengecualian muncul: pelanggan yang membayar dengan cara berbeda, produk yang dihitung dalam dua satuan. Blueprint yang mencatatnya lebih berharga daripada daftar fitur yang panjang."
+          ]
+        },
+        {
+          "h2": "Tahap 3: minta demo yang berfungsi sebelum harga tetap",
+          "body": [
+            "Demo adalah cara termurah untuk mengetahui apakah developer memahami Anda. Demo harus berjalan dengan kasus Anda sendiri, bukan data contoh, dan Anda harus bisa mengikuti satu pekerjaan dari awal sampai akhir.",
+            "Demo juga yang membuat harga tetap menjadi jujur. Harga yang diberikan sebelum ada yang melihat data Anda memuat margin besar untuk hal yang belum diketahui, atau berubah belakangan."
+          ]
+        },
+        {
+          "h2": "Tahap 4 dan 5: bangun satu pekerjaan, lalu pindahkan data",
+          "body": [
+            "Versi pertama yang baik menuntaskan satu pekerjaan dan mempertahankan tool yang sudah berjalan, seperti akuntansi Anda. Anda seharusnya melihat kemajuan tiap minggu dan mengujinya sendiri.",
+            "Memindahkan data adalah pekerjaan nyata. Bersihkan dulu: satu format tanggal, satu ejaan per pelanggan. Salin, periksa totalnya terhadap file lama, dan biarkan file lama dalam mode baca saja sampai angkanya cocok. Sediakan waktu agar tim mempelajari layar baru."
+          ]
+        },
+        {
+          "h2": "Tahap 6: jalankan, dan pastikan sistem itu milik Anda",
+          "body": [
+            "Setelah rilis Anda membayar hosting, layanan yang dipakai sistem, dan waktu orang yang memperbaikinya. Tanyakan atas nama siapa akun-akun itu. Jika atas nama Anda, Anda melihat setiap tagihan dan bisa berganti developer.",
+            "Dukungan seharusnya pilihan. Sebagian pemilik mempertahankan developer per bulan, sebagian menyerahkan sistem ke tim sendiri."
+          ]
+        },
+        {
+          "h2": "Tahapan ini di PRIONATION",
+          "body": [
+            "Tahap 1 sampai 3 adalah Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Biaya €300 diperhitungkan ke tahap berikutnya, dan Anda bisa berhenti setelah sprint dengan tetap memegang hasilnya.",
+            "Tahap 4 dan 5 adalah MVP Launch: satu bulan, dengan harga tetap yang Anda terima setelah demo. Tahap 6 adalah tahap Development Partner, per bulan. Kode, akun, dan semua login diserahkan kepada Anda."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa saja tahapan pembuatan software custom?",
+          "a": "Menjelaskan pekerjaannya dalam satu halaman, memetakan data dan tool, melihat demo yang berfungsi, membangun versi pertama yang menuntaskan satu pekerjaan, memindahkan data dan melatih tim, lalu menjalankan dan memperbaiki sistem. Setiap tahap harus berakhir dengan sesuatu yang bisa diperiksa."
+        },
+        {
+          "q": "Berapa lama membuat software custom?",
+          "a": "Bergantung pada jumlah pekerjaan yang ditangani sistem dan jumlah tool yang dihubungkan. Di PRIONATION, blueprint dan demo memakan dua minggu, dan versi pertama yang menangani satu pekerjaan memakan satu bulan."
+        },
+        {
+          "q": "Apa yang perlu disiapkan sebelum menghubungi jasa pembuatan software custom?",
+          "a": "Satu halaman yang menjelaskan siapa yang memakai sistem, data apa yang disimpan, tool apa yang harus terhubung, dan aturan apa yang harus ditegakkan. Kirim halaman yang sama ke setiap developer agar jawabannya bisa dibandingkan."
+        },
+        {
+          "q": "Siapa pemilik software-nya pada akhirnya?",
+          "a": "Seharusnya Anda: kode, akun, dan semua login. Minta hal ini secara tertulis sebelum proyek dimulai."
+        }
+      ]
+    },
+
+    "custom-erp-for-small-business": {
+      "navLabel": "ERP custom",
+      "seoTitle": "ERP custom untuk perusahaan: beli, lengkapi, atau bangun · PRIONATION",
+      "metaDescription": "Tiga arti ERP custom, kapan masing-masing layak untuk bisnis dengan 20 sampai 200 orang, dan mengapa bagian akuntansi jarang perlu dibangun sendiri.",
+      "badge": "Panduan · ERP custom",
+      "tldr": "ERP custom bisa berarti tiga hal: ERP standar yang diatur untuk Anda, ERP standar yang ditambah modul custom, atau sistem yang dibangun dari nol. Untuk bisnis dengan 20 sampai 200 orang, membangun semuanya dari nol jarang masuk akal, karena akuntansi, penggajian, dan kepatuhan sudah tersedia dan dibuat dengan baik. Yang sering layak adalah membangun hanya bagian yang khas dari cara kerja Anda, lalu menghubungkannya dengan tool akuntansi yang Anda pertahankan.",
+      "h1": "ERP custom untuk perusahaan: kapan membeli, melengkapi, atau membangun",
+      "intro": [
+        "Orang yang mencari ERP custom biasanya punya tool standar yang tidak cocok, dan sejumlah spreadsheet yang menutup celahnya. Pertanyaannya bukan apakah custom lebih baik secara umum, melainkan bagian mana dari bisnis Anda yang layak mendapatkannya.",
+        "Kami membangun sistem custom, dan kami mengatakan dengan jelas bahwa kebanyakan bisnis sebaiknya membeli akuntansi dan penggajiannya."
+      ],
+      "sections": [
+        {
+          "h2": "Tiga arti ERP custom",
+          "body": [
+            "Ketiga jalur berbeda dalam biaya, risiko, dan siapa yang merawat hasilnya."
+          ],
+          "table": {
+            "head": [
+              "Jalur",
+              "Apa itu",
+              "Cocok ketika",
+              "Risiko utama"
+            ],
+            "rows": [
+              [
+                "Mengatur ERP standar",
+                "ERP siap pakai yang disetel untuk bisnis Anda",
+                "Cara kerja Anda dekat dengan cara standar",
+                "Staf tetap memakai spreadsheet di sampingnya"
+              ],
+              [
+                "ERP standar + sistem Anda sendiri",
+                "Akuntansi dipertahankan, bagian yang khas dibangun",
+                "Satu atau dua pekerjaan membedakan bisnis Anda",
+                "Sambungan antara keduanya harus dirawat"
+              ],
+              [
+                "Membangun semuanya",
+                "Semua modul ditulis untuk Anda",
+                "Hampir tidak pernah di ukuran ini",
+                "Anda membayar untuk membuat ulang akuntansi dan menjaganya tetap patuh"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Mengapa bagian akuntansi jarang perlu dibangun",
+          "body": [
+            "Akuntansi, aturan faktur, dan penggajian berubah mengikuti peraturan. Vendor membagi biaya mengikuti perubahan itu ke ribuan pelanggan. Jika Anda membangunnya sendiri, Anda menanggungnya sendirian, setiap tahun.",
+            "Vendor ERP standar pun mengatakan hal ini, dan dalam hal ini mereka benar. Belilah yang sama untuk semua orang."
+          ]
+        },
+        {
+          "h2": "Bagian yang layak dibangun",
+          "body": [
+            "Bagian yang layak dibangun adalah pekerjaan yang membedakan bisnis Anda: bagaimana pesanan berjalan dari pesan pertama sampai pengiriman, bagaimana pekerjaan dijadwalkan, bagaimana stok dihitung di beberapa lokasi. Di sinilah tool standar memaksa orang kembali ke spreadsheet.",
+            "Sistem yang dibangun untuk pekerjaan itu, terhubung dengan tool akuntansi yang Anda pertahankan, memberi layar dan aturan Anda sendiri tanpa membuat ulang yang sudah berjalan."
+          ]
+        },
+        {
+          "h2": "Pertanyaan yang menentukan",
+          "body": [
+            "Spreadsheet mana yang masih dibutuhkan setelah ERP standar dipasang? Siapa yang mengubah sistem ketika cara kerja kami berubah, dan berapa biaya satu perubahan? Bisakah semua data diekspor jika kami pindah? Atas nama siapa akun-akunnya?",
+            "Jika sebagian besar spreadsheet tetap dipakai, ERP standar saja tidak akan menyelesaikan masalahnya."
+          ]
+        },
+        {
+          "h2": "Pendekatan kami di PRIONATION",
+          "body": [
+            "Kami mulai dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi dari sistem Anda sendiri di samping tool yang Anda pertahankan. Jika jawaban jujurnya adalah ERP standar sudah cocok, blueprint akan mengatakannya.",
+            "Epidom adalah contoh jalur tengah. Kafe, toko roti, dan restoran memakainya untuk kasir, stok, dan staf, pekerjaan yang khas di bidang mereka."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa itu ERP custom?",
+          "a": "Istilah ini mencakup ERP standar yang diatur untuk bisnis Anda, ERP standar yang ditambah modul custom, atau sistem yang dibangun dari nol. Untuk bisnis kecil dan menengah, versi yang berguna biasanya yang tengah: pertahankan akuntansi standar dan bangun hanya yang khas bagi Anda."
+        },
+        {
+          "q": "Apakah ERP custom layak untuk perusahaan kecil dan menengah?",
+          "a": "Membangun ERP lengkap jarang layak. Membangun satu atau dua pekerjaan yang membedakan bisnis Anda, terhubung dengan akuntansi standar, sering layak ketika tim terus menyiasati tool standar dengan spreadsheet."
+        },
+        {
+          "q": "Bisakah sistem custom bekerja dengan ERP atau tool akuntansi kami?",
+          "a": "Bisa. Versi pertama yang baik mempertahankan tool yang berjalan dan bertukar data dengannya."
+        },
+        {
+          "q": "Bagaimana cara memulai?",
+          "a": "Tulis satu halaman tentang pekerjaan yang ditangani buruk oleh tool Anda sekarang. Blueprint Sprint lalu mengubahnya menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300."
+        }
+      ]
+    },
+
+    "replace-excel-with-web-app": {
+      "navLabel": "Mengganti Excel: pilihannya",
+      "seoTitle": "Mengganti Excel dengan aplikasi web: pilihan Anda · PRIONATION",
+      "metaDescription": "Konverter spreadsheet, database no-code, dan sistem custom dibandingkan: apa yang dipertahankan dari file Excel Anda, di mana batasnya, dan cara memilih.",
+      "badge": "Panduan · Mengganti Excel",
+      "tldr": "Ada tiga cara mengganti file Excel dengan aplikasi web. Konverter menerbitkan file sebagai aplikasi dan mempertahankan formulanya. Database no-code memberi tabel, formulir, dan tampilan yang sesungguhnya. Sistem custom dibangun di sekitar pekerjaan yang ditangani file itu. Konverter dan tool no-code lebih sering menjadi pilihan tepat daripada yang diakui developer. Bangun sistem custom ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
+      "h1": "Mengganti Excel dengan aplikasi web: konverter, no-code, dan sistem custom dibandingkan",
+      "intro": [
+        "Jika Anda mencari konverter spreadsheet ke aplikasi, Anda akan menemukan produk yang menjanjikan aplikasi dalam hitungan menit. Sebagian memang menepatinya, dan untuk banyak file itu sudah cukup.",
+        "Panduan ini membandingkan ketiga jalur tanpa menjual salah satunya. Kami membangun sistem custom, dan kami memberi tahu pemilik bisnis ketika mereka tidak membutuhkannya."
+      ],
+      "sections": [
+        {
+          "h2": "Tiga jalur dibandingkan",
+          "body": [
+            "Mulailah dari apa yang dikerjakan file Anda hari ini, bukan dari tool-nya."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Konverter",
+              "Database no-code",
+              "Sistem custom"
+            ],
+            "rows": [
+              [
+                "Apa itu",
+                "File Anda diterbitkan sebagai aplikasi web",
+                "Tabel, formulir, dan tampilan baru yang Anda atur",
+                "Layar dan aturan yang dibangun untuk pekerjaan Anda"
+              ],
+              [
+                "Formula Anda",
+                "Dipertahankan apa adanya",
+                "Dibuat ulang sebagai field dan otomatisasi",
+                "Dibuat ulang sebagai aturan yang ditegakkan sistem"
+              ],
+              [
+                "Waktu sampai hasil pertama",
+                "Beberapa jam sampai beberapa hari",
+                "Beberapa hari sampai beberapa minggu",
+                "Beberapa minggu"
+              ],
+              [
+                "Cocok untuk",
+                "Satu file, sedikit pengguna, kalkulator atau formulir",
+                "Daftar milik tim dan alur sederhana",
+                "Beberapa peran, aturan tegas, sambungan ke tool lain"
+              ],
+              [
+                "Batasnya",
+                "File tetap menjadi database",
+                "Aturan hidup di formula dan otomatisasi",
+                "Biaya awal lebih besar"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Kapan konverter sudah cukup",
+          "body": [
+            "Konverter seperti SpreadsheetWEB atau Sheetcast menerbitkan file Excel sebagai aplikasi web dan mempertahankan formulanya. Cocok untuk kalkulator harga, formulir penawaran, atau laporan yang hanya perlu diisi atau dibaca.",
+            "Periksa tiga hal dengan file Anda sendiri sebelum berkomitmen: apakah macro Anda berjalan, bagaimana perilakunya saat dua orang memakainya bersamaan, dan apakah data Anda bisa diambil kembali."
+          ]
+        },
+        {
+          "h2": "Kapan database no-code lebih cocok",
+          "body": [
+            "Tool seperti Airtable, Glide, atau Knack mengganti kisi dengan tabel, formulir, dan tampilan yang sesungguhnya. Cocok untuk daftar milik tim: permintaan, kontak, hitungan stok sederhana.",
+            "Batasnya tercapai ketika aturan harus selalu berlaku atau ketika tiap peran butuh layarnya sendiri. Panduan kami tentang pindah dari Airtable menjelaskan tanda-tandanya."
+          ]
+        },
+        {
+          "h2": "Kapan membangun sistem sendiri",
+          "body": [
+            "Bangun ketika file sudah menjadi tempat bisnis berjalan: beberapa orang mengeditnya, kesalahan berarti kerugian, dan datanya disalin manual ke tool lain.",
+            "Sistem custom lebih mahal di awal dan lebih murah untuk dijalankan, dan menjadi milik Anda. Tidak semuanya harus diganti. Versi pertama yang baik menangani satu pekerjaan dan terhubung dengan tool yang Anda pertahankan."
+          ]
+        },
+        {
+          "h2": "Memilih dalam sepuluh menit",
+          "body": [
+            "Hitung orang yang mengedit file, aturan yang tidak boleh dilanggar, dan tool tempat datanya disalin. Dengan satu atau dua orang dan tanpa aturan tegas, pakai konverter atau pertahankan file. Dengan satu tim dan aturan sederhana, coba database no-code. Dengan beberapa peran, aturan tegas, dan tool lain, pertimbangkan sistem custom.",
+            "Panduan Excel ke aplikasi web kami punya tes satu menit yang memberi jawaban serupa dari delapan pertanyaan."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apa konverter spreadsheet ke aplikasi yang terbaik?",
+          "a": "Bergantung pada filenya. Uji dua atau tiga dengan file Anda sendiri dan periksa macro, pemakaian bersamaan, dan ekspor data. Konverter adalah pilihan baik untuk kalkulator atau formulir, dan pilihan buruk untuk file yang diedit banyak orang sepanjang hari."
+        },
+        {
+          "q": "Bisakah mengganti Excel dengan aplikasi web tanpa coding?",
+          "a": "Bisa. Konverter dan database no-code tidak butuh kode dan cocok untuk file sederhana serta daftar tim. Pengembangan menjadi sepadan ketika aturan harus ditegakkan dan tool lain harus dihubungkan."
+        },
+        {
+          "q": "Apakah formula Excel saya tetap berjalan?",
+          "a": "Di konverter, biasanya ya, meski macro kadang perlu disesuaikan. Di database no-code atau sistem custom, formula dibuat ulang, dan itu juga saat yang tepat untuk memeriksa apakah masing-masing masih benar."
+        },
+        {
+          "q": "Bagaimana memulai jika kami butuh sistem custom?",
+          "a": "Tulis satu halaman tentang pekerjaan yang ditangani file itu. Blueprint Sprint mengubah halaman itu menjadi blueprint, roadmap, dan demo yang berfungsi dalam dua minggu, seharga €300."
+        }
+      ]
+    },
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code, atau siap pakai",

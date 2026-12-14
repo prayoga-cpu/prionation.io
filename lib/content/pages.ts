@@ -346,6 +346,7 @@ export const pages: PageMeta[] = [
       "custom business software price small business",
     ],
     interlinkTo: [
+      "/guides/custom-software-development-steps",
       "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/fixed-price-vs-hourly-custom-software",
       "/guides/scope-system-to-replace-spreadsheets",
@@ -476,6 +477,7 @@ export const pages: PageMeta[] = [
       "jasa pembuatan software custom",
     ],
     interlinkTo: [
+      "/guides/custom-software-development-steps",
       "/guides/turn-excel-spreadsheet-into-web-app",
       "/guides/custom-operations-system-cost",
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
@@ -559,6 +561,60 @@ export const pages: PageMeta[] = [
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/showcases/epidom",
     ],
+  },
+
+  // Added 2026-12-14 from the Dec 2026 Search Console review. One page goes
+  // live per week: flip the next draft to "published" and set both dates.
+  {
+    slug: "custom-software-development-steps",
+    section: "guides",
+    status: "published",
+    seoTitle: "Custom software development: the steps, for owners · PRIONATION",
+    metaDescription:
+      "The six steps of a custom software project seen from the owner's side: what you do, what you receive and what to check at each one.",
+    ogTitle: "Custom software development: the steps, for owners · PRIONATION",
+    audience: "owner",
+    schema: "HowTo",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom software development process", "création logiciel sur mesure", "tahapan pembuatan software custom"],
+    interlinkTo: ["/guides/scope-system-to-replace-spreadsheets", "/guides/custom-operations-system-cost", "/guides/custom-software-for-small-business", "/showcases/epidom"],
+  },
+  {
+    slug: "custom-erp-for-small-business",
+    section: "guides",
+    status: "draft",
+    seoTitle: "Custom ERP for a small business: buy, extend or build · PRIONATION",
+    metaDescription:
+      "The three things people mean by a custom ERP, when each one is justified for a business of 20 to 200 people, and why you should rarely build the accounting part.",
+    ogTitle: "Custom ERP for a small business: buy, extend or build · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "",
+    updatedAt: "",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom ERP for small business", "ERP sur mesure PME", "ERP custom perusahaan"],
+    interlinkTo: ["/guides/erp-or-custom-software-for-small-business", "/guides/custom-operations-system-cost", "/showcases/epidom"],
+  },
+  {
+    slug: "replace-excel-with-web-app",
+    section: "guides",
+    status: "draft",
+    seoTitle: "Replace Excel with a web app: converter, no-code or custom · PRIONATION",
+    metaDescription:
+      "Spreadsheet-to-app converters, no-code databases and custom systems compared: what each one keeps from your Excel file, where each stops, and how to choose.",
+    ogTitle: "Replace Excel with a web app: converter, no-code or custom · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "",
+    updatedAt: "",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["replace Excel with web app", "spreadsheet to app converter", "convertisseur Excel application web"],
+    interlinkTo: ["/guides/turn-excel-spreadsheet-into-web-app", "/guides/move-off-airtable-to-your-own-system", "/guides/custom-system-vs-no-code-vs-off-the-shelf"],
   },
 
   // ── INTELLIGENCE ──────────────────────────────────────────────────────────

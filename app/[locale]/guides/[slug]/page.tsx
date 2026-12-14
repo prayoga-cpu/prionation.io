@@ -6,6 +6,7 @@ import { pagesContent } from "@/lib/content/text";
 import { buildContentMetadata, getRelatedLinks } from "@/lib/content/meta";
 import { ContentHeader } from "@/components/content/ContentHeader";
 import { ContentArticle } from "@/components/content/ContentArticle";
+import { SheetCheck } from "@/components/content/widgets/SheetCheck";
 import { SiteFooter } from "@/components/sections/SiteFooter";
 
 const SECTION = "guides" as const;
@@ -39,7 +40,7 @@ export default async function Page({
   return (
     <>
       <ContentHeader />
-      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} />
+      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} widget={slug === "turn-excel-spreadsheet-into-web-app" ? <SheetCheck locale={locale} /> : undefined} />
       <SiteFooter />
     </>
   );

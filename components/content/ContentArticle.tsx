@@ -13,7 +13,7 @@ import { FloatingShareDesktop, FloatingShareMobile } from "./FloatingShare";
 import { ArticleSidebar } from "./ArticleSidebar";
 import { INTERLINKS } from "@/lib/content/interlink";
 
-type Section = { h2: string; body: string[] };
+type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
 type Faq = { q: string; a: string };
 
 const SECTION_LABEL: Record<PageSection, string> = {
@@ -294,6 +294,45 @@ export function ContentArticle({
                       <p key={i} className="text-soft text-[15px] sm:text-[16px] leading-[1.7] sm:leading-[1.8]">{renderWithLinks(p, interlinks, linkUsed)}</p>
                     ))}
                   </div>
+                  {s.table && (
+                    // Scrolls inside its own box so a wide table never widens the page.
+                    <div className="mt-4 overflow-x-auto rounded-xl border border-line-soft">
+                      <table className="w-full min-w-[520px] text-left text-[13px] sm:text-[14px] leading-[1.5]">
+                        <thead>
+                          <tr className="bg-card">
+                            {s.table.head.map((h, i) => (
+                              <th key={i} scope="col" className="px-3 py-2.5 font-semibold text-white align-bottom">{h}</th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {s.table.rows.map((row, ri) => (
+                            <tr key={ri} className="border-t border-line-soft">
+                              {row.map((cell, ci) =>
+                                ci === 0 ? (
+                                  <th key={ci} scope="row" className="px-3 py-2.5 font-medium text-white align-top">{cell}</th>
+                                ) : (
+                                  <td key={ci} className="px-3 py-2.5 text-soft align-top">{cell}</td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+                  {section === "guides" && si === 1 && (
+                    <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
+                      {common("midCtaText")}{" "}
+                      <Link
+                        href="/#engage"
+                        onClick={() => trackEvent("guide_cta_click", { section, slug, locale, place: "mid" })}
+                        className="text-white font-semibold underline underline-offset-4 decoration-accent hover:text-accent transition-colors"
+                      >
+                        {common("midCtaLink")} →
+                      </Link>
+                    </p>
+                  )}
                 </section>
               ))}
             </div>
@@ -335,7 +374,7 @@ export function ContentArticle({
               <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">
                 {common("ctaBody")}
               </p>
-              <Link href="/#engage" onClick={() => trackEvent("guide_cta_click", { section, slug, locale })} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
+              <Link href="/#engage" onClick={() => trackEvent("guide_cta_click", { section, slug, locale, place: "end" })} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
                 {common("ctaButton")} <span className="text-[12px] opacity-80">→</span>
               </Link>
             </div>

@@ -8,6 +8,8 @@ export const pagesEn: LocalePages = {
     ctaBody:
       "Two weeks. €300. A blueprint, a roadmap and a working demo you can click. The €300 counts toward your build, and you can stop after the sprint.",
     ctaButton: "Start for €300",
+    midCtaText: "Want to see this on your own spreadsheet or process? A Blueprint Sprint ends with a working demo in two weeks.",
+    midCtaLink: "Start with a Blueprint Sprint",
     anchorLabel: "AI Product Engineering",
   },
 
@@ -1057,6 +1059,328 @@ export const pagesEn: LocalePages = {
       ],
     },
 
+
+    "custom-software-development-steps": {
+      "navLabel": "Steps to custom software",
+      "seoTitle": "Custom software development: the steps, for owners · PRIONATION",
+      "metaDescription": "The six steps of a custom software project seen from the owner's side: what you do, what you receive and what to check at each one.",
+      "badge": "Guide · Process",
+      "tldr": "A custom software project has six steps: describe the job, map data and tools, see a working demo, build the first version, move the data and train the team, then run and improve it. Most guides describe these steps for the developer. This one describes them for the owner: what you do, what you receive and what to check before you pay for the next step. The step that protects you most is the demo, because it comes before the large commitment.",
+      "h1": "Custom software development: the six steps, from the owner's side",
+      "intro": [
+        "Most guides on creating software are written for the person who will write the code. They tell you to choose a programming language and an architecture. If you run a business of 20 to 200 people, those are not your decisions.",
+        "Your decisions are different: what the system must do, whom to trust with it, when to pay, and when to stop. This guide follows a project step by step from that side."
+      ],
+      "sections": [
+        {
+          "h2": "The six steps at a glance",
+          "body": [
+            "Each step ends with something you can hold and check. If a step ends with nothing to look at, ask why."
+          ],
+          "table": {
+            "head": [
+              "Step",
+              "What you do",
+              "What you receive",
+              "What to check"
+            ],
+            "rows": [
+              [
+                "1. Describe the job",
+                "Write one page: who, what data, which tools, which rules",
+                "A shared understanding",
+                "Could a new employee follow the page?"
+              ],
+              [
+                "2. Map data and tools",
+                "Give access to your files and tools",
+                "A blueprint and a roadmap",
+                "Are your exceptions written down?"
+              ],
+              [
+                "3. Working demo",
+                "Try it with your own cases",
+                "A demo you can click",
+                "Does it handle a real order from start to end?"
+              ],
+              [
+                "4. First version",
+                "Answer questions, test each week",
+                "A system your team can use",
+                "Is one job complete, not five half done?"
+              ],
+              [
+                "5. Move data and train",
+                "Clean the old data, free time for the team",
+                "Your data in the new system",
+                "Do the totals match the old file?"
+              ],
+              [
+                "6. Run and improve",
+                "Report what slows people down",
+                "Fixes and new features",
+                "Are the accounts in your name?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Steps 1 and 2: describe the job before anyone writes code",
+          "body": [
+            "A project fails more often from a vague request than from bad code. Write one page about the job the system must do: who uses it, which data, which tools, which rules. Our guide on writing a software project brief gives a template.",
+            "Then someone has to look at your real files and tools. This is where the exceptions appear: the customer who pays differently, the product that is counted in two units. A blueprint that lists them is worth more than a long list of features."
+          ]
+        },
+        {
+          "h2": "Step 3: ask for a working demo before a fixed price",
+          "body": [
+            "A demo is the cheapest way to find out whether the developer understood you. It should run on your own cases, not on sample data, and you should be able to click through one job from start to end.",
+            "It is also what makes a fixed price honest. A price given before anyone has seen your data includes a large margin for the unknown, or it changes later."
+          ]
+        },
+        {
+          "h2": "Steps 4 and 5: build one job, then move the data",
+          "body": [
+            "A good first version does one job completely and keeps the tools that already work, such as your accounting. You should see progress every week and test it yourself.",
+            "Moving the data is real work. Clean it first: one date format, one spelling per customer. Copy it across, check the totals against the old file, and keep the old file read-only until the numbers match. Plan time for the team to learn the new screens."
+          ]
+        },
+        {
+          "h2": "Step 6: run it, and make sure it is yours",
+          "body": [
+            "After launch you pay for hosting, the services the system uses, and the time of whoever improves it. Ask in whose name those accounts are. If they are in yours, you see every invoice and you can change developer.",
+            "Support should be a choice. Some owners keep a developer month by month, others hand the system to their own team."
+          ]
+        },
+        {
+          "h2": "How these steps look at PRIONATION",
+          "body": [
+            "Steps 1 to 3 are the Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. The €300 counts toward your build, and you can stop after the sprint and keep what was made.",
+            "Step 4 and 5 are the MVP Launch: one month, at a fixed price you receive after the demo. Step 6 is the Development Partner stage, month by month. Your code, your accounts and all logins are handed over."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What are the steps to create custom software?",
+          "a": "Describe the job on one page, map your data and tools, see a working demo, build a first version that does one job completely, move the data and train the team, then run and improve the system. Each step should end with something you can check."
+        },
+        {
+          "q": "How long does it take to build custom software?",
+          "a": "It depends on how many jobs the system handles and how many tools it connects to. At PRIONATION the blueprint and demo take two weeks, and a first version that handles one job takes one month."
+        },
+        {
+          "q": "What should I prepare before contacting a developer?",
+          "a": "One page that says who will use the system, which data it holds, which tools it must work with and which rules it must enforce. Send the same page to every developer so their answers can be compared."
+        },
+        {
+          "q": "Who owns the software at the end?",
+          "a": "It should be you: the code, the accounts and every login. Ask for this in writing before the project starts."
+        }
+      ]
+    },
+
+    "custom-erp-for-small-business": {
+      "navLabel": "Custom ERP",
+      "seoTitle": "Custom ERP for a small business: buy, extend or build · PRIONATION",
+      "metaDescription": "The three things people mean by a custom ERP, when each one is justified for a business of 20 to 200 people, and why you should rarely build the accounting part.",
+      "badge": "Guide · Custom ERP",
+      "tldr": "A custom ERP can mean three things: a standard ERP configured for you, a standard ERP with custom modules added, or a system built from nothing. For a business of 20 to 200 people, building everything from nothing is rarely sensible, because accounting, payroll and compliance already exist and are well made. What is often justified is building only the part that is specific to how you work, and connecting it to the accounting tool you keep.",
+      "h1": "Custom ERP for a small business: when to buy, when to extend and when to build",
+      "intro": [
+        "People who search for a custom ERP usually have a standard tool that does not fit, and a set of spreadsheets filling the gaps. The question is not whether custom is better in general. It is which part of your business deserves it.",
+        "We build custom systems, and we say plainly that most small businesses should buy their accounting and payroll."
+      ],
+      "sections": [
+        {
+          "h2": "Three things a custom ERP can mean",
+          "body": [
+            "The three routes differ in cost, in risk and in who maintains the result."
+          ],
+          "table": {
+            "head": [
+              "Route",
+              "What it is",
+              "Fits when",
+              "Main risk"
+            ],
+            "rows": [
+              [
+                "Configure a standard ERP",
+                "A ready-made ERP set up for your business",
+                "Your way of working is close to the standard one",
+                "Staff keep spreadsheets beside it"
+              ],
+              [
+                "Standard ERP plus your own system",
+                "You keep accounting, and build the part specific to you",
+                "One or two jobs make your business different",
+                "The connection between the two must be kept working"
+              ],
+              [
+                "Build everything",
+                "All modules written for you",
+                "Almost never at this size",
+                "You pay to rebuild accounting and keep it compliant"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Why you should rarely build the accounting part",
+          "body": [
+            "Accounting, invoicing rules and payroll change with the law. A vendor spreads the cost of following those changes across thousands of customers. If you build that part yourself, you carry it alone, every year.",
+            "Even vendors of standard ERPs make this point, and on this they are right. Buy what is the same for everyone."
+          ]
+        },
+        {
+          "h2": "The part worth building",
+          "body": [
+            "The part worth building is the job that makes your business different: how an order moves from the first message to delivery, how jobs are planned, how stock is counted across sites. This is where standard tools force people back to spreadsheets.",
+            "A system built for that job, connected to the accounting tool you keep, gives you your own screens and rules without rebuilding what already works."
+          ]
+        },
+        {
+          "h2": "Questions that decide it",
+          "body": [
+            "Which of our spreadsheets would still be needed after a standard ERP is installed? Who changes the system when our way of working changes, and what does a change cost? Can we export all our data if we leave? In whose name are the accounts?",
+            "If most spreadsheets would stay, a standard ERP alone will not solve the problem."
+          ]
+        },
+        {
+          "h2": "How we approach it at PRIONATION",
+          "body": [
+            "We start with a Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo of your own system beside the tools you keep. If the honest answer is that a standard ERP fits, the blueprint says so.",
+            "Epidom is an example of the middle route. Cafés, bakeries and restaurants use it for the till, stock and staff, the jobs specific to their trade."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a custom ERP?",
+          "a": "The term covers a standard ERP configured for your business, a standard ERP extended with custom modules, or a system built from nothing. For a small business the useful version is usually the middle one: keep standard accounting and build only what is specific to you."
+        },
+        {
+          "q": "Is a custom ERP worth it for a small business?",
+          "a": "Building a complete ERP rarely is. Building the one or two jobs that make your business different, and connecting them to standard accounting, often is, when your team keeps working around the standard tool with spreadsheets."
+        },
+        {
+          "q": "Can a custom system work with our existing ERP or accounting tool?",
+          "a": "Yes. A good first version keeps the tools that work and exchanges data with them."
+        },
+        {
+          "q": "How do we start?",
+          "a": "Write one page about the job your current tools handle badly. A Blueprint Sprint then turns it into a blueprint, a roadmap and a working demo in two weeks, for €300."
+        }
+      ]
+    },
+
+    "replace-excel-with-web-app": {
+      "navLabel": "Replace Excel: your options",
+      "seoTitle": "Replace Excel with a web app: converter, no-code or custom · PRIONATION",
+      "metaDescription": "Spreadsheet-to-app converters, no-code databases and custom systems compared: what each one keeps from your Excel file, where each stops, and how to choose.",
+      "badge": "Guide · Replace Excel",
+      "tldr": "There are three ways to replace an Excel file with a web app. A converter publishes the file as an app and keeps its formulas. A no-code database gives you real tables, forms and views. A custom system is built around the job the file does. Converters and no-code tools are the right choice more often than developers admit. Build a custom system when several people, firm rules and other tools depend on the file.",
+      "h1": "Replace Excel with a web app: converters, no-code tools and custom systems compared",
+      "intro": [
+        "If you look for a spreadsheet-to-app converter, you will find products that promise an app in minutes. Some of them deliver exactly that, and for many files it is enough.",
+        "This guide compares the three routes without selling one of them. We build custom systems, and we tell owners when they do not need one."
+      ],
+      "sections": [
+        {
+          "h2": "The three routes compared",
+          "body": [
+            "Start from what your file does today, not from the tool."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Converter",
+              "No-code database",
+              "Custom system"
+            ],
+            "rows": [
+              [
+                "What it is",
+                "Your file published as a web app",
+                "New tables, forms and views you set up",
+                "Screens and rules built for your job"
+              ],
+              [
+                "Your formulas",
+                "Kept as they are",
+                "Rebuilt as fields and automations",
+                "Rebuilt as rules the system enforces"
+              ],
+              [
+                "Time to a first result",
+                "Hours to days",
+                "Days to weeks",
+                "Weeks"
+              ],
+              [
+                "Fits",
+                "One file, a few users, a calculator or a form",
+                "A team's lists and simple workflows",
+                "Several roles, firm rules, links to other tools"
+              ],
+              [
+                "Where it stops",
+                "The file stays the database",
+                "Rules live in formulas and automations",
+                "Higher cost at the start"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "When a converter is enough",
+          "body": [
+            "Converters such as SpreadsheetWEB or Sheetcast publish an Excel file as a web application and keep its formulas. That suits a pricing calculator, a quote form or a report that people only need to fill in or read.",
+            "Check three things with your own file before you commit: whether your macros work, how it behaves when two people use it at once, and whether you can get your data out again."
+          ]
+        },
+        {
+          "h2": "When a no-code database fits better",
+          "body": [
+            "Tools such as Airtable, Glide or Knack replace the grid with real tables, forms and views. They suit a team's lists: requests, contacts, a simple stock count.",
+            "They reach a limit when rules must always hold or when each role needs its own screens. Our guide on moving off Airtable describes those signs."
+          ]
+        },
+        {
+          "h2": "When to build your own system",
+          "body": [
+            "Build when the file has become the place where the business runs: several people edit it, mistakes cost money, and its data is copied by hand into other tools.",
+            "A custom system costs more at the start and less to run, and it is yours. It does not have to replace everything. A good first version handles one job and connects to the tools you keep."
+          ]
+        },
+        {
+          "h2": "How to choose in ten minutes",
+          "body": [
+            "Count the people who edit the file, the rules that must never be broken, and the tools its data is copied into. With one or two people and no firm rule, use a converter or keep the sheet. With a team and simple rules, try a no-code database. With several roles, firm rules and other tools, look at a custom system.",
+            "Our Excel to web app guide has a one-minute check that gives the same answer from eight questions."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is the best spreadsheet to app converter?",
+          "a": "It depends on the file. Test two or three with your own workbook and check your macros, simultaneous use and data export. A converter is a good choice for a calculator or a form, and a poor one for a file that several people edit all day."
+        },
+        {
+          "q": "Can I replace Excel with a web app without coding?",
+          "a": "Yes. Converters and no-code databases need no code and suit simple files and team lists. Code becomes worth paying for when rules must be enforced and other tools must be connected."
+        },
+        {
+          "q": "Will my Excel formulas still work?",
+          "a": "In a converter, usually yes, although macros may need changes. In a no-code database or a custom system they are rebuilt, which is also the moment to check that each one is still right."
+        },
+        {
+          "q": "How do we start if we need a custom system?",
+          "a": "Write one page about the job the file does. A Blueprint Sprint turns that page into a blueprint, a roadmap and a working demo in two weeks, for €300."
+        }
+      ]
+    },
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Custom, no-code or off-the-shelf",

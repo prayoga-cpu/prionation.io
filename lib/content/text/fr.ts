@@ -8,6 +8,8 @@ export const pagesFr: LocalePages = {
     ctaBody:
       "Deux semaines. 300 €. Un plan, une feuille de route et une démo fonctionnelle à tester. Les 300 € sont déduits de votre projet, et vous pouvez arrêter après le sprint.",
     ctaButton: "Démarrer pour 300 €",
+    midCtaText: "Envie de voir cela sur votre propre tableur ou processus ? Un Blueprint Sprint se termine par une démo fonctionnelle en deux semaines.",
+    midCtaLink: "Commencer par un Blueprint Sprint",
     anchorLabel: "Ingénierie produit IA",
   },
 
@@ -358,12 +360,12 @@ export const pagesFr: LocalePages = {
   guides: {
     "custom-operations-system-cost": {
       navLabel: "Le coût d'un système sur mesure",
-      seoTitle: "Combien coûte un logiciel sur mesure pour une PME · PRIONATION",
+      seoTitle: "Prix d'un logiciel sur mesure : combien ça coûte pour une PME · PRIONATION",
       metaDescription:
         "Ce qui fait le prix d'un système qui remplace vos tableurs, ce que vous payez après le lancement, et comment obtenir un prix fixe avant de vous engager. Dès 300 €.",
       badge: "Guide · Coût",
       tldr: "Il n'existe pas de prix unique et honnête pour un logiciel métier sur mesure, car le prix dépend du nombre de processus qu'il gère, du nombre d'outils auxquels il se connecte et de l'état de vos données. Vous payez trois choses : le plan, la première version, puis le fonctionnement. Chez PRIONATION, le plan est un Blueprint Sprint de deux semaines à 300 € qui se termine par une démo fonctionnelle. Le prix fixe de la première version est donné après cette démo, pas avant.",
-      h1: "Combien coûte un logiciel sur mesure (logiciel métier) pour une PME",
+      h1: "Prix d'un logiciel sur mesure : combien coûte un logiciel métier pour une PME",
       intro: [
         "Si vos commandes, votre stock ou vos interventions vivent dans Excel, WhatsApp et quelques applications, vous vous êtes sans doute demandé ce que coûterait un seul système construit pour votre entreprise. La plupart des réponses que l'on trouve sont soit une fourchette trop large pour prévoir un budget, soit un chiffre donné par quelqu'un qui n'a pas vu comment vous travaillez.",
         "Ce guide explique ce que vous payez, ce qui fait monter ou baisser le prix, ce que vous continuez à payer après le lancement, et comment obtenir un chiffre fiable avant de vous engager.",
@@ -1091,6 +1093,328 @@ export const pagesFr: LocalePages = {
       ],
     },
 
+
+    "custom-software-development-steps": {
+      "navLabel": "Les étapes du sur mesure",
+      "seoTitle": "Création de logiciel sur mesure : les étapes, côté dirigeant · PRIONATION",
+      "metaDescription": "Les six étapes de la création d'un logiciel sur mesure vues par le dirigeant : ce que vous faites, ce que vous recevez et ce qu'il faut vérifier à chacune.",
+      "badge": "Guide · Étapes",
+      "tldr": "La création d'un logiciel sur mesure se fait en six étapes : décrire le processus, cartographier les données et les outils, voir une démo fonctionnelle, construire la première version, reprendre les données et former l'équipe, puis faire tourner et améliorer le système. La plupart des guides décrivent ces étapes pour le développeur. Celui-ci les décrit pour le dirigeant : ce que vous faites, ce que vous recevez et ce qu'il faut vérifier avant de payer l'étape suivante. L'étape qui vous protège le plus est la démo, parce qu'elle vient avant le gros engagement.",
+      "h1": "Création de logiciel sur mesure : les six étapes, vues par le dirigeant",
+      "intro": [
+        "La plupart des guides sur la création d'un logiciel s'adressent à celui qui va écrire le code. Ils vous disent de choisir un langage et une architecture. Si vous dirigez une entreprise de 20 à 200 personnes, ce ne sont pas vos décisions.",
+        "Vos décisions sont autres : ce que le système doit faire, à qui le confier, quand payer et quand arrêter. Ce guide suit un projet étape par étape de ce point de vue."
+      ],
+      "sections": [
+        {
+          "h2": "Les six étapes en un coup d'œil",
+          "body": [
+            "Chaque étape se termine par quelque chose que vous pouvez tenir et vérifier. Si une étape ne produit rien à regarder, demandez pourquoi."
+          ],
+          "table": {
+            "head": [
+              "Étape",
+              "Ce que vous faites",
+              "Ce que vous recevez",
+              "Ce qu'il faut vérifier"
+            ],
+            "rows": [
+              [
+                "1. Décrire le processus",
+                "Écrire une page : qui, quelles données, quels outils, quelles règles",
+                "Une compréhension commune",
+                "Un nouvel employé pourrait-il suivre la page ?"
+              ],
+              [
+                "2. Cartographier données et outils",
+                "Donner accès à vos fichiers et outils",
+                "Un plan et une feuille de route",
+                "Vos exceptions sont-elles écrites ?"
+              ],
+              [
+                "3. Démo fonctionnelle",
+                "L'essayer sur vos propres cas",
+                "Une démo que l'on peut tester",
+                "Traite-t-elle une vraie commande du début à la fin ?"
+              ],
+              [
+                "4. Première version",
+                "Répondre aux questions, tester chaque semaine",
+                "Un système que l'équipe peut utiliser",
+                "Un processus est-il complet, plutôt que cinq à moitié faits ?"
+              ],
+              [
+                "5. Reprise des données et formation",
+                "Nettoyer les anciennes données, libérer du temps",
+                "Vos données dans le nouveau système",
+                "Les totaux concordent-ils avec l'ancien fichier ?"
+              ],
+              [
+                "6. Faire tourner et améliorer",
+                "Signaler ce qui ralentit l'équipe",
+                "Des corrections et des évolutions",
+                "Les comptes sont-ils à votre nom ?"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Étapes 1 et 2 : décrire le processus avant d'écrire du code",
+          "body": [
+            "Un projet échoue plus souvent à cause d'une demande floue que d'un mauvais code. Écrivez une page sur le processus que le système doit porter : qui s'en sert, quelles données, quels outils, quelles règles. Notre guide sur le cahier des charges logiciel donne un modèle.",
+            "Il faut ensuite que quelqu'un regarde vos vrais fichiers et outils. C'est là qu'apparaissent les exceptions : le client qui paie autrement, le produit compté dans deux unités. Un plan qui les liste vaut mieux qu'une longue liste de fonctions."
+          ]
+        },
+        {
+          "h2": "Étape 3 : demandez une démo fonctionnelle avant un prix fixe",
+          "body": [
+            "Une démo est le moyen le moins cher de savoir si le prestataire vous a compris. Elle doit tourner sur vos propres cas, pas sur des données d'exemple, et vous devez pouvoir suivre un processus du début à la fin.",
+            "C'est aussi ce qui rend un prix fixe honnête. Un prix donné avant que quiconque ait vu vos données contient une grosse marge pour l'inconnu, ou il change ensuite."
+          ]
+        },
+        {
+          "h2": "Étapes 4 et 5 : construire un processus, puis reprendre les données",
+          "body": [
+            "Une bonne première version traite un processus en entier et garde les outils qui fonctionnent déjà, comme votre comptabilité. Vous devez voir l'avancement chaque semaine et le tester vous-même.",
+            "La reprise des données est un vrai travail. Nettoyez-les d'abord : un seul format de date, une seule orthographe par client. Copiez-les, vérifiez les totaux par rapport à l'ancien fichier, et gardez celui-ci en lecture seule jusqu'à ce que les chiffres concordent. Prévoyez du temps pour que l'équipe apprenne les nouveaux écrans."
+          ]
+        },
+        {
+          "h2": "Étape 6 : le faire tourner, et s'assurer qu'il est à vous",
+          "body": [
+            "Après le lancement, vous payez l'hébergement, les services que le système utilise et le temps de la personne qui l'améliore. Demandez au nom de qui sont ces comptes. S'ils sont au vôtre, vous voyez chaque facture et vous pouvez changer de prestataire.",
+            "Le support doit rester un choix. Certains dirigeants gardent un prestataire au mois, d'autres confient le système à leur propre équipe."
+          ]
+        },
+        {
+          "h2": "Ces étapes chez PRIONATION",
+          "body": [
+            "Les étapes 1 à 3 sont le Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Les 300 € sont déduits de la suite, et vous pouvez vous arrêter après le sprint en gardant ce qui a été fait.",
+            "Les étapes 4 et 5 sont le MVP Launch : un mois, à un prix fixe que vous recevez après la démo. L'étape 6 est l'étape Development Partner, au mois. Votre code, vos comptes et tous les accès vous sont remis."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quelles sont les étapes de la création d'un logiciel sur mesure ?",
+          "a": "Décrire le processus sur une page, cartographier vos données et vos outils, voir une démo fonctionnelle, construire une première version qui traite un processus en entier, reprendre les données et former l'équipe, puis faire tourner et améliorer le système. Chaque étape doit se terminer par quelque chose de vérifiable."
+        },
+        {
+          "q": "Combien de temps faut-il pour créer un logiciel sur mesure ?",
+          "a": "Cela dépend du nombre de processus que le système porte et du nombre d'outils à connecter. Chez PRIONATION, le plan et la démo prennent deux semaines, et une première version qui traite un processus prend un mois."
+        },
+        {
+          "q": "Que préparer avant de contacter un créateur de logiciel sur mesure ?",
+          "a": "Une page qui dit qui utilisera le système, quelles données il contient, avec quels outils il doit fonctionner et quelles règles il doit appliquer. Envoyez la même page à chaque prestataire pour pouvoir comparer leurs réponses."
+        },
+        {
+          "q": "À qui appartient le logiciel à la fin ?",
+          "a": "Il doit vous appartenir : le code, les comptes et tous les accès. Demandez-le par écrit avant le début du projet."
+        }
+      ]
+    },
+
+    "custom-erp-for-small-business": {
+      "navLabel": "ERP sur mesure",
+      "seoTitle": "ERP sur mesure pour PME : acheter, compléter ou construire · PRIONATION",
+      "metaDescription": "Les trois choses que l'on appelle ERP sur mesure, quand chacune se justifie pour une entreprise de 20 à 200 personnes, et pourquoi il faut rarement reconstruire la comptabilité.",
+      "badge": "Guide · ERP sur mesure",
+      "tldr": "Un ERP sur mesure peut désigner trois choses : un ERP standard paramétré pour vous, un ERP standard complété par des modules sur mesure, ou un système construit de zéro. Pour une entreprise de 20 à 200 personnes, tout construire de zéro est rarement raisonnable, car la comptabilité, la paie et la conformité existent déjà et sont bien faites. Ce qui se justifie souvent, c'est de construire seulement la partie propre à votre façon de travailler, et de la relier à l'outil de comptabilité que vous gardez.",
+      "h1": "ERP sur mesure pour PME : quand acheter, quand compléter et quand construire",
+      "intro": [
+        "Ceux qui cherchent un ERP sur mesure ont en général un outil standard qui ne colle pas, et des tableurs qui comblent les trous. La question n'est pas de savoir si le sur mesure est meilleur en général. Elle est de savoir quelle partie de votre entreprise le mérite.",
+        "Nous construisons des systèmes sur mesure, et nous disons clairement que la plupart des PME doivent acheter leur comptabilité et leur paie."
+      ],
+      "sections": [
+        {
+          "h2": "Les trois sens de « ERP sur mesure »",
+          "body": [
+            "Les trois voies diffèrent par le coût, par le risque et par celui qui maintient le résultat."
+          ],
+          "table": {
+            "head": [
+              "Voie",
+              "Ce que c'est",
+              "Convient quand",
+              "Risque principal"
+            ],
+            "rows": [
+              [
+                "Paramétrer un ERP standard",
+                "Un ERP du marché réglé pour votre entreprise",
+                "Votre façon de travailler est proche du standard",
+                "L'équipe garde des tableurs à côté"
+              ],
+              [
+                "ERP standard + votre propre système",
+                "Vous gardez la comptabilité et construisez ce qui vous est propre",
+                "Un ou deux processus font votre différence",
+                "Le lien entre les deux doit être entretenu"
+              ],
+              [
+                "Tout construire",
+                "Tous les modules écrits pour vous",
+                "Presque jamais à cette taille",
+                "Vous payez pour refaire la comptabilité et la garder conforme"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Pourquoi il faut rarement reconstruire la comptabilité",
+          "body": [
+            "La comptabilité, les règles de facturation et la paie changent avec la loi. Un éditeur répartit le coût de ces évolutions entre des milliers de clients. Si vous construisez cette partie vous-même, vous le portez seul, chaque année.",
+            "Les éditeurs d'ERP standard le disent eux-mêmes, et sur ce point ils ont raison. Achetez ce qui est identique pour tout le monde."
+          ]
+        },
+        {
+          "h2": "La partie qui mérite d'être construite",
+          "body": [
+            "C'est le processus qui fait votre différence : la façon dont une commande passe du premier message à la livraison, dont les interventions sont planifiées, dont le stock est compté entre plusieurs sites. C'est là que les outils standard renvoient l'équipe vers les tableurs.",
+            "Un système construit pour ce processus, relié à l'outil de comptabilité que vous gardez, vous donne vos propres écrans et règles sans refaire ce qui fonctionne déjà."
+          ]
+        },
+        {
+          "h2": "Les questions qui tranchent",
+          "body": [
+            "Lesquels de nos tableurs resteraient nécessaires après l'installation d'un ERP standard ? Qui modifie le système quand notre façon de travailler change, et combien coûte une modification ? Peut-on exporter toutes nos données si nous partons ? Au nom de qui sont les comptes ?",
+            "Si la plupart des tableurs restent, un ERP standard seul ne réglera pas le problème."
+          ]
+        },
+        {
+          "h2": "Notre approche chez PRIONATION",
+          "body": [
+            "Nous commençons par un Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle de votre propre système à côté des outils que vous gardez. Si la réponse honnête est qu'un ERP standard convient, le plan le dit.",
+            "Epidom est un exemple de la voie du milieu. Des cafés, des boulangeries et des restaurants l'utilisent pour la caisse, le stock et le personnel, les processus propres à leur métier."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Qu'est-ce qu'un ERP sur mesure ?",
+          "a": "L'expression couvre un ERP standard paramétré pour votre entreprise, un ERP standard complété par des modules sur mesure, ou un système construit de zéro. Pour une PME, la version utile est en général celle du milieu : garder une comptabilité standard et ne construire que ce qui vous est propre."
+        },
+        {
+          "q": "Un ERP sur mesure vaut-il la peine pour une PME ?",
+          "a": "Construire un ERP complet, rarement. Construire le ou les deux processus qui font votre différence, reliés à une comptabilité standard, souvent, quand votre équipe contourne l'outil standard avec des tableurs."
+        },
+        {
+          "q": "Un développement sur mesure peut-il compléter notre ERP actuel ?",
+          "a": "Oui. Une bonne première version garde les outils qui fonctionnent et échange des données avec eux."
+        },
+        {
+          "q": "Comment commencer ?",
+          "a": "Écrivez une page sur le processus que vos outils actuels traitent mal. Un Blueprint Sprint la transforme ensuite en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €."
+        }
+      ]
+    },
+
+    "replace-excel-with-web-app": {
+      "navLabel": "Remplacer Excel : les options",
+      "seoTitle": "Remplacer Excel par une application web : les options · PRIONATION",
+      "metaDescription": "Convertisseurs de tableur, bases de données no-code et systèmes sur mesure comparés : ce que chacun garde de votre fichier Excel, où chacun s'arrête et comment choisir.",
+      "badge": "Guide · Remplacer Excel",
+      "tldr": "Il y a trois façons de remplacer un fichier Excel par une application web. Un convertisseur publie le fichier comme une application et garde ses formules. Une base de données no-code donne de vraies tables, des formulaires et des vues. Un système sur mesure est construit autour du processus que le fichier porte. Les convertisseurs et le no-code sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez un système sur mesure quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
+      "h1": "Remplacer Excel par une application web : convertisseurs, no-code et sur mesure comparés",
+      "intro": [
+        "Si vous cherchez un convertisseur de tableur en application, vous trouverez des produits qui promettent une application en quelques minutes. Certains tiennent exactement cette promesse, et pour beaucoup de fichiers cela suffit.",
+        "Ce guide compare les trois voies sans en vendre une. Nous construisons des systèmes sur mesure, et nous disons aux dirigeants quand ils n'en ont pas besoin."
+      ],
+      "sections": [
+        {
+          "h2": "Les trois voies comparées",
+          "body": [
+            "Partez de ce que votre fichier fait aujourd'hui, pas de l'outil."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Convertisseur",
+              "Base no-code",
+              "Système sur mesure"
+            ],
+            "rows": [
+              [
+                "Ce que c'est",
+                "Votre fichier publié comme application web",
+                "De nouvelles tables, formulaires et vues à configurer",
+                "Des écrans et des règles construits pour votre processus"
+              ],
+              [
+                "Vos formules",
+                "Gardées telles quelles",
+                "Refaites en champs et automatisations",
+                "Refaites en règles que le système applique"
+              ],
+              [
+                "Délai avant un premier résultat",
+                "Quelques heures à quelques jours",
+                "Quelques jours à quelques semaines",
+                "Quelques semaines"
+              ],
+              [
+                "Convient pour",
+                "Un fichier, peu d'utilisateurs, un calculateur ou un formulaire",
+                "Les listes d'une équipe et des enchaînements simples",
+                "Plusieurs rôles, des règles strictes, des liens avec d'autres outils"
+              ],
+              [
+                "Où cela s'arrête",
+                "Le fichier reste la base de données",
+                "Les règles vivent dans des formules et des automatisations",
+                "Coût plus élevé au départ"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Quand un convertisseur suffit",
+          "body": [
+            "Des convertisseurs comme SpreadsheetWEB ou Sheetcast publient un fichier Excel comme application web en gardant ses formules. Cela convient à un calculateur de prix, à un formulaire de devis ou à un rapport que l'on doit seulement remplir ou lire.",
+            "Vérifiez trois choses avec votre propre fichier avant de vous engager : si vos macros fonctionnent, comment il se comporte quand deux personnes l'utilisent en même temps, et si vous pouvez récupérer vos données."
+          ]
+        },
+        {
+          "h2": "Quand une base no-code convient mieux",
+          "body": [
+            "Des outils comme Airtable, Glide ou Knack remplacent la grille par de vraies tables, des formulaires et des vues. Ils conviennent aux listes d'une équipe : demandes, contacts, un inventaire simple.",
+            "Ils atteignent une limite quand des règles doivent toujours tenir ou quand chaque rôle a besoin de ses propres écrans. Notre guide pour quitter Airtable décrit ces signes."
+          ]
+        },
+        {
+          "h2": "Quand construire votre propre système",
+          "body": [
+            "Construisez quand le fichier est devenu l'endroit où l'entreprise tourne : plusieurs personnes le modifient, les erreurs coûtent de l'argent et ses données sont recopiées à la main dans d'autres outils.",
+            "Un système sur mesure coûte plus cher au départ et moins à faire tourner, et il vous appartient. Il n'a pas à tout remplacer. Une bonne première version traite un processus et se relie aux outils que vous gardez."
+          ]
+        },
+        {
+          "h2": "Choisir en dix minutes",
+          "body": [
+            "Comptez les personnes qui modifient le fichier, les règles à ne jamais enfreindre et les outils dans lesquels ses données sont recopiées. Avec une ou deux personnes et aucune règle stricte, prenez un convertisseur ou gardez le fichier. Avec une équipe et des règles simples, essayez une base no-code. Avec plusieurs rôles, des règles strictes et d'autres outils, regardez un système sur mesure.",
+            "Notre guide Excel vers application web propose un test d'une minute qui donne la même réponse en huit questions."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quel est le meilleur convertisseur Excel en application web ?",
+          "a": "Cela dépend du fichier. Testez-en deux ou trois avec votre propre classeur et vérifiez vos macros, l'usage simultané et l'export des données. Un convertisseur est un bon choix pour un calculateur ou un formulaire, et un mauvais pour un fichier que plusieurs personnes modifient toute la journée."
+        },
+        {
+          "q": "Peut-on remplacer Excel par une application web sans coder ?",
+          "a": "Oui. Les convertisseurs et les bases no-code ne demandent pas de code et conviennent aux fichiers simples et aux listes d'équipe. Le développement devient rentable quand des règles doivent être appliquées et que d'autres outils doivent être reliés."
+        },
+        {
+          "q": "Mes formules Excel fonctionneront-elles encore ?",
+          "a": "Dans un convertisseur, en général oui, même si les macros demandent parfois des ajustements. Dans une base no-code ou un système sur mesure, elles sont refaites, ce qui est aussi le moment de vérifier que chacune est encore juste."
+        },
+        {
+          "q": "Comment commencer s'il nous faut un système sur mesure ?",
+          "a": "Écrivez une page sur le processus que le fichier porte. Un Blueprint Sprint transforme cette page en plan, feuille de route et démo fonctionnelle en deux semaines, pour 300 €."
+        }
+      ]
+    },
 
     "custom-system-vs-no-code-vs-off-the-shelf": {
       navLabel: "Sur mesure, no-code ou standard",

@@ -9,7 +9,7 @@ export type PageContent = {
   tldr: string;
   h1: string;
   intro: string[];
-  sections: { h2: string; body: string[] }[];
+  sections: { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } }[];
   faq: { q: string; a: string }[];
   // Optional attributed quote (showcases only). Real, confirmed quotes only.
   quote?: { text: string; name: string; role: string };
@@ -23,6 +23,8 @@ export type CommonContent = {
   ctaTitle: string;
   ctaBody: string;
   ctaButton: string;
+  midCtaText: string;
+  midCtaLink: string;
   anchorLabel: string;
 };
 
