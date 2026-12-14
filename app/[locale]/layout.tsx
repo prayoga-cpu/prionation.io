@@ -8,6 +8,7 @@ import { Analytics } from "@vercel/analytics/react";
 import { Suspense } from "react";
 import MetaPixel from "@/components/MetaPixel";
 import Clarity from "@/components/Clarity";
+import AiReferral from "@/components/AiReferral";
 import GA4 from "@/components/GA4";
 import ConsentBanner from "@/components/ConsentBanner";
 import { MotionProvider } from "@/components/MotionProvider";
@@ -178,6 +179,7 @@ export default async function RootLayout({
           <ConsentBanner />
         </NextIntlClientProvider>
         <Analytics />
+        <AiReferral />
         <Suspense fallback={null}>
           <MetaPixel />
         </Suspense>

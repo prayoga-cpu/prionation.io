@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.2";
+export const CURRENT_VERSION = "3.30.3";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.3",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "Visits from AI assistants counted, and guides that cite their sources",
+    items: [
+      "Visits that arrive from an AI assistant such as ChatGPT, Copilot, Perplexity, Gemini or Claude are now counted as anonymous daily totals on every page, by assistant, language and section, and shown in the internal funnel report. Nothing is stored on the visitor's device.",
+      "A lead that first arrived from an AI assistant is now recorded with the channel \"ai\" instead of \"referral\" or \"campaign\".",
+      "Four guides now cite primary sources for their figures and quotes: Microsoft's Excel limits, Raymond Panko's research on spreadsheet errors and the European Commission's definition of a small and medium-sized business. Each has a Sources list, also named in the article data.",
+      "llms.txt now lists all 16 guides, not 9, and a test keeps it complete. robots.txt keeps the internal pages closed to every crawler, AI crawlers included.",
+      "The privacy policy describes the new AI-visit count.",
+    ],
+  },
   {
     version: "3.30.2",
     bump: "patch",

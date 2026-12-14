@@ -1,47 +1,27 @@
+# Every crawler, search engine and AI assistant may read the public site.
+# The AI crawlers are named so the intent is explicit. They share ONE group
+# with "*" on purpose: a crawler that finds its own name follows only that
+# group, so separate groups would drop the internal-path rules below.
+#
+# Training crawlers: GPTBot, ClaudeBot, Google-Extended, CCBot, Amazonbot.
+# Search indexes behind AI answers: OAI-SearchBot (ChatGPT search),
+# Claude-SearchBot, PerplexityBot; Bingbot (Copilot) and Googlebot use "*".
+# On-demand fetches during a chat: ChatGPT-User, Claude-User, Perplexity-User.
 User-agent: *
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Amazonbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Perplexity-User
 Allow: /
 Disallow: /api/
 Disallow: /finance
 Disallow: /outreach
-
-# AI crawler access — do not block
-User-agent: GPTBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-# Retrieval-time AI agents (answer engines / live fetch) — distinct from the
-# training crawlers above. Named explicitly so ChatGPT search indexing
-# (OAI-SearchBot) and on-demand fetches during a chat (ChatGPT-User) can reach
-# and cite prionation.io. Keeps the allow-all posture.
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-# Claude's search index and on-demand fetches, and Perplexity's on-demand
-# fetches: already allowed by "*", named so the intent is explicit.
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
 
 Sitemap: https://www.prionation.io/sitemap.xml

@@ -13,6 +13,7 @@ import { FloatingShareDesktop, FloatingShareMobile } from "./FloatingShare";
 import { ArticleSidebar } from "./ArticleSidebar";
 import { INTERLINKS } from "@/lib/content/interlink";
 import { HUBS, UI, formatDay, hubLocale } from "@/lib/content/hubs";
+import { sourcesFor } from "@/lib/content/sources";
 
 type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
 type Faq = { q: string; a: string };
@@ -135,6 +136,9 @@ export function ContentArticle({
   const canonical = `${SITE_URL}/${locale}/${section}/${slug}`;
   const showcaseImages = section === "showcases" ? SHOWCASE_IMAGES[slug] : undefined;
 
+  // Primary sources the text cites (lib/content/sources.ts).
+  const sources = sourcesFor(section, slug);
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": VALID_ARTICLE_TYPE[schemaType],
@@ -171,6 +175,9 @@ export function ContentArticle({
       worksFor: { "@id": ORGANIZATION_ID },
     },
     publisher: { "@id": ORGANIZATION_ID },
+    ...(sources.length
+      ? { citation: sources.map((s) => ({ "@type": "CreativeWork", name: s.title, url: s.url })) }
+      : {}),
   };
 
   const faqSchema = {
@@ -378,6 +385,25 @@ export function ContentArticle({
                 ))}
               </div>
             </div>
+
+            {/* Sources: the primary pages behind the figures and quotes above. */}
+            {sources.length > 0 && (
+              <section aria-labelledby="sources-title" className="mt-10 sm:mt-14">
+                <h2 id="sources-title" className="font-sans font-bold text-white text-[16px] sm:text-[20px] tracking-[-0.01em] mb-3">
+                  {ui.sources}
+                </h2>
+                <ol className="list-decimal pl-5 m-0 flex flex-col gap-1.5 text-soft text-[13px] sm:text-[14px] leading-[1.6]">
+                  {sources.map((s) => (
+                    <li key={s.url}>
+                      <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-accent underline decoration-accent/30 underline-offset-2 hover:decoration-accent">
+                        {s.title}
+                      </a>
+                      , {s.publisher}
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
 
             {/* About the author: a named, real person behind the article. */}
             <aside aria-label={ui.aboutAuthor} className="mt-10 sm:mt-14 border-t border-line-soft pt-5 sm:pt-6">

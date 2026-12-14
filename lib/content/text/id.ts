@@ -757,6 +757,7 @@ export const pagesId: LocalePages = {
           body: [
             "Ini bukan versi lebih besar dari sebuah aplikasi. Ini sistem dengan layar, aturan, dan data Anda sendiri: pesanan berjalan dari pesan pertama sampai faktur, stok diperbarui sendiri, dan setiap orang melihat apa yang mereka butuhkan di perangkatnya sendiri.",
             "Yang memakainya setiap hari biasanya staf Anda, dan kadang pelanggan atau mitra. Karena itu sistemnya dibangun di sekitar cara mereka bekerja, bukan sebaliknya.",
+            "Sebagai gambaran: menurut definisi Komisi Eropa, usaha kecil memiliki kurang dari 50 karyawan dan usaha menengah kurang dari 250. Bisnis dengan 20 sampai 200 orang berada di sekitar batas itu, di antara aplikasi yang dibuat untuk usaha sangat kecil dan yang dibuat untuk perusahaan besar.",
           ],
         },
         {
@@ -861,6 +862,7 @@ export const pagesId: LocalePages = {
           body: [
             "Spreadsheet bagus untuk menghitung dan untuk daftar satu orang. Database lebih baik ketika banyak orang mengisi data bersamaan, ketika catatan saling terhubung (satu pelanggan dengan banyak pesanan), dan ketika aturan harus selalu berlaku, misalnya tidak pernah menjual stok yang tidak ada.",
             "Uji sederhana: jika fakta yang sama diketik di dua tempat, Anda butuh database.",
+            "Ukuran jarang menjadi masalah pertama. Menurut Microsoft, satu lembar kerja Excel bisa memuat 1.048.576 baris kali 16.384 kolom. Yang pertama bermasalah adalah ketepatan: setelah meninjau lima belas tahun penelitian, peneliti Raymond Panko menyimpulkan bahwa kesalahan spreadsheet “umum terjadi dan tidak sepele” (“both common and non-trivial”). Database dengan aturan menolak banyak entri yang salah sebelum masuk ke laporan berikutnya.",
           ],
         },
         {
@@ -1013,6 +1015,7 @@ export const pagesId: LocalePages = {
       intro: [
         "Banyak pemilik bisnis yang sudah melampaui spreadsheet diberi tahu bahwa mereka butuh ERP. Kadang benar. Kadang mereka butuh sesuatu yang lebih kecil, dibangun di sekitar cara bisnis mereka bekerja. Panduan ini membantu Anda membedakannya.",
         "Kami membangun sistem custom, dan kami berterus terang kapan ERP standar adalah jawaban yang lebih baik.",
+        "Sebagai gambaran: menurut definisi Komisi Eropa, usaha kecil memiliki kurang dari 50 karyawan dan usaha menengah kurang dari 250. Panduan ini ditulis untuk rentang itu.",
       ],
       sections: [
         {
@@ -1349,7 +1352,8 @@ export const pagesId: LocalePages = {
           "h2": "Kapan konverter sudah cukup",
           "body": [
             "Konverter seperti SpreadsheetWEB atau Sheetcast menerbitkan file Excel sebagai aplikasi web dan mempertahankan formulanya. Cocok untuk kalkulator harga, formulir penawaran, atau laporan yang hanya perlu diisi atau dibaca.",
-            "Periksa tiga hal dengan file Anda sendiri sebelum berkomitmen: apakah macro Anda berjalan, bagaimana perilakunya saat dua orang memakainya bersamaan, dan apakah data Anda bisa diambil kembali."
+            "Periksa tiga hal dengan file Anda sendiri sebelum berkomitmen: apakah macro Anda berjalan, bagaimana perilakunya saat dua orang memakainya bersamaan, dan apakah data Anda bisa diambil kembali.",
+            "Ingat satu batasnya: konverter tetap memakai spreadsheet sebagai database, jadi kelemahan spreadsheet juga tetap ada. Setelah meninjau lima belas tahun penelitian, Raymond Panko menyimpulkan bahwa kesalahan spreadsheet “umum terjadi dan tidak sepele” (“both common and non-trivial”). Jika kesalahan di file sudah merugikan Anda, layar baru di atasnya tidak akan menghilangkannya.",
           ]
         },
         {

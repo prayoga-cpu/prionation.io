@@ -753,6 +753,7 @@ export const pagesEn: LocalePages = {
           body: [
             "It is not a bigger version of an app. It is a system with your screens, your rules and your data: an order goes from the first message to the invoice, stock updates by itself, and each person sees what they need on their own device.",
             "The people who use it every day are usually your staff, and sometimes your customers or partners. That is why it is built around how they work, not the other way round.",
+            "For scale: in the European Commission's definition, a small enterprise has fewer than 50 staff and a medium-sized one fewer than 250. A business of 20 to 200 people sits across that line, between the tools made for very small firms and those made for large ones.",
           ],
         },
         {
@@ -849,6 +850,7 @@ export const pagesEn: LocalePages = {
           body: [
             "A spreadsheet is good for calculating and for one person's list. A database is better when many people enter data at the same time, when records link to each other (one customer with many orders), and when rules must always hold, such as never selling stock you do not have.",
             "A simple test: if the same fact is typed in two places, you need a database.",
+            "Size is rarely what breaks first. Microsoft's published limit for one worksheet is 1,048,576 rows by 16,384 columns. What breaks first is accuracy: reviewing fifteen years of studies, the researcher Raymond Panko concluded that “spreadsheet errors are both common and non-trivial”. A database with rules refuses many wrong entries before they spread to the next report.",
           ],
         },
         {
@@ -1001,6 +1003,7 @@ export const pagesEn: LocalePages = {
       intro: [
         "Many owners who outgrow spreadsheets are told they need an ERP. Sometimes they do. Sometimes they need something smaller, built around how their business works. This guide helps you tell which.",
         "We build custom systems, so we say plainly when a standard ERP is the better answer.",
+        "For scale: in the European Commission's definition, a small enterprise has fewer than 50 staff and a medium-sized one fewer than 250. This guide is written for that range.",
       ],
       sections: [
         {
@@ -1337,7 +1340,8 @@ export const pagesEn: LocalePages = {
           "h2": "When a converter is enough",
           "body": [
             "Converters such as SpreadsheetWEB or Sheetcast publish an Excel file as a web application and keep its formulas. That suits a pricing calculator, a quote form or a report that people only need to fill in or read.",
-            "Check three things with your own file before you commit: whether your macros work, how it behaves when two people use it at once, and whether you can get your data out again."
+            "Check three things with your own file before you commit: whether your macros work, how it behaves when two people use it at once, and whether you can get your data out again.",
+            "Keep one limit in mind: a converter leaves the sheet as the database, so it keeps the sheet's weak point too. Reviewing fifteen years of studies, Raymond Panko found that “spreadsheet errors are both common and non-trivial”. If mistakes in the sheet already cost you money, screens on top will not remove them.",
           ]
         },
         {

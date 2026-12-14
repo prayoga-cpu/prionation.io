@@ -158,6 +158,7 @@ export const UI: Record<
     by: string;
     founder: string;
     aboutAuthor: string;
+    sources: string;
     authorBio: string;
     otherGuides: string;
     sidebarCta: string;
@@ -181,6 +182,7 @@ export const UI: Record<
     by: "By",
     founder: "founder",
     aboutAuthor: "About the author",
+    sources: "Sources",
     authorBio: "Darwin Prayoga founded PRIONATION and leads every project himself. The team has shipped more than 20 systems in 2026, including Epidom, the POS that 12 cafés, bakeries and restaurants use every day.",
     otherGuides: "More guides",
     sidebarCta: "A blueprint and a working demo in 2 weeks.",
@@ -203,6 +205,7 @@ export const UI: Record<
     by: "Par",
     founder: "fondateur",
     aboutAuthor: "L'auteur",
+    sources: "Sources",
     authorBio: "Darwin Prayoga a fondé PRIONATION et dirige lui-même chaque projet. L'équipe a livré plus de 20 systèmes en 2026, dont Epidom, la caisse que 12 cafés, boulangeries et restaurants utilisent chaque jour.",
     otherGuides: "Autres guides",
     sidebarCta: "Un plan et une démo fonctionnelle en 2 semaines.",
@@ -225,6 +228,7 @@ export const UI: Record<
     by: "Oleh",
     founder: "pendiri",
     aboutAuthor: "Tentang penulis",
+    sources: "Sumber",
     authorBio: "Darwin Prayoga mendirikan PRIONATION dan memimpin sendiri setiap proyek. Timnya telah merilis lebih dari 20 sistem pada 2026, termasuk Epidom, aplikasi kasir yang dipakai setiap hari oleh 12 kafe, toko roti, dan restoran.",
     otherGuides: "Panduan lainnya",
     sidebarCta: "Blueprint dan demo yang berfungsi dalam 2 minggu.",

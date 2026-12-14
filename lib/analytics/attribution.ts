@@ -4,6 +4,8 @@
 // only (no PII), stored in sessionStorage (cookieless, no consent banner). All
 // functions are SSR-safe and fail silent if storage is unavailable.
 
+import { aiSourceFrom } from "./ai-referral";
+
 const KEY = "pn_attribution";
 
 export type Attribution = {
@@ -18,8 +20,11 @@ export type Attribution = {
   channel?: string;
 };
 
-// Best-effort channel classification from utm_medium → utm_source → referrer.
-function classifyChannel(a: Attribution): string {
+// Best-effort channel classification: AI assistant → utm_medium → utm_source → referrer.
+// AI assistants come first: ChatGPT tags its links utm_source=chatgpt.com,
+// which would otherwise read as a "campaign".
+export function classifyChannel(a: Attribution): string {
+  if (aiSourceFrom(a.referrer, a.utmSource)) return "ai";
   const medium = (a.utmMedium || "").toLowerCase();
   if (medium) {
     if (/cpc|ppc|paid|ads?/.test(medium)) return "paid";

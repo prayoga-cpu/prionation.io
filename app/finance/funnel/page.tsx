@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { getFinanceSession } from "@/lib/finance/auth/requireSession";
-import { readFunnel, type FunnelRow } from "@/lib/analytics/counter";
+import { readAiVisits, readFunnel, type AiVisitRow, type FunnelRow } from "@/lib/analytics/counter";
 import { SectionShell } from "../components/SectionShell";
 
 // Internal read-out of the consent-free /start counters (lib/analytics/counter.ts):
@@ -36,12 +36,21 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
   const isQa = qa === "1";
 
   let rows: FunnelRow[] = [];
+  let aiRows: AiVisitRow[] = [];
   let error = "";
   try {
-    rows = await readFunnel(14, isQa);
+    [rows, aiRows] = await Promise.all([readFunnel(14, isQa), isQa ? Promise.resolve([]) : readAiVisits(28)]);
   } catch (e) {
     error = e instanceof Error ? e.message : "Could not read the counters.";
   }
+
+  // Visits from AI assistants, whole site, last 28 days: one row per assistant ·
+  // language · section, most visits first.
+  const aiKeyOf = (r: AiVisitRow) => `${r.source} · ${r.locale} · ${r.section}`;
+  const byAi = Array.from(new Set(aiRows.map(aiKeyOf)))
+    .map((key) => ({ key, count: aiRows.filter((r) => aiKeyOf(r) === key).reduce((a, r) => a + r.count, 0) }))
+    .sort((a, b) => b.count - a.count);
+  const aiTotal = byAi.reduce((a, r) => a + r.count, 0);
 
   const days = Array.from(new Set(rows.map((r) => r.day)));
   const allDays: DayTotals[] = days
@@ -206,6 +215,35 @@ export default async function FunnelPage({ searchParams }: { searchParams: Promi
           </table>
         </div>
       </SectionShell>
+
+      {!isQa && (
+        <SectionShell number="05" title={`Visits from AI assistants · whole site · 28 days (${aiTotal})`}>
+          <div className="overflow-x-auto border border-line rounded-xl">
+            <table className="w-full border-collapse min-w-[360px]">
+              <thead>
+                <tr>
+                  {["Assistant · language · section", "Visits"].map((h) => (
+                    <th key={h} className={TH}>{h}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {byAi.length === 0 && (
+                  <tr className="border-t border-line">
+                    <td className={TD} colSpan={2}>No visit from an AI assistant yet.</td>
+                  </tr>
+                )}
+                {byAi.map((r) => (
+                  <tr key={r.key} className="border-t border-line">
+                    <td className={TD}>{r.key}</td>
+                    <td className={TD}>{r.count}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </SectionShell>
+      )}
     </div>
   );
 }

@@ -51,6 +51,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "First-party audience measurement (no cookies)",
         blocks: [
           { p: "On our sales pages we count, as anonymous daily totals, page views and taps on our contact buttons (date, language, button position and ad campaign). Nothing is stored on your device, no IP address or identifier is kept, the totals are never linked to an inquiry, and they are deleted after 25 months. Providers: Vercel (hosting) and Upstash (database)." },
+          { p: "On every page we also count, the same way, visits that arrive from an AI assistant such as ChatGPT or Copilot: only the date, the language, the assistant's name and the section of the site." },
         ],
       },
       {
@@ -141,6 +142,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "Mesure d'audience interne (sans cookies)",
         blocks: [
           { p: "Sur nos pages commerciales, nous comptons, sous forme de totaux quotidiens anonymes, les visites et les clics sur nos boutons de contact (date, langue, emplacement du bouton et campagne publicitaire). Rien n'est enregistré sur votre appareil, aucune adresse IP ni aucun identifiant n'est conservé, ces totaux ne sont jamais rapprochés d'une demande et ils sont supprimés au bout de 25 mois. Prestataires : Vercel (hébergement) et Upstash (base de données)." },
+          { p: "Sur toutes nos pages, nous comptons de la même façon les visites qui arrivent depuis un assistant d'IA comme ChatGPT ou Copilot : seulement la date, la langue, le nom de l'assistant et la rubrique du site." },
         ],
       },
       {
@@ -231,6 +233,7 @@ export const PRIVACY: Record<PrivacyLocale, PrivacyDoc> = {
         h: "Pengukuran audiens internal (tanpa cookie)",
         blocks: [
           { p: "Di halaman penjualan kami, kami menghitung kunjungan dan ketukan pada tombol kontak sebagai total harian anonim (tanggal, bahasa, posisi tombol, dan kampanye iklan). Tidak ada yang disimpan di perangkat Anda, tidak ada alamat IP atau pengenal yang disimpan, total ini tidak pernah dikaitkan dengan permintaan, dan dihapus setelah 25 bulan. Penyedia: Vercel (hosting) dan Upstash (basis data)." },
+          { p: "Di semua halaman, kami juga menghitung dengan cara yang sama kunjungan yang datang dari asisten AI seperti ChatGPT atau Copilot: hanya tanggal, bahasa, nama asisten, dan bagian situs." },
         ],
       },
       {

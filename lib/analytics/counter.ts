@@ -106,6 +106,48 @@ export async function recordHit(input: HitInput): Promise<void> {
   await redis.pipeline().hincrby(key, field, 1).expire(key, TTL_SECONDS).exec();
 }
 
+// Visits that arrive from an AI assistant (ChatGPT, Copilot, Perplexity…), on any
+// page: anonymous daily totals by language, assistant and site section, so AI
+// traffic can be counted without consent-gated tools. Same privacy design as above.
+export const AI_SOURCES = [
+  "chatgpt", "copilot", "perplexity", "gemini", "claude", "mistral", "deepseek", "grok", "meta-ai", "you", "phind",
+] as const;
+export const AI_SECTIONS = [
+  "home", "guides", "showcases", "frameworks", "intelligence", "blueprint-sprint", "start", "other",
+] as const;
+
+function aiKey(day: string): string {
+  return `pn:m:ai:${day}`;
+}
+
+export async function recordAiVisit(input: { source?: string | null; locale?: string | null; section?: string | null }): Promise<boolean> {
+  if (!(AI_SOURCES as readonly string[]).includes(input.source ?? "")) return false;
+  const locale = pick(LOCALES, input.locale, "en");
+  const section = input.section ? pick(AI_SECTIONS, input.section, "other") : "home";
+  const key = aiKey(parisDay());
+  await redis.pipeline().hincrby(key, [locale, input.source, section].join("|"), 1).expire(key, TTL_SECONDS).exec();
+  return true;
+}
+
+export type AiVisitRow = { day: string; locale: string; source: string; section: string; count: number };
+
+export async function readAiVisits(days = 28): Promise<AiVisitRow[]> {
+  const dayList: string[] = [];
+  const now = Date.now();
+  for (let i = 0; i < days; i++) dayList.push(parisDay(new Date(now - i * 86_400_000)));
+  const pipe = redis.pipeline();
+  for (const day of dayList) pipe.hgetall(aiKey(day));
+  const results = (await pipe.exec()) as (Record<string, number | string> | null)[];
+  const rows: AiVisitRow[] = [];
+  dayList.forEach((day, i) => {
+    for (const [field, value] of Object.entries(results[i] ?? {})) {
+      const [locale = "-", source = "-", section = "-"] = field.split("|");
+      rows.push({ day, locale, source, section, count: Number(value) || 0 });
+    }
+  });
+  return rows;
+}
+
 export type FunnelRow = {
   day: string;
   metric: Metric;

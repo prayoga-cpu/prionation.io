@@ -761,6 +761,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Ce n'est pas une version agrandie d'une application. C'est un système avec vos écrans, vos règles et vos données : une commande va du premier message à la facture, le stock se met à jour tout seul, et chacun voit ce dont il a besoin sur son propre appareil.",
             "Les personnes qui s'en servent chaque jour sont en général vos équipes, et parfois vos clients ou vos partenaires. C'est pourquoi il est construit autour de leur façon de travailler, et non l'inverse.",
+            "Pour situer : selon la définition de la Commission européenne, une petite entreprise compte moins de 50 salariés et une entreprise moyenne moins de 250. Une entreprise de 20 à 200 personnes est à cheval sur cette limite, entre les outils pensés pour les toutes petites structures et ceux pensés pour les grandes.",
           ],
         },
         {
@@ -857,6 +858,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Un tableur est bon pour calculer et pour la liste d'une personne. Une base de données est meilleure quand beaucoup de personnes saisissent en même temps, quand les enregistrements se relient entre eux (un client avec plusieurs commandes) et quand des règles doivent toujours tenir, comme ne jamais vendre un stock que vous n'avez pas.",
             "Un test simple : si la même information est saisie à deux endroits, il vous faut une base de données.",
+            "Ce n'est presque jamais la taille qui lâche en premier. Microsoft indique qu'une feuille Excel peut contenir 1 048 576 lignes sur 16 384 colonnes. Ce qui lâche d'abord, c'est la fiabilité : après quinze ans d'études, le chercheur Raymond Panko conclut que les erreurs de tableur sont « à la fois fréquentes et lourdes de conséquences » (« both common and non-trivial »). Une base de données avec des règles refuse une grande partie des saisies fausses avant qu'elles n'atteignent le rapport suivant.",
           ],
         },
         {
@@ -1009,6 +1011,7 @@ export const pagesFr: LocalePages = {
       intro: [
         "Beaucoup de dirigeants qui dépassent leurs tableurs s'entendent dire qu'il leur faut un ERP. Parfois c'est vrai. Parfois il leur faut quelque chose de plus petit, construit autour de leur façon de travailler. Ce guide vous aide à distinguer.",
         "Nous construisons des systèmes sur mesure, et nous disons clairement quand un ERP standard est la meilleure réponse.",
+        "Pour situer : selon la définition de la Commission européenne, une petite entreprise compte moins de 50 salariés et une entreprise moyenne moins de 250. Ce guide est écrit pour cette tranche.",
       ],
       sections: [
         {
@@ -1359,7 +1362,8 @@ export const pagesFr: LocalePages = {
           "h2": "Quand un convertisseur suffit",
           "body": [
             "Des convertisseurs comme SpreadsheetWEB ou Sheetcast publient un fichier Excel comme application web en gardant ses formules. Cela convient à un calculateur de prix, à un formulaire de devis ou à un rapport que l'on doit seulement remplir ou lire.",
-            "Vérifiez trois choses avec votre propre fichier avant de vous engager : si vos macros fonctionnent, comment il se comporte quand deux personnes l'utilisent en même temps, et si vous pouvez récupérer vos données."
+            "Vérifiez trois choses avec votre propre fichier avant de vous engager : si vos macros fonctionnent, comment il se comporte quand deux personnes l'utilisent en même temps, et si vous pouvez récupérer vos données.",
+            "Gardez une limite en tête : un convertisseur laisse le tableur comme base de données, donc il garde aussi son point faible. Après quinze ans d'études, Raymond Panko conclut que les erreurs de tableur sont « à la fois fréquentes et lourdes de conséquences » (« both common and non-trivial »). Si les erreurs du fichier vous coûtent déjà de l'argent, des écrans par-dessus ne les feront pas disparaître.",
           ]
         },
         {
