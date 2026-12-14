@@ -1299,76 +1299,91 @@ export const pagesId: LocalePages = {
     },
 
     "replace-excel-with-web-app": {
-      "navLabel": "Mengganti Excel: pilihannya",
-      "seoTitle": "Mengganti Excel: konverter, no-code, atau sistem custom? · PRIONATION",
-      "metaDescription": "Konverter spreadsheet, database no-code, dan sistem custom berdampingan: apa yang dipertahankan dari file Excel Anda, di mana batasnya, dan cara memilih.",
+      "navLabel": "Mengganti Excel: 6 pilihan",
+      "seoTitle": "Mengganti Excel 2026: 6 pilihan dibandingkan, dari Airtable sampai sistem custom · PRIONATION",
+      "metaDescription": "Enam cara mengganti spreadsheet di 2026, dari spreadsheet bersama dan Airtable sampai software custom: cocok untuk apa, di mana batasnya, dan cara memilih dalam sepuluh menit.",
       "badge": "Panduan · Mengganti Excel",
-      "tldr": "Ada tiga cara mengganti file Excel dengan aplikasi web. Konverter menerbitkan file sebagai aplikasi dan mempertahankan formulanya. Database no-code memberi tabel, formulir, dan tampilan yang sesungguhnya. Sistem custom dibangun di sekitar pekerjaan yang ditangani file itu. Konverter dan tool no-code lebih sering menjadi pilihan tepat daripada yang diakui developer. Bangun sistem custom ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
-      "h1": "Mengganti Excel dengan aplikasi web: konverter, no-code, dan sistem custom dibandingkan",
+      "tldr": "Ada enam cara mengganti file Excel di 2026: membagikannya secara online, menerbitkannya dengan konverter, memindahkannya ke database no-code, menambahkan app builder di atasnya, membeli software siap pakai untuk pekerjaan itu, atau membangun sistem sendiri. Pilihan yang ringan lebih sering tepat daripada yang diakui developer. Bangun sistem sendiri ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
+      "h1": "Mengganti Excel dengan aplikasi untuk perusahaan: enam pilihan dibandingkan, dari spreadsheet bersama sampai software custom",
       "intro": [
         "Jika Anda mencari konverter spreadsheet ke aplikasi, Anda akan menemukan produk yang menjanjikan aplikasi dalam hitungan menit. Sebagian memang menepatinya, dan untuk banyak file itu sudah cukup.",
-        "Panduan ini membandingkan ketiga jalur tanpa menjual salah satunya. Kami membangun sistem custom, dan kami memberi tahu pemilik bisnis ketika mereka tidak membutuhkannya."
+        "Panduan ini membandingkan keenam jalur tanpa menjual salah satunya. Kami membangun sistem custom, dan kami memberi tahu pemilik bisnis ketika mereka tidak membutuhkannya."
       ],
       "sections": [
         {
-          "h2": "Tiga jalur dibandingkan",
+          "h2": "Enam pilihan sekilas",
           "body": [
-            "Mulailah dari apa yang dikerjakan file Anda hari ini, bukan dari tool-nya."
+            "Mulailah dari apa yang dilakukan file Anda hari ini, bukan dari tool-nya. Inilah enam cara pemilik bisnis mengganti spreadsheet di 2026, dari yang paling ringan sampai yang paling lengkap."
           ],
           "table": {
             "head": [
-              "",
-              "Konverter",
-              "Database no-code",
-              "Sistem custom"
+              "Pilihan",
+              "Contoh",
+              "Cocok untuk",
+              "Batasnya"
             ],
             "rows": [
               [
-                "Apa itu",
-                "File Anda diterbitkan sebagai aplikasi web",
-                "Tabel, formulir, dan tampilan baru yang Anda atur",
-                "Layar dan aturan yang dibangun untuk pekerjaan Anda"
+                "Bagikan spreadsheet secara online",
+                "Google Sheets, Excel untuk web",
+                "Beberapa orang yang membaca atau mengisi daftar sederhana",
+                "Tidak ada aturan antar-file; Google Sheets berhenti di 20 juta sel"
               ],
               [
-                "Formula Anda",
-                "Dipertahankan apa adanya",
-                "Dibuat ulang sebagai field dan otomatisasi",
-                "Dibuat ulang sebagai aturan yang ditegakkan sistem"
+                "Konverter spreadsheet ke aplikasi",
+                "SpreadsheetWEB, Sheetcast",
+                "Kalkulator, formulir penawaran, laporan",
+                "File tetap menjadi database-nya"
               ],
               [
-                "Waktu sampai hasil pertama",
-                "Beberapa jam sampai beberapa hari",
-                "Beberapa hari sampai beberapa minggu",
-                "Beberapa minggu"
+                "Database no-code",
+                "Airtable, NocoDB, Baserow",
+                "Daftar milik satu tim dan alur kerja sederhana",
+                "Aturan ada di formula; Airtable membatasi satu base pada 50.000 record di paket Team"
               ],
               [
-                "Cocok untuk",
-                "Satu file, sedikit pengguna, kalkulator atau formulir",
-                "Daftar milik tim dan alur sederhana",
-                "Beberapa peran, aturan tegas, sambungan ke tool lain"
+                "App builder no-code",
+                "Glide, Softr, AppSheet",
+                "Formulir dan layar ponsel di atas data Anda",
+                "Terbatas oleh data dan aturan di bawahnya"
               ],
               [
-                "Batasnya",
-                "File tetap menjadi database",
-                "Aturan hidup di formula dan otomatisasi",
-                "Biaya awal lebih besar"
+                "Software siap pakai",
+                "CRM, ERP, aplikasi reservasi atau stok",
+                "Pekerjaan yang sama di setiap bisnis",
+                "Tim Anda mengekspor ke Excel untuk menyelesaikan pekerjaan"
+              ],
+              [
+                "Sistem sendiri",
+                "Software custom yang dibangun di sekitar proses Anda",
+                "Beberapa peran, aturan tegas, terhubung ke tool lain",
+                "Biaya awal lebih tinggi; kodenya milik Anda"
               ]
             ]
           }
         },
         {
-          "h2": "Kapan konverter sudah cukup",
+          "h2": "Kapan spreadsheet bersama atau konverter sudah cukup",
           "body": [
+            "Jika orang hanya perlu membaca data atau mengisi daftar sederhana, pertahankan spreadsheet dan bagikan secara online. Biayanya gratis atau hampir gratis, dan semua orang sudah tahu cara memakainya.",
             "Konverter seperti SpreadsheetWEB atau Sheetcast menerbitkan file Excel sebagai aplikasi web dan mempertahankan formulanya. Cocok untuk kalkulator harga, formulir penawaran, atau laporan yang hanya perlu diisi atau dibaca.",
             "Periksa tiga hal dengan file Anda sendiri sebelum berkomitmen: apakah macro Anda berjalan, bagaimana perilakunya saat dua orang memakainya bersamaan, dan apakah data Anda bisa diambil kembali.",
-            "Ingat satu batasnya: konverter tetap memakai spreadsheet sebagai database, jadi kelemahan spreadsheet juga tetap ada. Setelah meninjau lima belas tahun penelitian, Raymond Panko menyimpulkan bahwa kesalahan spreadsheet “umum terjadi dan tidak sepele” (“both common and non-trivial”). Jika kesalahan di file sudah merugikan Anda, layar baru di atasnya tidak akan menghilangkannya.",
+            "Ingat satu batasnya: konverter tetap memakai spreadsheet sebagai database, jadi kelemahan spreadsheet juga tetap ada. Setelah meninjau lima belas tahun penelitian, Raymond Panko menyimpulkan bahwa kesalahan spreadsheet “umum terjadi dan tidak sepele” (“both common and non-trivial”). Jika kesalahan di file sudah merugikan Anda, layar baru di atasnya tidak akan menghilangkannya."
           ]
         },
         {
-          "h2": "Kapan database no-code lebih cocok",
+          "h2": "Kapan database no-code atau app builder lebih cocok",
           "body": [
-            "Tool seperti Airtable, Glide, atau Knack mengganti kisi dengan tabel, formulir, dan tampilan yang sesungguhnya. Cocok untuk daftar milik tim: permintaan, kontak, hitungan stok sederhana.",
+            "Database no-code seperti Airtable, NocoDB, atau Baserow mengganti grid dengan tabel sungguhan, record yang saling terhubung, formulir, dan tampilan. NocoDB dan Baserow juga bisa dijalankan di server Anda sendiri. Tool seperti ini cocok untuk daftar milik satu tim: permintaan, kontak, hitungan stok sederhana.",
+            "App builder seperti Glide, Softr, atau AppSheet menaruh formulir dan layar ponsel di atas spreadsheet atau database. Ini cara cepat memberi aplikasi kepada tim lapangan. Jika Anda punya developer sendiri, tool internal seperti Retool atau Appsmith berada di antara tool ini dan sistem custom.",
             "Batasnya tercapai ketika aturan harus selalu berlaku atau ketika tiap peran butuh layarnya sendiri. Panduan kami tentang pindah dari Airtable menjelaskan tanda-tandanya."
+          ]
+        },
+        {
+          "h2": "Kapan software siap pakai adalah jawabannya",
+          "body": [
+            "Jika pekerjaannya sama di setiap bisnis seperti milik Anda, belilah software yang dibuat untuk itu: akuntansi, penggajian, CRM untuk tim penjualan, aplikasi reservasi atau stok. Ribuan perusahaan sudah membayar untuk fitur-fitur itu.",
+            "Uji selama satu minggu kerja nyata sebelum menandatangani kontrak. Jika tim Anda masih mengekspor ke Excel untuk menyelesaikan pekerjaan, software itu tidak cocok, dan Anda akan membayar keduanya."
           ]
         },
         {
@@ -1379,9 +1394,17 @@ export const pagesId: LocalePages = {
           ]
         },
         {
+          "h2": "Kapan tidak perlu mengganti spreadsheet",
+          "body": [
+            "Pertahankan spreadsheet ketika hanya satu atau dua orang yang memakainya, ketika isinya analisis dan bukan catatan pekerjaan harian, ketika prosesnya masih berubah setiap bulan, atau ketika kesalahan di dalamnya tidak mahal. Spreadsheet adalah tempat termurah untuk menemukan cara kerja yang tepat.",
+            "Mengganti file yang berfungsi adalah biaya, bukan perbaikan. Gunakan anggaran di tempat file itu sudah menimbulkan kesalahan, input ganda, atau waktu tunggu."
+          ]
+        },
+        {
           "h2": "Memilih dalam sepuluh menit",
           "body": [
             "Hitung orang yang mengedit file, aturan yang tidak boleh dilanggar, dan tool tempat datanya disalin. Dengan satu atau dua orang dan tanpa aturan tegas, pakai konverter atau pertahankan file. Dengan satu tim dan aturan sederhana, coba database no-code. Dengan beberapa peran, aturan tegas, dan tool lain, pertimbangkan sistem custom.",
+            "Jika pekerjaannya sama di setiap bisnis seperti milik Anda, bandingkan dulu dua atau tiga software siap pakai.",
             "Panduan Excel ke aplikasi web kami punya tes satu menit yang memberi jawaban serupa dari delapan pertanyaan."
           ]
         }
@@ -1398,6 +1421,14 @@ export const pagesId: LocalePages = {
         {
           "q": "Apakah formula Excel saya tetap berjalan?",
           "a": "Di konverter, biasanya ya, meski macro kadang perlu disesuaikan. Di database no-code atau sistem custom, formula dibuat ulang, dan itu juga saat yang tepat untuk memeriksa apakah masing-masing masih benar."
+        },
+        {
+          "q": "Berapa lama mengganti spreadsheet dengan software custom?",
+          "a": "Versi pertama yang menangani satu pekerjaan butuh hitungan minggu, bukan bulan, jika lingkupnya jelas. Di PRIONATION, Anda melihat demo yang berfungsi dari sistem Anda sendiri di akhir Blueprint Sprint dua minggu, lalu pembangunannya diberi harga tetap. Siapkan masa singkat ketika file lama dan sistem baru berjalan berdampingan sampai angkanya cocok."
+        },
+        {
+          "q": "Berapa biaya mengganti Excel dengan software custom?",
+          "a": "Tergantung jumlah peran, aturan, dan tool yang harus dihubungkan, jadi harga yang jujur baru bisa diberikan setelah seseorang melihat file Anda. Tool no-code dibayar per pengguna setiap bulan; sistem custom lebih mahal di awal dan lebih murah dijalankan. Di PRIONATION, langkah pertama adalah Blueprint Sprint seharga €300, yang berakhir dengan blueprint, demo yang berfungsi, dan harga tetap untuk pembangunannya. €300 itu dipotong dari biaya proyek Anda."
         },
         {
           "q": "Bagaimana memulai jika kami butuh sistem custom?",

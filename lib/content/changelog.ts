@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.4";
+export const CURRENT_VERSION = "3.30.5";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.5",
+    bump: "patch",
+    date: "2026-12-14",
+    title: "The Replace Excel guide now compares six options, with real tools named",
+    items: [
+      "The Replace Excel guide now compares six ways to replace a spreadsheet in one table: sharing it online, a converter, a no-code database, a no-code app builder, ready-made software and your own system, each with example tools, what it fits and where it stops.",
+      "Two new sections say when ready-made software is the right answer and when not to replace the spreadsheet at all.",
+      "Two new answers cover how long it takes and what it costs to replace a spreadsheet with custom software. The only price given is the €300 Blueprint Sprint.",
+      "The guide now cites Google's Sheets size limit and Airtable's record limits, alongside Raymond Panko's research, in all three languages.",
+    ],
+  },
   {
     version: "3.30.4",
     bump: "patch",

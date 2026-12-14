@@ -1287,76 +1287,91 @@ export const pagesEn: LocalePages = {
     },
 
     "replace-excel-with-web-app": {
-      "navLabel": "Replace Excel: your options",
-      "seoTitle": "Replace Excel with a web app: converter vs no-code vs custom · PRIONATION",
-      "metaDescription": "Spreadsheet-to-app converters, no-code databases and custom systems side by side: what each keeps from your Excel file, where each stops and how to choose.",
+      "navLabel": "Replace Excel: 6 options",
+      "seoTitle": "Replace Excel in 2026: 6 options compared, from Airtable to custom software · PRIONATION",
+      "metaDescription": "Six ways to replace a spreadsheet in 2026, from a shared sheet and Airtable to custom software: what each fits, where each stops and how to choose in ten minutes.",
       "badge": "Guide · Replace Excel",
-      "tldr": "There are three ways to replace an Excel file with a web app. A converter publishes the file as an app and keeps its formulas. A no-code database gives you real tables, forms and views. A custom system is built around the job the file does. Converters and no-code tools are the right choice more often than developers admit. Build a custom system when several people, firm rules and other tools depend on the file.",
-      "h1": "Replace Excel with a web app: converters, no-code tools and custom systems compared",
+      "tldr": "There are six ways to replace an Excel file in 2026: share it online, publish it with a converter, move it to a no-code database, put an app builder on top, buy ready-made software for the job, or build your own system. The lighter options are the right choice more often than developers admit. Build your own system when several people, firm rules and other tools depend on the file.",
+      "h1": "Replace Excel in your business: six options compared, from a shared sheet to custom software",
       "intro": [
         "If you look for a spreadsheet-to-app converter, you will find products that promise an app in minutes. Some of them deliver exactly that, and for many files it is enough.",
-        "This guide compares the three routes without selling one of them. We build custom systems, and we tell owners when they do not need one."
+        "This guide compares the six routes without selling one of them. We build custom systems, and we tell owners when they do not need one."
       ],
       "sections": [
         {
-          "h2": "The three routes compared",
+          "h2": "The six options at a glance",
           "body": [
-            "Start from what your file does today, not from the tool."
+            "Start from what your file does today, not from the tool. These are the six ways owners replace a spreadsheet in 2026, from the lightest to the most complete."
           ],
           "table": {
             "head": [
-              "",
-              "Converter",
-              "No-code database",
-              "Custom system"
+              "Option",
+              "Examples",
+              "Fits",
+              "Where it stops"
             ],
             "rows": [
               [
-                "What it is",
-                "Your file published as a web app",
-                "New tables, forms and views you set up",
-                "Screens and rules built for your job"
+                "Share the sheet online",
+                "Google Sheets, Excel for the web",
+                "A few people reading or filling in simple lists",
+                "No rules between files; Google Sheets stops at 20 million cells"
               ],
               [
-                "Your formulas",
-                "Kept as they are",
-                "Rebuilt as fields and automations",
-                "Rebuilt as rules the system enforces"
+                "Spreadsheet-to-app converter",
+                "SpreadsheetWEB, Sheetcast",
+                "A calculator, a quote form, a report",
+                "The file stays the database"
               ],
               [
-                "Time to a first result",
-                "Hours to days",
-                "Days to weeks",
-                "Weeks"
-              ],
-              [
-                "Fits",
-                "One file, a few users, a calculator or a form",
+                "No-code database",
+                "Airtable, NocoDB, Baserow",
                 "A team's lists and simple workflows",
-                "Several roles, firm rules, links to other tools"
+                "Rules live in formulas; Airtable caps a base at 50,000 records on Team"
               ],
               [
-                "Where it stops",
-                "The file stays the database",
-                "Rules live in formulas and automations",
-                "Higher cost at the start"
+                "No-code app builder",
+                "Glide, Softr, AppSheet",
+                "Forms and phone screens on top of your data",
+                "Limited by the data and rules underneath"
+              ],
+              [
+                "Ready-made software",
+                "A CRM, an ERP, a booking or stock app",
+                "Jobs that work the same in every business",
+                "Your team exports to Excel to finish the job"
+              ],
+              [
+                "Your own system",
+                "Custom software built around your process",
+                "Several roles, firm rules, links to other tools",
+                "Higher cost at the start; you own the code"
               ]
             ]
           }
         },
         {
-          "h2": "When a converter is enough",
+          "h2": "When a shared sheet or a converter is enough",
           "body": [
+            "If people only need to read the data or fill in a simple list, keep the spreadsheet and share it online. It is free or nearly free, and everyone already knows how to use it.",
             "Converters such as SpreadsheetWEB or Sheetcast publish an Excel file as a web application and keep its formulas. That suits a pricing calculator, a quote form or a report that people only need to fill in or read.",
             "Check three things with your own file before you commit: whether your macros work, how it behaves when two people use it at once, and whether you can get your data out again.",
-            "Keep one limit in mind: a converter leaves the sheet as the database, so it keeps the sheet's weak point too. Reviewing fifteen years of studies, Raymond Panko found that “spreadsheet errors are both common and non-trivial”. If mistakes in the sheet already cost you money, screens on top will not remove them.",
+            "Keep one limit in mind: a converter leaves the sheet as the database, so it keeps the sheet's weak point too. Reviewing fifteen years of studies, Raymond Panko found that “spreadsheet errors are both common and non-trivial”. If mistakes in the sheet already cost you money, screens on top will not remove them."
           ]
         },
         {
-          "h2": "When a no-code database fits better",
+          "h2": "When a no-code database or an app builder fits better",
           "body": [
-            "Tools such as Airtable, Glide or Knack replace the grid with real tables, forms and views. They suit a team's lists: requests, contacts, a simple stock count.",
+            "No-code databases such as Airtable, NocoDB or Baserow replace the grid with real tables, linked records, forms and views. NocoDB and Baserow can also run on your own server. They suit a team's lists: requests, contacts, a simple stock count.",
+            "App builders such as Glide, Softr or AppSheet put forms and phone screens on top of a sheet or a database. They are a quick way to give a field team an app. If you have a developer in-house, internal tool builders such as Retool or Appsmith sit between these tools and a custom system.",
             "They reach a limit when rules must always hold or when each role needs its own screens. Our guide on moving off Airtable describes those signs."
+          ]
+        },
+        {
+          "h2": "When ready-made software is the right answer",
+          "body": [
+            "If the job works the same in every business like yours, buy the software made for it: accounting, payroll, a CRM for a sales team, a booking or stock app. Thousands of companies have already paid for those features.",
+            "Test it on one real week of work before you sign. If your team still exports to Excel to finish the job, it does not fit, and you will end up paying for both."
           ]
         },
         {
@@ -1367,9 +1382,17 @@ export const pagesEn: LocalePages = {
           ]
         },
         {
+          "h2": "When not to replace the spreadsheet",
+          "body": [
+            "Keep the spreadsheet when one or two people use it, when it is an analysis rather than the record of daily work, when the process still changes every month, or when a mistake in it costs little. A spreadsheet is the cheapest place to find out how a job should work.",
+            "Replacing a file that works is a cost, not an improvement. Spend the money where the file already causes errors, double entry or waiting."
+          ]
+        },
+        {
           "h2": "How to choose in ten minutes",
           "body": [
             "Count the people who edit the file, the rules that must never be broken, and the tools its data is copied into. With one or two people and no firm rule, use a converter or keep the sheet. With a team and simple rules, try a no-code database. With several roles, firm rules and other tools, look at a custom system.",
+            "If the job is the same in every business like yours, compare two or three ready-made apps before anything else.",
             "Our Excel to web app guide has a one-minute check that gives the same answer from eight questions."
           ]
         }
@@ -1386,6 +1409,14 @@ export const pagesEn: LocalePages = {
         {
           "q": "Will my Excel formulas still work?",
           "a": "In a converter, usually yes, although macros may need changes. In a no-code database or a custom system they are rebuilt, which is also the moment to check that each one is still right."
+        },
+        {
+          "q": "How long does it take to replace a spreadsheet with custom software?",
+          "a": "A first version that handles one job takes weeks, not months, when it is scoped tightly. At PRIONATION you see a working demo of your own system at the end of the two-week Blueprint Sprint, and the build is then quoted at a fixed price. Plan a short period where the old file and the new system run side by side until the numbers match."
+        },
+        {
+          "q": "How much does it cost to replace Excel with custom software?",
+          "a": "It depends on the number of roles, rules and tools to connect, so an honest price comes after someone has seen your file. No-code tools charge per user each month; a custom system costs more at the start and less to run. At PRIONATION the first step is the €300 Blueprint Sprint, which ends with a blueprint, a working demo and a fixed price for the build. The €300 counts toward it."
         },
         {
           "q": "How do we start if we need a custom system?",

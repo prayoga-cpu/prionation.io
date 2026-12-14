@@ -70,7 +70,7 @@ const RIES_MVP: Source = {
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
-  "guides/replace-excel-with-web-app": [PANKO],
+  "guides/replace-excel-with-web-app": [PANKO, GOOGLE_SHEETS_LIMITS, AIRTABLE_PLANS],
   "guides/custom-software-for-small-business": [SME_DEFINITION],
   "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP],
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],

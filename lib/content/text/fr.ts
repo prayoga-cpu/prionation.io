@@ -1309,76 +1309,91 @@ export const pagesFr: LocalePages = {
     },
 
     "replace-excel-with-web-app": {
-      "navLabel": "Remplacer Excel : les options",
-      "seoTitle": "Remplacer Excel : convertisseur, no-code ou sur mesure ? · PRIONATION",
-      "metaDescription": "Convertisseurs de tableur, bases no-code et systèmes sur mesure côte à côte : ce que chacun garde de votre fichier Excel, où chacun s'arrête et comment choisir.",
+      "navLabel": "Remplacer Excel : 6 options",
+      "seoTitle": "Remplacer Excel en 2026 : 6 options comparées, d'Airtable au sur mesure · PRIONATION",
+      "metaDescription": "Six façons de remplacer un tableur en 2026, du fichier partagé et d'Airtable au logiciel sur mesure : à quoi chacune convient, où elle s'arrête et comment choisir en dix minutes.",
       "badge": "Guide · Remplacer Excel",
-      "tldr": "Il y a trois façons de remplacer un fichier Excel par une application web. Un convertisseur publie le fichier comme une application et garde ses formules. Une base de données no-code donne de vraies tables, des formulaires et des vues. Un système sur mesure est construit autour du processus que le fichier porte. Les convertisseurs et le no-code sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez un système sur mesure quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
-      "h1": "Remplacer Excel par une application web : convertisseurs, no-code et sur mesure comparés",
+      "tldr": "Il y a six façons de remplacer un fichier Excel en 2026 : le partager en ligne, le publier avec un convertisseur, le passer dans une base no-code, y ajouter un constructeur d'applications, acheter un logiciel standard pour le métier, ou construire votre propre système. Les options légères sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez votre propre système quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
+      "h1": "Remplacer Excel dans votre entreprise : six options comparées, du tableur partagé au logiciel sur mesure",
       "intro": [
         "Si vous cherchez un convertisseur de tableur en application, vous trouverez des produits qui promettent une application en quelques minutes. Certains tiennent exactement cette promesse, et pour beaucoup de fichiers cela suffit.",
-        "Ce guide compare les trois voies sans en vendre une. Nous construisons des systèmes sur mesure, et nous disons aux dirigeants quand ils n'en ont pas besoin."
+        "Ce guide compare les six voies sans en vendre une. Nous construisons des systèmes sur mesure, et nous disons aux dirigeants quand ils n'en ont pas besoin."
       ],
       "sections": [
         {
-          "h2": "Les trois voies comparées",
+          "h2": "Les six options en un coup d'œil",
           "body": [
-            "Partez de ce que votre fichier fait aujourd'hui, pas de l'outil."
+            "Partez de ce que fait votre fichier aujourd'hui, pas de l'outil. Voici les six façons dont les dirigeants remplacent un tableur en 2026, de la plus légère à la plus complète."
           ],
           "table": {
             "head": [
-              "",
-              "Convertisseur",
-              "Base no-code",
-              "Système sur mesure"
+              "Option",
+              "Exemples",
+              "Convient pour",
+              "Où elle s'arrête"
             ],
             "rows": [
               [
-                "Ce que c'est",
-                "Votre fichier publié comme application web",
-                "De nouvelles tables, formulaires et vues à configurer",
-                "Des écrans et des règles construits pour votre processus"
+                "Partager le tableur en ligne",
+                "Google Sheets, Excel pour le web",
+                "Quelques personnes qui consultent ou remplissent des listes simples",
+                "Aucune règle entre les fichiers ; Google Sheets s'arrête à 20 millions de cellules"
               ],
               [
-                "Vos formules",
-                "Gardées telles quelles",
-                "Refaites en champs et automatisations",
-                "Refaites en règles que le système applique"
+                "Convertisseur de tableur en application",
+                "SpreadsheetWEB, Sheetcast",
+                "Un calculateur, un formulaire de devis, un rapport",
+                "Le fichier reste la base de données"
               ],
               [
-                "Délai avant un premier résultat",
-                "Quelques heures à quelques jours",
-                "Quelques jours à quelques semaines",
-                "Quelques semaines"
+                "Base de données no-code",
+                "Airtable, NocoDB, Baserow",
+                "Les listes d'une équipe et des processus simples",
+                "Les règles vivent dans des formules ; Airtable limite une base à 50 000 enregistrements en Team"
               ],
               [
-                "Convient pour",
-                "Un fichier, peu d'utilisateurs, un calculateur ou un formulaire",
-                "Les listes d'une équipe et des enchaînements simples",
-                "Plusieurs rôles, des règles strictes, des liens avec d'autres outils"
+                "Constructeur d'applications no-code",
+                "Glide, Softr, AppSheet",
+                "Des formulaires et des écrans mobiles sur vos données",
+                "Limité par les données et les règles en dessous"
               ],
               [
-                "Où cela s'arrête",
-                "Le fichier reste la base de données",
-                "Les règles vivent dans des formules et des automatisations",
-                "Coût plus élevé au départ"
+                "Logiciel standard",
+                "Un CRM, un ERP, une application de réservation ou de stock",
+                "Les métiers qui fonctionnent pareil partout",
+                "Votre équipe exporte vers Excel pour finir le travail"
+              ],
+              [
+                "Votre propre système",
+                "Un logiciel sur mesure construit autour de votre processus",
+                "Plusieurs rôles, des règles strictes, des liens avec d'autres outils",
+                "Plus cher au départ ; le code vous appartient"
               ]
             ]
           }
         },
         {
-          "h2": "Quand un convertisseur suffit",
+          "h2": "Quand un tableur partagé ou un convertisseur suffit",
           "body": [
+            "Si les gens doivent seulement consulter les données ou remplir une liste simple, gardez le tableur et partagez-le en ligne. C'est gratuit ou presque, et tout le monde sait déjà s'en servir.",
             "Des convertisseurs comme SpreadsheetWEB ou Sheetcast publient un fichier Excel comme application web en gardant ses formules. Cela convient à un calculateur de prix, à un formulaire de devis ou à un rapport que l'on doit seulement remplir ou lire.",
             "Vérifiez trois choses avec votre propre fichier avant de vous engager : si vos macros fonctionnent, comment il se comporte quand deux personnes l'utilisent en même temps, et si vous pouvez récupérer vos données.",
-            "Gardez une limite en tête : un convertisseur laisse le tableur comme base de données, donc il garde aussi son point faible. Après quinze ans d'études, Raymond Panko conclut que les erreurs de tableur sont « à la fois fréquentes et lourdes de conséquences » (« both common and non-trivial »). Si les erreurs du fichier vous coûtent déjà de l'argent, des écrans par-dessus ne les feront pas disparaître.",
+            "Gardez une limite en tête : un convertisseur laisse le tableur comme base de données, donc il garde aussi son point faible. Après quinze ans d'études, Raymond Panko conclut que les erreurs de tableur sont « à la fois fréquentes et lourdes de conséquences » (« both common and non-trivial »). Si les erreurs du fichier vous coûtent déjà de l'argent, des écrans par-dessus ne les feront pas disparaître."
           ]
         },
         {
-          "h2": "Quand une base no-code convient mieux",
+          "h2": "Quand une base no-code ou un constructeur d'applications convient mieux",
           "body": [
-            "Des outils comme Airtable, Glide ou Knack remplacent la grille par de vraies tables, des formulaires et des vues. Ils conviennent aux listes d'une équipe : demandes, contacts, un inventaire simple.",
+            "Les bases de données no-code comme Airtable, NocoDB ou Baserow remplacent la grille par de vraies tables, des enregistrements liés, des formulaires et des vues. NocoDB et Baserow peuvent aussi tourner sur votre propre serveur. Elles conviennent aux listes d'une équipe : demandes, contacts, un inventaire simple.",
+            "Les constructeurs d'applications comme Glide, Softr ou AppSheet posent des formulaires et des écrans mobiles sur un tableur ou une base. C'est un moyen rapide de donner une application à une équipe sur le terrain. Si vous avez un développeur en interne, les outils internes comme Retool ou Appsmith se situent entre ces outils et un système sur mesure.",
             "Ils atteignent une limite quand des règles doivent toujours tenir ou quand chaque rôle a besoin de ses propres écrans. Notre guide pour quitter Airtable décrit ces signes."
+          ]
+        },
+        {
+          "h2": "Quand un logiciel standard est la bonne réponse",
+          "body": [
+            "Si le travail se fait de la même façon dans toutes les entreprises comme la vôtre, achetez le logiciel fait pour lui : comptabilité, paie, un CRM pour une équipe commerciale, une application de réservation ou de stock. Des milliers d'entreprises ont déjà payé pour ces fonctions.",
+            "Testez-le sur une vraie semaine de travail avant de signer. Si votre équipe exporte encore vers Excel pour finir le travail, il ne convient pas, et vous finirez par payer les deux."
           ]
         },
         {
@@ -1389,9 +1404,17 @@ export const pagesFr: LocalePages = {
           ]
         },
         {
+          "h2": "Quand ne pas remplacer le tableur",
+          "body": [
+            "Gardez le tableur quand une ou deux personnes s'en servent, quand c'est une analyse plutôt que le registre du travail quotidien, quand le processus change encore chaque mois, ou quand une erreur coûte peu. Un tableur est l'endroit le moins cher pour découvrir comment un travail doit se faire.",
+            "Remplacer un fichier qui fonctionne est une dépense, pas une amélioration. Mettez l'argent là où le fichier provoque déjà des erreurs, des doubles saisies ou de l'attente."
+          ]
+        },
+        {
           "h2": "Choisir en dix minutes",
           "body": [
             "Comptez les personnes qui modifient le fichier, les règles à ne jamais enfreindre et les outils dans lesquels ses données sont recopiées. Avec une ou deux personnes et aucune règle stricte, prenez un convertisseur ou gardez le fichier. Avec une équipe et des règles simples, essayez une base no-code. Avec plusieurs rôles, des règles strictes et d'autres outils, regardez un système sur mesure.",
+            "Si le travail est le même dans toutes les entreprises comme la vôtre, comparez d'abord deux ou trois logiciels standard.",
             "Notre guide Excel vers application web propose un test d'une minute qui donne la même réponse en huit questions."
           ]
         }
@@ -1408,6 +1431,14 @@ export const pagesFr: LocalePages = {
         {
           "q": "Mes formules Excel fonctionneront-elles encore ?",
           "a": "Dans un convertisseur, en général oui, même si les macros demandent parfois des ajustements. Dans une base no-code ou un système sur mesure, elles sont refaites, ce qui est aussi le moment de vérifier que chacune est encore juste."
+        },
+        {
+          "q": "Combien de temps faut-il pour remplacer un tableur par un logiciel sur mesure ?",
+          "a": "Une première version qui traite un seul processus prend des semaines, pas des mois, quand le périmètre est bien cadré. Chez PRIONATION, vous voyez une démo fonctionnelle de votre propre système à la fin du Blueprint Sprint de deux semaines, puis la construction est chiffrée à prix fixe. Prévoyez une courte période où l'ancien fichier et le nouveau système tournent côte à côte, jusqu'à ce que les chiffres concordent."
+        },
+        {
+          "q": "Combien coûte le remplacement d'Excel par un logiciel sur mesure ?",
+          "a": "Cela dépend du nombre de rôles, de règles et d'outils à connecter : un prix honnête vient donc après qu'on a vu votre fichier. Les outils no-code se paient par utilisateur et par mois ; un système sur mesure coûte plus cher au départ et moins cher à faire tourner. Chez PRIONATION, la première étape est le Blueprint Sprint à 300 €, qui se termine par un plan, une démo fonctionnelle et un prix fixe pour la construction. Les 300 € sont déduits du projet."
         },
         {
           "q": "Comment commencer s'il nous faut un système sur mesure ?",
