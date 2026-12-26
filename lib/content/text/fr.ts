@@ -2355,7 +2355,7 @@ export const pagesFr: LocalePages = {
     "bakery-management-software": {
       "navLabel": "Logiciel boulangerie",
       "seoTitle": "Logiciel de gestion boulangerie : production, marge, stock · PRIONATION",
-      "metaDescription": "Fournées, invendus, coût de revient, stock de matières premières et caisse : ce qu'une boulangerie-pâtisserie attend de son logiciel de gestion, et quand il faut du sur mesure.",
+      "metaDescription": "Fournées, invendus, coût de revient, stock et caisse : ce qu'une boulangerie-pâtisserie attend de son logiciel de gestion, et quand passer au sur mesure.",
       "badge": "Guide · Boulangerie",
       "tldr": "Une boulangerie-pâtisserie a besoin d'un logiciel qui suit la production autant que les ventes : les fournées de chaque jour, les invendus, le coût de revient de chaque produit et le stock de farine, de beurre et d'œufs. La caisse seule ne suffit pas, car l'essentiel se joue avant l'ouverture. Un logiciel de boulangerie doit relier les fournées aux ventes pour que la marge et les commandes fournisseurs soient justes. Quand plusieurs boutiques sont approvisionnées par un laboratoire central, une partie devient souvent du sur mesure.",
       "h1": "Logiciel de gestion pour boulangerie-pâtisserie : production, invendus, coût de revient et stock",

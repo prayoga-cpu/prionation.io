@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.31.0";
+export const CURRENT_VERSION = "3.31.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.31.1",
+    bump: "patch",
+    date: "2026-12-26",
+    title: "Updated dates on the guides that changed, shorter descriptions",
+    items: [
+      "The six guides whose content changed in 3.30.9 and 3.31.0 (ERP for a small business, ERP pricing, delivery, management software, café and custom software for a small business) now show 26 December 2026 as their update date. The sitemap carries the same date, so search engines know to read them again. Guides that only gained a link keep their earlier date.",
+      "The English ERP pricing description and the French bakery guide description are shorter, so search results show them whole. A test now keeps every guide and case study description within 170 characters.",
+    ],
+  },
   {
     version: "3.31.0",
     bump: "minor",

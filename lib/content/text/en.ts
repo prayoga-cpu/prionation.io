@@ -1765,7 +1765,7 @@ export const pagesEn: LocalePages = {
     "erp-cost-for-small-business": {
       "navLabel": "ERP pricing",
       "seoTitle": "ERP pricing: published plans and the 6 real costs of an ERP · PRIONATION",
-      "metaDescription": "Published ERP prices, and the six items on the real bill: subscription, setup, data, training, connections and changes. With a calculator to compare two quotes over three years.",
+      "metaDescription": "Published ERP prices and the six items on the real bill, from subscription to changes, with a calculator to compare two quotes over three years.",
       "badge": "Guide · ERP cost",
       "tldr": "An ERP costs more than its subscription. For a business of 20 to 200 people the bill has six parts: the subscription or licence, the setup, moving your data, training, connecting your other tools, and every change after launch. The last one is the one most estimates leave out. The honest way to compare two ERPs, or an ERP with your own system, is to add up these items over three years, on your own processes, before you sign.",
       "h1": "ERP pricing for a small business: published plans and every item on the bill",
