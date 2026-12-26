@@ -888,7 +888,7 @@ export const pagesId: LocalePages = {
       "h1": "Software custom untuk perusahaan 20 sampai 200 orang: kapan layak, apa yang Anda terima, dan cara memilih jasanya",
       "intro": [
         "Jika Anda menjalankan bisnis dengan 20 sampai 200 orang, pesanan, stok, pekerjaan, atau staf Anda kemungkinan tersebar di Excel, WhatsApp, dan beberapa aplikasi. Software custom berarti satu sistem yang dibangun di sekitar cara bisnis Anda benar-benar bekerja. Panduan ini menjelaskan artinya, kapan layak dibuat, dan apa yang perlu ditanyakan sebelum menyewa siapa pun.",
-        "Kami membangun sistem seperti ini, dan kami berterus terang kapan Anda tidak membutuhkannya."
+        "Kami membangun sistem seperti ini, dan kami berterus terang kapan Anda tidak membutuhkannya. Banyak yang mencarinya sebagai jasa pembuatan aplikasi custom atau jasa pembuatan aplikasi web: maksudnya sama, yaitu sistem yang dibuat untuk cara kerja bisnis Anda, bukan aplikasi siap pakai."
       ],
       "sections": [
         {
@@ -1093,6 +1093,10 @@ export const pagesId: LocalePages = {
         {
           "q": "Apa yang harus ditanyakan ke jasa pembuatan software custom sebelum tanda tangan?",
           "a": "Siapa pemilik kode dan akun di akhir, apa yang Anda lihat dalam dua minggu pertama, kapan harga tetap diberikan, sistem serupa apa yang pernah mereka buat, siapa yang mengerjakan, bagaimana data Anda dipindahkan, dan apakah Anda boleh berhenti setelah tahap pertama."
+        },
+        {
+          "q": "Apa bedanya jasa pembuatan software custom dan jasa pembuatan aplikasi web?",
+          "a": "Untuk bisnis, biasanya tidak ada bedanya: keduanya membuat sistem untuk cara kerja Anda. Sistem bisnis hari ini hampir selalu berupa aplikasi web yang dibuka di browser dan di ponsel, kadang ditambah aplikasi ponsel untuk tim lapangan."
         }
       ]
     },
@@ -1108,7 +1112,7 @@ export const pagesId: LocalePages = {
       h1: "Ubah file Excel menjadi aplikasi web: tiga cara, dan apa yang dipindahkan dulu",
       intro: [
         "Jika Anda mencari cara mengubah file Excel menjadi aplikasi web, Anda akan menemukan konverter, tool no-code, dan developer, dan semuanya menyelesaikan masalah yang berbeda. Panduan ini membantu Anda memilih yang cocok untuk file yang benar-benar Anda miliki.",
-        "Panduan ini ditulis untuk pemilik bisnis dengan 20 sampai 200 orang, di mana spreadsheet sudah menjadi tempat pesanan, stok, atau pekerjaan disimpan dan beberapa orang mengeditnya.",
+        "Panduan ini ditulis untuk pemilik bisnis dengan 20 sampai 200 orang, di mana spreadsheet sudah menjadi tempat pesanan, stok, atau pekerjaan disimpan dan beberapa orang mengeditnya. Jika Anda mencari jasa pembuatan aplikasi Excel, inilah yang sebenarnya dibeli: data dan aturan dari spreadsheet, dipindahkan ke aplikasi web yang bisa dipakai banyak orang sekaligus.",
       ],
       sections: [
         {
@@ -1771,12 +1775,12 @@ export const pagesId: LocalePages = {
     },
 
     "erp-cost-for-small-business": {
-      "navLabel": "Biaya ERP",
-      "seoTitle": "Berapa biaya ERP sebenarnya? 6 pos dalam tagihannya · PRIONATION",
-      "metaDescription": "Langganan, pengaturan, pemindahan data, pelatihan, integrasi, dan perubahan setelah rilis: biaya ERP yang sebenarnya, dan pertanyaan yang membuat penawaran lengkap.",
+      "navLabel": "Harga ERP",
+      "seoTitle": "Harga ERP: daftar harga platform dan 6 pos biaya sebenarnya · PRIONATION",
+      "metaDescription": "Daftar harga Odoo, Business Central, Accurate, dan Jurnal, plus enam pos biaya ERP yang sebenarnya: langganan, pengaturan, data, pelatihan, integrasi, dan perubahan.",
       "badge": "Panduan · Biaya ERP",
       "tldr": "ERP lebih mahal daripada biaya langganannya. Untuk bisnis dengan 20 sampai 200 orang, tagihannya punya enam pos: langganan atau lisensi, pengaturan, pemindahan data, pelatihan, integrasi dengan tool lain, dan setiap perubahan setelah rilis. Pos terakhir inilah yang paling sering dilupakan dalam perkiraan. Cara jujur membandingkan dua ERP, atau ERP dengan sistem Anda sendiri, adalah menjumlahkan pos-pos ini selama tiga tahun, berdasarkan proses Anda sendiri, sebelum menandatangani.",
-      "h1": "Berapa biaya ERP untuk perusahaan: semua pos dalam tagihannya",
+      "h1": "Harga dan biaya ERP untuk perusahaan: daftar harga platform dan semua pos tagihannya",
       "intro": [
         "Tanyakan harga kepada vendor ERP dan biasanya Anda akan mendapat biaya langganan per pengguna. Itu angka yang paling mudah diberikan, dan jarang menjadi bagian terbesar dari yang Anda bayar.",
         "Panduan ini mendaftar pos yang Anda bayar, kapan masing-masing datang, dan apa yang perlu ditanyakan. Jika vendor menerbitkan harganya, kami tunjukkan apa yang dicakup, tetapi harga sering berubah dan bergantung pada cakupan Anda, jadi tujuannya adalah mengetahui pertanyaan mana yang membuat sebuah penawaran lengkap."
@@ -1829,6 +1833,42 @@ export const pagesId: LocalePages = {
           }
         },
         {
+          "h2": "Daftar harga ERP dan software akuntansi yang dipublikasikan",
+          "body": [
+            "Hanya sedikit vendor ERP yang memasang harga lengkap. Yang memasang harga biasanya memberi biaya langganan per pengguna atau per bulan, dan implementasi dihitung terpisah. Harga di bawah dibaca di halaman harga masing-masing vendor pada 26 Desember 2026, kecuali Odoo (14 Desember 2026). Harga bisa berubah, jadi cek halamannya sebelum memakainya.",
+            "Ada tiga model harga yang umum: per pengguna per bulan (paling umum), per modul di atas paket dasar, atau lisensi sekali bayar ditambah biaya pemeliharaan tahunan. Apa pun modelnya, tanyakan tambahan biaya untuk satu pengguna atau satu modul lagi, karena di situlah tagihan membesar."
+          ],
+          "table": {
+            "head": [
+              "Platform",
+              "Harga yang dipublikasikan",
+              "Yang belum termasuk"
+            ],
+            "rows": [
+              [
+                "Odoo (ERP)",
+                "Standard Rp 137.500 per pengguna per bulan jika ditagih tahunan, Rp 170.000 jika bulanan",
+                "Implementasi: Success Pack dari Odoo untuk di bawah 50 karyawan, partner untuk yang lebih besar"
+              ],
+              [
+                "Microsoft Dynamics 365 Business Central (ERP)",
+                "Essentials US$80 dan Premium US$110 per pengguna per bulan, dibayar tahunan (halaman AS)",
+                "Implementasi, biasanya oleh partner. Microsoft menyebut harga lokal bisa berbeda per negara dan mata uang."
+              ],
+              [
+                "Accurate Online (akuntansi dan ERP ringan)",
+                "Paket Dasar Rp 333.000 per bulan, sudah termasuk PPN 11%, untuk 1 pengguna dan 1 data usaha; modul seperti Manufaktur (Rp 2,22 juta per bulan) dan POS (Rp 222.000 per bulan) dibayar terpisah",
+                "Tanyakan biaya pengguna tambahan dan pelatihan"
+              ],
+              [
+                "Jurnal by Mekari (akuntansi)",
+                "Essentials Rp 399.000 per bulan untuk 3 pengguna, Plus Rp 899.000 untuk 5 pengguna (harga normal; halaman juga menampilkan harga promo yang lebih rendah); Jurnal 360 lewat diskusi",
+                "Tanyakan biaya pengaturan, integrasi, dan perubahan"
+              ]
+            ]
+          }
+        },
+        {
           "h2": "Biaya yang paling sering dilupakan",
           "body": [
             "Perubahan setelah rilis adalah tempat anggaran membengkak. Bisnis berubah: lini produk baru, lokasi baru, cara baru membayar pemasok. Di ERP, setiap perubahan melewati pengaturan, kadang lewat konsultan, dan masing-masing ditagih.",
@@ -1846,7 +1886,7 @@ export const pagesId: LocalePages = {
           "h2": "Membandingkan dua pilihan selama tiga tahun",
           "body": [
             "Jumlahkan keenam pos selama tiga tahun untuk setiap pilihan, berdasarkan proses Anda sendiri, bukan demo vendor. Hitung juga waktu tim untuk pelatihan dan pembersihan data. Langganan termurah sering bukan pilihan termurah.",
-            "Lakukan hal yang sama untuk jalur lain: pertahankan tool akuntansi standar dan bangun sistem sendiri untuk bagian yang khas bagi bisnis Anda. Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, karena tidak ada biaya per pengguna atau per modul."
+            "Lakukan hal yang sama untuk jalur lain: pertahankan tool akuntansi standar dan bangun sistem sendiri untuk bagian yang khas bagi bisnis Anda. Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, karena tidak ada biaya per pengguna atau per modul. Kalkulator di halaman ini menjumlahkan dua penawaran selama tiga tahun dan menunjukkan pos mana yang belum dicantumkan masing-masing."
           ]
         },
         {
@@ -1861,6 +1901,10 @@ export const pagesId: LocalePages = {
         {
           "q": "Berapa biaya ERP untuk perusahaan kecil dan menengah?",
           "a": "Bergantung pada vendor, jumlah pengguna dan modul, pengaturan, data yang dipindahkan, pelatihan, integrasi, dan perubahan setelah rilis. Bandingkan total selama tiga tahun berdasarkan proses Anda sendiri, bukan biaya langganan saja. Sebagai contoh, paket Standar Odoo tercatat Rp 137.500 per user per bulan jika ditagih tahunan (dicek 14 Desember 2026), dan implementasi ditagih terpisah."
+        },
+        {
+          "q": "Berapa harga ERP per bulan?",
+          "a": "Accurate Online memasang Paket Dasar Rp 333.000 per bulan (termasuk PPN, 1 pengguna), Jurnal memasang Essentials Rp 399.000 per bulan untuk 3 pengguna, dan Odoo Standard Rp 137.500 per pengguna per bulan jika ditagih tahunan. Implementasi dan modul tambahan dihitung terpisah."
         },
         {
           "q": "Apa saja biaya tersembunyi ERP?",
@@ -1940,6 +1984,53 @@ export const pagesId: LocalePages = {
           }
         },
         {
+          "h2": "Aplikasi bisnis custom, ERP, atau SaaS: perbandingan",
+          "body": [
+            "Ketiganya sering digabung: software akuntansi standar, SaaS untuk penggajian, dan aplikasi bisnis custom untuk pekerjaan yang menjadi pembeda Anda."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Aplikasi bisnis custom",
+              "ERP",
+              "SaaS khusus"
+            ],
+            "rows": [
+              [
+                "Yang dicakup",
+                "Satu atau dua pekerjaan khas Anda, dari awal sampai akhir",
+                "Seluruh manajemen, dengan cara standar",
+                "Satu pekerjaan, dengan cara standar"
+              ],
+              [
+                "Biayanya",
+                "Lebih besar di awal, tanpa biaya per pengguna",
+                "Langganan per pengguna atau modul, ditambah pengaturan",
+                "Langganan bulanan, sedikit pengaturan"
+              ],
+              [
+                "Kapan kurang cocok",
+                "Saat pekerjaannya sama seperti di tempat lain",
+                "Saat tim mengakalinya dengan spreadsheet",
+                "Saat beberapa tool harus berbagi data yang sama"
+              ],
+              [
+                "Yang menjadi milik Anda",
+                "Data, kode, dan akun",
+                "Data, di dalam tool vendor",
+                "Data, di dalam tool vendor"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Dua contoh: penjadwalan sumber daya dan penagihan proyek",
+          "body": [
+            "Bisnis jasa yang menjadwalkan teknisi, ruangan, atau mesin sering berakhir dengan jadwal di spreadsheet, karena tool standar tidak mengenal batasannya: keahlian, wilayah, peralatan. Modul penjadwalan custom berangkat dari aturan itu dan mengalir ke penagihan.",
+            "Firma konsultan melacak proyek berdasarkan waktu atau harga tetap, dengan tahapan. Tool penagihan standar bisa membuat faktur, tetapi jarang menghubungkan jam kerja yang dicatat, anggaran proyek, dan progres. Membangun hubungan itu, dan menyerahkan faktur ke tool akuntansi, sering menjadi pembagian yang tepat."
+          ]
+        },
+        {
           "h2": "Tanda tool standar sudah tidak cocok",
           "body": [
             "Tim Anda tetap memakai spreadsheet di samping software karena software itu tidak menangani kasus yang Anda temui setiap minggu. Data diketik dua kali, sekali di tool dan sekali di tempat lain. Setiap perubahan cara kerja butuh konsultan atau jalan pintas.",
@@ -1963,7 +2054,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Sebuah contoh",
           "body": [
-            "Epidom, produk kami sendiri untuk kafe, toko roti, dan restoran, mengikuti pola ini. Epidom menangani pekerjaan khas usaha makanan: pesanan dari semua saluran dalam satu antrean, kasir, stok yang dipotong per resep, jadwal staf, dan laporan keuangan per item dan per shift. 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari. Apa yang harus ditangani aplikasi kasir dan stok untuk kafe, per pekerjaan, ada di panduan khusus kami."
+            "Epidom, produk kami sendiri untuk kafe, toko roti, dan restoran, mengikuti pola ini. Epidom menangani pekerjaan khas usaha makanan: pesanan dari semua saluran dalam satu antrean, kasir, stok yang dipotong per resep, jadwal staf, dan laporan keuangan per item dan per shift. 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari. Apa yang harus ditangani aplikasi kasir dan stok untuk kafe, per pekerjaan, ada di panduan khusus kami. Untuk toko roti, lihat juga panduan kami tentang aplikasi manajemen toko roti."
           ]
         },
         {
@@ -1977,6 +2068,10 @@ export const pagesId: LocalePages = {
         {
           "q": "Apa itu aplikasi manajemen bisnis custom?",
           "a": "Software yang dibangun untuk cara bisnis Anda menjalankan pekerjaan tertentu, seperti pesanan, penjadwalan, atau stok, bukan tool standar yang dibuat untuk cara kebanyakan bisnis menjalankannya. Biasanya bekerja di samping tool akuntansi dan penggajian standar."
+        },
+        {
+          "q": "Apa bedanya aplikasi bisnis custom dengan ERP?",
+          "a": "ERP mencakup seluruh manajemen dengan cara standar untuk sektor Anda. Aplikasi bisnis custom mencakup satu atau dua pekerjaan khas Anda dari awal sampai akhir, dan terhubung ke tool akuntansi dan penggajian yang tetap Anda pakai."
         },
         {
           "q": "Apakah bisnis kecil dan menengah perlu membangun software manajemennya sendiri?",
@@ -2060,6 +2155,34 @@ export const pagesId: LocalePages = {
           ]
         },
         {
+          "h2": "Rute pengiriman: optimasi atau hubungkan?",
+          "body": [
+            "Software perencanaan rute menghitung urutan perhentian, muatan, dan slot waktu. Ini masalah yang sudah terpecahkan dengan baik, dan vendor khusus akan mengerjakannya lebih baik daripada pembuatan sendiri.",
+            "Yang layak dibangun adalah semua hal di sekitar rute: pengiriman mana yang masuk (sudah dibayar, dikonfirmasi, alamat sudah dicek), siapa yang mengambilnya, dan apa yang kembali ke sistem Anda setelahnya (terkirim, ditolak, ditunda). Sistem custom mengirim daftar pengiriman hari itu ke tool rute dan menarik kembali statusnya, bukan menyalin keduanya secara manual."
+          ]
+        },
+        {
+          "h2": "Surat jalan dan bukti pengiriman",
+          "body": [
+            "Surat jalan adalah dokumen yang ditandatangani pelanggan dan menjadi dasar faktur. Dalam bentuk kertas, surat jalan baru kembali ke kantor di akhir hari, kalau kembali, dan faktur pun menunggu.",
+            "Software pengiriman sebaiknya membuat surat jalan dari data pengiriman, meminta tanda tangan di ponsel pengemudi, dengan foto bila perlu, lalu melampirkannya ke pengiriman itu. Surat jalan yang sudah ditandatangani sampai di kantor bersamaan dengan statusnya, dan faktur bisa dikirim hari itu juga."
+          ]
+        },
+        {
+          "h2": "TMS siap pakai atau software custom?",
+          "body": [
+            "TMS (transport management system) mencakup kebutuhan perusahaan angkutan pada umumnya: order pengiriman, sewa armada, rute, dan penagihan. Jika bisnis Anda mirip dengan yang menjadi rancangannya, belilah.",
+            "Software custom masuk akal ketika cara Anda menjual atau menentukan harga adalah pembeda bisnis Anda: marketplace dengan mitra angkutan dari luar, penawaran harga yang dihitung dengan aturan Anda sendiri, atau bisnis yang menggabungkan pengiriman dengan hal lain, seperti lelang pada Expedion. Pertahankan komponen standar (peta, rute, pembayaran) dan bangun alur di antaranya."
+          ]
+        },
+        {
+          "h2": "Apa yang menentukan harga software pengiriman",
+          "body": [
+            "Empat hal menggerakkan penawaran: jumlah peran (pelanggan, kantor, pengemudi, mitra angkutan), aturan harga, tool yang perlu dihubungkan (pembayaran, rute, akuntansi), dan data lama yang perlu dipindahkan. Aplikasi pengemudi di ponsel menjadi pos biaya tersendiri.",
+            "Untuk membandingkan penawaran tanpa langsung percaya pada angka pertama, panduan kami tentang biaya pembuatan software custom menjelaskan apa saja yang Anda bayar. Mintalah demo pada salah satu pengiriman Anda yang nyata sebelum harga tetap."
+          ]
+        },
+        {
           "h2": "Pelajaran dari membangun Expedion dan Expeditop",
           "body": [
             "Sebuah grup logistik di Prancis menjalankan dua merek. Expedion mengirim barang yang dimenangkan di lelang sampai ke pintu pembeli, dan Expeditop adalah marketplace transportasi tempat pengangkut terverifikasi mengirim penawaran. Kami membangun keduanya di satu database, sehingga sebuah pekerjaan dan listing yang mungkin dihasilkannya adalah catatan yang terhubung, bukan dua salinan yang harus disinkronkan. 4.656 penawaran Expedion yang sudah ada dipindahkan dari Airtable ke database itu pada September 2026.",
@@ -2077,6 +2200,18 @@ export const pagesId: LocalePages = {
         {
           "q": "Apakah bisnis pengiriman butuh software custom?",
           "a": "Tidak selalu. Spreadsheet dan tool no-code berfungsi selama volume kecil dan aturannya sederhana. Software custom layak ketika penawaran harga, pembayaran, pengemudi, dan pelacakan harus berbagi satu data dan satu harga."
+        },
+        {
+          "q": "Software apa untuk mengatur rute pengiriman?",
+          "a": "Tool rute khusus untuk urutan perhentian dan slot waktu, yang terhubung ke sistem Anda untuk daftar pengiriman dan status yang kembali. Membangun ulang optimasi rute sebagai software custom mahal dan hasilnya kecil."
+        },
+        {
+          "q": "Bisakah software pengiriman menangani surat jalan?",
+          "a": "Bisa. Surat jalan dibuat dari data pengiriman, ditandatangani di ponsel pengemudi, dan dilampirkan ke pengiriman itu, sehingga faktur bisa dikirim hari itu juga tanpa menunggu kertasnya kembali."
+        },
+        {
+          "q": "Berapa biaya software pengiriman custom?",
+          "a": "Tergantung jumlah peran, aturan harga, tool yang perlu dihubungkan, dan data yang perlu dipindahkan. Mintalah demo pada salah satu pengiriman nyata sebelum harga tetap: itulah yang dilakukan Blueprint Sprint, dua minggu dengan biaya 300 €."
         },
         {
           "q": "Bisakah software pengiriman custom mengoptimalkan rute?",
@@ -2149,7 +2284,7 @@ export const pagesId: LocalePages = {
           "h2": "Cara menghitung HPP sebuah resep",
           "body": [
             "HPP sebuah item adalah jumlah semua bahannya dengan harga beli hari ini: untuk latte, susu, kopi, dan gelasnya. Tuliskan setiap resep beserta takarannya, masukkan harga beli setiap bahan, dan perbarui harga itu saat pemasok mengubahnya.",
-            "Dua jenis produk diperlakukan berbeda. Item yang dibuat saat dipesan, seperti latte, memotong bahannya saat terjual. Item yang dipanggang per batch, seperti croissant, dipotong dari stok barang jadi yang dihitung, dan bahannya dipotong saat batch dibuat."
+            "Dua jenis produk diperlakukan berbeda. Item yang dibuat saat dipesan, seperti latte, memotong bahannya saat terjual. Item yang dipanggang per batch, seperti croissant, dipotong dari stok barang jadi yang dihitung, dan bahannya dipotong saat batch dibuat. Untuk toko roti yang banyak memproduksi per batch, panduan kami tentang aplikasi manajemen toko roti membahas produksi, roti tidak terjual, dan HPP."
           ]
         },
         {
@@ -2196,6 +2331,125 @@ export const pagesId: LocalePages = {
         {
           "q": "Apa itu Epidom?",
           "a": "Sistem milik PRIONATION untuk kafe, toko roti, dan restoran: pemesanan online, kasir web, layar dapur, stok, jadwal staf, dan laporan keuangan dalam satu tempat."
+        }
+      ]
+    },
+    "bakery-management-software": {
+      "navLabel": "Aplikasi toko roti",
+      "seoTitle": "Aplikasi manajemen toko roti: produksi, HPP, stok, dan kasir · PRIONATION",
+      "metaDescription": "Batch produksi, roti tidak terjual, HPP, stok bahan baku, dan kasir: apa yang dibutuhkan toko roti dan bakery dari aplikasinya, dan kapan perlu dibuat custom.",
+      "badge": "Panduan · Toko roti",
+      "tldr": "Toko roti membutuhkan aplikasi yang mengikuti produksi sama dekatnya dengan penjualan: batch setiap hari, roti yang tidak terjual, HPP setiap produk, dan stok tepung, mentega, serta telur. Kasir saja tidak cukup, karena sebagian besar pekerjaan terjadi sebelum toko buka. Aplikasi toko roti harus menghubungkan batch dengan penjualan agar margin dan pesanan ke pemasok tepat. Saat beberapa outlet dipasok oleh satu dapur pusat, sebagian sistemnya sering perlu dibuat custom.",
+      "h1": "Aplikasi manajemen toko roti: produksi, roti tidak terjual, HPP, dan stok",
+      "intro": [
+        "Di toko roti, hari ditentukan jam empat pagi: berapa roti, croissant, dan kue yang dipanggang. Terlalu banyak, roti yang tidak terjual menggerus margin. Terlalu sedikit, pelanggan pulang dengan tangan kosong di siang hari.",
+        "Panduan ini membahas apa yang harus dilakukan aplikasi manajemen toko roti, dari batch sampai kasir, cara menghitung HPP sebuah produk, dan kapan toko roti membutuhkan lebih dari aplikasi standar."
+      ],
+      "sections": [
+        {
+          "h2": "Apa yang dibutuhkan toko roti dari aplikasinya",
+          "body": [
+            "Toko roti menjalankan dua pekerjaan sekaligus: produksi, sebelum buka, dan penjualan, sepanjang hari. Aplikasi kasir mencakup yang kedua. Yang pertama sering hidup di buku catatan atau spreadsheet."
+          ],
+          "table": {
+            "head": [
+              "Pekerjaan",
+              "Yang dibutuhkan",
+              "Di mana buku atau spreadsheet gagal"
+            ],
+            "rows": [
+              [
+                "Produksi",
+                "Jumlah yang dipanggang per produk dan per hari",
+                "Diputuskan dari ingatan, tanpa melihat penjualan di hari yang sama minggu-minggu sebelumnya"
+              ],
+              [
+                "Roti tidak terjual dan susut",
+                "Hitungan per produk, setiap malam",
+                "Dibuang tanpa dihitung, sehingga tidak terlihat di margin"
+              ],
+              [
+                "HPP",
+                "Resep per produk, dengan hasil per batch",
+                "Dihitung sekali, lalu tidak diperbarui saat harga mentega naik"
+              ],
+              [
+                "Stok bahan baku",
+                "Tepung, mentega, telur, dan cokelat berkurang mengikuti batch",
+                "Dihitung manual, dipesan di saat terakhir"
+              ],
+              [
+                "Kasir",
+                "Penjualan cepat di konter saat jam ramai",
+                "Penjualan tidak terhubung dengan batch"
+              ],
+              [
+                "Staf",
+                "Shift yang mulai sebelum subuh",
+                "Jam kerja tidak dibandingkan dengan produksi"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Merencanakan batch tanpa spreadsheet",
+          "body": [
+            "Dasar terbaik untuk jumlah produksi hari ini adalah penjualan di hari yang sama selama beberapa minggu terakhir, dikoreksi dengan roti yang tidak terjual. Senin tidak sama dengan Sabtu, dan Sabtu di bulan Desember tidak sama dengan Sabtu di bulan Agustus.",
+            "Aplikasi bisa menampilkan angka itu per produk setiap malam. Keputusan tetap di tangan pembuat roti: dia tahu cuaca, pasar di sekitar, dan pesanan dari restoran sebelah. Aplikasi hanya membantunya agar tidak memutuskan dari ingatan."
+          ]
+        },
+        {
+          "h2": "Menghitung HPP produk roti",
+          "body": [
+            "HPP dimulai dari resep per batch: bahan dan jumlahnya untuk satu batch, dan berapa potong yang dihasilkan. Bagi biaya bahan dengan harga beli hari ini dengan jumlah potong itu, lalu tambahkan kemasan. Untuk produk yang dijual per potong, seperti kue tart, hitung biaya per potong.",
+            "Dua kesalahan sering membuat hasilnya meleset: harga beli yang sudah tidak berlaku, dan hasil batch teoretis padahal batch nyata menghasilkan lebih sedikit potong yang layak jual. Perbarui harga setiap ada faktur pemasok, dan cek hasil nyata sesekali."
+          ]
+        },
+        {
+          "h2": "Roti tidak terjual dan susut: margin yang tidak terlihat",
+          "body": [
+            "Roti yang tidak terjual sudah memakan bahan dan waktu pembuat roti tanpa menghasilkan apa-apa. Jika tidak dihitung, margin yang ditampilkan kasir terlihat lebih baik dari kenyataannya.",
+            "Hitung roti yang tidak terjual per produk setiap malam, terpisah dari yang diberikan, diolah ulang, atau dimakan tim. Setelah beberapa minggu, produk yang terlalu sering berakhir di tempat sampah akan terlihat, dan jumlah produksi esok hari menyesuaikan."
+          ]
+        },
+        {
+          "h2": "Satu outlet, beberapa outlet, satu dapur pusat",
+          "body": [
+            "Satu outlet sudah cukup dengan aplikasi yang menghubungkan kasir, stok, dan batch. Beberapa outlet memunculkan pertanyaan: apakah setiap outlet memanggang sendiri, atau dipasok dapur pusat?",
+            "Dengan dapur pusat, setiap outlet memesan ke dapur, dapur merencanakan produksi dari semua pesanan, lalu mengirim. Hanya sedikit aplikasi standar yang menangani alur ini dengan baik, dan di sinilah software custom masuk akal, terhubung ke kasir dan akuntansi yang tetap Anda pakai."
+          ]
+        },
+        {
+          "h2": "Apa yang dilakukan Epidom untuk toko roti",
+          "body": [
+            "Epidom adalah produk PRIONATION untuk kafe, toko roti, dan restoran. Epidom bermula dari satu kafe dan spreadsheet yang terus rusak; kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari. Pesanan dari konter, ponsel pelanggan, dan platform pesan-antar masuk ke satu antrean. Stok berkurang per batch untuk produk yang dipanggang lebih dulu dan per resep untuk yang dibuat saat dipesan. Susut dicatat, pesanan ke pemasok disiapkan dari level stok, dan laporan menunjukkan margin per item, per layanan, dan per kanal.",
+            "Jadwal dan jam kerja staf ada di tempat yang sama. Yang tidak dilakukan Epidom, seperti produksi dapur pusat yang memasok beberapa outlet, bisa dibangun di sampingnya."
+          ]
+        },
+        {
+          "h2": "Cara memilih aplikasi toko roti",
+          "body": [
+            "Ajukan lima pertanyaan sebelum membeli. Apakah aplikasinya membedakan produk yang dipanggang per batch dari yang dibuat saat dipesan? Bisakah roti yang tidak terjual dihitung per produk? Apakah HPP diperbarui saat harga beli berubah? Bisakah penjualan dan stok diekspor? Dan apakah akunnya atas nama Anda?",
+            "Jika toko roti Anda bekerja dengan cara yang tidak diikuti aplikasi mana pun, Blueprint Sprint menunjukkan dalam dua minggu, dengan biaya 300 €, seperti apa sistem Anda sendiri, lengkap dengan demo untuk dicoba pada produk Anda."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Aplikasi apa yang dibutuhkan toko roti?",
+          "a": "Aplikasi yang menghubungkan kasir, batch produksi, stok bahan baku, dan margin per produk. Kasir saja tidak cukup, karena produksi dan roti yang tidak terjual juga perlu dicatat. Pastikan aplikasinya membedakan produk per batch dari yang dibuat saat dipesan."
+        },
+        {
+          "q": "Bagaimana mengurangi roti yang tidak terjual?",
+          "a": "Hitung roti yang tidak terjual per produk setiap malam, dan tentukan jumlah produksi esok hari dari penjualan di hari yang sama selama beberapa minggu terakhir. Produk yang terus tersisa akan cepat terlihat, dan batch-nya bisa dikurangi."
+        },
+        {
+          "q": "Bisakah aplikasi memperkirakan produksi harian?",
+          "a": "Aplikasi bisa mengusulkan jumlah dari penjualan sebelumnya dan roti yang tidak terjual, per produk. Keputusan tetap di tangan pembuat roti, yang tahu hal yang tidak diketahui aplikasi: cuaca, acara di sekitar, pesanan khusus."
+        },
+        {
+          "q": "Apakah beberapa outlet dan dapur pusat butuh aplikasi berbeda?",
+          "a": "Sering kali ya. Alur pesanan outlet, produksi dapur pusat, dan pengiriman jarang tercakup dengan baik oleh aplikasi standar. Itulah bagian yang layak dibuat custom, terhubung ke kasir dan akuntansi yang sudah dipakai."
         }
       ]
     },

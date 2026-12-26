@@ -350,7 +350,7 @@ export const GUIDE_CLUSTERS: {
       fr: "Ce que les cafés, restaurants et entreprises de livraison attendent de leur logiciel.",
       id: "Yang dibutuhkan kafe, restoran, dan bisnis pengiriman dari software-nya.",
     },
-    slugs: ["cafe-bakery-restaurant-software", "custom-delivery-transport-software"],
+    slugs: ["cafe-bakery-restaurant-software", "bakery-management-software", "custom-delivery-transport-software"],
   },
 ];
 

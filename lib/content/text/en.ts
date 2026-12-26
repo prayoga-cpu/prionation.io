@@ -1763,12 +1763,12 @@ export const pagesEn: LocalePages = {
     },
 
     "erp-cost-for-small-business": {
-      "navLabel": "What an ERP costs",
-      "seoTitle": "What does an ERP really cost? The 6 items on the bill · PRIONATION",
-      "metaDescription": "Subscription, setup, data, training, connections and changes after launch: what an ERP costs a small business, and the questions that make a quote complete.",
+      "navLabel": "ERP pricing",
+      "seoTitle": "ERP pricing: published plans and the 6 real costs of an ERP · PRIONATION",
+      "metaDescription": "Published ERP prices, and the six items on the real bill: subscription, setup, data, training, connections and changes. With a calculator to compare two quotes over three years.",
       "badge": "Guide · ERP cost",
       "tldr": "An ERP costs more than its subscription. For a business of 20 to 200 people the bill has six parts: the subscription or licence, the setup, moving your data, training, connecting your other tools, and every change after launch. The last one is the one most estimates leave out. The honest way to compare two ERPs, or an ERP with your own system, is to add up these items over three years, on your own processes, before you sign.",
-      "h1": "What an ERP costs a small business: every item on the bill",
+      "h1": "ERP pricing for a small business: published plans and every item on the bill",
       "intro": [
         "Ask an ERP vendor for a price and you will usually get the subscription per user. That is the easiest number to give and rarely the largest part of what you will pay.",
         "This guide lists the items you pay for, when each one arrives and what to ask about it. Where a vendor publishes its prices we show what they cover, but prices change often and depend on your scope, so the point is to know which questions make a quote complete."
@@ -1821,6 +1821,37 @@ export const pagesEn: LocalePages = {
           }
         },
         {
+          "h2": "ERP pricing: what the platforms publish",
+          "body": [
+            "Few ERP vendors publish a full price. Those that do quote a subscription per user per month, and implementation is quoted separately. The figures below were read on each vendor's own pricing page on 26 December 2026. Prices change, so check the page before you rely on them.",
+            "ERPs are priced in one of three ways: per user per month (the most common), per module added to a base plan, or a licence paid once plus yearly maintenance. Whatever the model, ask what one more user or one more module adds, because that is how the bill grows."
+          ],
+          "table": {
+            "head": [
+              "Platform",
+              "Published price",
+              "Not included"
+            ],
+            "rows": [
+              [
+                "Microsoft Dynamics 365 Business Central (ERP)",
+                "Essentials $80 and Premium $110 per user per month, paid yearly (US page)",
+                "Implementation, usually by a partner. Microsoft notes that local prices vary by country and currency."
+              ],
+              [
+                "Odoo (ERP)",
+                "A price per user per month, shown in the visitor's own currency",
+                "Implementation: Success Packs from Odoo under 50 employees, a partner above"
+              ],
+              [
+                "Vendors without a public price",
+                "Quote on request",
+                "Ask for each of the six items above, in writing"
+              ]
+            ]
+          }
+        },
+        {
           "h2": "The cost most estimates leave out",
           "body": [
             "Changes after launch are where budgets slip. A business changes: a new product line, a new site, a new way of paying suppliers. In an ERP each change goes through configuration, sometimes through a consultant, and each one is billed.",
@@ -1838,7 +1869,7 @@ export const pagesEn: LocalePages = {
           "h2": "How to compare two options over three years",
           "body": [
             "Add up all six items over three years for each option, using your own processes rather than the vendor's demo. Include your team's time for training and data cleaning. The cheapest subscription is often not the cheapest option.",
-            "Do the same for the alternative: keep a standard accounting tool and build your own system for the part that is specific to you. It costs more at the start and less to run, because you do not pay per user or per module."
+            "Do the same for the alternative: keep a standard accounting tool and build your own system for the part that is specific to you. It costs more at the start and less to run, because you do not pay per user or per module. The calculator on this page adds up two quotes over three years and shows which of the six items each one leaves out."
           ]
         },
         {
@@ -1853,6 +1884,10 @@ export const pagesEn: LocalePages = {
         {
           "q": "How much does an ERP cost for a small business?",
           "a": "It depends on the vendor, the number of users and modules, the setup, the data to move, training, connections and the changes you make after launch. Compare the total over three years on your own processes, not the subscription alone. Vendors such as Odoo publish a price per user per month, but implementation is billed separately."
+        },
+        {
+          "q": "How much does an ERP cost per user per month?",
+          "a": "Among vendors that publish a price, Microsoft Dynamics 365 Business Central lists $80 (Essentials) and $110 (Premium) per user per month, paid yearly, on its US page. Odoo shows its price per user per month in your own currency. Implementation is extra in both cases."
         },
         {
           "q": "What are the hidden costs of an ERP?",
@@ -1932,6 +1967,53 @@ export const pagesEn: LocalePages = {
           }
         },
         {
+          "h2": "Custom business software, an ERP or SaaS: compared",
+          "body": [
+            "The three are often combined: standard accounting software, a SaaS for payroll, and custom business software for the job that sets you apart."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Custom business software",
+              "ERP",
+              "Specialist SaaS"
+            ],
+            "rows": [
+              [
+                "What it covers",
+                "One or two jobs specific to you, end to end",
+                "All of management, the standard way",
+                "One job, the standard way"
+              ],
+              [
+                "What it costs",
+                "More at the start, no fee per user",
+                "A subscription per user or module, plus setup",
+                "A monthly subscription, little setup"
+              ],
+              [
+                "When it fits badly",
+                "When the job is the same as everywhere else",
+                "When the team works around it with spreadsheets",
+                "When several tools must share the same data"
+              ],
+              [
+                "What you own",
+                "The data, the code and the accounts",
+                "The data, inside the vendor's tool",
+                "The data, inside the vendor's tool"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Two examples: resource planning and project invoicing",
+          "body": [
+            "A service business that schedules technicians, rooms or machines often ends up with its planning in a spreadsheet, because the standard tool does not know its constraints: skills, areas, equipment. A custom planning module starts from those rules and feeds invoicing.",
+            "A consultancy tracks projects by time spent or at a fixed price, with milestones. A standard invoicing tool can invoice, but rarely ties together the hours logged, the project budget and progress. Building that link, and leaving the invoice to the accounting tool, is often the right split."
+          ]
+        },
+        {
           "h2": "Signs a standard tool no longer fits",
           "body": [
             "Your team keeps a spreadsheet beside the software because it does not handle a case you meet every week. Data is typed twice, once in the tool and once somewhere else. Every change to your way of working needs a consultant or a workaround.",
@@ -1955,7 +2037,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "An example",
           "body": [
-            "Epidom, our own product for cafés, bakeries and restaurants, follows this pattern. It handles the jobs specific to food service: orders from every channel in one queue, the till, stock drawn by recipe, staff scheduling, and finance reports by item and shift. 12 cafés, bakeries and restaurants in France and Indonesia use it every day. What software for a café or restaurant has to handle, job by job, is in our dedicated guide."
+            "Epidom, our own product for cafés, bakeries and restaurants, follows this pattern. It handles the jobs specific to food service: orders from every channel in one queue, the till, stock drawn by recipe, staff scheduling, and finance reports by item and shift. 12 cafés, bakeries and restaurants in France and Indonesia use it every day. What software for a café or restaurant has to handle, job by job, is in our dedicated guide. For a bakery, see also our guide to bakery management software."
           ]
         },
         {
@@ -1969,6 +2051,10 @@ export const pagesEn: LocalePages = {
         {
           "q": "What is custom business management software?",
           "a": "Software built for how your business runs a specific job, such as orders, planning or stock, instead of a standard tool built for how most businesses run it. It usually works next to standard accounting and payroll tools."
+        },
+        {
+          "q": "What is the difference between custom business software and an ERP?",
+          "a": "An ERP covers all of management in the standard way for your sector. Custom business software covers one or two jobs that are specific to you, end to end, and connects to the accounting and payroll tools you keep."
         },
         {
           "q": "Should a small business build its own management software?",
@@ -2052,6 +2138,34 @@ export const pagesEn: LocalePages = {
           ]
         },
         {
+          "h2": "Delivery routes: optimise, or connect?",
+          "body": [
+            "Route planning software works out the order of stops, the loading and the time slots. It is a well-solved problem, and a specialist vendor will do it better than an in-house build.",
+            "What is worth building is everything around the route: which jobs go into it (paid, confirmed, with a checked address), who takes it, and what comes back into your system afterwards (delivered, refused, postponed). A custom system sends the day's jobs to the routing tool and pulls the statuses back, instead of someone copying both by hand."
+          ]
+        },
+        {
+          "h2": "Delivery notes and proof of delivery",
+          "body": [
+            "The delivery note is the document the customer signs and the invoice relies on. On paper it comes back to the office at the end of the day, when it comes back at all, and the invoice waits.",
+            "Delivery software should create the note from the job, have it signed on the driver's phone, with a photo when needed, and attach it to the job. The signed note then reaches the office with the status, and the invoice can go out the same day."
+          ]
+        },
+        {
+          "h2": "An off-the-shelf TMS or custom software?",
+          "body": [
+            "A TMS (transport management system) covers what a conventional carrier needs: transport orders, chartering, routes and invoicing. If your business looks like the one it was designed for, buy it.",
+            "Custom software makes sense when the way you sell or price is what sets you apart: a marketplace with outside carriers, quotes worked out by your own rules, or a business that mixes delivery with something else, like auctions for Expedion. Keep the standard building blocks (maps, routing, payment) and build the flow between them."
+          ]
+        },
+        {
+          "h2": "What sets the price of delivery software",
+          "body": [
+            "Four things move a quote: the number of roles (customer, office, driver, outside carrier), the pricing rules, the tools to connect (payment, routing, accounting) and the existing data to bring over. A driver app on the phone is a line of its own.",
+            "To compare quotes without trusting the first figure, our guide to what custom software costs explains what you pay for. Ask for a demo on one of your real jobs before a firm price."
+          ]
+        },
+        {
           "h2": "What we learned building Expedion and Expeditop",
           "body": [
             "A French logistics group runs two brands. Expedion ships lots won at auction to the buyer's door, and Expeditop is a transport marketplace where vetted carriers send offers. We built both on one database, so a job and the listing it may become are linked records, not two copies kept in sync. Expedion's 4,656 existing quotes were moved from Airtable into that database in September 2026.",
@@ -2069,6 +2183,18 @@ export const pagesEn: LocalePages = {
         {
           "q": "Do we need custom software for a delivery business?",
           "a": "Not always. Spreadsheets and no-code tools work while volume is small and rules are simple. Custom software is worth it when quotes, payments, drivers and tracking must share one set of data and one price."
+        },
+        {
+          "q": "What software do I need to manage delivery routes?",
+          "a": "A specialist routing tool for the order of stops and the time slots, connected to your own system for the jobs to deliver and the statuses that come back. Rebuilding route optimisation as custom software costs a lot and returns little."
+        },
+        {
+          "q": "Can delivery software handle delivery notes?",
+          "a": "Yes. The note is created from the job, signed on the driver's phone and attached to the job, so you can invoice the same day instead of waiting for the paper to come back."
+        },
+        {
+          "q": "How much does custom delivery software cost?",
+          "a": "It depends on the number of roles, the pricing rules, the tools to connect and the data to bring over. Ask for a demo on one of your real jobs before a firm price: that is what a Blueprint Sprint does, in two weeks for €300."
         },
         {
           "q": "Can custom delivery software optimise routes?",
@@ -2141,7 +2267,7 @@ export const pagesEn: LocalePages = {
           "h2": "How to cost a recipe",
           "body": [
             "The cost of an item is the sum of what goes into it at today's purchase prices: for a latte, the milk, the coffee and the cup. Write each recipe down with quantities, enter the purchase price of each ingredient, and update those prices when your supplier changes them.",
-            "Two kinds of products need different treatment. An item made to order, such as a latte, draws its ingredients at the moment of sale. An item baked in batches, such as a croissant, draws from a counted stock of finished goods, and its ingredients are drawn when the batch is made."
+            "Two kinds of products need different treatment. An item made to order, such as a latte, draws its ingredients at the moment of sale. An item baked in batches, such as a croissant, draws from a counted stock of finished goods, and its ingredients are drawn when the batch is made. For a bakery that produces mostly in batches, our guide to bakery management software covers production, unsold items and product costs."
           ]
         },
         {
@@ -2188,6 +2314,125 @@ export const pagesEn: LocalePages = {
         {
           "q": "What is Epidom?",
           "a": "PRIONATION's own system for cafés, bakeries and restaurants: ordering, a web till, a kitchen display, stock, staff scheduling and finance reports in one place."
+        }
+      ]
+    },
+    "bakery-management-software": {
+      "navLabel": "Bakery software",
+      "seoTitle": "Bakery management software: production, margin and stock · PRIONATION",
+      "metaDescription": "Batches, unsold items, product costs, ingredient stock and the till: what a bakery needs from its management software, and when part of it should be built for you.",
+      "badge": "Guide · Bakery",
+      "tldr": "A bakery needs software that follows production as closely as sales: each day's batches, unsold items, the cost of each product and the stock of flour, butter and eggs. A till alone is not enough, because most of the work happens before opening. Bakery software should tie batches to sales so that margins and supplier orders are right. When several shops are supplied by a central kitchen, part of the system often has to be built.",
+      "h1": "Bakery management software: production, unsold items, product costs and stock",
+      "intro": [
+        "In a bakery the day is decided at four in the morning: how many loaves, croissants and tarts to bake. Too many, and unsold items eat the margin. Too few, and customers leave empty-handed at noon.",
+        "This guide covers what bakery management software should do, from the batch to the till, how to work out the cost of a product, and when a bakery needs more than standard software."
+      ],
+      "sections": [
+        {
+          "h2": "What a bakery needs from its software",
+          "body": [
+            "A bakery runs two trades at once: production, before opening, and selling, all day. A till covers the second. The first often lives in a notebook or a spreadsheet."
+          ],
+          "table": {
+            "head": [
+              "Job",
+              "What it needs",
+              "Where the notebook or spreadsheet fails"
+            ],
+            "rows": [
+              [
+                "Production",
+                "Quantities to bake per product and per day",
+                "Decided from memory, without the sales of the same weekday in past weeks"
+              ],
+              [
+                "Unsold items and waste",
+                "A count per product, every evening",
+                "Thrown away uncounted, so missing from the margin"
+              ],
+              [
+                "Product cost",
+                "A recipe per product, with the batch yield",
+                "Worked out once, never updated when butter goes up"
+              ],
+              [
+                "Ingredient stock",
+                "Flour, butter, eggs and chocolate deducted as batches are baked",
+                "Counted by hand, ordered at the last minute"
+              ],
+              [
+                "Till",
+                "Fast counter sales at peak times",
+                "Sales are not linked to batches"
+              ],
+              [
+                "Staff",
+                "Shifts that start before dawn",
+                "Hours are not compared with production"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Planning batches without a spreadsheet",
+          "body": [
+            "The best starting point for the day's quantities is what sold on the same weekday over the past few weeks, corrected for unsold items. A Monday is not a Saturday, and a Saturday in December is not a Saturday in August.",
+            "Software can show those figures product by product every evening. The baker still decides: they know the weather, the local market and the order from the restaurant next door. The software only saves them from deciding from memory."
+          ]
+        },
+        {
+          "h2": "The cost of a bakery product",
+          "body": [
+            "Product cost starts from the batch recipe: the ingredients and quantities for one batch, and the number of pieces it yields. Divide the cost of the ingredients at today's purchase prices by that number, and add the packaging. For a product sold by weight or by the slice, such as a tart, work out the cost per slice.",
+            "Two mistakes often skew the result: purchase prices that are out of date, and a theoretical yield when the real batch gives fewer sellable pieces. Update prices with each supplier invoice, and check the real yield from time to time."
+          ]
+        },
+        {
+          "h2": "Unsold items and waste: the margin nobody sees",
+          "body": [
+            "An unsold item cost its ingredients and the baker's time and brought nothing in. If it is not counted, the margin shown by the till looks better than it is.",
+            "Count unsold items per product every evening, separately from what is given away, reused or eaten by the team. After a few weeks the products that too often end up in the bin stand out, and the next day's quantities adjust."
+          ]
+        },
+        {
+          "h2": "One shop, several shops, a central kitchen",
+          "body": [
+            "A single shop does well with software that ties the till, stock and batches together. Several shops raise a question: does each one bake, or does a central kitchen supply them?",
+            "With a central kitchen, each shop orders from the kitchen, the kitchen plans production from all the orders, then delivers. Few standard products handle that flow well, and that is where custom software makes sense, connected to the till and accounting you keep."
+          ]
+        },
+        {
+          "h2": "What Epidom does for a bakery",
+          "body": [
+            "Epidom is PRIONATION's product for cafés, bakeries and restaurants. It started with one café and a spreadsheet that kept breaking; today 12 cafés, bakeries and restaurants in France and Indonesia use it every day. Orders from the counter, the customer's phone and delivery platforms arrive in one queue. Stock is deducted by batch for items baked ahead and by recipe for items made to order. Waste is recorded, supplier orders are prepared from stock levels, and reports show the margin per item, per service and per channel.",
+            "Staff rosters and hours sit in the same place. What Epidom does not do, such as production for a kitchen that supplies several shops, can be built alongside it."
+          ]
+        },
+        {
+          "h2": "How to choose bakery software",
+          "body": [
+            "Ask five questions before you buy. Does it tell items baked in batches apart from items made to order? Can you count unsold items per product? Does product cost update when a purchase price changes? Can you export sales and stock? And are the accounts in your name?",
+            "If your bakery works in a way no product follows, a Blueprint Sprint shows in two weeks, for €300, what your own would look like, with a working demo to try on your own products."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What software does a bakery need?",
+          "a": "Software that ties together the till, batches, ingredient stock and the margin on each product. A till alone is not enough, because production and unsold items need tracking too. Check that it tells items baked in batches apart from items made to order."
+        },
+        {
+          "q": "How can a bakery reduce unsold items?",
+          "a": "Count unsold items per product every evening, and set the next day's quantities from the sales of the same weekday over the past few weeks. The products that keep coming back soon stand out, and their batches shrink."
+        },
+        {
+          "q": "Can software forecast the day's production?",
+          "a": "It can suggest quantities from past sales and unsold items, product by product. The baker still decides, because they know what the software does not: the weather, a local event, a special order."
+        },
+        {
+          "q": "Do several shops and a central kitchen need different software?",
+          "a": "Often, yes. The flow of shop orders, kitchen production and delivery is rarely covered well by standard software. That is the part worth building, connected to the till and accounting you already use."
         }
       ]
     },

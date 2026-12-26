@@ -1790,12 +1790,12 @@ export const pagesFr: LocalePages = {
     },
 
     "erp-cost-for-small-business": {
-      "navLabel": "Coût d'un ERP",
-      "seoTitle": "Combien coûte un ERP pour une PME ? Les 6 postes du vrai coût · PRIONATION",
-      "metaDescription": "Abonnement, paramétrage, reprise des données, formation, connexions et évolutions : ce que coûte vraiment un ERP à une PME, et les questions qui rendent un devis complet.",
+      "navLabel": "Prix d'un ERP",
+      "seoTitle": "Prix d'un ERP pour PME : tarifs publiés et 6 postes de coût · PRIONATION",
+      "metaDescription": "Tarifs publiés de Business Central, EBP et Odoo, et les six postes du vrai coût d'un ERP : abonnement, paramétrage, données, formation, connexions, évolutions.",
       "badge": "Guide · Coût d'un ERP",
       "tldr": "Un ERP coûte plus que son abonnement. Pour une entreprise de 20 à 200 personnes, la facture a six postes : l'abonnement ou la licence, le paramétrage, la reprise des données, la formation, la connexion à vos autres outils, et chaque évolution après le lancement. Ce dernier poste est celui que la plupart des estimations oublient. La façon honnête de comparer deux ERP, ou un ERP et votre propre système, est d'additionner ces postes sur trois ans, sur vos propres processus, avant de signer.",
-      "h1": "Combien coûte un ERP pour une PME : tous les postes de la facture",
+      "h1": "Combien coûte un ERP pour une PME : tarifs publiés et tous les postes de la facture",
       "intro": [
         "Demandez un prix à un éditeur d'ERP et vous obtiendrez en général l'abonnement par utilisateur. C'est le chiffre le plus facile à donner, et rarement la plus grosse partie de ce que vous paierez.",
         "Ce guide liste les postes que vous payez, le moment où chacun arrive et ce qu'il faut demander. Quand un éditeur publie ses prix, nous montrons ce qu'ils couvrent ; mais ils changent souvent et dépendent de votre périmètre, donc l'objectif est de savoir quelles questions rendent un devis complet."
@@ -1848,6 +1848,37 @@ export const pagesFr: LocalePages = {
           }
         },
         {
+          "h2": "Prix des ERP : ce que publient les éditeurs",
+          "body": [
+            "Peu d'éditeurs d'ERP affichent un prix complet. Ceux qui le font donnent un abonnement par utilisateur et par mois, et la mise en place est chiffrée à part. Les tarifs ci-dessous ont été relevés sur la page de chaque éditeur le 26 décembre 2026. Ils changent : vérifiez la page avant de vous y fier.",
+            "Trois modèles reviennent : par utilisateur et par mois (le plus courant), par module ajouté à une offre de base, ou une licence payée une fois avec une maintenance annuelle. Quel que soit le modèle, demandez ce qu'ajoute un utilisateur ou un module de plus : c'est ainsi que la facture grossit."
+          ],
+          "table": {
+            "head": [
+              "Logiciel",
+              "Prix publié (HT)",
+              "Non compris"
+            ],
+            "rows": [
+              [
+                "Microsoft Dynamics 365 Business Central (ERP)",
+                "Essentials 69,30 € et Premium 95,30 € par utilisateur et par mois, paiement annuel",
+                "La mise en place, en général par un partenaire. Microsoft précise que les prix varient selon le pays et la devise."
+              ],
+              [
+                "EBP Gestion Commerciale (gestion commerciale, pas un ERP complet)",
+                "ACTIV à partir de 45,83 € par mois, PRO à partir de 85 €, ELITE sur devis",
+                "À demander : paramétrage, reprise des données, formation"
+              ],
+              [
+                "Odoo (ERP)",
+                "Un prix par utilisateur et par mois, affiché dans la devise du visiteur",
+                "La mise en place : Success Packs d'Odoo sous 50 salariés, un partenaire au-delà"
+              ]
+            ]
+          }
+        },
+        {
           "h2": "Le coût que la plupart des estimations oublient",
           "body": [
             "Les évolutions après le lancement sont là où les budgets dérapent. Une entreprise change : une nouvelle gamme, un nouveau site, une nouvelle façon de payer les fournisseurs. Dans un ERP, chaque changement passe par le paramétrage, parfois par un consultant, et chacun est facturé.",
@@ -1865,7 +1896,7 @@ export const pagesFr: LocalePages = {
           "h2": "Comparer deux options sur trois ans",
           "body": [
             "Additionnez les six postes sur trois ans pour chaque option, en partant de vos propres processus plutôt que de la démo de l'éditeur. Comptez le temps de votre équipe pour la formation et le nettoyage des données. L'abonnement le moins cher n'est souvent pas l'option la moins chère.",
-            "Faites le même calcul pour l'autre voie : garder un outil de comptabilité standard et construire votre propre système pour la partie qui vous est propre. Il coûte plus cher au départ et moins à faire tourner, car vous ne payez ni par utilisateur ni par module."
+            "Faites le même calcul pour l'autre voie : garder un outil de comptabilité standard et construire votre propre système pour la partie qui vous est propre. Il coûte plus cher au départ et moins à faire tourner, car vous ne payez ni par utilisateur ni par module. Le calculateur de cette page additionne deux devis sur trois ans et montre lesquels des six postes chacun oublie."
           ]
         },
         {
@@ -1880,6 +1911,10 @@ export const pagesFr: LocalePages = {
         {
           "q": "Combien coûte un ERP pour une PME ?",
           "a": "Cela dépend de l'éditeur, du nombre d'utilisateurs et de modules, du paramétrage, des données à reprendre, de la formation, des connexions et des évolutions après le lancement. Comparez le total sur trois ans sur vos propres processus, pas l'abonnement seul. Des éditeurs comme Odoo publient un prix par utilisateur et par mois, mais la mise en œuvre est facturée à part."
+        },
+        {
+          "q": "Quel est le prix d'un ERP par utilisateur ?",
+          "a": "Parmi les éditeurs qui affichent un prix, Microsoft Dynamics 365 Business Central annonce 69,30 € HT (Essentials) et 95,30 € HT (Premium) par utilisateur et par mois en paiement annuel. Odoo affiche son prix par utilisateur dans la devise du visiteur. La mise en place s'ajoute dans les deux cas."
         },
         {
           "q": "Quels sont les coûts cachés d'un ERP ?",
@@ -1959,6 +1994,53 @@ export const pagesFr: LocalePages = {
           }
         },
         {
+          "h2": "Logiciel métier sur mesure, ERP ou SaaS : le comparatif",
+          "body": [
+            "Les trois se combinent souvent : un logiciel de comptabilité standard, un SaaS pour la paie, et un logiciel métier sur mesure pour la tâche qui fait votre différence."
+          ],
+          "table": {
+            "head": [
+              "",
+              "Logiciel métier sur mesure",
+              "ERP",
+              "SaaS spécialisé"
+            ],
+            "rows": [
+              [
+                "Ce qu'il couvre",
+                "Une ou deux tâches qui vous sont propres, de bout en bout",
+                "Toute la gestion, à la façon standard",
+                "Une tâche, à la façon standard"
+              ],
+              [
+                "Ce qu'il coûte",
+                "Plus cher au départ, sans frais par utilisateur",
+                "Abonnement par utilisateur ou par module, plus la mise en place",
+                "Abonnement mensuel, peu de mise en place"
+              ],
+              [
+                "Quand il convient mal",
+                "Quand la tâche est la même que partout ailleurs",
+                "Quand l'équipe le contourne avec des tableurs",
+                "Quand plusieurs outils doivent partager les mêmes données"
+              ],
+              [
+                "Ce qui vous appartient",
+                "Les données, le code et les comptes",
+                "Les données, dans l'outil de l'éditeur",
+                "Les données, dans l'outil de l'éditeur"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Deux exemples : le planning des ressources et la facturation des projets",
+          "body": [
+            "Une entreprise de services qui planifie des techniciens, des salles ou des machines finit souvent avec un planning dans un tableur, parce que l'outil standard ne connaît pas ses contraintes : compétences, zones, matériel. Un module de planning sur mesure part de ces règles et alimente la facturation.",
+            "Un cabinet de conseil suit ses projets au temps passé ou au forfait, avec des jalons. Un outil de facturation standard sait facturer, mais relie rarement les heures saisies, le budget du projet et l'avancement. Construire ce lien, et laisser la facture à l'outil de comptabilité, est souvent le bon découpage."
+          ]
+        },
+        {
           "h2": "Les signes qu'un outil standard ne convient plus",
           "body": [
             "Votre équipe garde un tableur à côté du logiciel parce qu'il ne gère pas un cas que vous rencontrez chaque semaine. Les données sont saisies deux fois, une fois dans l'outil et une fois ailleurs. Chaque changement de votre façon de travailler demande un consultant ou un contournement.",
@@ -1982,7 +2064,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Un exemple",
           "body": [
-            "Epidom, notre propre produit pour les cafés, boulangeries et restaurants, suit ce modèle. Il gère les tâches propres à la restauration : les commandes de tous les canaux dans une seule file, la caisse, le stock déduit par recette, le planning du personnel et les rapports financiers par article et par service. 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour. Ce qu'un logiciel pour un café ou un restaurant doit gérer, tâche par tâche, est détaillé dans notre guide dédié."
+            "Epidom, notre propre produit pour les cafés, boulangeries et restaurants, suit ce modèle. Il gère les tâches propres à la restauration : les commandes de tous les canaux dans une seule file, la caisse, le stock déduit par recette, le planning du personnel et les rapports financiers par article et par service. 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour. Ce qu'un logiciel pour un café ou un restaurant doit gérer, tâche par tâche, est détaillé dans notre guide dédié. Pour une boulangerie, voyez aussi notre guide du logiciel de gestion pour boulangerie."
           ]
         },
         {
@@ -1996,6 +2078,10 @@ export const pagesFr: LocalePages = {
         {
           "q": "Qu'est-ce qu'un logiciel de gestion sur mesure ?",
           "a": "Un logiciel construit pour la façon dont votre entreprise mène une tâche précise, comme les commandes, le planning ou le stock, au lieu d'un outil standard conçu pour la façon dont la plupart des entreprises la mènent. Il fonctionne en général à côté d'outils standard de comptabilité et de paie."
+        },
+        {
+          "q": "Qu'est-ce qu'un logiciel métier sur mesure ?",
+          "a": "Un logiciel construit pour une tâche propre à votre métier, comme le planning des interventions ou le suivi des commandes, plutôt qu'un outil standard pensé pour toutes les entreprises. Il complète vos outils de comptabilité et de paie au lieu de les remplacer."
         },
         {
           "q": "Une PME doit-elle faire développer son propre logiciel de gestion ?",
@@ -2079,6 +2165,34 @@ export const pagesFr: LocalePages = {
           ]
         },
         {
+          "h2": "Tournées de livraison : optimiser, ou relier ?",
+          "body": [
+            "Les logiciels de tournées calculent l'ordre des arrêts, le chargement et les créneaux. C'est un problème bien résolu, et un éditeur spécialisé le fera mieux qu'un développement maison.",
+            "Ce qu'il faut construire, c'est ce qui entoure la tournée : quelles courses y entrent (payées, confirmées, avec une adresse vérifiée), qui la prend, et ce qui revient ensuite dans votre système (livré, refusé, reporté). Un système sur mesure envoie les courses du jour à l'outil de tournées et récupère les statuts, au lieu de recopier les deux à la main."
+          ]
+        },
+        {
+          "h2": "Bon de livraison et preuve de livraison",
+          "body": [
+            "Le bon de livraison est la pièce que le client signe et que la facture reprend. Sur papier, il revient au bureau en fin de journée, quand il revient, et la facture attend.",
+            "Un logiciel de livraison doit produire le bon depuis la course, le faire signer sur le téléphone du chauffeur, avec une photo si besoin, et le rattacher à la course. Le bon signé arrive alors au bureau en même temps que le statut, et la facture peut partir le jour même."
+          ]
+        },
+        {
+          "h2": "TMS du marché ou logiciel sur mesure ?",
+          "body": [
+            "Un TMS (logiciel de gestion du transport) couvre les besoins d'un transporteur classique : ordres de transport, affrètement, tournées, facturation. Si votre activité ressemble à celle pour laquelle il a été conçu, achetez-le.",
+            "Le sur mesure se justifie quand votre façon de vendre ou de chiffrer fait votre différence : une place de marché avec des transporteurs externes, des devis calculés selon vos propres règles, ou une activité qui mêle livraison et autre chose, comme les enchères pour Expedion. Gardez alors les briques standard (cartes, tournées, paiement) et construisez l'enchaînement."
+          ]
+        },
+        {
+          "h2": "Ce qui fait le prix d'un logiciel de livraison",
+          "body": [
+            "Quatre choses font varier un devis : le nombre de rôles (client, bureau, chauffeur, transporteur externe), les règles de prix, les outils à relier (paiement, tournées, comptabilité) et la reprise des données existantes. Une application chauffeur sur téléphone ajoute un poste à elle seule.",
+            "Pour comparer des devis sans vous fier au premier chiffre, notre guide sur le prix d'un logiciel sur mesure détaille ce que vous payez. Demandez une démo sur l'une de vos vraies courses avant un prix ferme."
+          ]
+        },
+        {
           "h2": "Ce que nous avons appris avec Expedion et Expeditop",
           "body": [
             "Un groupe logistique français exploite deux marques. Expedion livre au domicile de l'acheteur les lots remportés aux enchères, et Expeditop est une place de marché du transport où des transporteurs vérifiés envoient des offres. Nous avons construit les deux sur une seule base de données : une course et l'annonce qu'elle peut devenir sont des enregistrements liés, pas deux copies à synchroniser. Les 4 656 devis existants d'Expedion ont été repris d'Airtable dans cette base en septembre 2026.",
@@ -2096,6 +2210,18 @@ export const pagesFr: LocalePages = {
         {
           "q": "Faut-il un logiciel sur mesure pour une entreprise de livraison ?",
           "a": "Pas toujours. Les tableurs et le no-code fonctionnent tant que le volume est faible et les règles simples. Le sur mesure se justifie quand les devis, les paiements, les chauffeurs et le suivi doivent partager les mêmes données et le même prix."
+        },
+        {
+          "q": "Quel logiciel pour gérer les tournées de livraison ?",
+          "a": "Un logiciel de tournées spécialisé pour l'ordre des arrêts et les créneaux, relié à votre système pour les courses à livrer et les statuts au retour. Refaire l'optimisation des tournées en sur mesure coûte cher et rapporte peu."
+        },
+        {
+          "q": "Un logiciel de livraison peut-il gérer les bons de livraison ?",
+          "a": "Oui. Le bon est créé depuis la course, signé sur le téléphone du chauffeur et rattaché à la course, ce qui permet de facturer le jour même au lieu d'attendre le retour du papier."
+        },
+        {
+          "q": "Combien coûte un logiciel de livraison sur mesure ?",
+          "a": "Cela dépend du nombre de rôles, des règles de prix, des outils à relier et des données à reprendre. Demandez une démo sur l'une de vos vraies courses avant un prix ferme : c'est ce que fait un Blueprint Sprint, en deux semaines pour 300 €."
         },
         {
           "q": "Un logiciel de livraison sur mesure peut-il optimiser les tournées ?",
@@ -2168,7 +2294,7 @@ export const pagesFr: LocalePages = {
           "h2": "Calculer le coût de revient d'une recette",
           "body": [
             "Le coût d'un article est la somme de ce qui le compose aux prix d'achat du jour : pour un café crème, le lait, le café et le gobelet. Écrivez chaque fiche technique avec les quantités, saisissez le prix d'achat de chaque ingrédient, et mettez ces prix à jour quand votre fournisseur les change.",
-            "Deux types de produits se traitent différemment. Un article préparé à la commande, comme un café crème, déduit ses ingrédients au moment de la vente. Un article cuit par fournées, comme un croissant, se déduit d'un stock de produits finis compté, et ses ingrédients sont déduits au moment de la fournée."
+            "Deux types de produits se traitent différemment. Un article préparé à la commande, comme un café crème, déduit ses ingrédients au moment de la vente. Un article cuit par fournées, comme un croissant, se déduit d'un stock de produits finis compté, et ses ingrédients sont déduits au moment de la fournée. Pour une boulangerie qui produit beaucoup par fournées, notre guide du logiciel de gestion pour boulangerie détaille la production, les invendus et le coût de revient."
           ]
         },
         {
@@ -2223,6 +2349,125 @@ export const pagesFr: LocalePages = {
         {
           "q": "Qu'est-ce qu'Epidom ?",
           "a": "Le système de PRIONATION pour les cafés, boulangeries et restaurants : commande en ligne, caisse web, écran de cuisine, stock, planning du personnel et rapports financiers au même endroit."
+        }
+      ]
+    },
+    "bakery-management-software": {
+      "navLabel": "Logiciel boulangerie",
+      "seoTitle": "Logiciel de gestion boulangerie : production, marge, stock · PRIONATION",
+      "metaDescription": "Fournées, invendus, coût de revient, stock de matières premières et caisse : ce qu'une boulangerie-pâtisserie attend de son logiciel de gestion, et quand il faut du sur mesure.",
+      "badge": "Guide · Boulangerie",
+      "tldr": "Une boulangerie-pâtisserie a besoin d'un logiciel qui suit la production autant que les ventes : les fournées de chaque jour, les invendus, le coût de revient de chaque produit et le stock de farine, de beurre et d'œufs. La caisse seule ne suffit pas, car l'essentiel se joue avant l'ouverture. Un logiciel de boulangerie doit relier les fournées aux ventes pour que la marge et les commandes fournisseurs soient justes. Quand plusieurs boutiques sont approvisionnées par un laboratoire central, une partie devient souvent du sur mesure.",
+      "h1": "Logiciel de gestion pour boulangerie-pâtisserie : production, invendus, coût de revient et stock",
+      "intro": [
+        "Dans une boulangerie, la journée se décide à quatre heures du matin : combien de baguettes, de croissants et de tartes cuire. Trop, et les invendus mangent la marge. Pas assez, et les clients repartent les mains vides à midi.",
+        "Ce guide décrit ce qu'un logiciel de gestion de boulangerie doit faire, de la fournée à la caisse, comment calculer le coût de revient d'un produit, et quand une boulangerie a besoin de plus qu'un logiciel standard."
+      ],
+      "sections": [
+        {
+          "h2": "Ce qu'une boulangerie attend de son logiciel",
+          "body": [
+            "Une boulangerie mène deux métiers à la fois : la production, avant l'ouverture, et la vente, toute la journée. Un logiciel de caisse couvre le second. Le premier vit souvent dans un cahier ou un tableur."
+          ],
+          "table": {
+            "head": [
+              "Tâche",
+              "Ce qu'elle demande",
+              "Où le cahier ou le tableur coince"
+            ],
+            "rows": [
+              [
+                "Production",
+                "Les quantités à cuire par produit et par jour",
+                "Décidées de mémoire, sans les ventes du même jour les semaines passées"
+              ],
+              [
+                "Invendus et pertes",
+                "Un relevé par produit, chaque soir",
+                "Jetés sans être comptés, donc invisibles dans la marge"
+              ],
+              [
+                "Coût de revient",
+                "Une fiche technique par produit, avec le rendement de la fournée",
+                "Calculé une fois, puis jamais mis à jour quand le beurre augmente"
+              ],
+              [
+                "Stock de matières premières",
+                "Farine, beurre, œufs, chocolat déduits au rythme des fournées",
+                "Compté à la main, commandé au dernier moment"
+              ],
+              [
+                "Caisse",
+                "Une vente rapide au comptoir, aux heures de pointe",
+                "Les ventes ne sont pas reliées aux fournées"
+              ],
+              [
+                "Personnel",
+                "Des horaires qui commencent avant l'aube",
+                "Les heures ne sont pas rapprochées de la production"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Prévoir les fournées sans tableur",
+          "body": [
+            "La meilleure base pour décider des quantités du jour, ce sont les ventes du même jour de la semaine sur les semaines précédentes, corrigées des invendus. Un lundi ne ressemble pas à un samedi, et un samedi de décembre ne ressemble pas à un samedi d'août.",
+            "Un logiciel peut présenter ces chiffres produit par produit chaque soir. Le boulanger garde la décision : il connaît la météo, le marché du quartier et la commande du restaurant d'à côté. Le logiciel lui évite seulement de décider de mémoire."
+          ]
+        },
+        {
+          "h2": "Le coût de revient d'un produit de boulangerie",
+          "body": [
+            "Le coût de revient part de la fiche technique de la fournée : les ingrédients et leurs quantités pour une fournée, et le nombre de pièces qu'elle donne. Divisez le coût des ingrédients aux prix d'achat du jour par ce nombre, et ajoutez l'emballage. Pour un produit vendu au poids ou à la part, comme une tarte, rapportez le coût à la part.",
+            "Deux erreurs faussent souvent le calcul : des prix d'achat qui ne sont plus à jour, et un rendement théorique alors que la fournée réelle donne moins de pièces vendables. Mettez à jour les prix à chaque facture fournisseur, et notez le rendement réel de temps en temps."
+          ]
+        },
+        {
+          "h2": "Invendus et pertes : la marge que personne ne voit",
+          "body": [
+            "Un produit invendu a coûté ses ingrédients et le temps du boulanger, sans rien rapporter. S'il n'est pas compté, la marge affichée par la caisse est trop belle.",
+            "Relevez chaque soir les invendus par produit, séparément de ce qui est donné, transformé ou consommé par l'équipe. Au bout de quelques semaines, les produits qui finissent trop souvent à la poubelle apparaissent d'eux-mêmes, et les quantités du lendemain s'ajustent."
+          ]
+        },
+        {
+          "h2": "Une boutique, plusieurs boutiques, un laboratoire",
+          "body": [
+            "Une boutique seule s'en sort bien avec un logiciel qui relie la caisse, le stock et les fournées. Plusieurs boutiques ajoutent une question : chacune produit-elle, ou un laboratoire central les approvisionne-t-il ?",
+            "Avec un laboratoire central, chaque boutique commande au laboratoire, le laboratoire planifie sa production à partir de toutes les commandes, puis livre. Peu de logiciels standard gèrent bien cet enchaînement, et c'est là que le sur mesure se justifie, relié à la caisse et à la comptabilité que vous gardez."
+          ]
+        },
+        {
+          "h2": "Ce que fait Epidom pour une boulangerie",
+          "body": [
+            "Epidom est le produit de PRIONATION pour les cafés, boulangeries et restaurants. Il est parti d'un café et d'un tableur qui n'arrêtait pas de casser ; aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour. Les commandes du comptoir, du téléphone du client et des plateformes de livraison arrivent dans une seule file. Le stock est déduit par fournée pour les produits cuits à l'avance et par recette pour ce qui est préparé à la commande. Les pertes sont enregistrées, les commandes fournisseurs préparées à partir du stock, et les rapports montrent la marge par article, par service et par canal.",
+            "Le planning et les heures du personnel sont au même endroit. Ce qu'Epidom ne fait pas, comme la production d'un laboratoire qui approvisionne plusieurs boutiques, peut se construire à côté."
+          ]
+        },
+        {
+          "h2": "Comment choisir un logiciel de boulangerie",
+          "body": [
+            "Posez cinq questions avant d'acheter. Le logiciel distingue-t-il les produits cuits par fournées de ceux préparés à la commande ? Peut-on relever les invendus par produit ? Le coût de revient se met-il à jour quand un prix d'achat change ? Peut-on exporter les ventes et le stock ? Et les comptes sont-ils à votre nom ?",
+            "Si votre boulangerie a une façon de travailler qu'aucun logiciel ne suit, un Blueprint Sprint montre en deux semaines, pour 300 €, à quoi ressemblerait le vôtre, avec une démo à tester sur vos propres produits."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quel logiciel de gestion pour une boulangerie ?",
+          "a": "Un logiciel qui relie la caisse, les fournées, le stock de matières premières et la marge par produit. La caisse seule ne suffit pas, car il faut aussi suivre la production et les invendus. Vérifiez qu'il distingue les produits cuits par fournées de ceux préparés à la commande."
+        },
+        {
+          "q": "Comment réduire les invendus en boulangerie ?",
+          "a": "Relevez les invendus par produit chaque soir, et décidez des quantités du lendemain à partir des ventes du même jour de la semaine sur les semaines précédentes. Les produits qui reviennent trop souvent apparaissent vite, et leurs fournées se réduisent."
+        },
+        {
+          "q": "Un logiciel peut-il prévoir la production du jour ?",
+          "a": "Il peut proposer des quantités à partir des ventes passées et des invendus, produit par produit. La décision reste au boulanger, qui connaît ce que le logiciel ignore : la météo, un événement dans le quartier, une commande spéciale."
+        },
+        {
+          "q": "Faut-il un logiciel différent pour plusieurs boutiques et un laboratoire ?",
+          "a": "Souvent, oui. Le circuit commande des boutiques, production du laboratoire, livraison est rarement bien couvert par un logiciel standard. C'est la partie qui se construit sur mesure, reliée à la caisse et à la comptabilité existantes."
         }
       ]
     },

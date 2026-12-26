@@ -7,9 +7,17 @@ import { buildContentMetadata, getRelatedLinks } from "@/lib/content/meta";
 import { ContentHeader } from "@/components/content/ContentHeader";
 import { ContentArticle } from "@/components/content/ContentArticle";
 import { SheetCheck } from "@/components/content/widgets/SheetCheck";
+import { ErpQuoteCheck } from "@/components/content/widgets/ErpQuoteCheck";
 import { SiteFooter } from "@/components/sections/SiteFooter";
 
 const SECTION = "guides" as const;
+
+// Interactive tools shown under a guide's sections (client components).
+function guideWidget(slug: string, locale: string) {
+  if (slug === "turn-excel-spreadsheet-into-web-app") return <SheetCheck locale={locale} />;
+  if (slug === "erp-cost-for-small-business") return <ErpQuoteCheck locale={locale} />;
+  return undefined;
+}
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -40,7 +48,7 @@ export default async function Page({
   return (
     <>
       <ContentHeader />
-      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} widget={slug === "turn-excel-spreadsheet-into-web-app" ? <SheetCheck locale={locale} /> : undefined} />
+      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} widget={guideWidget(slug, locale)} />
       <SiteFooter />
     </>
   );

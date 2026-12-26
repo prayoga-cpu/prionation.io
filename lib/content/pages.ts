@@ -636,10 +636,10 @@ export const pages: PageMeta[] = [
     slug: "erp-cost-for-small-business",
     section: "guides",
     status: "published",
-    seoTitle: "What does an ERP really cost? The 6 items on the bill · PRIONATION",
+    seoTitle: "ERP pricing: published plans and the 6 real costs of an ERP · PRIONATION",
     metaDescription:
       "Subscription, setup, data, training, connections and changes after launch: what an ERP costs a small business, and the questions that make a quote complete.",
-    ogTitle: "What does an ERP really cost? The 6 items on the bill · PRIONATION",
+    ogTitle: "ERP pricing: published plans and the 6 real costs of an ERP · PRIONATION",
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-14",
@@ -704,7 +704,33 @@ export const pages: PageMeta[] = [
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: ["café restaurant POS stock software", "logiciel caisse stock restaurant", "aplikasi kasir stok HPP kafe"],
-    interlinkTo: ["/showcases/epidom", "/guides/custom-business-management-software", "/guides/turn-excel-spreadsheet-into-web-app"],
+    interlinkTo: [
+      "/showcases/epidom",
+      "/guides/bakery-management-software",
+      "/guides/custom-business-management-software",
+      "/guides/turn-excel-spreadsheet-into-web-app",
+    ],
+  },
+  {
+    slug: "bakery-management-software",
+    section: "guides",
+    status: "published",
+    seoTitle: "Bakery management software: production, margin and stock · PRIONATION",
+    metaDescription:
+      "Batches, unsold items, product costs, ingredient stock and the till: what a bakery needs from its management software, and when part of it should be built for you.",
+    ogTitle: "Bakery management software: production, margin and stock · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-26",
+    updatedAt: "2026-12-26",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["bakery management software", "logiciel gestion boulangerie", "aplikasi toko roti"],
+    interlinkTo: [
+      "/guides/cafe-bakery-restaurant-software",
+      "/showcases/epidom",
+      "/guides/custom-business-management-software",
+    ],
   },
 
   // ── INTELLIGENCE ──────────────────────────────────────────────────────────

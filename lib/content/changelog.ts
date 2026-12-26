@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.9";
+export const CURRENT_VERSION = "3.31.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.31.0",
+    bump: "minor",
+    date: "2026-12-26",
+    title: "A bakery software guide, an ERP quote calculator, and published ERP prices with their source",
+    items: [
+      "New guide in English, French and Indonesian: bakery management software. It covers planning batches, the cost of a product, unsold items and waste, and one shop versus several shops or a central kitchen, and it lists what Epidom, our own bakery and café software, does for a bakery. The café guide and the management software guide now link to it.",
+      "The ERP cost guide becomes an ERP pricing guide. A new table lists the prices the platforms publish, with the date they were read and each vendor's pricing page in the sources: Microsoft Dynamics 365 Business Central and Odoo in every language, EBP in French, and Accurate and Jurnal in Indonesian. For vendors without a public price, it lists what to ask for in writing. A new question answers what an ERP costs per user and per month.",
+      "New on the ERP pricing guide: a calculator that compares two ERP quotes over three years. The visitor types what each quote says for the subscription, setup, data transfer, training, connections and yearly changes. It shows the three-year total of each quote and the items each one leaves out, which are the questions to ask the vendor. Nothing is pre-filled, sent or saved. On phones it follows the site's mobile standard: 16 px inputs so iOS does not zoom, 12 px card padding and compact rows.",
+      "The delivery software guide gets four sections: optimising routes versus connecting to a route tool, delivery notes and proof of delivery, an off-the-shelf TMS versus custom software, and what sets the price. Three new questions come with them.",
+      "The management software guide gets a comparison of custom business software, an ERP and SaaS tools, two worked examples (resource planning and project invoicing) and a new question.",
+      "The Indonesian guides use the words people search for: “jasa pembuatan aplikasi custom” on the custom software guide and “jasa pembuatan aplikasi Excel” on the Excel guide.",
+    ],
+  },
   {
     version: "3.30.9",
     bump: "patch",

@@ -96,6 +96,14 @@ export const INTERLINKS: Interlink[] = [
     },
   },
   {
+    href: "/guides/bakery-management-software",
+    phrases: {
+      en: ["bakery management software"],
+      fr: ["logiciel de gestion pour boulangerie"],
+      id: ["aplikasi manajemen toko roti"],
+    },
+  },
+  {
     href: "/guides/custom-software-for-small-business",
     phrases: {
       en: ["custom software for a small business"],

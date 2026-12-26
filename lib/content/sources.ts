@@ -118,6 +118,55 @@ const ODOO_PRICING: Source = {
   mention: "Odoo",
 };
 
+// Published ERP and accounting prices, read on each vendor's own pricing page on
+// 2026-12-26. Microsoft: "$80.00 user/month, paid yearly" (Essentials), Premium
+// $110.00 on the US page; "69,30 € HT utilisateur/mois, paiement annuel" and
+// Premium 95,30 € HT on the French page; prices "may not be reflective of actual
+// list price due to currency, country, and regional variant factors".
+const BC_PRICING_US: Source = {
+  title: "Dynamics 365 Business Central pricing",
+  publisher: "Microsoft",
+  url: "https://www.microsoft.com/en-us/dynamics-365/products/business-central/pricing",
+  mention: "Business Central",
+  locales: ["en", "id"],
+};
+const BC_PRICING_FR: Source = {
+  title: "Tarifs de Dynamics 365 Business Central",
+  publisher: "Microsoft",
+  url: "https://www.microsoft.com/fr-fr/dynamics-365/products/business-central/pricing",
+  mention: "Business Central",
+  locales: ["fr"],
+};
+// "À partir de 45,83€ HT / mois" (Gestion Commerciale ACTIV), PRO from 85 €,
+// ELITE "Sur devis". EBP Gestion Commerciale is commercial management and
+// invoicing software, not a full ERP; the guide's table labels it that way.
+const EBP_PRICING: Source = {
+  title: "Logiciel de facturation et gestion commerciale",
+  publisher: "EBP",
+  url: "https://www.ebp.com/logiciel-facturation/",
+  mention: "EBP",
+  locales: ["fr"],
+};
+// "Rp 333,000 /bulan" (Paket Dasar Accurate: 1 data usaha, 1 user), "Harga sudah
+// termasuk PPN 11%"; add-ons such as Manufaktur Rp 2,22 Juta and POS Rp 222.000
+// per month.
+const ACCURATE_PRICING: Source = {
+  title: "Harga Accurate Online",
+  publisher: "Accurate",
+  url: "https://accurate.id/harga/",
+  mention: "Accurate",
+  locales: ["id"],
+};
+// Essentials Rp399.000 (3 users) and Plus Rp899.000 (5 users) list prices, with
+// lower first-contract prices shown beside them; Jurnal 360 "Diskusi dengan kami".
+const JURNAL_PRICING: Source = {
+  title: "Harga Jurnal",
+  publisher: "Mekari Jurnal",
+  url: "https://www.jurnal.id/id/harga/",
+  mention: "Jurnal",
+  locales: ["id"],
+};
+
 // "78 % ont des projets numériques pour 2026-2027"; "La réforme de la
 // facturation électronique arrive en tête de leurs priorités (39 %)", then buying
 // software 26 %. Survey of "plus 9 000 entreprises", published 28 September 2026
@@ -139,7 +188,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-operations-system-cost": [CLUTCH_PRICING, KOLONELL_COST, CODEUR_RATES],
   "guides/custom-software-development-steps": [CLUTCH_PRICING, KOLONELL_COST],
   "guides/fixed-price-vs-hourly-custom-software": [CLUTCH_PRICING, CODEUR_RATES],
-  "guides/erp-cost-for-small-business": [ODOO_PRICING],
+  "guides/erp-cost-for-small-business": [ODOO_PRICING, BC_PRICING_US, BC_PRICING_FR, EBP_PRICING, ACCURATE_PRICING, JURNAL_PRICING],
   "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP, FRANCE_NUM_2026],
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
   "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],
