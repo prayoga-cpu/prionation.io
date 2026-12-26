@@ -44,6 +44,13 @@ const nextConfig: NextConfig = {
       // how we work, which the Blueprint Sprint page now covers.
       { source: `/${L}/methodology/:path*`, destination: "/:locale/blueprint-sprint", permanent: true },
       { source: "/methodology/:path*", destination: "/en/blueprint-sprint", permanent: true },
+      // Content URLs without a locale went through next-intl's temporary (307)
+      // locale redirect, so Google kept them as separate URLs (60 impressions
+      // on /guides/replace-excel-with-web-app by 2026-12-24). They point
+      // permanently at the English page, the same page x-default names. Kept
+      // last so the specific redirects above win.
+      { source: "/:section(guides|showcases|frameworks|intelligence)/:slug", destination: "/en/:section/:slug", permanent: true },
+      { source: "/:section(guides|showcases|frameworks|intelligence)", destination: "/en/:section", permanent: true },
     ];
   },
   async headers() {

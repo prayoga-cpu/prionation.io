@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.30.8";
+export const CURRENT_VERSION = "3.30.9";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.30.9",
+    bump: "patch",
+    date: "2026-12-26",
+    title: "Guides that reach page 2 get clearer titles and links from related guides; one French duplicate removed",
+    items: [
+      "Two French guides were both aiming at “ERP sur mesure”, so neither ranked well. The ERP guide now answers a different question, “ERP pour PME : faut-il un ERP, et comment le choisir ?”, with a new section on what changes between a very small and a medium business and two new questions. It sends readers looking for a custom ERP to the dedicated guide. The English and Indonesian versions get the same new question.",
+      "The French delivery, café and management software guides and the Indonesian custom software guide have titles and descriptions that start with the words people search for, kept short enough not to be cut in results.",
+      "The delivery, management software, café, steps and custom software guides each get a link from three or four related guides in English, French and Indonesian. Each link is written into the text, where before most had at most one sidebar link.",
+      "The French café guide answers two questions buyers ask word for word: what equipment and software a small bakery-café needs, and which till and stock system suits a bakery that also serves coffee and meals.",
+      "The French ERP guide cites the 2026 France Num barometer from the Direction générale des Entreprises: the e-invoicing reform tops small firms' digital priorities (39 %), ahead of buying software (26 %). A source can now be listed in only the languages whose text cites it.",
+      "Guide, case study and section addresses without a language now redirect permanently to the English page. Before, Google kept some of them as separate pages because the redirect was temporary.",
+    ],
+  },
   {
     version: "3.30.8",
     bump: "patch",

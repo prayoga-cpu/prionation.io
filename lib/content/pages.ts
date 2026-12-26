@@ -458,6 +458,7 @@ export const pages: PageMeta[] = [
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/guides/scope-system-to-replace-spreadsheets",
       "/showcases/expeditop",
+      "/guides/custom-delivery-transport-software",
     ],
   },
   {
@@ -486,6 +487,8 @@ export const pages: PageMeta[] = [
       "/guides/custom-operations-system-cost",
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/showcases/epidom",
+      "/guides/cafe-bakery-restaurant-software",
+      "/guides/custom-delivery-transport-software",
     ],
   },
 
@@ -545,10 +548,10 @@ export const pages: PageMeta[] = [
     slug: "erp-or-custom-software-for-small-business",
     section: "guides",
     status: "published",
-    seoTitle: "Do you need an ERP? Signs it fits, and signs it won't · PRIONATION",
+    seoTitle: "ERP for a small business: do you need one, and which kind? · PRIONATION",
     metaDescription:
       "What an ERP is, the signs a business of 20 to 200 people needs one, the signs it will not fit, and the questions to ask before you buy.",
-    ogTitle: "Do you need an ERP? Signs it fits, and signs it won't · PRIONATION",
+    ogTitle: "ERP for a small business: do you need one, and which kind? · PRIONATION",
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-03",
@@ -604,7 +607,12 @@ export const pages: PageMeta[] = [
     changeFreq: "monthly",
     tier1Keywords: ["custom ERP for small business", "ERP sur mesure PME", "ERP custom perusahaan"],
     interlinkTo: [
-      "/guides/erp-cost-for-small-business","/guides/erp-or-custom-software-for-small-business", "/guides/custom-operations-system-cost", "/showcases/epidom"],
+      "/guides/erp-cost-for-small-business",
+      "/guides/erp-or-custom-software-for-small-business",
+      "/guides/custom-operations-system-cost",
+      "/showcases/epidom",
+      "/guides/custom-business-management-software",
+    ],
   },
   {
     slug: "replace-excel-with-web-app",
@@ -656,7 +664,13 @@ export const pages: PageMeta[] = [
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: ["custom business management software", "logiciel de gestion sur mesure", "aplikasi manajemen bisnis custom"],
-    interlinkTo: ["/guides/custom-erp-for-small-business", "/guides/custom-software-development-steps", "/showcases/epidom"],
+    interlinkTo: [
+      "/guides/custom-erp-for-small-business",
+      "/guides/custom-software-development-steps",
+      "/showcases/epidom",
+      "/guides/cafe-bakery-restaurant-software",
+      "/guides/custom-delivery-transport-software",
+    ],
   },
   {
     slug: "custom-delivery-transport-software",

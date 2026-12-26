@@ -60,4 +60,47 @@ export const INTERLINKS: Interlink[] = [
     href: "/guides/erp-cost-for-small-business",
     phrases: { en: ["cost of an ERP"], fr: ["coût d'un ERP"], id: ["biaya ERP"] },
   },
+  // v3.30.9: anchors for the guides closest to page 1 in Search Console
+  // (positions 13–27 on 2026-12-24). Each phrase is written into 3–4 related
+  // guides so the target gets in-text links, not only sidebar links.
+  {
+    href: "/guides/custom-delivery-transport-software",
+    phrases: {
+      en: ["software for a delivery or transport business"],
+      fr: ["logiciel de livraison"],
+      id: ["software pengiriman"],
+    },
+  },
+  {
+    href: "/guides/custom-business-management-software",
+    phrases: {
+      en: ["custom business management software"],
+      fr: ["logiciel de gestion sur mesure"],
+      id: ["aplikasi manajemen bisnis custom"],
+    },
+  },
+  {
+    href: "/guides/cafe-bakery-restaurant-software",
+    phrases: {
+      en: ["software for a café or restaurant"],
+      fr: ["logiciel pour un café ou un restaurant"],
+      id: ["aplikasi kasir dan stok untuk kafe"],
+    },
+  },
+  {
+    href: "/guides/custom-software-development-steps",
+    phrases: {
+      en: ["steps of a custom software project"],
+      fr: ["étapes de la création d'un logiciel sur mesure"],
+      id: ["tahapan pembuatan software custom"],
+    },
+  },
+  {
+    href: "/guides/custom-software-for-small-business",
+    phrases: {
+      en: ["custom software for a small business"],
+      fr: ["logiciel sur mesure pour une PME"],
+      id: ["jasa pembuatan software custom"],
+    },
+  },
 ];

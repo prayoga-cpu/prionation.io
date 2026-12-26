@@ -485,7 +485,7 @@ export const pagesId: LocalePages = {
           "body": [
             "Ini tiga cara yang biasa dipakai pemilik bisnis untuk menyelesaikan masalahnya, dan pola biayanya berbeda-beda. Menambah staf admin berarti gaji setiap bulan, dan kesalahan karena mengetik data yang sama dua kali tetap ada. Aplikasi siap pakai berarti biaya bulanan, sering kali per pengguna, yang naik seiring tim Anda bertambah. Sistem custom lebih mahal di awal dan lebih murah untuk dijalankan.",
             "Aplikasi siap pakai adalah pilihan yang tepat jika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi adalah contoh yang baik: beli saja. Sistem custom sepadan dengan biayanya jika cara kerja Anda adalah hal yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim Anda mencari jalan memutar. Saat itu terjadi, tim diam-diam kembali ke Excel dan Anda membayar dua-duanya.",
-            "Sistem custom juga tidak harus mengganti semuanya. Versi pertama yang baik mempertahankan tool yang sudah berjalan baik, misalnya tool akuntansi Anda, dan terhubung ke tool itu."
+            "Sistem custom juga tidak harus mengganti semuanya. Versi pertama yang baik mempertahankan tool yang sudah berjalan baik, misalnya tool akuntansi Anda, dan terhubung ke tool itu. Kapan jasa pembuatan software custom layak dipakai, dan cara memilihnya, dibahas di panduan terpisah."
           ]
         },
         {
@@ -493,7 +493,7 @@ export const pagesId: LocalePages = {
           "body": [
             "Siapa pun yang memberi Anda harga tetap setelah satu kali panggilan sedang menebak. Mereka belum melihat data Anda, belum mencoba menghubungkan tool Anda, dan belum tahu aturan mana yang punya pengecualian. Tebakan itu sudah ditambah margin besar untuk hal yang belum mereka ketahui, atau harganya akan berubah begitu pekerjaan dimulai.",
             "Inilah alasan Blueprint Sprint ada. Di minggu pertama, kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba. Harga tetap untuk MVP Launch didasarkan pada itu, jadi tidak ada kejutan.",
-            "Sprint ini seharga €300, dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan. Jika Anda berhenti, blueprint, roadmap, dan demo tetap milik Anda. Saat ini 62% Blueprint Sprint berlanjut menjadi MVP Launch."
+            "Sprint ini seharga €300, dibayar setengah di awal dan setengah saat demo siap. €300 itu dipotong dari biaya MVP Anda jika Anda melanjutkan. Jika Anda berhenti, blueprint, roadmap, dan demo tetap milik Anda. Saat ini 62% Blueprint Sprint berlanjut menjadi MVP Launch. Posisi demo di antara tahapan pembuatan software custom dijelaskan di panduan tahapan kami."
           ]
         },
         {
@@ -843,7 +843,7 @@ export const pagesId: LocalePages = {
           h2: "Apa yang dilakukan Expeditop",
           body: [
             "Expeditop adalah marketplace transportasi di Prancis: orang memposting barang atau pindahan rumah dan pengangkut terverifikasi mengirim harganya. Awalnya berjalan di Airtable dan n8n. Itu berfungsi, tetapi lambat diubah dan sulit dikembangkan.",
-            "PRIONATION membangun platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI, dan merilis sekitar 70 pembaruan antara 23 September dan 26 November 2026. Kisah lengkapnya, termasuk apa yang sengaja ditinggalkan, ada di halaman studi kasus Expeditop.",
+            "PRIONATION membangun platformnya sendiri, dengan pembayaran Stripe dan formulir permintaan berbantuan AI, dan merilis sekitar 70 pembaruan antara 23 September dan 26 November 2026. Kisah lengkapnya, termasuk apa yang sengaja ditinggalkan, ada di halaman studi kasus Expeditop. Di luar proses pindahnya, panduan kami mendaftar apa yang harus ditangani software pengiriman.",
           ],
         },
         {
@@ -881,7 +881,7 @@ export const pagesId: LocalePages = {
 
     "custom-software-for-small-business": {
       "navLabel": "Software custom untuk bisnis",
-      "seoTitle": "Jasa pembuatan software custom perusahaan: kapan layak & cara memilih · PRIONATION",
+      "seoTitle": "Jasa pembuatan software custom: kapan layak dan cara memilih · PRIONATION",
       "metaDescription": "Kapan software custom layak untuk perusahaan, bedanya dengan aplikasi siap pakai, kelebihan dan kekurangannya, dan 7 pertanyaan sebelum memilih jasa pembuatan software.",
       "badge": "Panduan · Memulai",
       "tldr": "Software custom untuk bisnis 20 sampai 200 orang adalah sistem yang dibangun di sekitar cara Anda sudah bekerja: satu tempat untuk pesanan, stok, pekerjaan, staf, dan laporan, sebagai pengganti spreadsheet dan terlalu banyak tool. Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda. Pengerjaannya harus bertahap sehingga Anda bisa berhenti kapan saja, dengan kode dan akun diserahkan kepada Anda. Di PRIONATION tahapannya adalah Blueprint Sprint dua minggu seharga €300, MVP Launch satu bulan dengan harga tetap yang diberikan setelah demo, dan tahap Development Partner yang opsional.",
@@ -910,7 +910,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Software custom vs aplikasi siap pakai",
           "body": [
-            "Bedanya bukan soal kualitas, melainkan cara kerja siapa yang diikuti software itu."
+            "Bedanya bukan soal kualitas, melainkan cara kerja siapa yang diikuti software itu. Untuk sisi manajemen bisnis (pesanan, jadwal, stok), panduan kami tentang aplikasi manajemen bisnis custom menunjukkan pekerjaan mana yang dibangun dan mana yang dibeli."
           ],
           "table": {
             "head": [
@@ -993,7 +993,7 @@ export const pagesId: LocalePages = {
           "h2": "Cara kerjanya dengan PRIONATION",
           "body": [
             "Pekerjaan berjalan dalam tiga tahap, dan Anda bisa berhenti setelah tahap mana pun. Blueprint Sprint berlangsung dua minggu dan berbiaya €300: blueprint, roadmap, dan demo yang berfungsi. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo. Tahap Development Partner berjalan tiga sampai enam bulan dan ditagih bulanan, untuk dukungan dan fitur baru.",
-            "Darwin Prayoga memimpin setiap proyek dan tim senior di Bali yang membangunnya. Otomatisasi dan AI mengerjakan pekerjaan yang berulang."
+            "Darwin Prayoga memimpin setiap proyek dan tim senior di Bali yang membangunnya. Otomatisasi dan AI mengerjakan pekerjaan yang berulang. Versi umumnya, apa yang Anda lakukan dan terima di setiap tahapan pembuatan software custom, ada di panduan tahapan kami."
           ]
         },
         {
@@ -1053,7 +1053,7 @@ export const pagesId: LocalePages = {
           "h2": "Contoh per jenis bisnis",
           "body": [
             "Bentuk software custom berbeda di setiap bisnis. Distributor atau grosir melacak pesanan dari chat WhatsApp pertama sampai pengiriman dan faktur, dengan stok per gudang. Grup kafe atau restoran menjalankan kasir dengan pembayaran QRIS, stok per resep, dan jadwal staf di beberapa outlet. Perusahaan jasa lapangan menjadwalkan pekerjaan, mengirim jadwal harian ke teknisi, dan mengumpulkan foto sebagai bukti kerja. Perusahaan pengiriman merencanakan rute dan mencatat bukti terima.",
-            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari. Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri. Keduanya punya halaman lengkap di studi kasus kami."
+            "Epidom bermula dari satu kafe dan spreadsheet yang terus rusak. Kini 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakai sistem kasir, stok, dan stafnya setiap hari. Expeditop, marketplace transportasi di Prancis, pindah dari Airtable dan n8n ke platformnya sendiri. Keduanya punya halaman lengkap di studi kasus kami. Untuk bisnis pengiriman, panduan kami tentang software pengiriman membahas penawaran harga, pengemudi, dan pelacakan secara rinci. Untuk usaha makanan dan minuman, panduan kami tentang aplikasi kasir dan stok untuk kafe menjelaskan kasir, stok per resep, dan margin tiap item."
           ]
         }
       ],
@@ -1250,7 +1250,7 @@ export const pagesId: LocalePages = {
           h2: "Cara kerjanya di PRIONATION",
           body: [
             "Prototipenya adalah demo yang berfungsi yang Anda dapat setelah dua minggu Blueprint Sprint, seharga €300. MVP Launch berlangsung satu bulan dengan harga tetap yang Anda dapat setelah demo itu. Biaya €300 diperhitungkan ke MVP jika Anda melanjutkan, dan jika berhenti Anda tetap memegang blueprint, roadmap, dan demo.",
-            "Setelah rilis, tahap Development Partner mencakup dukungan dan fitur baru, bulan demi bulan, selama tiga sampai enam bulan. Kode, akun, dan semua login diserahkan kepada Anda.",
+            "Setelah rilis, tahap Development Partner mencakup dukungan dan fitur baru, bulan demi bulan, selama tiga sampai enam bulan. Kode, akun, dan semua login diserahkan kepada Anda. Posisi versi pertama di antara tahapan pembuatan software custom dijelaskan di panduan tahapan kami.",
           ],
         },
       ],
@@ -1314,7 +1314,7 @@ export const pagesId: LocalePages = {
           h2: "Jalan ketiga: sistem sendiri di samping tool yang Anda pertahankan",
           body: [
             "Sistem custom tidak harus menggantikan segalanya. Versi pertama yang baik menangani pekerjaan yang khusus untuk Anda, seperti pesanan, pekerjaan lapangan, stok, atau jadwal, dan terhubung dengan tool akuntansi atau layanan pembayaran yang sudah Anda pakai.",
-            "Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, dan Anda memiliki kode, akun, dan loginnya.",
+            "Biayanya lebih besar di awal dan lebih kecil untuk dijalankan, dan Anda memiliki kode, akun, dan loginnya. Panduan kami tentang aplikasi manajemen bisnis custom membahasnya per pekerjaan: apa yang dibangun dan apa yang dibeli.",
           ],
         },
         {
@@ -1342,6 +1342,10 @@ export const pagesId: LocalePages = {
           q: "Bagaimana cara memulai?",
           a: "Dengan Blueprint Sprint: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berfungsi. Ia menunjukkan seperti apa sistem Anda sendiri di samping tool yang Anda pertahankan, sebelum Anda berkomitmen.",
         },
+        {
+          "q": "ERP apa yang cocok untuk UMKM?",
+          "a": "Yang menangani kasus Anda sendiri tanpa jalan pintas, bukan yang daftar fiturnya paling panjang. Tulis satu halaman tentang bagaimana satu pesanan atau pembelian berjalan di bisnis Anda, minta dua atau tiga vendor menunjukkan kasus itu, lalu bandingkan biayanya selama tiga tahun, termasuk pengaturan dan perubahan."
+        },
       ],
     },
 
@@ -1361,7 +1365,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Enam tahap secara ringkas",
           "body": [
-            "Setiap tahap berakhir dengan sesuatu yang bisa Anda pegang dan periksa. Jika sebuah tahap tidak menghasilkan apa pun untuk dilihat, tanyakan alasannya."
+            "Setiap tahap berakhir dengan sesuatu yang bisa Anda pegang dan periksa. Jika sebuah tahap tidak menghasilkan apa pun untuk dilihat, tanyakan alasannya. Jika Anda masih menimbang, mulailah dengan kapan jasa pembuatan software custom layak dipakai dan cara memilihnya."
           ],
           "table": {
             "head": [
@@ -1552,7 +1556,7 @@ export const pagesId: LocalePages = {
           "h2": "Bagian yang layak dibangun",
           "body": [
             "Bagian yang layak dibangun adalah pekerjaan yang membedakan bisnis Anda: bagaimana pesanan berjalan dari pesan pertama sampai pengiriman, bagaimana pekerjaan dijadwalkan, bagaimana stok dihitung di beberapa lokasi. Di sinilah tool standar memaksa orang kembali ke spreadsheet.",
-            "Sistem yang dibangun untuk pekerjaan itu, terhubung dengan tool akuntansi yang Anda pertahankan, memberi layar dan aturan Anda sendiri tanpa membuat ulang yang sudah berjalan."
+            "Sistem yang dibangun untuk pekerjaan itu, terhubung dengan tool akuntansi yang Anda pertahankan, memberi layar dan aturan Anda sendiri tanpa membuat ulang yang sudah berjalan. Pembagian yang sama berlaku untuk aplikasi manajemen bisnis custom secara umum, per pekerjaan."
           ]
         },
         {
@@ -1888,7 +1892,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Bangun atau beli, per pekerjaan",
           "body": [
-            "Kebanyakan bisnis dengan 20 sampai 200 orang berakhir dengan campuran: tool standar untuk pekerjaan umum, dan satu sistem sendiri untuk pekerjaan yang membedakan mereka."
+            "Kebanyakan bisnis dengan 20 sampai 200 orang berakhir dengan campuran: tool standar untuk pekerjaan umum, dan satu sistem sendiri untuk pekerjaan yang membedakan mereka. Khusus untuk perencanaan rute, lihat apa yang harus ditangani software pengiriman."
           ],
           "table": {
             "head": [
@@ -1959,7 +1963,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Sebuah contoh",
           "body": [
-            "Epidom, produk kami sendiri untuk kafe, toko roti, dan restoran, mengikuti pola ini. Epidom menangani pekerjaan khas usaha makanan: pesanan dari semua saluran dalam satu antrean, kasir, stok yang dipotong per resep, jadwal staf, dan laporan keuangan per item dan per shift. 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari."
+            "Epidom, produk kami sendiri untuk kafe, toko roti, dan restoran, mengikuti pola ini. Epidom menangani pekerjaan khas usaha makanan: pesanan dari semua saluran dalam satu antrean, kasir, stok yang dipotong per resep, jadwal staf, dan laporan keuangan per item dan per shift. 12 kafe, toko roti, dan restoran di Prancis dan Indonesia memakainya setiap hari. Apa yang harus ditangani aplikasi kasir dan stok untuk kafe, per pekerjaan, ada di panduan khusus kami."
           ]
         },
         {
@@ -2248,14 +2252,14 @@ export const pagesId: LocalePages = {
           body: [
             "Bangun sistem sendiri jika cara Anda menerima pesanan, mengatur pekerjaan, atau menentukan harga adalah alasan pelanggan memilih Anda, dan tidak ada aplikasi siap pakai yang mengikutinya.",
             "Bangun jika beberapa tool masing-masing memegang sebagian pekerjaan dan tim Anda menjadi penghubungnya, menyalin dari satu ke yang lain sepanjang hari.",
-            "Salah satu klien kami, marketplace transportasi Prancis Expeditop, beralih dari Airtable dan n8n ke platform miliknya sendiri, dengan sekitar 70 pembaruan dalam dua bulan. No-code adalah cara yang tepat untuk memulai, dan dari situ terlihat apa yang dibutuhkan bisnisnya sebelum apa pun dibangun.",
+            "Salah satu klien kami, marketplace transportasi Prancis Expeditop, beralih dari Airtable dan n8n ke platform miliknya sendiri, dengan sekitar 70 pembaruan dalam dua bulan. No-code adalah cara yang tepat untuk memulai, dan dari situ terlihat apa yang dibutuhkan bisnisnya sebelum apa pun dibangun. Apa yang bisa diharapkan dari jasa pembuatan software custom, dan apa yang perlu ditanyakan, dibahas di panduan tersendiri.",
           ],
         },
         {
           h2: "Anda tidak harus memilih satu saja",
           body: [
             "Hasil terbaik biasanya campuran. Pertahankan tool akuntansi, layanan pembayaran, dan aplikasi pesan yang sudah dikenal tim Anda. Bangun satu sistem untuk pekerjaan inti, lalu hubungkan dengan yang lain supaya data cukup diketik sekali.",
-            "Cara ini juga menjaga versi pertama tetap kecil. Sistem yang menangani satu pekerjaan dari awal sampai akhir dan mengirim angkanya ke tool yang sudah Anda punya bisa tayang jauh lebih cepat daripada sistem yang mencoba mengganti semuanya.",
+            "Cara ini juga menjaga versi pertama tetap kecil. Sistem yang menangani satu pekerjaan dari awal sampai akhir dan mengirim angkanya ke tool yang sudah Anda punya bisa tayang jauh lebih cepat daripada sistem yang mencoba mengganti semuanya. Panduan kami tentang aplikasi manajemen bisnis custom menunjukkan pembagian yang umum, per pekerjaan.",
           ],
         },
         {
@@ -2385,7 +2389,7 @@ export const pagesId: LocalePages = {
           h2: "Pelajaran yang dapat dialihkan",
           body: [
             "Menjalankan produk sendiri mengubah cara kami membangun untuk klien. Setiap proyek yang dicakup PRIONATION mendapat manfaat dari masalah yang harganya sudah dibayar di Epidom: penjualan yang harus bertahan saat koneksi putus, stok yang harus cocok dengan kasir, jurnal yang diwajibkan hukum pajak, empat bahasa yang dijaga tetap selaras, dan AI yang menyentuh data bisnis nyata tanpa dipercaya secara buta.",
-            "Pelajaran khusus dari konektor Claude adalah bahwa pekerjaan yang menarik bukanlah modelnya. Pekerjaan itu ada pada model izin, pratinjau, pembatalan, dan jejak audit di sekelilingnya. AI yang bisa mengubah menu hanya berguna jika pemiliknya bisa melihat apa yang akan dilakukannya, menolaknya, dan menariknya kembali.",
+            "Pelajaran khusus dari konektor Claude adalah bahwa pekerjaan yang menarik bukanlah modelnya. Pekerjaan itu ada pada model izin, pratinjau, pembatalan, dan jejak audit di sekelilingnya. AI yang bisa mengubah menu hanya berguna jika pemiliknya bisa melihat apa yang akan dilakukannya, menolaknya, dan menariknya kembali. Panduan kami tentang aplikasi kasir dan stok untuk kafe mengubahnya menjadi daftar yang bisa dipakai pemilik mana pun.",
           ],
         },
       ],
@@ -2517,7 +2521,7 @@ export const pagesId: LocalePages = {
           h2: "Pelajaran yang dapat dialihkan",
           body: [
             "Dua produk yang melayani dua sisi dari transaksi yang sama sebaiknya berbagi satu tulang punggung, bukan sekadar sebuah integrasi. Di sini tulang punggungnya adalah satu catatan penawaran harga, satu layanan penetapan harga, dan satu alur pelacakan; aplikasi pembeli, marketplace, dan konsol operator adalah tampilan di atasnya.",
-            "AI ditempatkan di titik tempat seseorang sebelumnya melakukan transkripsi yang lambat dan rawan kesalahan — faktur lelang, atau deskripsi sofa dari seorang pelanggan. Ia melaporkan apa yang dipahaminya, seseorang mengonfirmasinya, dan funnel tetap berjalan ketika ia gagal. Itu biasanya bentuk yang tepat untuk fitur AI pertama di bisnis operasional: sempit, dapat diperiksa, dan tak pernah sendirian di jalur kritis.",
+            "AI ditempatkan di titik tempat seseorang sebelumnya melakukan transkripsi yang lambat dan rawan kesalahan — faktur lelang, atau deskripsi sofa dari seorang pelanggan. Ia melaporkan apa yang dipahaminya, seseorang mengonfirmasinya, dan funnel tetap berjalan ketika ia gagal. Itu biasanya bentuk yang tepat untuk fitur AI pertama di bisnis operasional: sempit, dapat diperiksa, dan tak pernah sendirian di jalur kritis. Versi umumnya kami tulis sebagai panduan: apa yang harus ditangani software pengiriman, dan apa yang diserahkan ke tool khusus.",
           ],
         },
       ],

@@ -485,7 +485,7 @@ export const pagesFr: LocalePages = {
           "body": [
             "Ce sont les trois solutions que les dirigeants choisissent le plus souvent, et chacune coûte d'une manière différente. Recruter plus d'administratifs, c'est un salaire chaque mois, et les erreurs dues à la double saisie des mêmes données restent. Un logiciel standard, c'est un abonnement mensuel, souvent par utilisateur, qui grossit avec votre équipe. Un système sur mesure coûte plus cher au départ et moins cher à faire tourner.",
             "Un logiciel standard est le bon choix quand votre façon de faire est la même que celle de tout le monde. La paie et la comptabilité sont de bons exemples : achetez-les. Un système sur mesure se justifie quand votre façon de travailler est ce qui distingue votre entreprise, et que chaque logiciel tout prêt oblige votre équipe à le contourner. Dans ce cas, l'équipe retourne discrètement sur Excel et vous payez les deux.",
-            "Un système sur mesure n'a pas non plus à tout remplacer. Une bonne première version garde les outils qui marchent, comme votre outil de comptabilité, et s'y connecte."
+            "Un système sur mesure n'a pas non plus à tout remplacer. Une bonne première version garde les outils qui marchent, comme votre outil de comptabilité, et s'y connecte. Savoir si un logiciel sur mesure pour une PME vaut le coup est le sujet d'un guide à part."
           ]
         },
         {
@@ -493,7 +493,7 @@ export const pagesFr: LocalePages = {
           "body": [
             "Celui qui vous donne un prix fixe après un seul appel devine. Il n'a pas vu vos données, il n'a pas essayé de se connecter à vos outils, et il ne sait pas encore lesquelles de vos règles ont des exceptions. Soit son chiffre inclut une grosse marge pour tout ce qu'il ignore, soit le prix changera une fois le travail commencé.",
             "C'est la raison d'être du Blueprint Sprint. La première semaine, nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Le prix fixe du MVP Launch s'appuie sur cela, donc sans surprise.",
-            "Le sprint coûte 300 € : la moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez. Si vous arrêtez, vous gardez le plan, la feuille de route et la démo. Aujourd'hui, 62 % des Blueprint Sprints deviennent un MVP Launch."
+            "Le sprint coûte 300 € : la moitié au départ, l'autre moitié quand la démo est prête. Les 300 € sont déduits de votre MVP si vous continuez. Si vous arrêtez, vous gardez le plan, la feuille de route et la démo. Aujourd'hui, 62 % des Blueprint Sprints deviennent un MVP Launch. La place de la démo parmi les étapes de la création d'un logiciel sur mesure est détaillée dans notre guide des étapes."
           ]
         },
         {
@@ -847,7 +847,7 @@ export const pagesFr: LocalePages = {
           h2: "Ce qu'a fait Expeditop",
           body: [
             "Expeditop est une place de marché française de transport : on y publie un objet ou un déménagement et des transporteurs vérifiés envoient leur prix. Elle tournait sur Airtable et n8n. Cela fonctionnait, mais c'était lent à faire évoluer et difficile à faire grandir.",
-            "PRIONATION a construit sa propre plateforme, avec des paiements Stripe et un formulaire de demande assisté par IA, et a livré environ 70 mises à jour entre le 23 septembre et le 26 novembre 2026. Toute l'histoire, y compris ce qui a été volontairement laissé de côté, est sur la page d'étude de cas Expeditop.",
+            "PRIONATION a construit sa propre plateforme, avec des paiements Stripe et un formulaire de demande assisté par IA, et a livré environ 70 mises à jour entre le 23 septembre et le 26 novembre 2026. Toute l'histoire, y compris ce qui a été volontairement laissé de côté, est sur la page d'étude de cas Expeditop. Au-delà de la migration, notre guide liste ce qu'un logiciel de livraison doit gérer.",
           ],
         },
         {
@@ -914,7 +914,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Logiciel sur mesure ou logiciel standard : les différences",
           "body": [
-            "La différence n'est pas la qualité : c'est la façon de travailler que le logiciel suit."
+            "La différence n'est pas la qualité : c'est la façon de travailler que le logiciel suit. Pour la gestion de l'entreprise (commandes, planning, stock), notre guide du logiciel de gestion sur mesure indique quelles tâches construire et lesquelles acheter."
           ],
           "table": {
             "head": [
@@ -997,7 +997,7 @@ export const pagesFr: LocalePages = {
           "h2": "Comment cela se passe avec PRIONATION",
           "body": [
             "Le travail se fait en trois étapes, et vous pouvez vous arrêter après chacune. Le Blueprint Sprint dure deux semaines et coûte 300 € : un plan, une feuille de route et une démo fonctionnelle. Le MVP Launch dure un mois à un prix fixe que vous obtenez après la démo. L'étape Development Partner dure de trois à six mois, facturée au mois, pour le support et les nouvelles fonctions.",
-            "Darwin Prayoga dirige chaque projet et une équipe senior à Bali le construit. L'automatisation et l'IA font le travail répétitif."
+            "Darwin Prayoga dirige chaque projet et une équipe senior à Bali le construit. L'automatisation et l'IA font le travail répétitif. La version générale, ce que vous faites et recevez à chacune des étapes de la création d'un logiciel sur mesure, est dans notre guide des étapes."
           ]
         },
         {
@@ -1057,7 +1057,7 @@ export const pagesFr: LocalePages = {
           "h2": "Exemples par type d'entreprise",
           "body": [
             "Un logiciel sur mesure ne ressemble pas au même outil d'une entreprise à l'autre. Un distributeur suit les commandes du premier message à la livraison et à la facture, avec le stock par entrepôt. Un groupe de cafés ou de restaurants gère la caisse, le stock par recette et les plannings sur plusieurs sites. Une entreprise d'interventions planifie les chantiers, envoie leur journée aux techniciens et récupère des photos comme preuve du travail fait. Un transporteur planifie les tournées et enregistre les preuves de livraison.",
-            "Epidom est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour. Expeditop, une place de marché française de transport, a quitté Airtable et n8n pour sa propre plateforme. Les deux ont une page complète dans nos études de cas."
+            "Epidom est parti d'un café et d'un tableur qui n'arrêtait pas de casser. Aujourd'hui, 12 cafés, boulangeries et restaurants en France et en Indonésie utilisent son système de caisse, de stock et de personnel chaque jour. Expeditop, une place de marché française de transport, a quitté Airtable et n8n pour sa propre plateforme. Les deux ont une page complète dans nos études de cas. Pour une entreprise de transport, notre guide du logiciel de livraison détaille les devis, les chauffeurs et le suivi. Pour la restauration, notre guide du logiciel pour un café ou un restaurant explique la caisse, le stock par recette et la marge de chaque article."
           ]
         }
       ],
@@ -1250,7 +1250,7 @@ export const pagesFr: LocalePages = {
           h2: "Comment cela se passe chez PRIONATION",
           body: [
             "Le prototype est la démo fonctionnelle obtenue après deux semaines de Blueprint Sprint, pour 300 €. Le MVP Launch dure un mois à un prix fixe que vous obtenez après cette démo. Les 300 € sont déduits du MVP si vous continuez, et si vous vous arrêtez vous gardez le plan, la feuille de route et la démo.",
-            "Après le lancement, l'étape Development Partner couvre le support et les nouvelles fonctions, mois par mois, pendant trois à six mois. Votre code, vos comptes et tous les accès vous sont remis.",
+            "Après le lancement, l'étape Development Partner couvre le support et les nouvelles fonctions, mois par mois, pendant trois à six mois. Votre code, vos comptes et tous les accès vous sont remis. La place de la première version parmi les étapes de la création d'un logiciel sur mesure est décrite dans notre guide des étapes.",
           ],
         },
       ],
@@ -1276,13 +1276,13 @@ export const pagesFr: LocalePages = {
 
 
     "erp-or-custom-software-for-small-business": {
-      navLabel: "ERP ou sur mesure",
-      seoTitle: "ERP ou logiciel sur mesure pour une PME : comment choisir ? · PRIONATION",
+      navLabel: "ERP pour PME",
+      seoTitle: "ERP pour PME : faut-il un ERP, et comment le choisir ? · PRIONATION",
       metaDescription:
-        "Ce qu'est un ERP, les signes qu'une entreprise de 20 à 200 personnes en a besoin, les signes qu'il ne conviendra pas, et les questions à poser avant d'acheter.",
+        "Quand une PME a besoin d'un ERP, quand il ne conviendra pas, comment le choisir sur vos propres processus, et les questions à poser avant d'acheter.",
       badge: "Guide · ERP",
       tldr: "Un ERP est un système tout fait qui gère ensemble plusieurs tâches de gestion, comme la comptabilité, le stock, les achats et les commandes. Il convient quand votre façon de travailler est proche de la façon standard pour laquelle il a été conçu. Il convient mal quand votre équipe le contourne avec des tableurs. Dans ce cas, un système construit pour votre propre processus, relié à l'outil de comptabilité que vous utilisez déjà, peut être un meilleur choix que de plier votre entreprise à un gros ERP. Selon Eurostat, 41 % des petites entreprises de l'UE utilisaient un ERP en 2025, contre 89 % des grandes.",
-      h1: "Faut-il un ERP ? ERP ou logiciel sur mesure pour une entreprise de 20 à 200 personnes",
+      h1: "ERP pour PME : faut-il un ERP, et comment choisir le bon ?",
       intro: [
         "Beaucoup de dirigeants qui dépassent leurs tableurs s'entendent dire qu'il leur faut un ERP. Parfois c'est vrai. Parfois il leur faut quelque chose de plus petit, construit autour de leur façon de travailler. Ce guide vous aide à distinguer.",
         "Nous construisons des systèmes sur mesure, et nous disons clairement quand un ERP standard est la meilleure réponse.",
@@ -1311,24 +1311,25 @@ export const pagesFr: LocalePages = {
           ],
         },
         {
+          "h2": "ERP pour TPE, ERP pour PME : ce qui change avec la taille",
+          "body": [
+            "En dessous d'une dizaine de personnes, un outil de comptabilité et de facturation, complété par deux ou trois applications, couvre presque toujours le besoin. Un ERP y ajoute surtout de l'abonnement et du paramétrage.",
+            "La question se pose vraiment entre 20 et 200 personnes : plusieurs services saisissent les mêmes données, le stock ou les achats passent par plusieurs mains, et la clôture du mois devient longue. C'est la tranche où il faut comparer un ERP du marché, un système construit pour votre propre processus, ou un mélange des deux."
+          ]
+        },
+        {
           h2: "Une troisième voie : votre propre système à côté des outils que vous gardez",
           body: [
             "Un système sur mesure n'a pas à tout remplacer. Une bonne première version gère les tâches propres à votre entreprise, comme les commandes, les interventions, le stock ou le planning, et se connecte à l'outil de comptabilité ou au service de paiement que vous utilisez déjà.",
-            "Il coûte plus cher au départ et moins à faire tourner, et vous possédez le code, les comptes et les accès.",
+            "Il coûte plus cher au départ et moins à faire tourner, et vous possédez le code, les comptes et les accès. C'est souvent ce que recouvre l'expression « ERP sur mesure » : nous détaillons ses trois sens, et quand chacun se justifie, dans un guide à part. Notre guide du logiciel de gestion sur mesure reprend ce choix tâche par tâche : quoi construire, quoi acheter.",
           ],
         },
-        {
-          h2: "ERP sur mesure : ce que l'expression veut dire",
-          body: [
-            "Quand on cherche un « ERP sur mesure » ou un « ERP personnalisé », on désigne en général l'une de deux choses. Soit un ERP du marché que l'on paramètre et complète pour qu'il colle à son métier. Soit un système construit de zéro pour son propre processus. Ce sont deux projets très différents, qui n'ont ni le même coût ni les mêmes risques.",
-            "Construire un ERP complet de zéro est rarement raisonnable pour une entreprise de 20 à 200 personnes : la comptabilité, la paie et la conformité existent déjà, et bien faites. Ce qui se justifie, c'est de construire seulement la partie qui vous est propre (commandes, interventions, planning, stock) et de la relier à la comptabilité que vous gardez. C'est ce que nous appelons un système sur mesure à côté de vos outils.",
-          ],
-        },
+        
         {
           h2: "Comment choisir un ERP pour une PME",
           body: [
             "Partez de vos processus, pas de la liste de fonctions du fournisseur. Décrivez en une page comment une commande, une intervention ou un achat circule chez vous, puis demandez à chaque éditeur de vous le montrer sur vos propres cas, pas sur sa démo standard.",
-            "Regardez ensuite le coût total plutôt que la licence : abonnement par utilisateur ou par module, paramétrage, formation, intégrations, et ce que coûte chaque évolution ensuite. Pour comprendre ce qui fait varier le prix d'un système sur mesure, notre guide sur le coût d'un logiciel sur mesure détaille les trois postes.",
+            "Regardez ensuite le coût total plutôt que la licence : abonnement par utilisateur ou par module, paramétrage, formation, intégrations, et ce que coûte chaque évolution ensuite. Pour comprendre ce qui fait varier le prix d'un système sur mesure, notre guide sur le coût d'un logiciel sur mesure détaille les trois postes. Pour beaucoup de PME, la facturation électronique est l'occasion de se poser la question : selon le baromètre France Num 2026 de la Direction générale des Entreprises, la réforme arrive en tête de leurs priorités numériques (39 %), devant l'achat de logiciels (26 %).",
           ],
         },
         {
@@ -1356,6 +1357,14 @@ export const pagesFr: LocalePages = {
           q: "Comment commencer ?",
           a: "Avec un Blueprint Sprint : deux semaines et 300 € pour un plan, une feuille de route et une démo fonctionnelle. Il montre à quoi ressemblerait votre propre système à côté des outils que vous gardez, avant de vous engager.",
         },
+        {
+          "q": "Quel ERP choisir pour une PME ?",
+          "a": "Celui qui gère vos propres cas sans contournement, pas celui qui a la plus longue liste de fonctions. Décrivez en une page comment une commande ou un achat circule chez vous, demandez à deux ou trois éditeurs (Sage, Cegid, Odoo, EBP ou d'autres) de vous le montrer sur ce cas, et comparez le coût sur trois ans, paramétrage et évolutions compris."
+        },
+        {
+          "q": "Un ERP est-il utile pour une TPE ?",
+          "a": "Rarement. En dessous d'une dizaine de personnes, un logiciel de comptabilité et de facturation suffit presque toujours. L'ERP devient une vraie question quand plusieurs services partagent les mêmes données, en général à partir de 20 personnes."
+        },
       ],
     },
 
@@ -1375,7 +1384,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Les six étapes en un coup d'œil",
           "body": [
-            "Chaque étape se termine par quelque chose que vous pouvez tenir et vérifier. Si une étape ne produit rien à regarder, demandez pourquoi."
+            "Chaque étape se termine par quelque chose que vous pouvez tenir et vérifier. Si une étape ne produit rien à regarder, demandez pourquoi. Si vous hésitez encore à faire développer, commencez par savoir quand un logiciel sur mesure pour une PME vaut le coup."
           ],
           "table": {
             "head": [
@@ -1566,7 +1575,7 @@ export const pagesFr: LocalePages = {
           "h2": "La partie qui mérite d'être construite",
           "body": [
             "C'est le processus qui fait votre différence : la façon dont une commande passe du premier message à la livraison, dont les interventions sont planifiées, dont le stock est compté entre plusieurs sites. C'est là que les outils standard renvoient l'équipe vers les tableurs.",
-            "Un système construit pour ce processus, relié à l'outil de comptabilité que vous gardez, vous donne vos propres écrans et règles sans refaire ce qui fonctionne déjà."
+            "Un système construit pour ce processus, relié à l'outil de comptabilité que vous gardez, vous donne vos propres écrans et règles sans refaire ce qui fonctionne déjà. Le même partage vaut pour tout logiciel de gestion sur mesure, tâche par tâche."
           ]
         },
         {
@@ -1890,7 +1899,7 @@ export const pagesFr: LocalePages = {
     "custom-business-management-software": {
       "navLabel": "Logiciel de gestion sur mesure",
       "seoTitle": "Logiciel de gestion sur mesure : quoi construire, quoi acheter · PRIONATION",
-      "metaDescription": "Tâche par tâche : ce qu'une entreprise de 20 à 200 personnes doit acheter en logiciel standard, ce qu'elle gagne à construire, et comment les deux s'articulent.",
+      "metaDescription": "Logiciel de gestion sur mesure pour PME : quelles tâches construire, lesquelles acheter en standard, et comment relier les deux à votre comptabilité.",
       "badge": "Guide · Logiciel de gestion",
       "tldr": "Un logiciel de gestion couvre beaucoup de tâches : comptabilité, paie, facturation, commandes, stock, planning et suivi client. Il est rare d'avoir besoin du sur mesure pour toutes. Achetez celles qui fonctionnent de la même façon dans toutes les entreprises, comme la comptabilité et la paie. Envisagez de construire celles où votre façon de travailler fait votre différence, en général les commandes, le planning ou le stock, et reliez-les aux outils que vous gardez.",
       "h1": "Logiciel de gestion sur mesure : quelles tâches construire, lesquelles acheter",
@@ -1902,7 +1911,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Construire ou acheter, tâche par tâche",
           "body": [
-            "La plupart des entreprises de 20 à 200 personnes finissent avec un mélange : des outils standard pour les tâches communes, et un système à elles pour les tâches qui les distinguent."
+            "La plupart des entreprises de 20 à 200 personnes finissent avec un mélange : des outils standard pour les tâches communes, et un système à elles pour les tâches qui les distinguent. Pour le planning des tournées en particulier, voyez ce qu'un logiciel de livraison doit gérer."
           ],
           "table": {
             "head": [
@@ -1973,7 +1982,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Un exemple",
           "body": [
-            "Epidom, notre propre produit pour les cafés, boulangeries et restaurants, suit ce modèle. Il gère les tâches propres à la restauration : les commandes de tous les canaux dans une seule file, la caisse, le stock déduit par recette, le planning du personnel et les rapports financiers par article et par service. 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour."
+            "Epidom, notre propre produit pour les cafés, boulangeries et restaurants, suit ce modèle. Il gère les tâches propres à la restauration : les commandes de tous les canaux dans une seule file, la caisse, le stock déduit par recette, le planning du personnel et les rapports financiers par article et par service. 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour. Ce qu'un logiciel pour un café ou un restaurant doit gérer, tâche par tâche, est détaillé dans notre guide dédié."
           ]
         },
         {
@@ -2005,11 +2014,11 @@ export const pagesFr: LocalePages = {
 
     "custom-delivery-transport-software": {
       "navLabel": "Logiciel de livraison et transport",
-      "seoTitle": "Logiciel de livraison et de transport sur mesure : ce qu'il doit gérer · PRIONATION",
-      "metaDescription": "Devis, paiement, chauffeurs et suivi dans un seul système : quand une entreprise de livraison dépasse les tableurs, et ce que nous avons appris pour un groupe logistique.",
+      "seoTitle": "Logiciel de livraison sur mesure : tournées, chauffeurs, devis · PRIONATION",
+      "metaDescription": "Devis, paiement, chauffeurs, tournées et suivi client dans un seul logiciel : quand une entreprise de livraison ou de transport dépasse les tableurs, et quoi exiger.",
       "badge": "Guide · Livraison",
       "tldr": "Les entreprises de livraison et de transport dépassent vite les tableurs et les outils no-code, car une seule course touche à la fois le devis, le paiement, le chauffeur, le suivi et le client. Un système sur mesure se justifie quand ces étapes doivent partager les mêmes données et le même prix. L'optimisation des tournées est un autre problème, que des outils spécialisés résolvent déjà ; un système sur mesure doit s'y connecter, pas la refaire. Notre travail pour un groupe logistique français, Expedion et Expeditop, sert d'exemple.",
-      "h1": "Logiciel sur mesure pour une entreprise de livraison ou de transport : ce qu'il doit gérer",
+      "h1": "Logiciel de livraison sur mesure : ce qu'il doit gérer, des devis aux tournées",
       "intro": [
         "Une entreprise de livraison peut tourner longtemps avec des tableurs, des messageries et un outil no-code. Cela cesse de fonctionner quand le volume augmente et que la même course est recopiée à plusieurs endroits : le devis, le paiement, la liste du chauffeur, les nouvelles au client.",
         "Ce guide décrit ce qu'un système sur mesure de livraison ou de transport doit gérer, ce qu'il doit laisser aux outils spécialisés, et ce que nous avons appris en en construisant un."
@@ -2105,8 +2114,8 @@ export const pagesFr: LocalePages = {
 
     "cafe-bakery-restaurant-software": {
       "navLabel": "Logiciel café et restaurant",
-      "seoTitle": "Logiciel restaurant, café, boulangerie : caisse, stock, coût de revient · PRIONATION",
-      "metaDescription": "Caisse, stock par recette, personnel et vraie marge par article : ce qu'un café, une boulangerie ou un restaurant attend de son logiciel, et quand un seul suffit.",
+      "seoTitle": "Logiciel café et restaurant : caisse, stock, coût de revient · PRIONATION",
+      "metaDescription": "Caisse, stock par recette ou par fournée, personnel et vraie marge par article : ce qu'un café, une boulangerie-café ou un restaurant attend de son logiciel.",
       "badge": "Guide · Restauration",
       "tldr": "Un café, une boulangerie ou un restaurant a besoin d'un logiciel pour cinq tâches : prendre les commandes, encaisser, gérer le stock, gérer le personnel et connaître la marge de chaque article. Beaucoup d'établissements utilisent un outil par tâche et un tableur pour les relier. C'est la marge qui casse, car elle demande les ventes, les fiches techniques et les prix d'achat au même endroit. Epidom, notre propre produit, est construit autour de ce flux unique, et 12 cafés, boulangeries et restaurants en France et en Indonésie l'utilisent chaque jour.",
       "h1": "Logiciel pour café, boulangerie ou restaurant : caisse, stock et coût de revient de chaque article",
@@ -2192,6 +2201,14 @@ export const pagesFr: LocalePages = {
       ],
       "faq": [
         {
+          "q": "De quels équipements et logiciels a besoin une petite boulangerie-café ?",
+          "a": "D'une caisse sur tablette ou ordinateur avec un terminal de paiement, d'un écran ou d'une imprimante pour la préparation, et d'un logiciel qui relie les ventes au stock. Une boulangerie-café vend deux types de produits : ceux préparés à la commande, comme le café, et ceux cuits par fournées, comme le pain et les viennoiseries. Le logiciel doit déduire les premiers par recette et les seconds par fournée. Ajoutez le planning du personnel et, si vous vendez à emporter ou en livraison, la commande en ligne."
+        },
+        {
+          "q": "Quelle caisse et quel logiciel de stock pour une boulangerie qui fait aussi café et restauration sur place ?",
+          "a": "Un système où la caisse déduit le stock à chaque vente, par recette pour ce qui est préparé à la commande et par fournée pour ce qui est cuit à l'avance, et où les rapports séparent les services, du petit-déjeuner au déjeuner. Avant d'acheter, vérifiez trois points : la marge par article est-elle calculée sans tableur, pouvez-vous exporter vos ventes et votre stock, et les comptes sont-ils à votre nom ?"
+        },
+        {
           "q": "De quel logiciel a besoin un café ou un restaurant ?",
           "a": "D'un logiciel pour les commandes, la caisse, le stock, le personnel et la marge de chaque article. Ce peuvent être des outils séparés ou un seul système ; un seul système devient rentable dès qu'il y a des recettes, plusieurs personnes ou plusieurs canaux."
         },
@@ -2262,14 +2279,14 @@ export const pagesFr: LocalePages = {
           body: [
             "Faites construire quand votre façon de prendre les commandes, de planifier les interventions ou de fixer les prix est la raison pour laquelle vos clients vous choisissent, et qu'aucun logiciel standard ne la suit.",
             "Faites construire quand plusieurs outils détiennent chacun une partie du travail et que votre équipe fait le lien entre eux, en recopiant de l'un à l'autre toute la journée.",
-            "L'un de nos clients, la place de marché française du transport Expeditop, est passé d'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en deux mois. Le no-code était la bonne façon de démarrer, et il a montré ce dont l'entreprise avait besoin avant que quoi que ce soit ne soit construit.",
+            "L'un de nos clients, la place de marché française du transport Expeditop, est passé d'Airtable et n8n à sa propre plateforme, avec environ 70 mises à jour en deux mois. Le no-code était la bonne façon de démarrer, et il a montré ce dont l'entreprise avait besoin avant que quoi que ce soit ne soit construit. Ce qu'il faut attendre d'un logiciel sur mesure pour une PME, et quoi demander à un prestataire, fait l'objet d'un guide à part.",
           ],
         },
         {
           h2: "Vous n'avez pas à choisir une seule option",
           body: [
             "Le meilleur résultat est en général un mélange. Gardez l'outil de comptabilité, le service de paiement et la messagerie que votre équipe connaît déjà. Faites construire un système pour le cœur du métier, et reliez-le au reste pour que la donnée soit saisie une seule fois.",
-            "Cela permet aussi de garder une première version réduite. Un système qui gère un seul processus du début à la fin et envoie ses chiffres aux outils que vous avez déjà peut être en service bien plus tôt qu'un système qui essaie de tout remplacer.",
+            "Cela permet aussi de garder une première version réduite. Un système qui gère un seul processus du début à la fin et envoie ses chiffres aux outils que vous avez déjà peut être en service bien plus tôt qu'un système qui essaie de tout remplacer. Notre guide du logiciel de gestion sur mesure montre le partage habituel, tâche par tâche.",
           ],
         },
         {
@@ -2399,7 +2416,7 @@ export const pagesFr: LocalePages = {
           h2: "La leçon transférable",
           body: [
             "Exploiter notre propre produit change la façon dont nous construisons pour nos clients. Chaque mission que PRIONATION cadre bénéficie de problèmes dont le prix a déjà été payé sur Epidom : des ventes qui doivent survivre à une coupure de connexion, un stock qui doit correspondre à la caisse, un journal imposé par la loi fiscale, quatre langues tenues à jour ensemble, et une IA qui touche de vraies données métier sans qu'on lui fasse aveuglément confiance.",
-            "La leçon propre au connecteur Claude, c'est que le travail intéressant n'est pas le modèle. C'est le modèle de permissions, la prévisualisation, l'annulation et la piste d'audit qui l'entourent. Une IA capable de modifier un menu n'est utile que si le propriétaire peut voir ce qu'elle va faire, dire non, et revenir en arrière.",
+            "La leçon propre au connecteur Claude, c'est que le travail intéressant n'est pas le modèle. C'est le modèle de permissions, la prévisualisation, l'annulation et la piste d'audit qui l'entourent. Une IA capable de modifier un menu n'est utile que si le propriétaire peut voir ce qu'elle va faire, dire non, et revenir en arrière. Notre guide du logiciel pour un café ou un restaurant en tire une liste que tout gérant peut utiliser.",
           ],
         },
       ],
@@ -2531,7 +2548,7 @@ export const pagesFr: LocalePages = {
           h2: "La leçon transférable",
           body: [
             "Deux produits qui servent les deux côtés d'une même transaction doivent partager une colonne vertébrale, pas une intégration. Ici, la colonne vertébrale, c'est un seul enregistrement de devis, un seul service de tarification et un seul fil de suivi ; l'application de l'acheteur, la marketplace et la console opérateur sont des vues posées dessus.",
-            "L'IA se place là où une personne faisait une transcription lente et sujette aux erreurs — un bordereau d'adjudication, ou la description d'un canapé par un client. Elle indique ce qu'elle a compris, une personne le confirme, et le tunnel continue de fonctionner quand elle échoue. C'est généralement la bonne forme pour une première fonctionnalité d'IA dans un métier opérationnel : étroite, vérifiable, et jamais seule sur le chemin critique.",
+            "L'IA se place là où une personne faisait une transcription lente et sujette aux erreurs — un bordereau d'adjudication, ou la description d'un canapé par un client. Elle indique ce qu'elle a compris, une personne le confirme, et le tunnel continue de fonctionner quand elle échoue. C'est généralement la bonne forme pour une première fonctionnalité d'IA dans un métier opérationnel : étroite, vérifiable, et jamais seule sur le chemin critique. Nous en avons tiré un guide général : ce qu'un logiciel de livraison doit gérer, et ce qu'il doit laisser aux outils spécialisés.",
           ],
         },
       ],

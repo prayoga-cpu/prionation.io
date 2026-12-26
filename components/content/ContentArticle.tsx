@@ -136,7 +136,7 @@ export function ContentArticle({
   const showcaseImages = section === "showcases" ? SHOWCASE_IMAGES[slug] : undefined;
 
   // Primary sources the text cites (lib/content/sources.ts).
-  const sources = sourcesFor(section, slug);
+  const sources = sourcesFor(section, slug, locale);
 
   const articleSchema = {
     "@context": "https://schema.org",

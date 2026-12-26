@@ -12,6 +12,9 @@ export type Source = {
   publisher: string;
   url: string;
   mention: string;
+  // Locales whose text cites it (default: all three). A French-only figure or
+  // an Indonesian-only vendor price is listed only where the text uses it.
+  locales?: readonly string[];
 };
 
 const EXCEL_LIMITS: Source = {
@@ -115,6 +118,19 @@ const ODOO_PRICING: Source = {
   mention: "Odoo",
 };
 
+// "78 % ont des projets numériques pour 2026-2027"; "La réforme de la
+// facturation électronique arrive en tête de leurs priorités (39 %)", then buying
+// software 26 %. Survey of "plus 9 000 entreprises", published 28 September 2026
+// (DGE press page, checked 2026-12-26). The francenum.gouv.fr report page could
+// not be read, so its other figures are not used.
+const FRANCE_NUM_2026: Source = {
+  title: "Baromètre France Num 2026",
+  publisher: "Direction générale des Entreprises (28 September 2026)",
+  url: "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+  mention: "France Num",
+  locales: ["fr"],
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
@@ -124,12 +140,13 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-software-development-steps": [CLUTCH_PRICING, KOLONELL_COST],
   "guides/fixed-price-vs-hourly-custom-software": [CLUTCH_PRICING, CODEUR_RATES],
   "guides/erp-cost-for-small-business": [ODOO_PRICING],
-  "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP],
+  "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP, FRANCE_NUM_2026],
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
   "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],
   "guides/mvp-first-version-of-your-system": [RIES_MVP],
 };
 
-export function sourcesFor(section: string, slug: string): Source[] {
-  return PAGE_SOURCES[`${section}/${slug}`] ?? [];
+export function sourcesFor(section: string, slug: string, locale?: string): Source[] {
+  const list = PAGE_SOURCES[`${section}/${slug}`] ?? [];
+  return locale ? list.filter((s) => !s.locales || s.locales.includes(locale)) : list;
 }

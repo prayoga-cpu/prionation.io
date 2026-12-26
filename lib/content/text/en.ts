@@ -485,7 +485,7 @@ export const pagesEn: LocalePages = {
           "body": [
             "These are the three ways owners usually solve the problem, and each has a different cost shape. More admin staff is a salary every month, and the mistakes that come from typing the same data twice stay. An off-the-shelf app is a monthly fee, often per user, that grows as your team grows. A custom system costs more at the start and less to run.",
             "An off-the-shelf app is the right choice when your process is the same as everyone else's. Payroll and accounting are good examples: buy them. A custom system earns its cost when the way you work is what makes your business different, and every ready-made app forces your team to work around it. When that happens, the team quietly goes back to Excel and you pay for both.",
-            "A custom system also does not have to replace everything. A good first version keeps the tools that work, such as your accounting tool, and connects to them."
+            "A custom system also does not have to replace everything. A good first version keeps the tools that work, such as your accounting tool, and connects to them. Whether custom software for a small business is worth it at all is the subject of a separate guide."
           ]
         },
         {
@@ -493,7 +493,7 @@ export const pagesEn: LocalePages = {
           "body": [
             "Anyone who gives you a fixed build price after one call is guessing. They have not seen your data, they have not tried to connect to your tools, and they do not yet know which of your rules have exceptions. Either the guess includes a large margin for what they do not know, or the price will change once the work starts.",
             "This is the reason the Blueprint Sprint exists. In week one we map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click. The fixed price for the MVP Launch is based on that, so there are no surprises.",
-            "The sprint costs €300, paid half to start and half when the demo is ready. The €300 counts toward your MVP if you continue. If you stop, you keep the blueprint, the roadmap and the demo. Today 62% of Blueprint Sprints become an MVP Launch."
+            "The sprint costs €300, paid half to start and half when the demo is ready. The €300 counts toward your MVP if you continue. If you stop, you keep the blueprint, the roadmap and the demo. Today 62% of Blueprint Sprints become an MVP Launch. Where the demo sits among the steps of a custom software project is shown in our steps guide."
           ]
         },
         {
@@ -839,7 +839,7 @@ export const pagesEn: LocalePages = {
           h2: "What Expeditop did",
           body: [
             "Expeditop is a French transport marketplace where people post an item or a home move and vetted carriers send their price. It ran on Airtable and n8n. That worked, but it was slow to change and hard to grow.",
-            "PRIONATION built its own platform, with Stripe payments and an AI request form, and shipped about 70 updates between 23 September and 26 November 2026. The full story, including what was deliberately left out, is on the Expeditop showcase page.",
+            "PRIONATION built its own platform, with Stripe payments and an AI request form, and shipped about 70 updates between 23 September and 26 November 2026. The full story, including what was deliberately left out, is on the Expeditop showcase page. Beyond the move itself, our guide lists what software for a delivery or transport business should handle.",
           ],
         },
         {
@@ -906,7 +906,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "Custom software vs an off-the-shelf app",
           "body": [
-            "The difference is not quality: it is whose way of working the software follows."
+            "The difference is not quality: it is whose way of working the software follows. For the management side of the business (orders, planning, stock), our guide to custom business management software shows which jobs to build and which to buy."
           ],
           "table": {
             "head": [
@@ -989,7 +989,7 @@ export const pagesEn: LocalePages = {
           "h2": "How it works with PRIONATION",
           "body": [
             "Work comes in three steps, and you can stop after any of them. The Blueprint Sprint takes two weeks and costs €300: a blueprint, a roadmap and a working demo. The MVP Launch takes one month at a fixed price that you get after the demo. The Development Partner step runs three to six months and is billed monthly, for support and new features.",
-            "Darwin Prayoga leads every project and a senior team in Bali builds it. Automation and AI do the repetitive work."
+            "Darwin Prayoga leads every project and a senior team in Bali builds it. Automation and AI do the repetitive work. The general version, what you do and receive at each of the steps of a custom software project, is in our steps guide."
           ]
         },
         {
@@ -1049,7 +1049,7 @@ export const pagesEn: LocalePages = {
           "h2": "Examples by type of business",
           "body": [
             "What custom software looks like depends on the business. A distributor tracks orders from the first message to delivery and invoice, with stock by warehouse. A café or restaurant group runs the till, stock by recipe and staff rotas across outlets. A field-service company plans jobs, sends technicians their day and collects photos as proof of work. A transport company plans routes and records proof of delivery.",
-            "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day. Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform. Both have a full page in our showcases."
+            "Epidom started with one café and a spreadsheet that kept breaking. Today 12 cafés, bakeries and restaurants in France and Indonesia use its POS, stock and staff system every day. Expeditop, a French transport marketplace, moved off Airtable and n8n to its own platform. Both have a full page in our showcases. For a delivery firm, our guide to software for a delivery or transport business covers quotes, drivers and tracking in detail. For food service, our guide to software for a café or restaurant explains the till, stock by recipe and the margin on each item."
           ]
         }
       ],
@@ -1242,7 +1242,7 @@ export const pagesEn: LocalePages = {
           h2: "How it works at PRIONATION",
           body: [
             "The prototype is the working demo you get after two weeks in the Blueprint Sprint, for €300. The MVP Launch takes one month at a fixed price that you get after that demo. The €300 counts toward the MVP if you continue, and if you stop you keep the blueprint, the roadmap and the demo.",
-            "After launch, the Development Partner step covers support and new features, month by month, for three to six months. Your code, your accounts and all logins are handed over.",
+            "After launch, the Development Partner step covers support and new features, month by month, for three to six months. Your code, your accounts and all logins are handed over. How the first version fits among the steps of a custom software project is set out in our steps guide.",
           ],
         },
       ],
@@ -1269,12 +1269,12 @@ export const pagesEn: LocalePages = {
 
     "erp-or-custom-software-for-small-business": {
       navLabel: "ERP or custom system",
-      seoTitle: "Do you need an ERP? Signs it fits, and signs it won't · PRIONATION",
+      seoTitle: "ERP for a small business: do you need one, and which kind? · PRIONATION",
       metaDescription:
         "What an ERP is, the signs a business of 20 to 200 people needs one, the signs it will not fit, and the questions to ask before you buy.",
       badge: "Guide · ERP",
       tldr: "An ERP is one packaged system that runs several back-office jobs together, such as accounting, stock, purchasing and orders. It fits when your way of working is close to the standard one it was built for. It fits badly when your team keeps working around it in spreadsheets. In that case a system built for your own workflow, connected to the accounting tool you already use, can be a better choice than bending your business to a large ERP. According to Eurostat, 41% of small EU enterprises used ERP software in 2025, against 89% of large ones.",
-      h1: "Do you need an ERP? ERP or custom software for a business of 20 to 200 people",
+      h1: "ERP for a small business: do you need one, and which kind?",
       intro: [
         "Many owners who outgrow spreadsheets are told they need an ERP. Sometimes they do. Sometimes they need something smaller, built around how their business works. This guide helps you tell which.",
         "We build custom systems, so we say plainly when a standard ERP is the better answer.",
@@ -1306,7 +1306,7 @@ export const pagesEn: LocalePages = {
           h2: "A third way: your own system beside the tools you keep",
           body: [
             "A custom system does not have to replace everything. A good first version handles the jobs that are specific to you, such as orders, jobs, stock or scheduling, and connects to the accounting tool or payment service you already use.",
-            "It costs more at the start and less to run, and you own the code, the accounts and the logins.",
+            "It costs more at the start and less to run, and you own the code, the accounts and the logins. Our guide to custom business management software goes through it job by job: what to build and what to buy.",
           ],
         },
         {
@@ -1334,6 +1334,10 @@ export const pagesEn: LocalePages = {
           q: "How do we start?",
           a: "With a Blueprint Sprint: two weeks and €300 for a blueprint, a roadmap and a working demo. It shows what your own system would look like next to the tools you keep, before you commit.",
         },
+        {
+          "q": "Which ERP is right for a small business?",
+          "a": "The one that handles your own cases without workarounds, not the one with the longest feature list. Write one page on how an order or a purchase moves through your business, ask two or three vendors to show you that case, and compare the cost over three years, setup and changes included."
+        },
       ],
     },
 
@@ -1353,7 +1357,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "The six steps at a glance",
           "body": [
-            "Each step ends with something you can hold and check. If a step ends with nothing to look at, ask why."
+            "Each step ends with something you can hold and check. If a step ends with nothing to look at, ask why. If you are still deciding whether to build at all, start with when custom software for a small business pays off."
           ],
           "table": {
             "head": [
@@ -1544,7 +1548,7 @@ export const pagesEn: LocalePages = {
           "h2": "The part worth building",
           "body": [
             "The part worth building is the job that makes your business different: how an order moves from the first message to delivery, how jobs are planned, how stock is counted across sites. This is where standard tools force people back to spreadsheets.",
-            "A system built for that job, connected to the accounting tool you keep, gives you your own screens and rules without rebuilding what already works."
+            "A system built for that job, connected to the accounting tool you keep, gives you your own screens and rules without rebuilding what already works. The same split applies to custom business management software in general, job by job."
           ]
         },
         {
@@ -1880,7 +1884,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "Build or buy, job by job",
           "body": [
-            "Most businesses of 20 to 200 people end up with a mix: standard tools for the common jobs, and one system of their own for the jobs that set them apart."
+            "Most businesses of 20 to 200 people end up with a mix: standard tools for the common jobs, and one system of their own for the jobs that set them apart. For route planning in particular, see what software for a delivery or transport business should handle."
           ],
           "table": {
             "head": [
@@ -1951,7 +1955,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "An example",
           "body": [
-            "Epidom, our own product for cafés, bakeries and restaurants, follows this pattern. It handles the jobs specific to food service: orders from every channel in one queue, the till, stock drawn by recipe, staff scheduling, and finance reports by item and shift. 12 cafés, bakeries and restaurants in France and Indonesia use it every day."
+            "Epidom, our own product for cafés, bakeries and restaurants, follows this pattern. It handles the jobs specific to food service: orders from every channel in one queue, the till, stock drawn by recipe, staff scheduling, and finance reports by item and shift. 12 cafés, bakeries and restaurants in France and Indonesia use it every day. What software for a café or restaurant has to handle, job by job, is in our dedicated guide."
           ]
         },
         {
@@ -2240,14 +2244,14 @@ export const pagesEn: LocalePages = {
           body: [
             "Build when the way you take orders, plan jobs or price work is what makes customers choose you, and no ready-made app follows it.",
             "Build when several tools each hold a part of the job and your team is the glue between them, copying from one to the other all day.",
-            "One of our clients, the French transport marketplace Expeditop, went from Airtable and n8n to its own platform, with about 70 updates in two months. The no-code setup was the right way to start, and it showed what the business needed before anything was built.",
+            "One of our clients, the French transport marketplace Expeditop, went from Airtable and n8n to its own platform, with about 70 updates in two months. The no-code setup was the right way to start, and it showed what the business needed before anything was built. What to expect from custom software for a small business, and what to ask a developer, is covered in its own guide.",
           ],
         },
         {
           h2: "You do not have to choose only one",
           body: [
             "The best result is usually a mix. Keep the accounting tool, the payment service and the messaging app your team already knows. Build one system for the core job, and connect it to the rest so data is typed once.",
-            "This also keeps the first version small. A system that handles one job from start to finish and sends its numbers to the tools you already have can be live much sooner than one that tries to replace everything.",
+            "This also keeps the first version small. A system that handles one job from start to finish and sends its numbers to the tools you already have can be live much sooner than one that tries to replace everything. Our guide to custom business management software shows the usual split, job by job.",
           ],
         },
         {
@@ -2377,7 +2381,7 @@ export const pagesEn: LocalePages = {
           h2: "The transferable lesson",
           body: [
             "Running our own product changes how we build for clients. Every engagement PRIONATION scopes benefits from problems already paid for on Epidom: sales that must survive a dropped connection, stock that has to match the till, a tax-law journal, four languages kept in step, and AI that touches real business data without being trusted blindly.",
-            "The specific lesson from the Claude connector is that the interesting work is not the model. It is the permission model, the preview, the undo and the audit trail around it. An AI that can change a menu is only useful if the owner can see what it will do, say no, and take it back.",
+            "The specific lesson from the Claude connector is that the interesting work is not the model. It is the permission model, the preview, the undo and the audit trail around it. An AI that can change a menu is only useful if the owner can see what it will do, say no, and take it back. Our guide to software for a café or restaurant turns this into a checklist any owner can use.",
           ],
         },
       ],
@@ -2508,7 +2512,7 @@ export const pagesEn: LocalePages = {
           h2: "The transferable lesson",
           body: [
             "Two products that serve two sides of the same transaction should share a spine, not an integration. Here the spine is one quote record, one pricing service and one tracking feed; the buyer's app, the marketplace and the operator console are views on top of it.",
-            "The AI sits where a person was doing slow, error-prone transcription — an auction invoice, or a customer's description of a sofa. It reports what it understood, a person confirms it, and the funnel keeps working when it fails. That is usually the right shape for a first AI feature in an operations business: narrow, checkable, and never alone on the critical path.",
+            "The AI sits where a person was doing slow, error-prone transcription — an auction invoice, or a customer's description of a sofa. It reports what it understood, a person confirms it, and the funnel keeps working when it fails. That is usually the right shape for a first AI feature in an operations business: narrow, checkable, and never alone on the critical path. We wrote the general version up as a guide: what software for a delivery or transport business should handle, and what to leave to specialist tools.",
           ],
         },
       ],
