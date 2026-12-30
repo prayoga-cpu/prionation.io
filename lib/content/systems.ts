@@ -69,3 +69,43 @@ export const SYSTEM_PAGES: Record<string, SystemPage> = {
     serviceType: "Custom client portal development",
   },
 };
+
+// The four systems on the homepage: what each one replaces, in one line.
+export const HOME_SYSTEMS: Record<
+  HubLocale,
+  { eyebrow: string; title: string; link: string; lines: Record<string, string> }
+> = {
+  en: {
+    eyebrow: "What we build",
+    title: "Start with the job that hurts most",
+    link: "All systems, with market prices",
+    lines: {
+      "custom-crm": "Every customer, order and follow-up in one list, instead of five files and a phone.",
+      "custom-inventory-system": "Stock that goes down when you sell or produce, with a warning before you run out.",
+      "custom-scheduling-system": "Who works when and where, visible to the whole team.",
+      "custom-client-portal": "Your customers check their order, file or quote themselves, without calling you.",
+    },
+  },
+  fr: {
+    eyebrow: "Ce que nous construisons",
+    title: "Commencez par la tâche qui coûte le plus de temps",
+    link: "Tous les systèmes, avec les prix du marché",
+    lines: {
+      "custom-crm": "Clients, commandes et relances dans une seule liste, au lieu de cinq fichiers et d'un téléphone.",
+      "custom-inventory-system": "Un stock qui baisse quand vous vendez ou produisez, et une alerte avant la rupture.",
+      "custom-scheduling-system": "Qui travaille, quand et où, visible par toute l'équipe.",
+      "custom-client-portal": "Vos clients suivent leur commande, leur dossier ou leur devis sans vous appeler.",
+    },
+  },
+  id: {
+    eyebrow: "Yang kami bangun",
+    title: "Mulai dari pekerjaan yang paling menyita waktu",
+    link: "Semua sistem, dengan harga pasar",
+    lines: {
+      "custom-crm": "Pelanggan, pesanan, dan tindak lanjut dalam satu daftar, bukan lima file dan satu ponsel.",
+      "custom-inventory-system": "Stok berkurang saat Anda menjual atau memproduksi, dengan peringatan sebelum habis.",
+      "custom-scheduling-system": "Siapa bekerja, kapan, dan di mana, terlihat oleh seluruh tim.",
+      "custom-client-portal": "Pelanggan mengecek pesanan, berkas, atau penawaran sendiri, tanpa menelepon Anda.",
+    },
+  },
+};

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useTranslations, useLocale } from "next-intl";
+import { useRouter } from "@/i18n/routing";
 import { LocaleSwitcher } from "./ui/LocaleSwitcher";
 import { m, AnimatePresence } from "framer-motion";
 
@@ -12,6 +13,8 @@ import {
   slideRight,
   backdrop,
 } from "@/lib/motion";
+
+const WIDE_ONLY = new Set(["better-way", "foundation"]);
 
 function scrollTo(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
@@ -97,13 +100,16 @@ function Wordmark() {
 export function Header() {
   const t = useTranslations("Header");
   const locale = useLocale();
+  const router = useRouter();
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
+  // [section id on the homepage, or a page path starting with "/", label]
+  // The bar has room for three links between lg and xl; the menu shows all.
   const NAV_ITEMS: [string, string][] = [
-    ["problem", t("nav.problem")],
     ["better-way", t("nav.better-way")],
     ["selected-work", t("nav.work")],
+    ["/systems", t("nav.systems")],
     ["pricing", t("nav.pricing")],
     ["foundation", t("nav.foundation")],
   ];
@@ -126,12 +132,18 @@ export function Header() {
   // otherwise navigate to the homepage anchor (e.g. from a content page).
   const go = (id: string) => {
     setMobileOpen(false);
+    if (id.startsWith("/")) {
+      router.push(id);
+      return;
+    }
     if (typeof document !== "undefined" && document.getElementById(id)) {
       setTimeout(() => scrollTo(id), 30);
     } else {
       window.location.assign(`/${locale}#${id}`);
     }
   };
+
+  const navHref = (id: string) => (id.startsWith("/") ? `/${locale}${id}` : `/${locale}#${id}`);
 
   const diagnosticHref = `/${locale}#engage?tab=diagnostic`;
   const goDiagnostic = () => {
@@ -167,18 +179,19 @@ export function Header() {
           variants={staggerFast}
           initial="hidden"
           animate="visible"
-          className="hidden lg:flex absolute left-1/2 -translate-x-1/2 gap-7 text-[13px] text-soft items-center"
+          className="hidden lg:flex absolute left-1/2 -translate-x-1/2 gap-5 xl:gap-7 text-[13px] text-soft items-center"
         >
           {NAV_ITEMS.map(([id, label]) => (
             <m.a
               key={id}
               variants={fadeUp}
-              href={`/${locale}#${id}`}
+              href={navHref(id)}
               onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey) return;
                 e.preventDefault();
                 go(id);
               }}
-              className="transition-colors duration-fast hover:text-white"
+              className={`transition-colors duration-fast hover:text-white ${WIDE_ONLY.has(id) ? "hidden xl:inline" : ""}`}
               whileHover={{ y: -1 }}
               transition={{ duration: 0.15 }}
             >
@@ -295,8 +308,9 @@ export function Header() {
                   <m.a
                     key={id}
                     variants={fadeUp}
-                    href={`/${locale}#${id}`}
+                    href={navHref(id)}
                     onClick={(e) => {
+                      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
                       e.preventDefault();
                       go(id);
                     }}

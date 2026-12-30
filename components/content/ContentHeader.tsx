@@ -1,12 +1,14 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { LocaleSwitcher } from "@/components/ui/LocaleSwitcher";
+import { HUBS, hubLocale } from "@/lib/content/hubs";
 
 // Header for standalone content pages (cluster/anchor). Unlike the homepage
 // Header, nav targets are real routes/anchors (not in-page scroll), so links
 // work from any page. Wordmark -> home, CTA -> homepage form.
 export function ContentHeader() {
   const t = useTranslations("Header");
+  const hubs = HUBS[hubLocale(useLocale())];
 
   return (
     <header className="pn-chrome-top fixed top-0 w-full z-50 flex items-center justify-between px-page-x py-[14px] backdrop-blur-[8px] bg-[linear-gradient(180deg,rgba(8,9,13,0.9),rgba(8,9,13,0.6)_40%,transparent)] shadow-md">
@@ -22,6 +24,16 @@ export function ContentHeader() {
           </span>
         </span>
       </Link>
+
+      {/* Readers arriving from search land here, not on the homepage: show
+          what we build and what we have built. */}
+      <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 gap-5 xl:gap-7 text-[13px] text-soft items-center">
+        {(["systems", "showcases", "guides"] as const).map((hub) => (
+          <Link key={hub} href={`/${hub}`} className="transition-colors duration-fast hover:text-white">
+            {hubs[hub].label}
+          </Link>
+        ))}
+      </nav>
 
       <div className="flex items-center gap-4">
         <div className="hidden sm:block">

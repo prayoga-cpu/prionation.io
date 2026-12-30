@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.32.0";
+export const CURRENT_VERSION = "3.32.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.32.1",
+    bump: "patch",
+    date: "2026-12-30",
+    title: "The systems we build, visible from the homepage",
+    items: [
+      "The homepage shows the four systems (CRM, stock, scheduling, client portal) right after our work, each with a real screen and one line on what it replaces.",
+      "Guides, case studies and system pages have a menu on desktop (Systems, Case studies, Guides). They only had the logo and a button before.",
+      "The homepage menu links to Systems, on desktop and phone, and no longer runs into the language switcher on small laptops.",
+      "On a phone the four systems are compact rows, following our phone layout sizes.",
+      "The last English-only label in the French and Indonesian footer is translated.",
+    ],
+  },
   {
     version: "3.32.0",
     bump: "minor",

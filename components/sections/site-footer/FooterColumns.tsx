@@ -7,6 +7,8 @@ import { getPublishedPages, type PageSection } from "@/lib/content/pages";
 import { HUBS, hubLocale } from "@/lib/content/hubs";
 
 // Below 640px a link is a 32px-tall tap target and the list drops its 8px gap.
+const OVERVIEW = { en: "Overview", fr: "Vue d'ensemble", id: "Ringkasan" } as const;
+
 const LINK_CLS = "text-[13px] text-muted hover:text-white transition-colors max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8";
 const LIST_CLS = "list-none p-0 m-0 flex flex-col gap-2 max-sm:gap-0";
 
@@ -88,7 +90,8 @@ function publishedLinks(section: PageSection) {
 export function FooterColumns() {
   const t = useTranslations("Footer");
   const pages = useTranslations("Pages");
-  const hubs = HUBS[hubLocale(useLocale())];
+  const locale = hubLocale(useLocale());
+  const hubs = HUBS[locale];
   const isHome = usePathname() === "/";
 
   const showcaseLinks = publishedLinks("showcases");
@@ -220,7 +223,7 @@ export function FooterColumns() {
               href="/ai-product-engineering-for-mid-market-companies"
               className={LINK_CLS}
             >
-              Overview
+              {OVERVIEW[locale]}
             </Link>
           </li>
 

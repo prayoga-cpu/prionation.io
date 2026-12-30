@@ -5,6 +5,7 @@ import { ScrollProgress } from "./ui/ScrollProgress";
 import { CursorGlow, FadeSection } from "./home/HomeMotion";
 import { Problem, Alternatives, BetterWay } from "./sections/OwnerStory";
 import { SelectedWork } from "./sections/SelectedWork";
+import { SystemsStrip } from "./sections/SystemsStrip";
 import { Pricing } from "./sections/Pricing";
 import { Foundation } from "./sections/Foundation";
 import { Engage } from "./sections/Engage";
@@ -42,6 +43,9 @@ export default function AppShell() {
         </FadeSection>
         <FadeSection>
           <SelectedWork />
+        </FadeSection>
+        <FadeSection>
+          <SystemsStrip />
         </FadeSection>
         <FadeSection>
           <Pricing />
