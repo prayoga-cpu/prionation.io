@@ -9,6 +9,7 @@ export const SITEMAP_SECTIONS: PageSection[] = [
   "guides",
   "intelligence",
   "systems",
+  "templates",
 ];
 
 export const SITEMAP_IDS: number[] = [

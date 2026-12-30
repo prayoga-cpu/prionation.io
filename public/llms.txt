@@ -17,9 +17,19 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 - [Systems overview](https://www.prionation.io/en/systems): The systems PRIONATION builds, one job at a time, with published market prices and when to buy instead
 - [Custom CRM for a small business: what it costs and when to build one](https://www.prionation.io/en/systems/custom-crm): What a custom CRM costs in 2027, what Salesforce and HubSpot charge, and a calculator that compares three years of each. Plus when you should not build one.
-- [Custom inventory management software: start with Excel, buy, or build](https://www.prionation.io/en/systems/custom-inventory-system): Start with a free Excel stock template, see what Zoho Inventory and inFlow charge, and learn when a custom inventory system is worth its price.
+- [Custom inventory management software: start with Excel, buy, or build](https://www.prionation.io/en/systems/custom-inventory-system): What Zoho Inventory and inFlow charge, what a custom inventory system costs, and how to know which one fits. Includes a free Excel file to start with.
 - [Custom scheduling and booking software: when it is worth building](https://www.prionation.io/en/systems/custom-scheduling-system): Booking apps start near €12 a month, so why build? What Calendly, Deputy and SimplyBook charge, and the rules that make a custom scheduling system worth it.
 - [Custom client portal: what it should do, and when to build your own](https://www.prionation.io/en/systems/custom-client-portal): What a client portal should do, what SuiteDash, Softr and Assembly charge, what a custom one costs, and a real portal we built for a transport marketplace.
+
+## Templates (free Excel files)
+
+- [All templates](https://www.prionation.io/en/templates): Six free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
+- [Free Excel inventory template with stock in, stock out and reorder alerts](https://www.prionation.io/en/templates/stock-inventory-template): Download a free Excel inventory template with formulas. Record stock in and out, see the quantity left for each item, and what to reorder. No email needed.
+- [Free Excel CRM template: customer list, status and follow-up reminders](https://www.prionation.io/en/templates/customer-list-template): A free Excel CRM template for a small team: customer list, status, next step with its date, and a log of every call and email. Download it without giving an email.
+- [Free Excel invoice tracker: what is paid, what is due and what is late](https://www.prionation.io/en/templates/invoice-tracker-template): Free Excel invoice tracker with formulas: due dates, part payments, balance still due and days late, plus a summary of who owes you what. No email needed.
+- [Free Excel order tracker with statuses, promised dates and late alerts](https://www.prionation.io/en/templates/order-tracker-template): Track customer orders in a free Excel template: status, total, promised date, days left and an alert when an order runs late. Monthly summary included.
+- [Free Excel staff roster template: four weeks, with hours counted for you](https://www.prionation.io/en/templates/staff-roster-template): Free Excel staff roster template for 30 people and 4 weeks. Type start and finish times: hours, breaks, contract difference and cost are calculated for you.
+- [Free Excel cash book template: income, expenses and a running balance](https://www.prionation.io/en/templates/cash-book-template): Free Excel cash book template with formulas: running balance, totals by month and by category. For income and expenses in a small business. No email needed.
 
 ## Showcases (case studies)
 
@@ -78,6 +88,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [Glossary](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
 - [Systems](https://www.prionation.io/fr/systems): Custom CRM, inventory, scheduling and client portals
+- [Templates](https://www.prionation.io/fr/templates): Free Excel files for stock, customers, invoices, orders, rosters and cash
 - [Showcases](https://www.prionation.io/fr/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/fr/frameworks): Calculators and checklists
 - [Guides](https://www.prionation.io/fr/guides): Plain answers for owners replacing spreadsheets
@@ -91,6 +102,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [Glossary](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
 - [Systems](https://www.prionation.io/id/systems): Custom CRM, inventory, scheduling and client portals
+- [Templates](https://www.prionation.io/id/templates): Free Excel files for stock, customers, invoices, orders, rosters and cash
 - [Showcases](https://www.prionation.io/id/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/id/frameworks): Calculators and checklists
 - [Guides](https://www.prionation.io/id/guides): Plain answers for owners replacing spreadsheets

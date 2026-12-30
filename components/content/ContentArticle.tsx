@@ -283,6 +283,9 @@ export function ContentArticle({
               <p className="text-soft text-[15px] md:text-[16px] leading-[1.7]">{t("tldr")}</p>
             </div>
 
+            {/* Template pages: people came for the file, so it comes first. */}
+            {section === "templates" && widget && <div className="mb-8 sm:mb-12">{widget}</div>}
+
             {/* Systems pages answer a buying search: a next step before the reading,
                 then a real screen of a system we built. */}
             {system && (
@@ -360,7 +363,7 @@ export function ContentArticle({
             )}
 
             {/* Optional interactive widget (framework pages) */}
-            {widget && <div className="mb-10 sm:mb-14">{widget}</div>}
+            {section !== "templates" && widget && <div className="mb-10 sm:mb-14">{widget}</div>}
 
             {/* Sections with anchor IDs */}
             <div className="flex flex-col gap-8 sm:gap-12">
@@ -369,7 +372,8 @@ export function ContentArticle({
                   <h2 className="font-sans font-bold text-white text-[16px] sm:text-[clamp(20px,2.6vw,28px)] tracking-[-0.02em] leading-[1.15] mb-3 sm:mb-4">
                     {s.h2}
                   </h2>
-                  <div className="flex flex-col gap-4">
+                  {/* Spreadsheet formulas have no spaces to break at. */}
+                  <div className="flex flex-col gap-4 [overflow-wrap:anywhere]">
                     {s.body.map((p, i) => (
                       <p key={i} className="text-soft text-[15px] sm:text-[16px] leading-[1.7] sm:leading-[1.8]">{renderWithLinks(p, interlinks, linkUsed)}</p>
                     ))}
@@ -401,7 +405,7 @@ export function ContentArticle({
                       </table>
                     </div>
                   )}
-                  {(section === "guides" || section === "systems") && si === 1 && (
+                  {(((section === "guides" || section === "systems") && si === 1) || (section === "templates" && si === sections.length - 1)) && (
                     <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
                       {common("midCtaText")}{" "}
                       <TrackedLink

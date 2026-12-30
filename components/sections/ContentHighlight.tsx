@@ -115,7 +115,7 @@ export function ContentHighlight() {
           viewport={{ once: true, margin: "-60px" }}
           className="flex flex-wrap gap-3"
         >
-          {(["systems", "showcases", "guides", "frameworks", "intelligence"] as const).map((sec) => {
+          {(["systems", "templates", "showcases", "guides", "frameworks", "intelligence"] as const).map((sec) => {
             const count = getPublishedPages(sec).length;
             return (
               <Link

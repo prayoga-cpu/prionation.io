@@ -1,6 +1,7 @@
 import type { LocalePages } from "./types";
 import { guides2027Id } from "./guides-2027-id";
 import { systemsId } from "./systems-id";
+import { templatesId } from "./templates-id";
 
 export const pagesId: LocalePages = {
   common: {
@@ -360,6 +361,7 @@ export const pagesId: LocalePages = {
   },
 
   systems: systemsId,
+  templates: templatesId,
 
   guides: {
     ...guides2027Id,
@@ -1745,7 +1747,7 @@ export const pagesId: LocalePages = {
           "h2": "Kapan tidak perlu mengganti spreadsheet",
           "body": [
             "Pertahankan spreadsheet ketika hanya satu atau dua orang yang memakainya, ketika isinya analisis dan bukan catatan pekerjaan harian, ketika prosesnya masih berubah setiap bulan, atau ketika kesalahan di dalamnya tidak mahal. Spreadsheet adalah tempat termurah untuk menemukan cara kerja yang tepat.",
-            "Mengganti file yang berfungsi adalah biaya, bukan perbaikan. Gunakan anggaran di tempat file itu sudah menimbulkan kesalahan, input ganda, atau waktu tunggu."
+            "Mengganti file yang berfungsi adalah biaya, bukan perbaikan. Gunakan anggaran di tempat file itu sudah menimbulkan kesalahan, input ganda, atau waktu tunggu. Kalau yang lemah adalah filenya, file yang lebih baik sudah cukup: buku kas Excel gratis kami, misalnya, menjumlahkan setiap bulan secara otomatis."
           ]
         },
         {

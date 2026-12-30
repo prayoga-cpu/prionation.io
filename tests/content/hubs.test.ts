@@ -4,7 +4,7 @@ import { GUIDE_CLUSTERS, HUBS, UI, formatDay, type HubLocale } from "@/lib/conte
 import { pagesContent } from "@/lib/content/text";
 
 const LOCALES: HubLocale[] = ["en", "fr", "id"];
-const SECTIONS: PageSection[] = ["systems", "guides", "showcases", "frameworks", "intelligence"];
+const SECTIONS: PageSection[] = ["systems", "templates", "guides", "showcases", "frameworks", "intelligence"];
 
 describe("content hubs", () => {
   it("puts every published guide in exactly one topic group", () => {

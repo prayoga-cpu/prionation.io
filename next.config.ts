@@ -50,7 +50,9 @@ const nextConfig: NextConfig = {
       // permanently at the English page, the same page x-default names. Kept
       // last so the specific redirects above win.
       { source: "/:section(guides|showcases|frameworks|intelligence|systems)/:slug", destination: "/en/:section/:slug", permanent: true },
-      { source: "/:section(guides|showcases|frameworks|intelligence|systems)", destination: "/en/:section", permanent: true },
+      // Not "/templates/<file>.xlsx": those are the downloads themselves.
+      { source: "/templates/:slug([a-z0-9-]+)", destination: "/en/templates/:slug", permanent: true },
+      { source: "/:section(guides|showcases|frameworks|intelligence|systems|templates)", destination: "/en/:section", permanent: true },
     ];
   },
   async headers() {

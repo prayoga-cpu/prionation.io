@@ -47,7 +47,7 @@ export const systemsEn: SectionContent = {
         body: [
           "Do not build if fewer than ten people would use it, if your sales process still changes every month, or if nobody has seriously tried a ready-made CRM. A subscription costs less and starts this week.",
           "Do not build to get features everyone already sells: email campaigns, call recording, lead scoring. You would pay to copy them and get a weaker version.",
-          "Do not build to fix a discipline problem. If the team does not write down calls today, new software will not change that.",
+          "Do not build to fix a discipline problem. If the team does not write down calls today, new software will not change that. Start with our free Excel CRM template and see whether the habit holds for a month.",
         ],
       },
       {
@@ -106,9 +106,9 @@ export const systemsEn: SectionContent = {
 
   "custom-inventory-system": {
     navLabel: "Custom inventory system",
-    seoTitle: "Custom inventory management software, and a free Excel template · PRIONATION",
+    seoTitle: "Custom inventory management software: prices, apps or build · PRIONATION",
     metaDescription:
-      "Start with a free Excel stock template, see what Zoho Inventory and inFlow charge, and learn when a custom inventory system is worth its price.",
+      "What Zoho Inventory and inFlow charge, what a custom inventory system costs, and how to know which one fits. Includes a free Excel file to start with.",
     badge: "System · Stock and warehouse",
     tldr: "Track stock in Excel while one person updates it, buy an inventory app when several people move stock, and build a custom system only when your stock follows rules those apps do not know: recipes, batches, several sites, or stock promised to a job. One agency publishes $90,000 and up for a custom inventory system, so test one flow before you commit.",
     h1: "Custom inventory management software: start with Excel, buy, or build",
@@ -225,7 +225,7 @@ export const systemsEn: SectionContent = {
       {
         h2: "What the ready-made tools charge",
         body: [
-          "Prices read on each company's page on 30 December 2026. If one of these covers your case, take it: you will be running this week.",
+          "Prices read on each company's page on 30 December 2026. If one of these covers your case, take it: you will be running this week. For one team in one place, our free staff roster template in Excel may already be enough.",
         ],
         table: {
           head: ["Tool", "Published price", "Made for"],
@@ -343,7 +343,7 @@ export const systemsEn: SectionContent = {
           "The portal must change something in your operation. When a customer accepts a quote, a job is created, a driver is booked or stock is reserved.",
           "Your prices are calculated, not listed.",
           "Different people see different things: the customer, the supplier and your team look at the same order from three sides.",
-          "If your portal would only show files and invoices, do not build it. Take a ready-made one.",
+          "If your portal would only show files and invoices, do not build it. Take a ready-made one. And if nobody in your office has a clear list yet, begin there: our free Excel order tracker and free Excel invoice tracker give you one today.",
         ],
       },
       {

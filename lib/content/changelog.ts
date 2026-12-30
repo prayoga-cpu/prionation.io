@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.32.1";
+export const CURRENT_VERSION = "3.33.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.33.0",
+    bump: "minor",
+    date: "2026-12-30",
+    title: "A library of free Excel templates",
+    items: [
+      "New Templates section with six free Excel files: inventory, customer list, invoice tracker, order tracker, staff roster and cash book. Each exists in English, French and Indonesian, with its own instructions. No email needed.",
+      "Every template page shows the download and the file's example rows first, then how to use it, how its formulas work, and when a spreadsheet is no longer enough.",
+      "The systems pages, the footer, the homepage and the content menu now link to the templates.",
+      "The inventory system page now focuses on software prices, since the stock file has its own page.",
+      "Phones: compact download button and text sizes, and the example table scrolls inside its own box.",
+    ],
+  },
   {
     version: "3.32.1",
     bump: "patch",

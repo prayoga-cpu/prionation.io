@@ -4,7 +4,7 @@ import { getPublishedPages, type PageMeta, type PageSection } from "@/lib/conten
 import { GUIDE_CLUSTERS, HUBS, UI, hubLocale } from "@/lib/content/hubs";
 import { SITE_URL } from "@/lib/seo/site";
 
-const ALL_SECTIONS: PageSection[] = ["systems", "guides", "showcases", "frameworks", "intelligence"];
+const ALL_SECTIONS: PageSection[] = ["systems", "templates", "guides", "showcases", "frameworks", "intelligence"];
 
 // Card text comes from the page's own locale text (Pages.<section>.<slug>), so
 // /fr/guides lists French titles and summaries, not the English manifest.

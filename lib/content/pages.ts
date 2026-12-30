@@ -13,7 +13,8 @@ export type PageSection =
   | "frameworks"
   | "guides"
   | "intelligence"
-  | "systems";
+  | "systems"
+  | "templates";
 export type PageAudience = "cto" | "coo" | "ceo" | "owner" | "mixed";
 export type SchemaType = "TechArticle" | "CaseStudy" | "HowTo" | "Article";
 
@@ -877,10 +878,10 @@ export const pages: PageMeta[] = [
     slug: "custom-inventory-system",
     section: "systems",
     status: "published",
-    seoTitle: "Custom inventory management software, and a free Excel template · PRIONATION",
+    seoTitle: "Custom inventory management software: prices, apps or build · PRIONATION",
     metaDescription:
-      "Start with a free Excel stock template, see what Zoho Inventory and inFlow charge, and learn when a custom inventory system is worth its price.",
-    ogTitle: "Custom inventory management software, and a free Excel template · PRIONATION",
+      "What Zoho Inventory and inFlow charge, what a custom inventory system costs, and how to know which one fits. Includes a free Excel file to start with.",
+    ogTitle: "Custom inventory management software: prices, apps or build · PRIONATION",
     audience: "owner",
     schema: "Article",
     publishedAt: "2026-12-30",
@@ -937,6 +938,140 @@ export const pages: PageMeta[] = [
       "/systems/custom-crm",
       "/guides/custom-delivery-transport-software",
       "/guides/scope-system-to-replace-spreadsheets",
+    ],
+  },
+  // Free workbooks (2026-12-30), built by scripts/make-templates.py. Each leads
+  // to the system that replaces it.
+  {
+    slug: "stock-inventory-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free Excel inventory template: stock in, out and reorder alerts · PRIONATION",
+    metaDescription:
+      "Download a free Excel inventory template with formulas. Record stock in and out, see the quantity left for each item, and what to reorder. No email needed.",
+    ogTitle: "Free Excel inventory template: stock in, out and reorder alerts · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["inventory template excel free", "tableau de gestion de stock excel gratuit", "template stok barang excel"],
+    interlinkTo: [
+      "/systems/custom-inventory-system",
+      "/templates/order-tracker-template",
+      "/guides/turn-excel-spreadsheet-into-web-app",
+      "/guides/bakery-management-software",
+    ],
+  },
+  {
+    slug: "customer-list-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free Excel CRM template: customer list and follow-up dates · PRIONATION",
+    metaDescription:
+      "A free Excel CRM template for a small team: customer list, status, next step with its date, and a log of every call and email. Download it without giving an email.",
+    ogTitle: "Free Excel CRM template: customer list and follow-up dates · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["excel crm template free", "fichier client excel gratuit", "template excel data pelanggan"],
+    interlinkTo: [
+      "/systems/custom-crm",
+      "/templates/invoice-tracker-template",
+      "/guides/replace-excel-with-web-app",
+      "/guides/custom-system-vs-no-code-vs-off-the-shelf",
+    ],
+  },
+  {
+    slug: "invoice-tracker-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free Excel invoice tracker: payments, due dates, days late · PRIONATION",
+    metaDescription:
+      "Free Excel invoice tracker with formulas: due dates, part payments, balance still due and days late, plus a summary of who owes you what. No email needed.",
+    ogTitle: "Free Excel invoice tracker: payments, due dates, days late · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["invoice tracker excel template", "tableau suivi facture client excel gratuit", "catatan piutang excel"],
+    interlinkTo: [
+      "/systems/custom-client-portal",
+      "/guides/e-invoicing-2027",
+      "/templates/cash-book-template",
+      "/templates/customer-list-template",
+    ],
+  },
+  {
+    slug: "order-tracker-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free Excel order tracker: status, promised date, late alerts · PRIONATION",
+    metaDescription:
+      "Track customer orders in a free Excel template: status, total, promised date, days left and an alert when an order runs late. Monthly summary included.",
+    ogTitle: "Free Excel order tracker: status, promised date, late alerts · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["order tracking spreadsheet template", "tableau suivi commande client excel gratuit", "template orderan excel"],
+    interlinkTo: [
+      "/systems/custom-client-portal",
+      "/templates/stock-inventory-template",
+      "/templates/invoice-tracker-template",
+      "/guides/turn-excel-spreadsheet-into-web-app",
+    ],
+  },
+  {
+    slug: "staff-roster-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free staff roster template in Excel: 4 weeks, hours counted · PRIONATION",
+    metaDescription:
+      "Free Excel staff roster template for 30 people and 4 weeks. Type start and finish times: hours, breaks, contract difference and cost are calculated for you.",
+    ogTitle: "Free staff roster template in Excel: 4 weeks, hours counted · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["staff roster template excel free", "planning équipe excel gratuit", "jadwal shift karyawan excel"],
+    interlinkTo: [
+      "/systems/custom-scheduling-system",
+      "/templates/cash-book-template",
+      "/guides/cafe-bakery-restaurant-software",
+      "/guides/replace-excel-with-web-app",
+    ],
+  },
+  {
+    slug: "cash-book-template",
+    section: "templates",
+    status: "published",
+    seoTitle: "Free Excel cash book template: money in, money out, balance · PRIONATION",
+    metaDescription:
+      "Free Excel cash book template with formulas: running balance, totals by month and by category. For income and expenses in a small business. No email needed.",
+    ogTitle: "Free Excel cash book template: money in, money out, balance · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["cash book template excel", "livre de caisse excel gratuit", "buku kas excel"],
+    interlinkTo: [
+      "/guides/cafe-bakery-restaurant-software",
+      "/templates/invoice-tracker-template",
+      "/templates/stock-inventory-template",
+      "/systems/custom-inventory-system",
     ],
   },
 ];

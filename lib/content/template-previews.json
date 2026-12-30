@@ -1,0 +1,1055 @@
+{
+ "customer-list-template": {
+  "en": {
+   "file": "/templates/customer-list-template.xlsx",
+   "sheets": [
+    "Customers",
+    "Contacts",
+    "Summary",
+    "Help"
+   ],
+   "title": "Customers",
+   "head": [
+    "Code",
+    "Company",
+    "Status",
+    "Expected value",
+    "Next step",
+    "Next date",
+    "Last contact",
+    "To do"
+   ],
+   "rows": [
+    [
+     "C001",
+     "Hill Street Bakery",
+     "Prospect",
+     "1,200.00",
+     "Send the quote",
+     "28/12/2026",
+     "21/12/2026",
+     "Overdue"
+    ],
+    [
+     "C002",
+     "Marlow Joinery",
+     "Quote sent",
+     "4,800.00",
+     "Call about the quote",
+     "04/01/2027",
+     "18/12/2026",
+     "This week"
+    ],
+    [
+     "C003",
+     "Green Lane Garden",
+     "Customer",
+     "2,500.00",
+     "Plan a visit",
+     "20/01/2027",
+     "",
+     "Later"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "fr": {
+   "file": "/templates/fichier-client-excel.xlsx",
+   "sheets": [
+    "Clients",
+    "Échanges",
+    "Synthèse",
+    "Aide"
+   ],
+   "title": "Clients",
+   "head": [
+    "Code",
+    "Entreprise",
+    "Statut",
+    "Montant attendu",
+    "Prochaine action",
+    "Date prévue",
+    "Dernier échange",
+    "À faire"
+   ],
+   "rows": [
+    [
+     "C001",
+     "Boulangerie du Pont",
+     "Prospect",
+     "1 200,00",
+     "Envoyer le devis",
+     "28/12/2026",
+     "21/12/2026",
+     "En retard"
+    ],
+    [
+     "C002",
+     "Menuiserie Marlot",
+     "Devis envoyé",
+     "4 800,00",
+     "Rappeler pour le devis",
+     "04/01/2027",
+     "18/12/2026",
+     "Cette semaine"
+    ],
+    [
+     "C003",
+     "Jardins de l'Allée",
+     "Client",
+     "2 500,00",
+     "Prévoir une visite",
+     "20/01/2027",
+     "",
+     "Plus tard"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "id": {
+   "file": "/templates/template-data-pelanggan.xlsx",
+   "sheets": [
+    "Pelanggan",
+    "Riwayat",
+    "Ringkasan",
+    "Bantuan"
+   ],
+   "title": "Pelanggan",
+   "head": [
+    "Kode",
+    "Perusahaan",
+    "Status",
+    "Nilai perkiraan",
+    "Langkah berikutnya",
+    "Tanggal",
+    "Kontak terakhir",
+    "Tindakan"
+   ],
+   "rows": [
+    [
+     "C001",
+     "Toko Roti Melati",
+     "Prospek",
+     "1.200,00",
+     "Kirim penawaran",
+     "28/12/2026",
+     "21/12/2026",
+     "Terlambat"
+    ],
+    [
+     "C002",
+     "Mebel Jati Makmur",
+     "Penawaran dikirim",
+     "4.800,00",
+     "Telepon soal penawaran",
+     "04/01/2027",
+     "18/12/2026",
+     "Minggu ini"
+    ],
+    [
+     "C003",
+     "Taman Hijau",
+     "Pelanggan",
+     "2.500,00",
+     "Atur kunjungan",
+     "20/01/2027",
+     "",
+     "Nanti"
+    ]
+   ],
+   "statusCol": 7
+  }
+ },
+ "invoice-tracker-template": {
+  "en": {
+   "file": "/templates/invoice-tracker-template.xlsx",
+   "sheets": [
+    "Invoices",
+    "Payments",
+    "Summary",
+    "Help"
+   ],
+   "title": "Invoices",
+   "head": [
+    "Invoice",
+    "Customer",
+    "Amount",
+    "Still due",
+    "Due date",
+    "Days late",
+    "Status"
+   ],
+   "rows": [
+    [
+     "F-001",
+     "Hill Street Bakery",
+     "1,200.00",
+     "0.00",
+     "02/12/2026",
+     "0",
+     "Paid"
+    ],
+    [
+     "F-002",
+     "Marlow Joinery",
+     "860.00",
+     "860.00",
+     "10/12/2026",
+     "20",
+     "Overdue"
+    ],
+    [
+     "F-003",
+     "Green Lane Garden",
+     "2,400.00",
+     "1,400.00",
+     "14/01/2027",
+     "0",
+     "Part paid"
+    ],
+    [
+     "F-004",
+     "Hill Street Bakery",
+     "450.00",
+     "450.00",
+     "19/01/2027",
+     "0",
+     "Open"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "fr": {
+   "file": "/templates/suivi-factures-clients.xlsx",
+   "sheets": [
+    "Factures",
+    "Paiements",
+    "Synthèse",
+    "Aide"
+   ],
+   "title": "Factures",
+   "head": [
+    "Facture",
+    "Client",
+    "Montant",
+    "Reste dû",
+    "Échéance",
+    "Jours de retard",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "F-001",
+     "Boulangerie du Pont",
+     "1 200,00",
+     "0,00",
+     "02/12/2026",
+     "0",
+     "Payée"
+    ],
+    [
+     "F-002",
+     "Menuiserie Marlot",
+     "860,00",
+     "860,00",
+     "10/12/2026",
+     "20",
+     "En retard"
+    ],
+    [
+     "F-003",
+     "Jardins de l'Allée",
+     "2 400,00",
+     "1 400,00",
+     "14/01/2027",
+     "0",
+     "Payée en partie"
+    ],
+    [
+     "F-004",
+     "Boulangerie du Pont",
+     "450,00",
+     "450,00",
+     "19/01/2027",
+     "0",
+     "À échoir"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "id": {
+   "file": "/templates/template-piutang-invoice.xlsx",
+   "sheets": [
+    "Invoice",
+    "Pembayaran",
+    "Ringkasan",
+    "Bantuan"
+   ],
+   "title": "Invoice",
+   "head": [
+    "No. invoice",
+    "Pelanggan",
+    "Jumlah",
+    "Sisa",
+    "Jatuh tempo",
+    "Hari telat",
+    "Status"
+   ],
+   "rows": [
+    [
+     "F-001",
+     "Toko Roti Melati",
+     "1.200.000,00",
+     "0,00",
+     "02/12/2026",
+     "0",
+     "Lunas"
+    ],
+    [
+     "F-002",
+     "Mebel Jati Makmur",
+     "860.000,00",
+     "860.000,00",
+     "10/12/2026",
+     "20",
+     "Jatuh tempo"
+    ],
+    [
+     "F-003",
+     "Taman Hijau",
+     "2.400.000,00",
+     "1.400.000,00",
+     "14/01/2027",
+     "0",
+     "Dibayar sebagian"
+    ],
+    [
+     "F-004",
+     "Toko Roti Melati",
+     "450.000,00",
+     "450.000,00",
+     "19/01/2027",
+     "0",
+     "Belum jatuh tempo"
+    ]
+   ],
+   "statusCol": 6
+  }
+ },
+ "order-tracker-template": {
+  "en": {
+   "file": "/templates/order-tracker-template.xlsx",
+   "sheets": [
+    "Orders",
+    "Summary",
+    "Help"
+   ],
+   "title": "Orders",
+   "head": [
+    "Order",
+    "Customer",
+    "Item",
+    "Quantity",
+    "Promised for",
+    "Status",
+    "Total",
+    "Alert"
+   ],
+   "rows": [
+    [
+     "1001",
+     "Hill Street Bakery",
+     "Gift boxes",
+     "40",
+     "18/12/2026",
+     "Delivered",
+     "480.00",
+     "Done"
+    ],
+    [
+     "1002",
+     "Marlow Joinery",
+     "Oak shelves",
+     "6",
+     "28/12/2026",
+     "In progress",
+     "510.00",
+     "Late"
+    ],
+    [
+     "1003",
+     "Green Lane Garden",
+     "Planters",
+     "10",
+     "02/01/2027",
+     "Ready",
+     "340.00",
+     "Due soon"
+    ],
+    [
+     "1004",
+     "Hill Street Bakery",
+     "Gift boxes",
+     "25",
+     "15/01/2027",
+     "New",
+     "300.00",
+     "On time"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "fr": {
+   "file": "/templates/suivi-commandes-clients.xlsx",
+   "sheets": [
+    "Commandes",
+    "Synthèse",
+    "Aide"
+   ],
+   "title": "Commandes",
+   "head": [
+    "Commande",
+    "Client",
+    "Article",
+    "Quantité",
+    "Promise pour le",
+    "Statut",
+    "Total",
+    "Alerte"
+   ],
+   "rows": [
+    [
+     "1001",
+     "Boulangerie du Pont",
+     "Coffrets cadeaux",
+     "40",
+     "18/12/2026",
+     "Livrée",
+     "480,00",
+     "Terminée"
+    ],
+    [
+     "1002",
+     "Menuiserie Marlot",
+     "Étagères en chêne",
+     "6",
+     "28/12/2026",
+     "En cours",
+     "510,00",
+     "En retard"
+    ],
+    [
+     "1003",
+     "Jardins de l'Allée",
+     "Jardinières",
+     "10",
+     "02/01/2027",
+     "Prête",
+     "340,00",
+     "Bientôt due"
+    ],
+    [
+     "1004",
+     "Boulangerie du Pont",
+     "Coffrets cadeaux",
+     "25",
+     "15/01/2027",
+     "Nouvelle",
+     "300,00",
+     "Dans les temps"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "id": {
+   "file": "/templates/template-orderan.xlsx",
+   "sheets": [
+    "Pesanan",
+    "Ringkasan",
+    "Bantuan"
+   ],
+   "title": "Pesanan",
+   "head": [
+    "No. pesanan",
+    "Pelanggan",
+    "Barang",
+    "Jumlah",
+    "Dijanjikan",
+    "Status",
+    "Total",
+    "Peringatan"
+   ],
+   "rows": [
+    [
+     "1001",
+     "Toko Roti Melati",
+     "Kotak hadiah",
+     "40",
+     "18/12/2026",
+     "Terkirim",
+     "480.000,00",
+     "Selesai"
+    ],
+    [
+     "1002",
+     "Mebel Jati Makmur",
+     "Rak kayu jati",
+     "6",
+     "28/12/2026",
+     "Diproses",
+     "510.000,00",
+     "Terlambat"
+    ],
+    [
+     "1003",
+     "Taman Hijau",
+     "Pot tanaman",
+     "10",
+     "02/01/2027",
+     "Siap",
+     "340.000,00",
+     "Segera"
+    ],
+    [
+     "1004",
+     "Toko Roti Melati",
+     "Kotak hadiah",
+     "25",
+     "15/01/2027",
+     "Baru",
+     "300.000,00",
+     "Tepat waktu"
+    ]
+   ],
+   "statusCol": 7
+  }
+ },
+ "staff-roster-template": {
+  "en": {
+   "file": "/templates/staff-roster-template.xlsx",
+   "sheets": [
+    "Staff",
+    "Week 1",
+    "Week 2",
+    "Week 3",
+    "Week 4",
+    "Totals",
+    "Help"
+   ],
+   "title": "Week 1",
+   "head": [
+    "Name",
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Hours"
+   ],
+   "rows": [
+    [
+     "Emma",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "·",
+     "·",
+     "37.5"
+    ],
+    [
+     "Jack",
+     "·",
+     "·",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "40"
+    ],
+    [
+     "Sara",
+     "·",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "·",
+     "37.5"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "fr": {
+   "file": "/templates/planning-equipe-excel.xlsx",
+   "sheets": [
+    "Équipe",
+    "Semaine 1",
+    "Semaine 2",
+    "Semaine 3",
+    "Semaine 4",
+    "Totaux",
+    "Aide"
+   ],
+   "title": "Semaine 1",
+   "head": [
+    "Nom",
+    "Lun",
+    "Mar",
+    "Mer",
+    "Jeu",
+    "Ven",
+    "Sam",
+    "Dim",
+    "Heures"
+   ],
+   "rows": [
+    [
+     "Emma",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "·",
+     "·",
+     "37,5"
+    ],
+    [
+     "Hugo",
+     "·",
+     "·",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "40"
+    ],
+    [
+     "Sara",
+     "·",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "·",
+     "37,5"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "id": {
+   "file": "/templates/jadwal-shift-karyawan.xlsx",
+   "sheets": [
+    "Karyawan",
+    "Minggu 1",
+    "Minggu 2",
+    "Minggu 3",
+    "Minggu 4",
+    "Total",
+    "Bantuan"
+   ],
+   "title": "Minggu 1",
+   "head": [
+    "Nama",
+    "Sen",
+    "Sel",
+    "Rab",
+    "Kam",
+    "Jum",
+    "Sab",
+    "Min",
+    "Jam"
+   ],
+   "rows": [
+    [
+     "Ayu",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "08:00–16:00",
+     "·",
+     "·",
+     "37,5"
+    ],
+    [
+     "Budi",
+     "·",
+     "·",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "09:00–17:30",
+     "40"
+    ],
+    [
+     "Sari",
+     "·",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "17:00–01:00",
+     "·",
+     "37,5"
+    ]
+   ],
+   "statusCol": -1
+  }
+ },
+ "cash-book-template": {
+  "en": {
+   "file": "/templates/cash-book-template.xlsx",
+   "sheets": [
+    "Entries",
+    "Months",
+    "Categories",
+    "Help"
+   ],
+   "title": "Entries",
+   "head": [
+    "Date",
+    "Description",
+    "Category",
+    "How",
+    "Money in",
+    "Money out",
+    "Balance"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "Sales of the day",
+     "Sales",
+     "Cash",
+     "640.00",
+     "",
+     "1,140.00"
+    ],
+    [
+     "04/01/2027",
+     "Supplier delivery",
+     "Purchases",
+     "Transfer",
+     "",
+     "210.00",
+     "930.00"
+    ],
+    [
+     "05/01/2027",
+     "Sales of the day",
+     "Sales",
+     "Card",
+     "580.00",
+     "",
+     "1,510.00"
+    ],
+    [
+     "05/01/2027",
+     "January rent",
+     "Rent",
+     "Transfer",
+     "",
+     "900.00",
+     "610.00"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "fr": {
+   "file": "/templates/livre-de-caisse-excel.xlsx",
+   "sheets": [
+    "Écritures",
+    "Mois",
+    "Catégories",
+    "Aide"
+   ],
+   "title": "Écritures",
+   "head": [
+    "Date",
+    "Libellé",
+    "Catégorie",
+    "Moyen",
+    "Recettes",
+    "Dépenses",
+    "Solde"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "Ventes du jour",
+     "Ventes",
+     "Espèces",
+     "640,00",
+     "",
+     "1 140,00"
+    ],
+    [
+     "04/01/2027",
+     "Livraison fournisseur",
+     "Achats",
+     "Virement",
+     "",
+     "210,00",
+     "930,00"
+    ],
+    [
+     "05/01/2027",
+     "Ventes du jour",
+     "Ventes",
+     "Carte",
+     "580,00",
+     "",
+     "1 510,00"
+    ],
+    [
+     "05/01/2027",
+     "Loyer de janvier",
+     "Loyer",
+     "Virement",
+     "",
+     "900,00",
+     "610,00"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "id": {
+   "file": "/templates/buku-kas-excel.xlsx",
+   "sheets": [
+    "Transaksi",
+    "Bulanan",
+    "Kategori",
+    "Bantuan"
+   ],
+   "title": "Transaksi",
+   "head": [
+    "Tanggal",
+    "Keterangan",
+    "Kategori",
+    "Cara bayar",
+    "Masuk",
+    "Keluar",
+    "Saldo"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "Penjualan hari ini",
+     "Penjualan",
+     "Tunai",
+     "6.400.000,00",
+     "",
+     "11.400.000,00"
+    ],
+    [
+     "04/01/2027",
+     "Kiriman pemasok",
+     "Belanja barang",
+     "Transfer",
+     "",
+     "2.100.000,00",
+     "9.300.000,00"
+    ],
+    [
+     "05/01/2027",
+     "Penjualan hari ini",
+     "Penjualan",
+     "QRIS",
+     "5.800.000,00",
+     "",
+     "15.100.000,00"
+    ],
+    [
+     "05/01/2027",
+     "Sewa Januari",
+     "Sewa",
+     "Transfer",
+     "",
+     "9.000.000,00",
+     "6.100.000,00"
+    ]
+   ],
+   "statusCol": -1
+  }
+ },
+ "stock-inventory-template": {
+  "en": {
+   "file": "/templates/stock-template.xlsx",
+   "sheets": [
+    "Items",
+    "Movements",
+    "Ten questions"
+   ],
+   "title": "Items",
+   "head": [
+    "Code",
+    "Item",
+    "Opening stock",
+    "Reorder level",
+    "In",
+    "Out",
+    "Corrections",
+    "In stock",
+    "To do"
+   ],
+   "rows": [
+    [
+     "A001",
+     "Coffee beans 1 kg",
+     "12",
+     "6",
+     "10",
+     "7",
+     "-1",
+     "14",
+     "OK"
+    ],
+    [
+     "A002",
+     "Oat milk 1 L",
+     "24",
+     "12",
+     "0",
+     "15",
+     "0",
+     "9",
+     "Reorder"
+    ],
+    [
+     "A003",
+     "Paper cups 25 cl",
+     "10",
+     "5",
+     "0",
+     "6",
+     "0",
+     "4",
+     "Reorder"
+    ]
+   ],
+   "statusCol": 8
+  },
+  "fr": {
+   "file": "/templates/modele-gestion-stock.xlsx",
+   "sheets": [
+    "Articles",
+    "Mouvements",
+    "Dix questions"
+   ],
+   "title": "Articles",
+   "head": [
+    "Code",
+    "Article",
+    "Stock de départ",
+    "Seuil de commande",
+    "Entrées",
+    "Sorties",
+    "Corrections",
+    "En stock",
+    "À faire"
+   ],
+   "rows": [
+    [
+     "A001",
+     "Café en grains 1 kg",
+     "12",
+     "6",
+     "10",
+     "7",
+     "-1",
+     "14",
+     "OK"
+    ],
+    [
+     "A002",
+     "Lait d'avoine 1 L",
+     "24",
+     "12",
+     "0",
+     "15",
+     "0",
+     "9",
+     "À commander"
+    ],
+    [
+     "A003",
+     "Gobelets 25 cl",
+     "10",
+     "5",
+     "0",
+     "6",
+     "0",
+     "4",
+     "À commander"
+    ]
+   ],
+   "statusCol": 8
+  },
+  "id": {
+   "file": "/templates/template-stok-barang.xlsx",
+   "sheets": [
+    "Barang",
+    "Mutasi",
+    "Sepuluh pertanyaan"
+   ],
+   "title": "Barang",
+   "head": [
+    "Kode",
+    "Barang",
+    "Stok awal",
+    "Batas pesan ulang",
+    "Masuk",
+    "Keluar",
+    "Koreksi",
+    "Stok sekarang",
+    "Tindakan"
+   ],
+   "rows": [
+    [
+     "A001",
+     "Biji kopi 1 kg",
+     "12",
+     "6",
+     "10",
+     "7",
+     "-1",
+     "14",
+     "OK"
+    ],
+    [
+     "A002",
+     "Susu oat 1 L",
+     "24",
+     "12",
+     "0",
+     "15",
+     "0",
+     "9",
+     "Pesan ulang"
+    ],
+    [
+     "A003",
+     "Gelas kertas 25 cl",
+     "10",
+     "5",
+     "0",
+     "6",
+     "0",
+     "4",
+     "Pesan ulang"
+    ]
+   ],
+   "statusCol": 8
+  }
+ }
+}

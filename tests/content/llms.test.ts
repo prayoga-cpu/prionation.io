@@ -20,6 +20,12 @@ describe("llms.txt", () => {
     }
   });
 
+  it("lists every template", () => {
+    for (const page of getPublishedPages("templates")) {
+      expect(text, page.slug).toContain(`https://www.prionation.io/en/templates/${page.slug})`);
+    }
+  });
+
   it("never names the cancelled ACTE project", () => {
     expect(text).not.toMatch(/\bACTE\b/i);
   });

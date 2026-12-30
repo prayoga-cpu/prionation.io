@@ -45,7 +45,7 @@ export const systemsFr: SectionContent = {
         body: [
           "N'en développez pas si moins de dix personnes l'utiliseraient, si votre façon de vendre change encore tous les mois, ou si personne n'a vraiment essayé un CRM du marché. Un abonnement coûte moins cher et démarre cette semaine.",
           "N'en développez pas pour obtenir ce que tout le monde vend déjà : campagnes d'e-mails, enregistrement des appels, notation des contacts. Vous paieriez pour les copier, en moins bien.",
-          "N'en développez pas pour régler un problème de discipline. Si l'équipe ne note pas ses appels aujourd'hui, un nouveau logiciel n'y changera rien.",
+          "N'en développez pas pour régler un problème de discipline. Si l'équipe ne note pas ses appels aujourd'hui, un nouveau logiciel n'y changera rien. Commencez par notre fichier client Excel gratuit et voyez si l'habitude tient un mois.",
         ],
       },
       {
@@ -104,12 +104,12 @@ export const systemsFr: SectionContent = {
 
   "custom-inventory-system": {
     navLabel: "Gestion de stock sur mesure",
-    seoTitle: "Logiciel de gestion de stock sur mesure, et modèle Excel gratuit · PRIONATION",
+    seoTitle: "Logiciel de gestion de stock sur mesure : prix et choix · PRIONATION",
     metaDescription:
-      "Un modèle Excel de gestion de stock gratuit (entrées, sorties, seuils), les tarifs de Zoho Inventory et inFlow, et quand un logiciel sur mesure vaut son prix.",
+      "Les tarifs de Zoho Inventory et inFlow, le prix d'un logiciel de gestion de stock sur mesure, et comment savoir lequel vous convient.",
     badge: "Système · Stock et entrepôt",
     tldr: "Suivez votre stock dans Excel tant qu'une seule personne le met à jour, achetez une application quand plusieurs personnes déplacent les articles, et ne faites développer un système que si votre stock suit des règles que ces applications ne connaissent pas : recettes, lots, plusieurs sites, ou articles promis à un chantier. Une agence affiche 90 000 $ et plus pour un système sur mesure : testez donc un seul flux avant de vous engager.",
-    h1: "Gestion de stock : modèle Excel gratuit, logiciel du marché ou sur mesure",
+    h1: "Logiciel de gestion de stock : outil du marché ou sur mesure ?",
     intro: [
       "Un stock se dérègle sans bruit. Deux personnes vendent le dernier article, une livraison est reçue mais pas saisie, et le compte est corrigé à la main le vendredi.",
       "Vous trouverez ici un modèle Excel gratuit pour un petit stock, les prix des principales applications, et un test honnête pour savoir si vous avez besoin de votre propre système.",
@@ -223,7 +223,7 @@ export const systemsFr: SectionContent = {
       {
         h2: "Ce que coûtent les outils du marché",
         body: [
-          "Prix lus sur la page de chaque entreprise le 30 décembre 2026. Si l'un d'eux couvre votre cas, prenez-le : il tournera cette semaine.",
+          "Prix lus sur la page de chaque entreprise le 30 décembre 2026. Si l'un d'eux couvre votre cas, prenez-le : il tournera cette semaine. Pour une seule équipe sur un seul site, notre planning équipe Excel gratuit peut déjà suffire.",
         ],
         table: {
           head: ["Outil", "Prix publié", "Fait pour"],
@@ -341,7 +341,7 @@ export const systemsFr: SectionContent = {
           "Le portail doit changer quelque chose dans votre activité. Quand un client accepte un devis, une intervention est créée, un chauffeur est réservé ou du stock est bloqué.",
           "Vos prix se calculent, ils ne sont pas dans une liste.",
           "Chacun voit autre chose : le client, le fournisseur et votre équipe regardent la même commande de trois côtés.",
-          "Si votre portail ne doit montrer que des fichiers et des factures, ne le développez pas. Prenez-en un tout prêt.",
+          "Si votre portail ne doit montrer que des fichiers et des factures, ne le développez pas. Prenez-en un tout prêt. Et si personne au bureau n'a encore de liste claire, commencez par là : notre tableau de suivi des commandes et notre tableau de suivi des factures sont gratuits.",
         ],
       },
       {

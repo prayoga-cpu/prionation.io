@@ -1,6 +1,7 @@
 import type { LocalePages } from "./types";
 import { guides2027En } from "./guides-2027-en";
 import { systemsEn } from "./systems-en";
+import { templatesEn } from "./templates-en";
 
 export const pagesEn: LocalePages = {
   common: {
@@ -360,6 +361,7 @@ export const pagesEn: LocalePages = {
   },
 
   systems: systemsEn,
+  templates: templatesEn,
 
   guides: {
     ...guides2027En,
@@ -1733,7 +1735,7 @@ export const pagesEn: LocalePages = {
           "h2": "When not to replace the spreadsheet",
           "body": [
             "Keep the spreadsheet when one or two people use it, when it is an analysis rather than the record of daily work, when the process still changes every month, or when a mistake in it costs little. A spreadsheet is the cheapest place to find out how a job should work.",
-            "Replacing a file that works is a cost, not an improvement. Spend the money where the file already causes errors, double entry or waiting."
+            "Replacing a file that works is a cost, not an improvement. Spend the money where the file already causes errors, double entry or waiting. If the file itself is the weak point, a better file is enough: our free Excel cash book, for example, adds up each month by itself."
           ]
         },
         {

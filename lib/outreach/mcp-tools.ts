@@ -318,7 +318,7 @@ export function registerOutreachTools(server: McpServer) {
 
   server.registerTool("list_site_pages", {
     title: "List published pages of prionation.io",
-    description: "The published guides, case studies, frameworks and articles, newest first, as material for posts. Guides, systems and showcases match the current positioning; frameworks and intelligence articles still carry an older angle and should not be repurposed.",
+    description: "The published guides, case studies, frameworks and articles, newest first, as material for posts. Guides, systems, templates and showcases match the current positioning; frameworks and intelligence articles still carry an older angle and should not be repurposed.",
     inputSchema: z.object({ locale: z.enum(["en", "fr", "id"]).optional() }), annotations: READ,
   }, ({ locale }) => run(async () => {
     const l = locale ?? "en";

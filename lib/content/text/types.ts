@@ -35,4 +35,5 @@ export type LocalePages = {
   guides?: SectionContent;
   intelligence?: SectionContent;
   systems?: SectionContent;
+  templates?: SectionContent;
 };

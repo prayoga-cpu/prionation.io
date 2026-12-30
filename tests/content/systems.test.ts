@@ -41,9 +41,9 @@ describe("internal links", () => {
     for (const { href } of INTERLINKS) expect(live.has(href) || extra(href), href).toBe(true);
   });
 
-  it("give every page added in v3.32.0 a link inside another page's text, in every language", () => {
-    const added = INTERLINKS.filter((l) => l.href.startsWith("/systems/") || l.href.includes("2027"));
-    expect(added.length).toBe(6);
+  it("give every systems, template and 2027 page a link inside another page's text, in every language", () => {
+    const added = INTERLINKS.filter((l) => l.href.startsWith("/systems/") || l.href.startsWith("/templates/") || l.href.includes("2027"));
+    expect(added.length).toBe(12);
     for (const l of LOCALES) {
       const texts = pages.map((p) => ({ path: `/${p.section}/${p.slug}`, text: JSON.stringify(pagesContent[l][p.section]?.[p.slug]?.sections ?? "").toLowerCase() }));
       for (const link of added) {

@@ -123,9 +123,9 @@ export const INTERLINKS: Interlink[] = [
   {
     href: "/systems/custom-inventory-system",
     phrases: {
-      en: ["free Excel stock template"],
-      fr: ["modèle Excel de gestion de stock"],
-      id: ["template Excel stok gratis"],
+      en: ["custom inventory system"],
+      fr: ["système de stock sur mesure"],
+      id: ["sistem stok custom"],
     },
   },
   {
@@ -166,6 +166,55 @@ export const INTERLINKS: Interlink[] = [
       en: ["software brief builder"],
       fr: ["générateur gratuit de cahier des charges"],
       id: ["pembuat brief software"],
+    },
+  },
+  // v3.33.0: the Excel template library.
+  {
+    href: "/templates/stock-inventory-template",
+    phrases: {
+      en: ["free Excel stock template", "Excel inventory template"],
+      fr: ["modèle Excel de gestion de stock", "tableau de gestion de stock"],
+      id: ["template Excel stok gratis", "template stok barang kami"],
+    },
+  },
+  {
+    href: "/templates/customer-list-template",
+    phrases: {
+      en: ["free Excel CRM template"],
+      fr: ["fichier client Excel"],
+      id: ["template data pelanggan"],
+    },
+  },
+  {
+    href: "/templates/invoice-tracker-template",
+    phrases: {
+      en: ["free Excel invoice tracker"],
+      fr: ["tableau de suivi des factures"],
+      id: ["template catatan piutang"],
+    },
+  },
+  {
+    href: "/templates/order-tracker-template",
+    phrases: {
+      en: ["free Excel order tracker"],
+      fr: ["tableau de suivi des commandes"],
+      id: ["template orderan Excel"],
+    },
+  },
+  {
+    href: "/templates/staff-roster-template",
+    phrases: {
+      en: ["free staff roster template"],
+      fr: ["planning équipe Excel"],
+      id: ["template jadwal shift"],
+    },
+  },
+  {
+    href: "/templates/cash-book-template",
+    phrases: {
+      en: ["free Excel cash book"],
+      fr: ["livre de caisse Excel"],
+      id: ["buku kas Excel"],
     },
   },
 ];

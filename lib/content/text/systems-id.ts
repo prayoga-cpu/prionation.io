@@ -45,7 +45,7 @@ export const systemsId: SectionContent = {
         body: [
           "Jangan membuat jika pemakainya kurang dari sepuluh orang, jika proses penjualan Anda masih berubah setiap bulan, atau jika belum ada yang benar-benar mencoba CRM siap pakai. Langganan lebih murah dan bisa dipakai minggu ini.",
           "Jangan membuat untuk mendapatkan fitur yang sudah dijual semua orang: kampanye email, rekaman telepon, skor prospek. Anda akan membayar untuk menirunya, dengan hasil yang lebih lemah.",
-          "Jangan membuat untuk memperbaiki masalah disiplin. Jika tim tidak mencatat telepon hari ini, software baru tidak akan mengubahnya.",
+          "Jangan membuat untuk memperbaiki masalah disiplin. Jika tim tidak mencatat telepon hari ini, software baru tidak akan mengubahnya. Mulailah dengan template data pelanggan gratis kami di Excel, dan lihat apakah kebiasaannya bertahan sebulan.",
         ],
       },
       {
@@ -104,9 +104,9 @@ export const systemsId: SectionContent = {
 
   "custom-inventory-system": {
     navLabel: "Sistem stok custom",
-    seoTitle: "Aplikasi stok barang custom, plus template Excel stok gratis · PRIONATION",
+    seoTitle: "Aplikasi stok barang custom: harga dan kapan perlu dibuat · PRIONATION",
     metaDescription:
-      "Template Excel stok barang masuk dan keluar gratis, harga Zoho Inventory dan inFlow, dan kapan sistem gudang custom sepadan dengan biayanya.",
+      "Harga Zoho Inventory dan inFlow, biaya sistem stok custom, dan cara mengetahui mana yang cocok untuk gudang atau toko Anda.",
     badge: "Sistem · Stok dan gudang",
     tldr: "Catat stok di Excel selama hanya satu orang yang memperbaruinya, beli aplikasi stok jika beberapa orang memindahkan barang, dan bangun sistem custom hanya jika stok Anda mengikuti aturan yang tidak dikenal aplikasi itu: resep, batch, beberapa lokasi, atau barang yang sudah dijanjikan untuk suatu pekerjaan. Satu agensi mempublikasikan $90.000 ke atas untuk sistem inventaris custom, jadi uji satu alur dulu sebelum berkomitmen.",
     h1: "Aplikasi stok barang: mulai dari Excel, beli, atau buat sendiri",
@@ -223,7 +223,7 @@ export const systemsId: SectionContent = {
       {
         h2: "Berapa harga tool siap pakai",
         body: [
-          "Harga dibaca di halaman masing-masing perusahaan pada 30 Desember 2026. Jika salah satunya cocok untuk kasus Anda, ambil saja: bisa berjalan minggu ini.",
+          "Harga dibaca di halaman masing-masing perusahaan pada 30 Desember 2026. Jika salah satunya cocok untuk kasus Anda, ambil saja: bisa berjalan minggu ini. Untuk satu tim di satu tempat, template jadwal shift Excel gratis kami mungkin sudah cukup.",
         ],
         table: {
           head: ["Tool", "Harga yang dipublikasikan", "Dibuat untuk"],
@@ -341,7 +341,7 @@ export const systemsId: SectionContent = {
           "Portal harus mengubah sesuatu di operasional Anda. Saat pelanggan menyetujui penawaran, pekerjaan dibuat, sopir dipesan, atau stok dikunci.",
           "Harga Anda dihitung, bukan diambil dari daftar.",
           "Orang yang berbeda melihat hal yang berbeda: pelanggan, pemasok, dan tim Anda melihat pesanan yang sama dari tiga sisi.",
-          "Jika portal Anda hanya menampilkan file dan faktur, jangan membuatnya. Pakai yang sudah jadi.",
+          "Jika portal Anda hanya menampilkan file dan faktur, jangan membuatnya. Pakai yang sudah jadi. Kalau di kantor belum ada daftar yang rapi, mulailah dari situ: template orderan Excel dan template catatan piutang kami gratis.",
         ],
       },
       {

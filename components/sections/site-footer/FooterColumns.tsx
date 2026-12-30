@@ -234,6 +234,11 @@ export function FooterColumns() {
             </Link>
           </li>
           <li>
+            <Link href="/templates" className={LINK_CLS}>
+              {hubs.templates.label}
+            </Link>
+          </li>
+          <li>
             <Link href="/showcases" className={LINK_CLS}>
               {hubs.showcases.label}
             </Link>

@@ -68,6 +68,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       metaTitle: "Custom CRM, inventory, scheduling and client portals · PRIONATION",
       metaDescription: "Custom CRM, inventory, scheduling and client portal systems: published prices, the ready-made tools to try first, and when building your own pays off.",
     },
+    templates: {
+      label: "Templates",
+      h1: "Free Excel templates for running a small business",
+      intro: "Stock, customers, invoices, orders, rosters and cash. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
+      metaTitle: "Free Excel templates: stock, CRM, invoices, roster, cash · PRIONATION",
+      metaDescription: "Six free Excel templates with working formulas: inventory, customer list, invoice tracker, order tracker, staff roster and cash book. No email needed.",
+    },
   },
   fr: {
     guides: {
@@ -113,6 +120,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       metaTitle: "CRM, stock, planning et espace client sur mesure · PRIONATION",
       metaDescription: "CRM, gestion de stock, planning et espace client sur mesure : les prix publiés, les outils standard à essayer d'abord, et quand développer le vôtre.",
     },
+    templates: {
+      label: "Modèles Excel",
+      h1: "Modèles Excel gratuits pour gérer une petite entreprise",
+      intro: "Stock, clients, factures, commandes, planning et caisse. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
+      metaTitle: "Modèles Excel gratuits : stock, clients, factures, planning · PRIONATION",
+      metaDescription: "Six modèles Excel gratuits avec formules : gestion de stock, fichier client, suivi des factures, des commandes, planning équipe et livre de caisse. Sans e-mail.",
+    },
   },
   id: {
     guides: {
@@ -157,6 +171,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       intro: "Data pelanggan, stok, jadwal, portal pelanggan. Berapa biaya masing-masing, tool siap pakai yang perlu dicoba dulu, dan kapan sistem sendiri sepadan.",
       metaTitle: "CRM, stok, jadwal, dan portal pelanggan custom · PRIONATION",
       metaDescription: "CRM, stok, jadwal, dan portal pelanggan custom: harga yang dipublikasikan, tool siap pakai yang perlu dicoba dulu, dan kapan membuat sendiri sepadan.",
+    },
+    templates: {
+      label: "Template Excel",
+      h1: "Template Excel gratis untuk mengelola usaha kecil",
+      intro: "Stok, pelanggan, piutang, pesanan, jadwal shift, dan kas. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
+      metaTitle: "Template Excel gratis: stok, pelanggan, piutang, kas · PRIONATION",
+      metaDescription: "Enam template Excel gratis dengan rumus: stok barang, data pelanggan, piutang, orderan, jadwal shift karyawan, dan buku kas. Tanpa email.",
     },
   },
 };

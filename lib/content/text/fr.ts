@@ -1,6 +1,7 @@
 import type { LocalePages } from "./types";
 import { guides2027Fr } from "./guides-2027-fr";
 import { systemsFr } from "./systems-fr";
+import { templatesFr } from "./templates-fr";
 
 export const pagesFr: LocalePages = {
   common: {
@@ -360,6 +361,7 @@ export const pagesFr: LocalePages = {
   },
 
   systems: systemsFr,
+  templates: templatesFr,
 
   guides: {
     ...guides2027Fr,
@@ -1760,7 +1762,7 @@ export const pagesFr: LocalePages = {
           "h2": "Quand ne pas remplacer le tableur",
           "body": [
             "Gardez le tableur quand une ou deux personnes s'en servent, quand c'est une analyse plutôt que le registre du travail quotidien, quand le processus change encore chaque mois, ou quand une erreur coûte peu. Un tableur est l'endroit le moins cher pour découvrir comment un travail doit se faire.",
-            "Remplacer un fichier qui fonctionne est une dépense, pas une amélioration. Mettez l'argent là où le fichier provoque déjà des erreurs, des doubles saisies ou de l'attente."
+            "Remplacer un fichier qui fonctionne est une dépense, pas une amélioration. Mettez l'argent là où le fichier provoque déjà des erreurs, des doubles saisies ou de l'attente. Si c'est le fichier lui-même qui est fragile, un meilleur fichier suffit : notre livre de caisse Excel gratuit, par exemple, additionne chaque mois tout seul."
           ]
         },
         {

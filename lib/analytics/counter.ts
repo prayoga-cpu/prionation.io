@@ -113,7 +113,7 @@ export const AI_SOURCES = [
   "chatgpt", "copilot", "perplexity", "gemini", "claude", "mistral", "deepseek", "grok", "meta-ai", "you", "phind",
 ] as const;
 export const AI_SECTIONS = [
-  "home", "guides", "showcases", "frameworks", "intelligence", "systems", "blueprint-sprint", "start", "other",
+  "home", "guides", "showcases", "frameworks", "intelligence", "systems", "templates", "blueprint-sprint", "start", "other",
 ] as const;
 
 function aiKey(day: string): string {

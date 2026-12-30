@@ -28,8 +28,8 @@ export function ContentHeader() {
       {/* Readers arriving from search land here, not on the homepage: show
           what we build and what we have built. */}
       <nav className="hidden lg:flex absolute left-1/2 -translate-x-1/2 gap-5 xl:gap-7 text-[13px] text-soft items-center">
-        {(["systems", "showcases", "guides"] as const).map((hub) => (
-          <Link key={hub} href={`/${hub}`} className="transition-colors duration-fast hover:text-white">
+        {(["systems", "showcases", "guides", "templates"] as const).map((hub) => (
+          <Link key={hub} href={`/${hub}`} className={`transition-colors duration-fast hover:text-white ${hub === "templates" ? "hidden xl:inline" : ""}`}>
             {hubs[hub].label}
           </Link>
         ))}

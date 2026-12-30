@@ -131,8 +131,8 @@ export async function getRelatedLinks({
 
   // Surface the AI engineering glossary as a definitional reference on every
   // cluster page — broad, semantic internal links into the new term hub.
-  // Guides and systems pages are written for owners, not engineers: they skip it.
-  if (section !== "guides" && section !== "systems") {
+  // Guides, systems and templates pages are written for owners, not engineers: they skip it.
+  if (section !== "guides" && section !== "systems" && section !== "templates") {
     const glossary = await getTranslations({ locale, namespace: "Glossary" });
     out.push({ href: "/ai-product-engineering-for-mid-market-companies/glossary", label: glossary("h1") });
   }
