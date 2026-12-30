@@ -9,7 +9,7 @@ const LOCALES = { en: pagesEn, fr: pagesFr, id: pagesId } as const;
 
 describe("guide and case study snippets", () => {
   for (const [locale, pages] of Object.entries(LOCALES)) {
-    for (const section of ["guides", "showcases"] as const) {
+    for (const section of ["systems", "guides", "showcases"] as const) {
       it(`keeps ${locale} ${section} descriptions within 170 characters`, () => {
         const tooLong = Object.entries(pages[section] ?? {})
           .filter(([, page]) => page.metaDescription.length > 170)

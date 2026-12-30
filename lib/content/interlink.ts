@@ -111,4 +111,61 @@ export const INTERLINKS: Interlink[] = [
       id: ["jasa pembuatan software custom"],
     },
   },
+  // v3.32.0: systems pages, the 2027 guides and the brief builder.
+  {
+    href: "/systems/custom-crm",
+    phrases: {
+      en: ["what a custom CRM costs"],
+      fr: ["prix d'un CRM sur mesure"],
+      id: ["biaya CRM custom"],
+    },
+  },
+  {
+    href: "/systems/custom-inventory-system",
+    phrases: {
+      en: ["free Excel stock template"],
+      fr: ["modèle Excel de gestion de stock"],
+      id: ["template Excel stok gratis"],
+    },
+  },
+  {
+    href: "/systems/custom-scheduling-system",
+    phrases: {
+      en: ["custom scheduling software"],
+      fr: ["logiciel de planning sur mesure"],
+      id: ["sistem jadwal custom"],
+    },
+  },
+  {
+    href: "/systems/custom-client-portal",
+    phrases: {
+      en: ["custom client portal"],
+      fr: ["espace client sur mesure"],
+      id: ["portal pelanggan custom"],
+    },
+  },
+  {
+    href: "/guides/e-invoicing-2027",
+    phrases: {
+      en: ["e-invoicing deadlines for 2027"],
+      fr: ["facturation électronique en 2027"],
+      id: ["faktur elektronik 2027"],
+    },
+  },
+  {
+    href: "/guides/business-software-trends-2027",
+    phrases: {
+      en: ["software predictions for 2027"],
+      fr: ["tendances logicielles 2027"],
+      id: ["prediksi software 2027"],
+    },
+  },
+  {
+    href: "/guides/scope-system-to-replace-spreadsheets",
+    phrases: {
+      en: ["software brief builder"],
+      fr: ["générateur gratuit de cahier des charges"],
+      id: ["pembuat brief software"],
+    },
+  },
 ];

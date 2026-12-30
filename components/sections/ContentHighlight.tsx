@@ -1,10 +1,11 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { m } from "framer-motion";
 import { Link } from "@/i18n/routing";
 import { Dot } from "../ui/Atoms";
 import { getPublishedPages } from "@/lib/content/pages";
+import { HUBS, UI, hubLocale } from "@/lib/content/hubs";
 import { fadeUp, staggerSlow } from "@/lib/motion";
 
 const SCHEMA_HUE: Record<string, string> = {
@@ -37,7 +38,8 @@ function getFeatured() {
 }
 
 export function ContentHighlight() {
-  const t = useTranslations("Header"); // reuses cta key
+  const pages = useTranslations("Pages");
+  const loc = hubLocale(useLocale());
   const tr = useTranslations("Resources");
   const featured = getFeatured();
 
@@ -84,20 +86,20 @@ export function ContentHighlight() {
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className={`font-pixel text-[8px] tracking-[0.12em] uppercase px-2 py-1 rounded-full border ${SCHEMA_HUE[page.schema] ?? SCHEMA_HUE.TechArticle}`}>
-                      {page.section}
+                      {HUBS[loc][page.section].label}
                     </span>
                     <span className="font-pixel text-[8px] tracking-[0.1em] text-muted uppercase">
                       {page.audience}
                     </span>
                   </div>
                   <h3 className="font-sans font-bold text-white text-[16px] md:text-[17px] leading-snug tracking-[-0.01em] group-hover:text-accent transition-colors flex-1">
-                    {page.seoTitle.split("·")[0].trim()}
+                    {pages(`${page.section}.${page.slug}.seoTitle`).split("·")[0].trim()}
                   </h3>
                   <p className="text-muted text-[12px] md:text-[13px] leading-[1.6] line-clamp-3">
-                    {page.metaDescription}
+                    {pages(`${page.section}.${page.slug}.metaDescription`)}
                   </p>
                   <div className="flex items-center gap-1.5 text-accent font-sans font-semibold text-[12px] mt-auto">
-                    Read <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
+                    {UI[loc].read} <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">→</span>
                   </div>
                 </Link>
               </m.div>
@@ -113,7 +115,7 @@ export function ContentHighlight() {
           viewport={{ once: true, margin: "-60px" }}
           className="flex flex-wrap gap-3"
         >
-          {(["showcases", "frameworks", "guides", "intelligence"] as const).map((sec) => {
+          {(["systems", "showcases", "guides", "frameworks", "intelligence"] as const).map((sec) => {
             const count = getPublishedPages(sec).length;
             return (
               <Link
@@ -121,7 +123,7 @@ export function ContentHighlight() {
                 href={`/${sec}`}
                 className="flex items-center gap-2 px-4 py-2 rounded-full border border-line-soft text-muted text-[13px] hover:text-white hover:border-soft transition-all group"
               >
-                <span className="capitalize font-sans">{sec}</span>
+                <span className="font-sans">{HUBS[loc][sec].label}</span>
                 <span className="font-pixel text-[7px] tracking-[0.1em] opacity-50 group-hover:opacity-80">{count}</span>
               </Link>
             );

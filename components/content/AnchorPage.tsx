@@ -18,6 +18,7 @@ const SCHEMA_HUE: Record<string, string> = {
 };
 
 const SECTIONS_META: { key: PageSection; label: string; desc: string }[] = [
+  { key: "systems",     label: "Systems",      desc: "CRM, stock, scheduling, client portal" },
   { key: "showcases",   label: "Showcases",    desc: "3 case studies" },
   { key: "frameworks",  label: "Frameworks",   desc: "3 decision tools" },
   { key: "guides",      label: "Guides",       desc: "3 buyer guides" },

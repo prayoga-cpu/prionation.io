@@ -1,4 +1,6 @@
 import type { LocalePages } from "./types";
+import { guides2027Id } from "./guides-2027-id";
+import { systemsId } from "./systems-id";
 
 export const pagesId: LocalePages = {
   common: {
@@ -357,7 +359,10 @@ export const pagesId: LocalePages = {
     },
   },
 
+  systems: systemsId,
+
   guides: {
+    ...guides2027Id,
     "custom-operations-system-cost": {
       "navLabel": "Biaya sistem custom",
       "seoTitle": "Biaya pembuatan software dan aplikasi custom: 5 faktor penentu harga · PRIONATION",
@@ -590,15 +595,16 @@ export const pagesId: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Menentukan lingkup sistem",
-      seoTitle: "Cara menulis brief proyek software: template 1 halaman, 6 bagian · PRIONATION",
+      seoTitle: "Template brief proyek software: isi di sini, unduh file Word · PRIONATION",
       metaDescription:
-        "Tulis brief yang menghasilkan penawaran yang bisa dibandingkan: 6 bagian brief satu halaman, contoh yang jelas dan yang kabur, dan apa yang ditunda dari versi pertama.",
+        "Brief proyek software satu halaman, gratis. Jawab enam pertanyaan singkat, unduh file Word, lalu kirim halaman yang sama ke setiap developer. Dengan contoh.",
       badge: "Panduan · Lingkup",
       tldr: "Sebelum bicara dengan developer, tulis satu halaman berisi enam bagian: pekerjaan yang ingin Anda perbaiki, orang yang mengerjakannya, data yang dipakai, tool yang harus tetap terhubung, aturan yang tidak boleh dilanggar, dan tanggal yang penting. Anda tidak perlu pengetahuan teknis untuk menulisnya. Halaman yang jelas memberi Anda awal yang lebih cepat, harga yang bisa dibandingkan, dan versi pertama yang benar-benar dipakai tim Anda.",
       h1: "Cara menentukan lingkup sistem pengganti spreadsheet",
       intro: [
         "Kebanyakan software custom yang mengecewakan tidak pernah dijelaskan dengan jelas. Pemilik bisnis meminta 'aplikasi untuk mengelola operasional', developer membayangkan hal lain, dan keduanya baru sadar saat serah terima.",
         "Anda bisa menghindarinya dengan satu halaman, ditulis dengan kata-kata Anda sendiri, sebelum panggilan pertama. Panduan ini menunjukkan apa yang perlu ada di halaman itu dan apa yang tidak perlu.",
+        "Anda juga bisa menulisnya di sini: formulir di bawah menanyakan keenam bagian dan memberi Anda file Word yang siap dikirim.",
       ],
       sections: [
         {
@@ -819,6 +825,7 @@ export const pagesId: LocalePages = {
             "Bertahan dan merapikan. Ganti nama yang membingungkan, hapus tabel yang tidak dipakai, dan tuliskan apa yang dilakukan setiap otomatisasi. Biayanya kecil dan ini pilihan yang tepat jika base masih menjalankan tugasnya.",
             "Pindah ke tool no-code lain atau yang Anda host sendiri. Ini membantu jika masalahnya adalah harga atau tempat data Anda disimpan. Sifat tool-nya tidak berubah, jadi jika masalahnya adalah pekerjaan yang dilakukan tim di sekitar tool, masalah itu akan ikut pindah.",
             "Membangun sistem sendiri. Ini layak jika aturan dan layarnya yang jadi masalah: cara kerja Anda adalah yang membedakan bisnis Anda, dan tool umum terus memaksa tim menyesuaikan diri. Panduan kami tentang sistem custom, no-code, dan aplikasi siap pakai menjelaskan cara memutuskannya.",
+            "Jika pelanggan Anda juga perlu akses, bandingkan portal siap pakai dengan portal pelanggan custom sebelum memutuskan.",
           ],
         },
         {
@@ -904,13 +911,15 @@ export const pagesId: LocalePages = {
           "body": [
             "Layak dibuat ketika cara kerja Anda adalah yang membedakan bisnis Anda, dan setiap aplikasi siap pakai memaksa tim mengakalinya. Tanda yang umum: orang diam-diam kembali ke Excel dan Anda membayar keduanya.",
             "Tidak layak ketika proses Anda sama dengan bisnis lain. Penggajian dan akuntansi contoh yang baik: beli saja. Terlalu dini juga jika proses Anda masih berubah setiap bulan.",
-            "Banyak bisnis akhirnya memakai campuran: sistem sendiri untuk inti bisnis, terhubung dengan tool standar untuk sisanya."
+            "Banyak bisnis akhirnya memakai campuran: sistem sendiri untuk inti bisnis, terhubung dengan tool standar untuk sisanya.",
+            "Prediksi software 2027 kami membahas apa yang akan lebih murah tahun depan, dan apa yang tidak.",
           ]
         },
         {
           "h2": "Software custom vs aplikasi siap pakai",
           "body": [
-            "Bedanya bukan soal kualitas, melainkan cara kerja siapa yang diikuti software itu. Untuk sisi manajemen bisnis (pesanan, jadwal, stok), panduan kami tentang aplikasi manajemen bisnis custom menunjukkan pekerjaan mana yang dibangun dan mana yang dibeli."
+            "Bedanya bukan soal kualitas, melainkan cara kerja siapa yang diikuti software itu. Untuk sisi manajemen bisnis (pesanan, jadwal, stok), panduan kami tentang aplikasi manajemen bisnis custom menunjukkan pekerjaan mana yang dibangun dan mana yang dibeli.",
+            "Data pelanggan adalah contoh yang paling umum. Bandingkan biaya CRM custom dengan Salesforce atau HubSpot, dan lihat kapan lebih baik membeli.",
           ],
           "table": {
             "head": [
@@ -1144,6 +1153,7 @@ export const pagesId: LocalePages = {
             "Pilih satu pekerjaan yang paling merepotkan, bukan seluruh file. Tuliskan apa yang dilakukannya: siapa yang memakai, data apa, tool apa, aturan apa. Satu halaman cukup, dan panduan kami tentang menulis brief proyek software menunjukkan caranya.",
             "Lihat isi formula Anda. Di sanalah aturan bisnis sering bersembunyi, misalnya diskon yang berlaku di atas jumlah tertentu. Daftar semuanya dan putuskan akan menjadi apa masing-masing.",
             "Bersihkan data sebelum dipindahkan: satu format tanggal, satu ejaan per pelanggan, tanpa sel yang digabung. Lalu salin, periksa totalnya terhadap file, dan biarkan file lama dalam mode baca saja sampai angkanya cocok.",
+            "Jika stok adalah pekerjaan pertama Anda, mulailah dengan template Excel stok gratis kami. Setiap mutasi tercatat, dan sheet terakhirnya memberi tahu kapan Excel tidak cukup lagi.",
           ],
         },
         {
@@ -1326,6 +1336,7 @@ export const pagesId: LocalePages = {
           body: [
             "Siapa yang menyesuaikannya, dan berapa biaya satu perubahan? Bisakah kami mengekspor semua data jika pergi? Atas nama siapa akun-akunnya? Berapa lama sampai tim benar-benar memakainya? Dan spreadsheet kami yang mana yang masih dibutuhkan setelah peluncuran?",
             "Jika jawaban untuk pertanyaan terakhir adalah \"hampir semuanya\", ERP kemungkinan bukan pilihan yang tepat.",
+            "Jika Anda punya perusahaan di Prancis atau Jerman, tambahkan satu pertanyaan: bagaimana ERP itu menangani faktur elektronik 2027, dan berapa biayanya?",
           ],
         },
       ],
@@ -1936,7 +1947,8 @@ export const pagesId: LocalePages = {
         {
           "h2": "Bangun atau beli, per pekerjaan",
           "body": [
-            "Kebanyakan bisnis dengan 20 sampai 200 orang berakhir dengan campuran: tool standar untuk pekerjaan umum, dan satu sistem sendiri untuk pekerjaan yang membedakan mereka. Khusus untuk perencanaan rute, lihat apa yang harus ditangani software pengiriman."
+            "Kebanyakan bisnis dengan 20 sampai 200 orang berakhir dengan campuran: tool standar untuk pekerjaan umum, dan satu sistem sendiri untuk pekerjaan yang membedakan mereka. Khusus untuk perencanaan rute, lihat apa yang harus ditangani software pengiriman.",
+            "Faktur termasuk yang sebaiknya dibeli, karena aturannya berubah untuk semua orang sekaligus: lihat jadwal faktur elektronik 2027 di Prancis dan Jerman.",
           ],
           "table": {
             "head": [
@@ -2151,7 +2163,8 @@ export const pagesId: LocalePages = {
           "h2": "Apa yang diserahkan ke tool khusus",
           "body": [
             "Optimasi rute, peta, dan pemrosesan pembayaran adalah masalah yang sudah terpecahkan dengan tool yang baik. Sistem custom sebaiknya terhubung dengannya, bukan membangunnya ulang.",
-            "Yang layak dibangun adalah alur khas bisnis Anda: bagaimana pekerjaan diberi harga, siapa yang boleh mengambilnya, kapan diteruskan, dan apa yang dilihat pelanggan."
+            "Yang layak dibangun adalah alur khas bisnis Anda: bagaimana pekerjaan diberi harga, siapa yang boleh mengambilnya, kapan diteruskan, dan apa yang dilihat pelanggan.",
+            "Jika bagian tersulit adalah mengatur sopir dan kendaraan, baca kapan sistem jadwal custom layak dibuat dan tool siap pakai mana yang perlu dicoba dulu.",
           ]
         },
         {
@@ -2165,7 +2178,8 @@ export const pagesId: LocalePages = {
           "h2": "Surat jalan dan bukti pengiriman",
           "body": [
             "Surat jalan adalah dokumen yang ditandatangani pelanggan dan menjadi dasar faktur. Dalam bentuk kertas, surat jalan baru kembali ke kantor di akhir hari, kalau kembali, dan faktur pun menunggu.",
-            "Software pengiriman sebaiknya membuat surat jalan dari data pengiriman, meminta tanda tangan di ponsel pengemudi, dengan foto bila perlu, lalu melampirkannya ke pengiriman itu. Surat jalan yang sudah ditandatangani sampai di kantor bersamaan dengan statusnya, dan faktur bisa dikirim hari itu juga."
+            "Software pengiriman sebaiknya membuat surat jalan dari data pengiriman, meminta tanda tangan di ponsel pengemudi, dengan foto bila perlu, lalu melampirkannya ke pengiriman itu. Surat jalan yang sudah ditandatangani sampai di kantor bersamaan dengan statusnya, dan faktur bisa dikirim hari itu juga.",
+            "Pelanggan yang bisa membuka pesanannya sendiri lebih jarang bertanya. Itulah tugas portal pelanggan custom.",
           ]
         },
         {
@@ -2416,7 +2430,8 @@ export const pagesId: LocalePages = {
           "h2": "Satu outlet, beberapa outlet, satu dapur pusat",
           "body": [
             "Satu outlet sudah cukup dengan aplikasi yang menghubungkan kasir, stok, dan batch. Beberapa outlet memunculkan pertanyaan: apakah setiap outlet memanggang sendiri, atau dipasok dapur pusat?",
-            "Dengan dapur pusat, setiap outlet memesan ke dapur, dapur merencanakan produksi dari semua pesanan, lalu mengirim. Hanya sedikit aplikasi standar yang menangani alur ini dengan baik, dan di sinilah software custom masuk akal, terhubung ke kasir dan akuntansi yang tetap Anda pakai."
+            "Dengan dapur pusat, setiap outlet memesan ke dapur, dapur merencanakan produksi dari semua pesanan, lalu mengirim. Hanya sedikit aplikasi standar yang menangani alur ini dengan baik, dan di sinilah software custom masuk akal, terhubung ke kasir dan akuntansi yang tetap Anda pakai.",
+            "Satu toko kecil bisa menghitung bahan bakunya dengan template Excel stok gratis kami sebelum membayar apa pun.",
           ]
         },
         {
@@ -2499,6 +2514,7 @@ export const pagesId: LocalePages = {
           body: [
             "Beli aplikasi siap pakai jika pekerjaannya sama di setiap bisnis seperti milik Anda. Akuntansi, penggajian, dan email adalah contoh yang jelas. Ribuan perusahaan sudah membayar untuk fitur itu, dan Anda tidak akan membuatnya lebih baik.",
             "Uji dengan satu minggu kerja yang nyata sebelum berkomitmen. Jika tim bisa mengerjakan setiap langkah di dalam aplikasi, pertahankan. Jika mereka mengekspor ke Excel untuk menyelesaikan pekerjaan, aplikasinya tidak cocok, dan Anda akan membayar keduanya.",
+            "CRM biasanya menjadi tempat pertama pilihan ini muncul. Halaman kami tentang biaya CRM custom punya kalkulator yang membandingkan keduanya selama tiga tahun.",
           ],
         },
         {
@@ -2521,6 +2537,7 @@ export const pagesId: LocalePages = {
           body: [
             "Jika Anda belum yakin berada di sisi mana, Blueprint Sprint bisa menjawabnya. Di minggu pertama kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua kami membangun demo yang berfungsi dan bisa Anda coba.",
             "Biayanya €300, dan blueprint, roadmap, serta demo tetap menjadi milik Anda meskipun Anda berhenti. Kadang hasil jujur dari minggu pertama adalah aplikasi siap pakai sudah cukup, dan kami akan mengatakannya.",
+            "Sebelum membandingkan penawaran, tulis halaman yang harus diterima setiap pemasok: pembuat brief software gratis kami mengubah enam jawaban singkat menjadi file Word.",
           ],
         },
       ],

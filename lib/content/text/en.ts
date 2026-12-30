@@ -1,4 +1,6 @@
 import type { LocalePages } from "./types";
+import { guides2027En } from "./guides-2027-en";
+import { systemsEn } from "./systems-en";
 
 export const pagesEn: LocalePages = {
   common: {
@@ -357,7 +359,10 @@ export const pagesEn: LocalePages = {
     },
   },
 
+  systems: systemsEn,
+
   guides: {
+    ...guides2027En,
     "custom-operations-system-cost": {
       "navLabel": "What a custom system costs",
       "seoTitle": "How much does custom software cost? The 3 bills to expect · PRIONATION",
@@ -586,15 +591,16 @@ export const pagesEn: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Scoping your system",
-      seoTitle: "Software project brief: a one-page template in 6 parts · PRIONATION",
+      seoTitle: "Software project brief template: write it here, download it in Word · PRIONATION",
       metaDescription:
-        "Write a brief that gets you comparable quotes: the six parts of a one-page brief, a clear example next to a vague one, and what to leave out of version one.",
+        "A free one-page brief for a software project. Answer six short questions, download the Word file and send the same page to every developer. With a clear example.",
       badge: "Guide · Scoping",
       tldr: "Before you talk to a developer, write one page with six parts: the job you want to fix, the people who do it, the data it uses, the tools it must keep working with, the rules that cannot break, and the date it matters. You do not need technical knowledge to write it. A clear page gets you a faster start, a price you can compare, and a first version your team will use.",
       h1: "How to write a software project brief for a system that replaces your spreadsheets",
       intro: [
         "Most custom software that disappoints was never described clearly. The owner asked for 'an app to manage operations', the developer imagined something else, and both found out at delivery.",
         "You can avoid this with one page, written in your own words, before the first call. This guide shows what goes on that page and what to leave off.",
+        "You can also write it here: the brief builder below asks for the six parts and gives you a Word file to send.",
       ],
       sections: [
         {
@@ -815,6 +821,7 @@ export const pagesEn: LocalePages = {
             "Stay and tidy up. Rename what is confusing, delete tables nobody uses and write down what each automation does. This costs little and is the right move if the base still does its job.",
             "Move to another no-code tool or a self-hosted one. This helps when the problem is the price or where your data lives. It does not change the nature of the tool, so if the work your team does around the tool is the problem, expect it to follow you.",
             "Build your own system. This is worth it when the rules and the screens are the problem: your way of working is what makes your business different, and a general tool keeps forcing your team to adapt. Our guide on custom, no-code and off-the-shelf options goes through how to decide.",
+            "If your customers also need access, compare the ready-made portals with a custom client portal before you decide.",
           ],
         },
         {
@@ -900,13 +907,15 @@ export const pagesEn: LocalePages = {
           "body": [
             "It is worth it when your way of working is what makes your business different, and every ready-made app forces your team to work around it. A common sign is that people quietly go back to Excel and you pay for both.",
             "It is not worth it when your process is the same as everyone else's. Payroll and accounting are good examples: buy them. It is also too early if your process still changes every month.",
-            "Many businesses end up with a mix: their own system for the core of the business, connected to standard tools for the rest."
+            "Many businesses end up with a mix: their own system for the core of the business, connected to standard tools for the rest.",
+            "Our software predictions for 2027 cover what should get cheaper next year, and what should not.",
           ]
         },
         {
           "h2": "Custom software vs an off-the-shelf app",
           "body": [
-            "The difference is not quality: it is whose way of working the software follows. For the management side of the business (orders, planning, stock), our guide to custom business management software shows which jobs to build and which to buy."
+            "The difference is not quality: it is whose way of working the software follows. For the management side of the business (orders, planning, stock), our guide to custom business management software shows which jobs to build and which to buy.",
+            "Customer records are the usual example. See what a custom CRM costs next to Salesforce or HubSpot, and when to buy instead.",
           ],
           "table": {
             "head": [
@@ -1132,6 +1141,7 @@ export const pagesEn: LocalePages = {
             "Choose the one job that hurts most, not the whole file. Write down what it does: who uses it, which data, which tools, which rules. A one-page brief is enough, and our guide on writing a software project brief shows how.",
             "Look inside your formulas. They are often where the business rules are hiding, such as a discount that applies above a certain quantity. List them and decide what each one should become.",
             "Clean the data before you move it: one format for dates, one spelling per customer, no merged cells. Then copy it across, check the totals against the sheet, and keep the old sheet read-only until the numbers match.",
+            "If stock is your first job, you can start with our free Excel stock template. It records every movement, and its last sheet tells you when Excel is no longer enough.",
           ],
         },
         {
@@ -1314,6 +1324,7 @@ export const pagesEn: LocalePages = {
           body: [
             "Who customises it, and what does a change cost? Can we export all our data if we leave? In whose name are the accounts? How long until the team really uses it? And which of our spreadsheets would still be needed after launch?",
             "If the answer to the last one is most of them, the ERP is probably not the right fit.",
+            "If you have a company in France or Germany, ask one more: how does it handle the e-invoicing deadlines for 2027, and at what price?",
           ],
         },
       ],
@@ -1919,7 +1930,8 @@ export const pagesEn: LocalePages = {
         {
           "h2": "Build or buy, job by job",
           "body": [
-            "Most businesses of 20 to 200 people end up with a mix: standard tools for the common jobs, and one system of their own for the jobs that set them apart. For route planning in particular, see what software for a delivery or transport business should handle."
+            "Most businesses of 20 to 200 people end up with a mix: standard tools for the common jobs, and one system of their own for the jobs that set them apart. For route planning in particular, see what software for a delivery or transport business should handle.",
+            "Invoicing is one to buy, because the rules change for everyone at once: see the e-invoicing deadlines for 2027 in France and Germany.",
           ],
           "table": {
             "head": [
@@ -2134,7 +2146,8 @@ export const pagesEn: LocalePages = {
           "h2": "What to leave to specialised tools",
           "body": [
             "Route optimisation, mapping and payment processing are solved problems with good tools behind them. A custom system should connect to them rather than rebuild them.",
-            "What deserves to be built is the flow specific to your business: how a job is priced, who can take it, when it is passed on, and what the customer sees."
+            "What deserves to be built is the flow specific to your business: how a job is priced, who can take it, when it is passed on, and what the customer sees.",
+            "If planning drivers and vehicles is the hard part, read when custom scheduling software is worth building and which ready-made tools to try first.",
           ]
         },
         {
@@ -2148,7 +2161,8 @@ export const pagesEn: LocalePages = {
           "h2": "Delivery notes and proof of delivery",
           "body": [
             "The delivery note is the document the customer signs and the invoice relies on. On paper it comes back to the office at the end of the day, when it comes back at all, and the invoice waits.",
-            "Delivery software should create the note from the job, have it signed on the driver's phone, with a photo when needed, and attach it to the job. The signed note then reaches the office with the status, and the invoice can go out the same day."
+            "Delivery software should create the note from the job, have it signed on the driver's phone, with a photo when needed, and attach it to the job. The signed note then reaches the office with the status, and the invoice can go out the same day.",
+            "Customers who can open their own order ask fewer questions. That is the job of a custom client portal.",
           ]
         },
         {
@@ -2399,7 +2413,8 @@ export const pagesEn: LocalePages = {
           "h2": "One shop, several shops, a central kitchen",
           "body": [
             "A single shop does well with software that ties the till, stock and batches together. Several shops raise a question: does each one bake, or does a central kitchen supply them?",
-            "With a central kitchen, each shop orders from the kitchen, the kitchen plans production from all the orders, then delivers. Few standard products handle that flow well, and that is where custom software makes sense, connected to the till and accounting you keep."
+            "With a central kitchen, each shop orders from the kitchen, the kitchen plans production from all the orders, then delivers. Few standard products handle that flow well, and that is where custom software makes sense, connected to the till and accounting you keep.",
+            "One small shop can count its ingredients with our free Excel stock template before paying for anything.",
           ]
         },
         {
@@ -2482,6 +2497,7 @@ export const pagesEn: LocalePages = {
           body: [
             "Buy a ready-made app when the job is the same in every business like yours. Accounting, payroll and email are the clear cases. Thousands of companies have paid for those features already, and you will not build them better.",
             "Test it on one real week of work before you commit. If your team can do every step inside the app, keep it. If they export to Excel to finish the job, the app does not fit, and you will end up paying for both.",
+            "The CRM is where most owners meet this choice first. Our page on what a custom CRM costs includes a calculator that compares three years of each.",
           ],
         },
         {
@@ -2504,6 +2520,7 @@ export const pagesEn: LocalePages = {
           body: [
             "If you are not sure which side of the line you are on, a Blueprint Sprint answers it. In week one we map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click.",
             "It costs €300, and you keep the blueprint, the roadmap and the demo even if you stop. Sometimes the honest result of week one is that a ready-made app would do the job, and we will tell you so.",
+            "Before you compare quotes, write the page every supplier should receive: our free software brief builder turns six short answers into a Word file.",
           ],
         },
       ],

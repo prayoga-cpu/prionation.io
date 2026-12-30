@@ -3,7 +3,7 @@ import { Link } from "@/i18n/routing";
 import { HUBS, UI, hubLocale } from "@/lib/content/hubs";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
 
-const SECTIONS: PageSection[] = ["guides", "showcases", "frameworks", "intelligence"];
+const SECTIONS: PageSection[] = ["systems", "guides", "showcases", "frameworks", "intelligence"];
 
 export function ArticleSidebar({
   section,

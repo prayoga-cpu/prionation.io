@@ -13,6 +13,14 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Manifesto](https://www.prionation.io/en/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
 - [Community (Discord)](https://www.prionation.io/en/discord): Join the PRIONATION community
 
+## Systems
+
+- [Systems overview](https://www.prionation.io/en/systems): The systems PRIONATION builds, one job at a time, with published market prices and when to buy instead
+- [Custom CRM for a small business: what it costs and when to build one](https://www.prionation.io/en/systems/custom-crm): What a custom CRM costs in 2027, what Salesforce and HubSpot charge, and a calculator that compares three years of each. Plus when you should not build one.
+- [Custom inventory management software: start with Excel, buy, or build](https://www.prionation.io/en/systems/custom-inventory-system): Start with a free Excel stock template, see what Zoho Inventory and inFlow charge, and learn when a custom inventory system is worth its price.
+- [Custom scheduling and booking software: when it is worth building](https://www.prionation.io/en/systems/custom-scheduling-system): Booking apps start near €12 a month, so why build? What Calendly, Deputy and SimplyBook charge, and the rules that make a custom scheduling system worth it.
+- [Custom client portal: what it should do, and when to build your own](https://www.prionation.io/en/systems/custom-client-portal): What a client portal should do, what SuiteDash, Softr and Assembly charge, what a custom one costs, and a real portal we built for a transport marketplace.
+
 ## Showcases (case studies)
 
 - [Showcases overview](https://www.prionation.io/en/showcases): Selected client work
@@ -50,6 +58,8 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Software for a café, bakery or restaurant: till, stock and the cost of each item](https://www.prionation.io/en/guides/cafe-bakery-restaurant-software): A café, bakery or restaurant needs software for five jobs: taking orders, the till, stock, staff and knowing the margin on each item.
 - [Bakery management software: production, unsold items, product costs and stock](https://www.prionation.io/en/guides/bakery-management-software): What a bakery needs beyond a till: batch planning from past sales, counting unsold items, product costs from batch recipes, ingredient stock, and when a central kitchen needs custom software.
 - [Custom software for a delivery or transport business: what it should handle](https://www.prionation.io/en/guides/custom-delivery-transport-software): Delivery and transport businesses outgrow spreadsheets and no-code tools quickly, because one job touches the quote, the payment, the driver, the tracking and the customer at once.
+- [Business software in 2027: five fixed dates and seven predictions](https://www.prionation.io/en/guides/business-software-trends-2027): Five dates already fixed for 2027 and seven predictions for owners of 20 to 200 people: what to buy, build or leave alone, and what would prove us wrong.
+- [E-invoicing in 2027: what changes in France and Germany, and what to prepare](https://www.prionation.io/en/guides/e-invoicing-2027): France makes e-invoices compulsory for small companies on 1 September 2027, Germany for larger ones on 1 January. Who is concerned, and what your software must do.
 
 ## Intelligence (research)
 
@@ -67,6 +77,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/fr/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
+- [Systems](https://www.prionation.io/fr/systems): Custom CRM, inventory, scheduling and client portals
 - [Showcases](https://www.prionation.io/fr/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/fr/frameworks): Calculators and checklists
 - [Guides](https://www.prionation.io/fr/guides): Plain answers for owners replacing spreadsheets
@@ -79,6 +90,7 @@ PRIONATION.io publishes every page in three languages (en, fr, id). The English 
 - [AI Product Engineering for Mid-Market Companies](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies): Pillar guide to the full approach
 - [Glossary](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/glossary): Definitions of key terms
 - [Manifesto](https://www.prionation.io/id/ai-product-engineering-for-mid-market-companies/manifesto): The principles behind how we build
+- [Systems](https://www.prionation.io/id/systems): Custom CRM, inventory, scheduling and client portals
 - [Showcases](https://www.prionation.io/id/showcases): Selected client work
 - [Frameworks](https://www.prionation.io/id/frameworks): Calculators and checklists
 - [Guides](https://www.prionation.io/id/guides): Plain answers for owners replacing spreadsheets

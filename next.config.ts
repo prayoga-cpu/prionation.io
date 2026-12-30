@@ -49,8 +49,8 @@ const nextConfig: NextConfig = {
       // on /guides/replace-excel-with-web-app by 2026-12-24). They point
       // permanently at the English page, the same page x-default names. Kept
       // last so the specific redirects above win.
-      { source: "/:section(guides|showcases|frameworks|intelligence)/:slug", destination: "/en/:section/:slug", permanent: true },
-      { source: "/:section(guides|showcases|frameworks|intelligence)", destination: "/en/:section", permanent: true },
+      { source: "/:section(guides|showcases|frameworks|intelligence|systems)/:slug", destination: "/en/:section/:slug", permanent: true },
+      { source: "/:section(guides|showcases|frameworks|intelligence|systems)", destination: "/en/:section", permanent: true },
     ];
   },
   async headers() {

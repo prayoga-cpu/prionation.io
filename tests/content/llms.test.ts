@@ -14,6 +14,12 @@ describe("llms.txt", () => {
     }
   });
 
+  it("lists every systems page", () => {
+    for (const page of getPublishedPages("systems")) {
+      expect(text, page.slug).toContain(`https://www.prionation.io/en/systems/${page.slug})`);
+    }
+  });
+
   it("never names the cancelled ACTE project", () => {
     expect(text).not.toMatch(/\bACTE\b/i);
   });

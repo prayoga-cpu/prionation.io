@@ -1,4 +1,6 @@
 import type { LocalePages } from "./types";
+import { guides2027Fr } from "./guides-2027-fr";
+import { systemsFr } from "./systems-fr";
 
 export const pagesFr: LocalePages = {
   common: {
@@ -357,7 +359,10 @@ export const pagesFr: LocalePages = {
     },
   },
 
+  systems: systemsFr,
+
   guides: {
+    ...guides2027Fr,
     "custom-operations-system-cost": {
       "navLabel": "Le coût d'un système sur mesure",
       "seoTitle": "Prix d'un logiciel sur mesure : combien ça coûte pour une PME ? · PRIONATION",
@@ -594,15 +599,16 @@ export const pagesFr: LocalePages = {
 
     "scope-system-to-replace-spreadsheets": {
       navLabel: "Cadrer votre système",
-      seoTitle: "Cahier des charges logiciel : un modèle d'une page en 6 parties · PRIONATION",
+      seoTitle: "Cahier des charges logiciel : modèle gratuit à télécharger en Word · PRIONATION",
       metaDescription:
-        "Écrire un cahier des charges qui donne des devis comparables : les 6 parties d'une page, un exemple clair face à un flou, et quoi laisser hors de la première version.",
+        "Un modèle de cahier des charges logiciel d'une page. Répondez à six questions, téléchargez le fichier Word et envoyez la même page à chaque prestataire.",
       badge: "Guide · Cadrage",
       tldr: "Avant de parler à un développeur, écrivez une page en six parties : le processus que vous voulez corriger, les personnes qui s'en occupent, les données utilisées, les outils avec lesquels le système doit continuer de fonctionner, les règles à ne jamais enfreindre et la date qui compte. Aucune connaissance technique n'est nécessaire. Une page claire vous donne un démarrage plus rapide, un prix que vous pouvez comparer et une première version que votre équipe utilisera.",
       h1: "Cahier des charges logiciel : comment cadrer le système qui remplace vos fichiers Excel",
       intro: [
         "La plupart des logiciels sur mesure qui déçoivent n'ont jamais été décrits clairement. Le dirigeant a demandé « une application pour gérer l'activité », le développeur a imaginé autre chose, et les deux l'ont découvert à la livraison.",
         "Vous pouvez l'éviter avec une seule page, écrite avec vos propres mots, avant le premier appel. Ce guide montre ce qu'il faut mettre sur cette page et ce qu'il faut laisser de côté.",
+        "Vous pouvez aussi l'écrire ici : le formulaire ci-dessous vous demande les six parties et vous donne un fichier Word à envoyer.",
       ],
       sections: [
         {
@@ -823,6 +829,7 @@ export const pagesFr: LocalePages = {
             "Rester et faire le ménage. Renommer ce qui prête à confusion, supprimer les tables que personne n'utilise et noter ce que fait chaque automatisation. Cela coûte peu et c'est le bon choix si la base fait encore son travail.",
             "Passer à un autre outil no-code, ou à un outil que vous hébergez vous-même. Cela aide quand le problème est le prix ou l'endroit où vivent vos données. Cela ne change pas la nature de l'outil : si le problème est le travail que votre équipe fait autour de l'outil, il vous suivra.",
             "Faire construire votre propre système. C'est justifié quand les règles et les écrans sont le problème : votre façon de travailler est ce qui vous distingue, et un outil généraliste oblige sans cesse votre équipe à s'adapter. Notre guide sur le sur mesure, le no-code et le logiciel standard explique comment choisir.",
+            "Si vos clients ont aussi besoin d'un accès, comparez les portails standard et un espace client sur mesure avant de décider.",
           ],
         },
         {
@@ -908,13 +915,15 @@ export const pagesFr: LocalePages = {
           "body": [
             "Cela vaut le coup quand votre façon de travailler est ce qui distingue votre entreprise et que chaque application toute faite oblige votre équipe à la contourner. Un signe fréquent : les gens reviennent discrètement à Excel et vous payez les deux.",
             "Cela ne vaut pas le coup quand votre processus est le même que celui de tout le monde. La paie et la comptabilité en sont de bons exemples : achetez-les. C'est aussi trop tôt si votre processus change encore chaque mois.",
-            "Beaucoup d'entreprises finissent avec un mélange : leur propre système pour le cœur du métier, relié à des outils standard pour le reste."
+            "Beaucoup d'entreprises finissent avec un mélange : leur propre système pour le cœur du métier, relié à des outils standard pour le reste.",
+            "Nos tendances logicielles 2027 disent ce qui devrait coûter moins cher l'an prochain, et ce qui ne bougera pas.",
           ]
         },
         {
           "h2": "Logiciel sur mesure ou logiciel standard : les différences",
           "body": [
-            "La différence n'est pas la qualité : c'est la façon de travailler que le logiciel suit. Pour la gestion de l'entreprise (commandes, planning, stock), notre guide du logiciel de gestion sur mesure indique quelles tâches construire et lesquelles acheter."
+            "La différence n'est pas la qualité : c'est la façon de travailler que le logiciel suit. Pour la gestion de l'entreprise (commandes, planning, stock), notre guide du logiciel de gestion sur mesure indique quelles tâches construire et lesquelles acheter.",
+            "Le suivi des clients est l'exemple le plus courant. Comparez le prix d'un CRM sur mesure à celui de Salesforce ou HubSpot, et voyez quand il vaut mieux acheter.",
           ],
           "table": {
             "head": [
@@ -1140,6 +1149,7 @@ export const pagesFr: LocalePages = {
             "Choisissez le processus qui vous pèse le plus, pas tout le fichier. Écrivez ce qu'il fait : qui s'en sert, quelles données, quels outils, quelles règles. Une page suffit, et notre guide sur le cahier des charges logiciel montre comment l'écrire.",
             "Regardez dans vos formules. C'est souvent là que se cachent les règles de l'entreprise, comme une remise au-delà d'une certaine quantité. Listez-les et décidez ce que chacune doit devenir.",
             "Nettoyez les données avant de les déplacer : un seul format de date, une seule orthographe par client, pas de cellules fusionnées. Copiez-les ensuite, vérifiez les totaux par rapport au fichier, et gardez l'ancien fichier en lecture seule jusqu'à ce que les chiffres concordent.",
+            "Si le stock est votre premier sujet, commencez par notre modèle Excel de gestion de stock. Il enregistre chaque mouvement, et sa dernière feuille vous dit quand Excel ne suffit plus.",
           ],
         },
         {
@@ -1322,6 +1332,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Un système sur mesure n'a pas à tout remplacer. Une bonne première version gère les tâches propres à votre entreprise, comme les commandes, les interventions, le stock ou le planning, et se connecte à l'outil de comptabilité ou au service de paiement que vous utilisez déjà.",
             "Il coûte plus cher au départ et moins à faire tourner, et vous possédez le code, les comptes et les accès. C'est souvent ce que recouvre l'expression « ERP sur mesure » : nous détaillons ses trois sens, et quand chacun se justifie, dans un guide à part. Notre guide du logiciel de gestion sur mesure reprend ce choix tâche par tâche : quoi construire, quoi acheter.",
+            "Ajoutez une question cette année : comment l'éditeur gère-t-il la facturation électronique en 2027, et à quel prix ?",
           ],
         },
         
@@ -1946,7 +1957,8 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Construire ou acheter, tâche par tâche",
           "body": [
-            "La plupart des entreprises de 20 à 200 personnes finissent avec un mélange : des outils standard pour les tâches communes, et un système à elles pour les tâches qui les distinguent. Pour le planning des tournées en particulier, voyez ce qu'un logiciel de livraison doit gérer."
+            "La plupart des entreprises de 20 à 200 personnes finissent avec un mélange : des outils standard pour les tâches communes, et un système à elles pour les tâches qui les distinguent. Pour le planning des tournées en particulier, voyez ce qu'un logiciel de livraison doit gérer.",
+            "La facturation fait partie de ce qu'il faut acheter, parce que les règles changent pour tout le monde en même temps : voyez ce que change la facturation électronique en 2027.",
           ],
           "table": {
             "head": [
@@ -2161,7 +2173,8 @@ export const pagesFr: LocalePages = {
           "h2": "Ce qu'il faut laisser aux outils spécialisés",
           "body": [
             "L'optimisation des tournées, la cartographie et le traitement des paiements sont des problèmes résolus, avec de bons outils derrière. Un système sur mesure doit s'y connecter plutôt que les refaire.",
-            "Ce qui mérite d'être construit, c'est l'enchaînement propre à votre entreprise : comment une course est chiffrée, qui peut la prendre, quand elle est transmise, et ce que voit le client."
+            "Ce qui mérite d'être construit, c'est l'enchaînement propre à votre entreprise : comment une course est chiffrée, qui peut la prendre, quand elle est transmise, et ce que voit le client.",
+            "Si le plus difficile est de planifier les chauffeurs et les véhicules, voyez quand un logiciel de planning sur mesure vaut la peine et quels outils standard essayer d'abord.",
           ]
         },
         {
@@ -2175,7 +2188,8 @@ export const pagesFr: LocalePages = {
           "h2": "Bon de livraison et preuve de livraison",
           "body": [
             "Le bon de livraison est la pièce que le client signe et que la facture reprend. Sur papier, il revient au bureau en fin de journée, quand il revient, et la facture attend.",
-            "Un logiciel de livraison doit produire le bon depuis la course, le faire signer sur le téléphone du chauffeur, avec une photo si besoin, et le rattacher à la course. Le bon signé arrive alors au bureau en même temps que le statut, et la facture peut partir le jour même."
+            "Un logiciel de livraison doit produire le bon depuis la course, le faire signer sur le téléphone du chauffeur, avec une photo si besoin, et le rattacher à la course. Le bon signé arrive alors au bureau en même temps que le statut, et la facture peut partir le jour même.",
+            "Un client qui peut ouvrir sa propre commande pose moins de questions. C'est le rôle d'un espace client sur mesure.",
           ]
         },
         {
@@ -2434,7 +2448,8 @@ export const pagesFr: LocalePages = {
           "h2": "Une boutique, plusieurs boutiques, un laboratoire",
           "body": [
             "Une boutique seule s'en sort bien avec un logiciel qui relie la caisse, le stock et les fournées. Plusieurs boutiques ajoutent une question : chacune produit-elle, ou un laboratoire central les approvisionne-t-il ?",
-            "Avec un laboratoire central, chaque boutique commande au laboratoire, le laboratoire planifie sa production à partir de toutes les commandes, puis livre. Peu de logiciels standard gèrent bien cet enchaînement, et c'est là que le sur mesure se justifie, relié à la caisse et à la comptabilité que vous gardez."
+            "Avec un laboratoire central, chaque boutique commande au laboratoire, le laboratoire planifie sa production à partir de toutes les commandes, puis livre. Peu de logiciels standard gèrent bien cet enchaînement, et c'est là que le sur mesure se justifie, relié à la caisse et à la comptabilité que vous gardez.",
+            "Une petite boutique peut compter ses matières premières avec notre modèle Excel de gestion de stock avant de payer quoi que ce soit.",
           ]
         },
         {
@@ -2517,6 +2532,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Achetez un logiciel standard quand la tâche est la même dans toutes les entreprises comme la vôtre. La comptabilité, la paie et la messagerie sont les cas évidents. Des milliers d'entreprises ont déjà payé pour ces fonctions, et vous ne les construirez pas mieux.",
             "Testez-le sur une vraie semaine de travail avant de vous engager. Si votre équipe peut faire chaque étape dans le logiciel, gardez-le. Si elle exporte vers Excel pour finir le travail, le logiciel ne convient pas, et vous finirez par payer les deux.",
+            "Le CRM est souvent le premier endroit où ce choix se pose. Notre page sur le prix d'un CRM sur mesure contient un calculateur qui compare les deux sur trois ans.",
           ],
         },
         {
@@ -2539,6 +2555,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Si vous ne savez pas de quel côté vous êtes, un Blueprint Sprint y répond. La première semaine, nous cartographions vos problèmes, vos données et vos outils et nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester.",
             "Il coûte 300 €, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez. Parfois, le résultat honnête de la première semaine est qu'un logiciel standard ferait l'affaire, et nous vous le dirons.",
+            "Avant de comparer des devis, écrivez la page que chaque prestataire doit recevoir : notre générateur gratuit de cahier des charges transforme six réponses courtes en fichier Word.",
           ],
         },
       ],

@@ -180,6 +180,148 @@ const FRANCE_NUM_2026: Source = {
   locales: ["fr"],
 };
 
+// v3.32.0: every page below was opened on 2026-12-30. The prices belong to these
+// companies, never to PRIONATION, and the text says so.
+const SOLGURUZ_CRM: Source = {
+  title: "Custom CRM Development Cost",
+  publisher: "SolGuruz (28 December 2026)",
+  url: "https://solguruz.com/blog/crm-development-cost/",
+  mention: "SolGuruz",
+};
+const GALAXY_CRM: Source = {
+  title: "Custom CRM Development Cost",
+  publisher: "Galaxy Weblinks",
+  url: "https://www.galaxyweblinks.com/blog/custom-crm-development-cost",
+  mention: "Galaxy Weblinks",
+};
+const SALESFORCE_PRICING: Source = {
+  title: "Small business pricing",
+  publisher: "Salesforce",
+  url: "https://www.salesforce.com/small-business/pricing/",
+  mention: "Salesforce",
+};
+const HUBSPOT_PRICING: Source = {
+  title: "Sales Hub pricing",
+  publisher: "HubSpot",
+  url: "https://www.hubspot.com/pricing/sales",
+  mention: "HubSpot",
+};
+const CODEUR_CRM: Source = {
+  title: "Tarif d'un développeur CRM",
+  publisher: "Codeur.com",
+  url: "https://www.codeur.com/developpeur/crm/tarif",
+  mention: "Codeur",
+  locales: ["fr"],
+};
+const ZOHO_INVENTORY: Source = {
+  title: "Zoho Inventory pricing",
+  publisher: "Zoho",
+  url: "https://www.zoho.com/inventory/pricing/",
+  mention: "Zoho Inventory",
+};
+const INFLOW_PRICING: Source = {
+  title: "inFlow pricing",
+  publisher: "inFlow Inventory",
+  url: "https://www.inflowinventory.com/software-pricing",
+  mention: "inFlow",
+};
+const CLEVEROAD_INVENTORY: Source = {
+  title: "Inventory Management Software Development",
+  publisher: "Cleveroad",
+  url: "https://www.cleveroad.com/blog/inventory-management-software-development/",
+  mention: "Cleveroad",
+};
+const CALENDLY_PRICING: Source = {
+  title: "Calendly pricing",
+  publisher: "Calendly",
+  url: "https://calendly.com/pricing",
+  mention: "Calendly",
+};
+const SIMPLYBOOK_PRICING: Source = {
+  title: "SimplyBook.me pricing",
+  publisher: "SimplyBook.me",
+  url: "https://simplybook.me/en/pricing",
+  mention: "SimplyBook.me",
+};
+const DEPUTY_PRICING: Source = {
+  title: "Deputy pricing",
+  publisher: "Deputy",
+  url: "https://www.deputy.com/pricing",
+  mention: "Deputy",
+};
+const SKELLO_PRICING: Source = {
+  title: "Tarifs Skello",
+  publisher: "Skello",
+  url: "https://www.skello.io/tarifs",
+  mention: "Skello",
+};
+const SUITEDASH_PRICING: Source = {
+  title: "SuiteDash pricing",
+  publisher: "SuiteDash",
+  url: "https://suitedash.com/pricing/",
+  mention: "SuiteDash",
+};
+const SOFTR_PRICING: Source = {
+  title: "Softr pricing",
+  publisher: "Softr",
+  url: "https://www.softr.io/pricing",
+  mention: "Softr",
+};
+const ASSEMBLY_PRICING: Source = {
+  title: "Assembly pricing",
+  publisher: "Assembly",
+  url: "https://assembly.com/pricing",
+  mention: "Assembly",
+};
+const SCIENCESOFT_PORTAL: Source = {
+  title: "Customer Portal: costs and features",
+  publisher: "ScienceSoft",
+  url: "https://www.scnsoft.com/web-portals/customer",
+  mention: "ScienceSoft",
+};
+const FR_EINVOICING: Source = {
+  title: "Facturation électronique des entreprises",
+  publisher: "Service-Public.fr (Entreprendre)",
+  url: "https://entreprendre.service-public.gouv.fr/actualites/A15683",
+  mention: "2027",
+};
+const FR_PLATFORMS: Source = {
+  title: "Facturation électronique et plateformes agréées",
+  publisher: "impots.gouv.fr",
+  url: "https://www.impots.gouv.fr/facturation-electronique-et-plateformes-agreees",
+  mention: "2027",
+};
+const DE_EINVOICING: Source = {
+  title: "E-Rechnung",
+  publisher: "IHK Region Stuttgart",
+  url: "https://www.ihk.de/stuttgart/fuer-unternehmen/recht-und-steuern/steuerrecht/umsatzsteuer-verbrauchssteuer/umsatzsteuer-national/e-rechnung-5784882",
+  mention: "800",
+};
+const EU_AI_ACT: Source = {
+  title: "AI Act: regulatory framework",
+  publisher: "European Commission",
+  url: "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+  mention: "2027",
+};
+const EU_AI_TIMELINE: Source = {
+  title: "AI Act implementation timeline",
+  publisher: "European Commission, AI Act Service Desk",
+  url: "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+  mention: "2026",
+};
+const WINDOWS_10_ESU: Source = {
+  title: "Windows 10 Extended Security Updates",
+  publisher: "Microsoft",
+  url: "https://www.microsoft.com/en-us/windows/extended-security-updates",
+  mention: "Windows 10",
+};
+const UK_MTD: Source = {
+  title: "Making Tax Digital for Income Tax Self Assessment",
+  publisher: "GOV.UK",
+  url: "https://www.gov.uk/government/publications/extension-of-making-tax-digital-for-income-tax-self-assessment-to-sole-traders-and-landlords/making-tax-digital-for-income-tax-self-assessment-for-sole-traders-and-landlords",
+  mention: "Making Tax Digital",
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
@@ -193,6 +335,12 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
   "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],
   "guides/mvp-first-version-of-your-system": [RIES_MVP],
+  "guides/business-software-trends-2027": [FR_EINVOICING, DE_EINVOICING, WINDOWS_10_ESU, EU_AI_ACT, EU_AI_TIMELINE, UK_MTD],
+  "guides/e-invoicing-2027": [FR_EINVOICING, FR_PLATFORMS, DE_EINVOICING],
+  "systems/custom-crm": [SOLGURUZ_CRM, GALAXY_CRM, SALESFORCE_PRICING, HUBSPOT_PRICING, CODEUR_CRM],
+  "systems/custom-inventory-system": [ZOHO_INVENTORY, INFLOW_PRICING, CLEVEROAD_INVENTORY],
+  "systems/custom-scheduling-system": [CALENDLY_PRICING, SIMPLYBOOK_PRICING, DEPUTY_PRICING, SKELLO_PRICING],
+  "systems/custom-client-portal": [SUITEDASH_PRICING, SOFTR_PRICING, ASSEMBLY_PRICING, SCIENCESOFT_PORTAL],
 };
 
 export function sourcesFor(section: string, slug: string, locale?: string): Source[] {

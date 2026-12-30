@@ -1,4 +1,5 @@
 import { type ReactNode } from "react";
+import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { TrackedLink } from "./TrackedLink";
@@ -12,6 +13,7 @@ import { ArticleSidebar } from "./ArticleSidebar";
 import { INTERLINKS } from "@/lib/content/interlink";
 import { HUBS, UI, formatDay, hubLocale } from "@/lib/content/hubs";
 import { sourcesFor } from "@/lib/content/sources";
+import { SYSTEM_PAGES } from "@/lib/content/systems";
 import { OwnerBridge } from "./OwnerBridge";
 
 type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
@@ -135,6 +137,9 @@ export function ContentArticle({
   const canonical = `${SITE_URL}/${locale}/${section}/${slug}`;
   const showcaseImages = section === "showcases" ? SHOWCASE_IMAGES[slug] : undefined;
 
+  // Systems pages: a real screen of the system, and the service it sells.
+  const system = section === "systems" ? SYSTEM_PAGES[slug] : undefined;
+
   // Primary sources the text cites (lib/content/sources.ts).
   const sources = sourcesFor(section, slug, locale);
 
@@ -151,7 +156,7 @@ export function ContentArticle({
       ? showcaseImages.length > 1
         ? showcaseImages.map((p) => `${SITE_URL}${p}`)
         : `${SITE_URL}${showcaseImages[0]}`
-      : `${SITE_URL}/og.png`,
+      : `${SITE_URL}${system?.image ?? "/og.png"}`,
     inLanguage: locale,
     ...(datePublished ? { datePublished } : {}),
     ...(dateModified ? { dateModified } : {}),
@@ -189,6 +194,20 @@ export function ContentArticle({
     })),
   };
 
+  // Only our own public price goes in an Offer: the prices quoted in the text
+  // belong to other companies.
+  const serviceSchema = system && {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: t("navLabel"),
+    serviceType: system.serviceType,
+    description: t("metaDescription"),
+    url: canonical,
+    provider: { "@id": ORGANIZATION_ID },
+    areaServed: ["France", "Australia", "Southeast Asia"],
+    offers: { "@type": "Offer", name: "Blueprint Sprint", price: "300", priceCurrency: "EUR", url: `${SITE_URL}/${locale}/blueprint-sprint` },
+  };
+
   const shortTitle = h1.split("·")[0].split(":")[0].trim();
 
   // 4-level breadcrumb mirroring the visual nav below, with real human-readable
@@ -212,6 +231,9 @@ export function ContentArticle({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      {serviceSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+      )}
 
       <main className="px-page-x pt-24 sm:pt-[130px] pb-14 sm:pb-[120px]">
         {/* Breadcrumb mirrors the URL and the BreadcrumbList above: Home / Section / Title */}
@@ -260,6 +282,40 @@ export function ContentArticle({
               <div className="font-pixel text-[8px] tracking-[0.15em] text-muted uppercase mb-2">{ui.summary}</div>
               <p className="text-soft text-[15px] md:text-[16px] leading-[1.7]">{t("tldr")}</p>
             </div>
+
+            {/* Systems pages answer a buying search: a next step before the reading,
+                then a real screen of a system we built. */}
+            {system && (
+              <>
+                <div className="-mt-3 mb-8 sm:-mt-6 sm:mb-10 flex flex-wrap items-center gap-x-5 gap-y-2">
+                  <TrackedLink
+                    href="/#engage"
+                    event="guide_cta_click"
+                    params={{ section, slug, locale, place: "top" }}
+                    className="inline-flex items-center gap-2 px-5 h-10 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors"
+                  >
+                    {common("ctaButton")} <span aria-hidden="true" className="text-[12px] opacity-80">→</span>
+                  </TrackedLink>
+                  <span className="text-muted text-[13px] leading-snug">{ui.sidebarCta}</span>
+                </div>
+                <figure className="m-0 mb-8 sm:mb-12">
+                  <Image
+                    src={system.image}
+                    alt={system.alt[hubLocale(locale)]}
+                    width={1280}
+                    height={800}
+                    sizes="(min-width: 1280px) 740px, (min-width: 640px) 90vw, 100vw"
+                    className="w-full h-auto rounded-[16px] border border-line-soft"
+                  />
+                  <figcaption className="mt-2 text-[12px] text-muted leading-snug">
+                    {system.caption[hubLocale(locale)]}{" "}
+                    <Link href={system.showcase} className="text-soft underline underline-offset-2 decoration-line-soft hover:text-white">
+                      {ui.readArticle}
+                    </Link>
+                  </figcaption>
+                </figure>
+              </>
+            )}
 
             {/* Pages written for technical teams point owners to their guide. */}
             {(section === "frameworks" || section === "intelligence") && (
@@ -345,7 +401,7 @@ export function ContentArticle({
                       </table>
                     </div>
                   )}
-                  {section === "guides" && si === 1 && (
+                  {(section === "guides" || section === "systems") && si === 1 && (
                     <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
                       {common("midCtaText")}{" "}
                       <TrackedLink

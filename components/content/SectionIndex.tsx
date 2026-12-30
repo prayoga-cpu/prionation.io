@@ -4,7 +4,7 @@ import { getPublishedPages, type PageMeta, type PageSection } from "@/lib/conten
 import { GUIDE_CLUSTERS, HUBS, UI, hubLocale } from "@/lib/content/hubs";
 import { SITE_URL } from "@/lib/seo/site";
 
-const ALL_SECTIONS: PageSection[] = ["guides", "showcases", "frameworks", "intelligence"];
+const ALL_SECTIONS: PageSection[] = ["systems", "guides", "showcases", "frameworks", "intelligence"];
 
 // Card text comes from the page's own locale text (Pages.<section>.<slug>), so
 // /fr/guides lists French titles and summaries, not the English manifest.
@@ -166,7 +166,7 @@ export function SectionIndex({
         {/* Other hubs */}
         <nav aria-labelledby="hub-other" className="border-t border-line-soft pt-10 sm:pt-14">
           <h2 id="hub-other" className={EYEBROW}>{ui.otherCategories}</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             {otherSections.map((s) => {
               const count = getPublishedPages(s).length;
               return (

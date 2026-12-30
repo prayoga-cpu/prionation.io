@@ -12,7 +12,8 @@ export type PageSection =
   | "showcases"
   | "frameworks"
   | "guides"
-  | "intelligence";
+  | "intelligence"
+  | "systems";
 export type PageAudience = "cto" | "coo" | "ceo" | "owner" | "mixed";
 export type SchemaType = "TechArticle" | "CaseStudy" | "HowTo" | "Article";
 
@@ -130,6 +131,7 @@ export const pages: PageMeta[] = [
       "/guides/cafe-bakery-restaurant-software",
       ANCHOR_PATH,
       "/guides/scope-system-to-replace-spreadsheets",
+      "/systems/custom-inventory-system",
     ],
   },
   {
@@ -156,6 +158,7 @@ export const pages: PageMeta[] = [
       ANCHOR_PATH,
       "/intelligence/ai-bottlenecks-mid-market-logistics",
       "/guides/custom-operations-system-cost",
+      "/systems/custom-client-portal",
     ],
   },
   {
@@ -180,6 +183,7 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/intelligence/ai-lead-generation-mid-market",
+      "/systems/custom-crm",
     ],
   },
   {
@@ -360,14 +364,14 @@ export const pages: PageMeta[] = [
     slug: "scope-system-to-replace-spreadsheets",
     section: "guides",
     status: "published",
-    seoTitle: "Software project brief: a one-page template in 6 parts · PRIONATION",
+    seoTitle: "Software project brief template: write it here, download it in Word · PRIONATION",
     metaDescription:
-      "Write a brief that gets you comparable quotes: the six parts of a one-page brief, a clear example next to a vague one, and what to leave out of version one.",
-    ogTitle: "Software project brief: a one-page template in 6 parts · PRIONATION",
+      "A free one-page brief for a software project. Answer six short questions, download the Word file and send the same page to every developer. With a clear example.",
+    ogTitle: "Software project brief template: write it here, download it in Word · PRIONATION",
     audience: "owner",
     schema: "HowTo",
     publishedAt: "2026-12-02",
-    updatedAt: "2026-12-14",
+    updatedAt: "2026-12-30",
     sitemapPriority: 0.8,
     changeFreq: "monthly",
     tier1Keywords: [
@@ -380,6 +384,8 @@ export const pages: PageMeta[] = [
       "/guides/custom-operations-system-cost",
       "/frameworks/8-week-build-readiness-checklist",
       "/showcases/epidom",
+      "/systems/custom-crm",
+      "/systems/custom-inventory-system",
     ],
   },
   {
@@ -432,6 +438,8 @@ export const pages: PageMeta[] = [
       "/guides/custom-operations-system-cost",
       "/guides/scope-system-to-replace-spreadsheets",
       "/showcases/expeditop",
+      "/systems/custom-crm",
+      "/systems/custom-client-portal",
     ],
   },
 
@@ -459,6 +467,7 @@ export const pages: PageMeta[] = [
       "/guides/scope-system-to-replace-spreadsheets",
       "/showcases/expeditop",
       "/guides/custom-delivery-transport-software",
+      "/systems/custom-client-portal",
     ],
   },
   {
@@ -489,6 +498,8 @@ export const pages: PageMeta[] = [
       "/showcases/epidom",
       "/guides/cafe-bakery-restaurant-software",
       "/guides/custom-delivery-transport-software",
+      "/systems/custom-crm",
+      "/guides/business-software-trends-2027",
     ],
   },
 
@@ -516,6 +527,7 @@ export const pages: PageMeta[] = [
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/guides/move-off-airtable-to-your-own-system",
       "/guides/scope-system-to-replace-spreadsheets",
+      "/systems/custom-inventory-system",
     ],
   },
   {
@@ -570,6 +582,7 @@ export const pages: PageMeta[] = [
       "/guides/custom-software-for-small-business",
       "/guides/custom-system-vs-no-code-vs-off-the-shelf",
       "/showcases/epidom",
+      "/guides/e-invoicing-2027",
     ],
   },
 
@@ -670,6 +683,8 @@ export const pages: PageMeta[] = [
       "/showcases/epidom",
       "/guides/cafe-bakery-restaurant-software",
       "/guides/custom-delivery-transport-software",
+      "/systems/custom-inventory-system",
+      "/guides/e-invoicing-2027",
     ],
   },
   {
@@ -687,7 +702,9 @@ export const pages: PageMeta[] = [
     sitemapPriority: 0.85,
     changeFreq: "monthly",
     tier1Keywords: ["custom delivery software", "logiciel de livraison sur mesure", "software pengiriman custom"],
-    interlinkTo: ["/showcases/expeditop", "/guides/move-off-airtable-to-your-own-system", "/guides/custom-software-development-steps"],
+    interlinkTo: ["/showcases/expeditop", "/guides/move-off-airtable-to-your-own-system", "/guides/custom-software-development-steps",
+      "/systems/custom-scheduling-system",
+    ],
   },
   {
     slug: "cafe-bakery-restaurant-software",
@@ -730,6 +747,53 @@ export const pages: PageMeta[] = [
       "/guides/cafe-bakery-restaurant-software",
       "/showcases/epidom",
       "/guides/custom-business-management-software",
+      "/systems/custom-inventory-system",
+    ],
+  },
+
+  // Added 2026-12-30: 2027 deadlines (sourced) and predictions (labelled).
+  {
+    slug: "business-software-trends-2027",
+    section: "guides",
+    status: "published",
+    seoTitle: "Small business software trends 2027: 7 predictions · PRIONATION",
+    metaDescription:
+      "Five dates already fixed for 2027 and seven predictions for owners of 20 to 200 people: what to buy, build or leave alone, and what would prove us wrong.",
+    ogTitle: "Small business software trends 2027: 7 predictions · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["small business software trends 2027", "tendances logiciel PME 2027", "tren software bisnis 2027"],
+    interlinkTo: [
+      "/guides/e-invoicing-2027",
+      "/systems/custom-crm",
+      "/guides/custom-software-for-small-business",
+      "/guides/scope-system-to-replace-spreadsheets",
+    ],
+  },
+  {
+    slug: "e-invoicing-2027",
+    section: "guides",
+    status: "published",
+    seoTitle: "E-invoicing 2027 in France and Germany: what to prepare · PRIONATION",
+    metaDescription:
+      "France makes e-invoices compulsory for small companies on 1 September 2027, Germany for larger ones on 1 January. Who is concerned, and what your software must do.",
+    ogTitle: "E-invoicing 2027 in France and Germany: what to prepare · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.9,
+    changeFreq: "monthly",
+    tier1Keywords: ["e-invoicing 2027", "facturation électronique 2027", "faktur elektronik 2027"],
+    interlinkTo: [
+      "/guides/business-software-trends-2027",
+      "/guides/custom-business-management-software",
+      "/guides/erp-or-custom-software-for-small-business",
+      "/guides/scope-system-to-replace-spreadsheets",
     ],
   },
 
@@ -781,6 +845,98 @@ export const pages: PageMeta[] = [
     interlinkTo: [
       ANCHOR_PATH,
       "/showcases/the-lead-agent",
+    ],
+  },
+
+  // ── SYSTEMS ───────────────────────────────────────────────────────────────
+  // The systems owners ask for by name (2026-12-30): what each costs, when to buy
+  // instead, and one we built. Image and proof per page: lib/content/systems.ts.
+  {
+    slug: "custom-crm",
+    section: "systems",
+    status: "published",
+    seoTitle: "Custom CRM for small business: cost in 2027, build or buy · PRIONATION",
+    metaDescription:
+      "What a custom CRM costs in 2027, what Salesforce and HubSpot charge, and a calculator that compares three years of each. Plus when you should not build one.",
+    ogTitle: "Custom CRM for small business: cost in 2027, build or buy · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.9,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom CRM for small business", "CRM sur mesure", "jasa pembuatan CRM"],
+    interlinkTo: [
+      "/guides/scope-system-to-replace-spreadsheets",
+      "/showcases/the-lead-agent",
+      "/systems/custom-client-portal",
+      "/guides/custom-system-vs-no-code-vs-off-the-shelf",
+    ],
+  },
+  {
+    slug: "custom-inventory-system",
+    section: "systems",
+    status: "published",
+    seoTitle: "Custom inventory management software, and a free Excel template · PRIONATION",
+    metaDescription:
+      "Start with a free Excel stock template, see what Zoho Inventory and inFlow charge, and learn when a custom inventory system is worth its price.",
+    ogTitle: "Custom inventory management software, and a free Excel template · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.9,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom inventory management software", "logiciel gestion de stock sur mesure", "aplikasi stok barang custom"],
+    interlinkTo: [
+      "/showcases/epidom",
+      "/guides/turn-excel-spreadsheet-into-web-app",
+      "/guides/bakery-management-software",
+      "/guides/scope-system-to-replace-spreadsheets",
+    ],
+  },
+  {
+    slug: "custom-scheduling-system",
+    section: "systems",
+    status: "published",
+    seoTitle: "Custom scheduling and booking software: when to build it · PRIONATION",
+    metaDescription:
+      "Booking apps start near €12 a month, so why build? What Calendly, Deputy and SimplyBook charge, and the rules that make a custom scheduling system worth it.",
+    ogTitle: "Custom scheduling and booking software: when to build it · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom scheduling software", "logiciel planning sur mesure", "aplikasi booking custom"],
+    interlinkTo: [
+      "/guides/custom-delivery-transport-software",
+      "/showcases/epidom",
+      "/systems/custom-client-portal",
+      "/guides/scope-system-to-replace-spreadsheets",
+    ],
+  },
+  {
+    slug: "custom-client-portal",
+    section: "systems",
+    status: "published",
+    seoTitle: "Custom client portal: cost, features and cheaper options · PRIONATION",
+    metaDescription:
+      "What a client portal should do, what SuiteDash, Softr and Assembly charge, what a custom one costs, and a real portal we built for a transport marketplace.",
+    ogTitle: "Custom client portal: cost, features and cheaper options · PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.85,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom client portal", "espace client sur mesure", "portal pelanggan custom"],
+    interlinkTo: [
+      "/showcases/expeditop",
+      "/systems/custom-crm",
+      "/guides/custom-delivery-transport-software",
+      "/guides/scope-system-to-replace-spreadsheets",
     ],
   },
 ];

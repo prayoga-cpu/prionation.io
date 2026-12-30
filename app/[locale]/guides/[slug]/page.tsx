@@ -7,6 +7,8 @@ import { buildContentMetadata, getRelatedLinks } from "@/lib/content/meta";
 import { ContentHeader } from "@/components/content/ContentHeader";
 import { ContentArticle } from "@/components/content/ContentArticle";
 import { SheetCheck } from "@/components/content/widgets/SheetCheck";
+import { BriefBuilder } from "@/components/content/widgets/BriefBuilder";
+import { EInvoicingCheck } from "@/components/content/widgets/EInvoicingCheck";
 import { ErpQuoteCheck } from "@/components/content/widgets/ErpQuoteCheck";
 import { SiteFooter } from "@/components/sections/SiteFooter";
 
@@ -16,6 +18,8 @@ const SECTION = "guides" as const;
 function guideWidget(slug: string, locale: string) {
   if (slug === "turn-excel-spreadsheet-into-web-app") return <SheetCheck locale={locale} />;
   if (slug === "erp-cost-for-small-business") return <ErpQuoteCheck locale={locale} />;
+  if (slug === "scope-system-to-replace-spreadsheets") return <BriefBuilder locale={locale} />;
+  if (slug === "e-invoicing-2027") return <EInvoicingCheck locale={locale} />;
   return undefined;
 }
 export const dynamicParams = false;

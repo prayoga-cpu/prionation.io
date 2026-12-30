@@ -318,14 +318,14 @@ export function registerOutreachTools(server: McpServer) {
 
   server.registerTool("list_site_pages", {
     title: "List published pages of prionation.io",
-    description: "The published guides, case studies, frameworks and articles, newest first, as material for posts. Guides and showcases match the current positioning; frameworks and intelligence articles still carry an older angle and should not be repurposed.",
+    description: "The published guides, case studies, frameworks and articles, newest first, as material for posts. Guides, systems and showcases match the current positioning; frameworks and intelligence articles still carry an older angle and should not be repurposed.",
     inputSchema: z.object({ locale: z.enum(["en", "fr", "id"]).optional() }), annotations: READ,
   }, ({ locale }) => run(async () => {
     const l = locale ?? "en";
     const content = pagesContent[l] ?? pagesContent.en;
     return getPublishedPages()
       .map((p) => {
-        const text = content[p.section as "showcases" | "frameworks" | "guides" | "intelligence"]?.[p.slug];
+        const text = content[p.section]?.[p.slug];
         return { url: `${SITE_URL}/${l}/${p.section}/${p.slug}`, section: p.section, title: text?.h1 ?? p.seoTitle, summary: text?.tldr ?? text?.metaDescription ?? p.metaDescription, date: p.updatedAt || p.publishedAt };
       })
       .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));

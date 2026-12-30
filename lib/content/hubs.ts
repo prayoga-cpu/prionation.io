@@ -1,4 +1,4 @@
-// Localized text for the four content hubs (/guides, /showcases, /frameworks,
+// Localized text for the content hubs (/guides, /systems, /showcases, /frameworks,
 // /intelligence) and the small UI labels shared by the hub and article views.
 //
 // Until v3.30.1 the hubs rendered English titles, labels and card text on the
@@ -61,6 +61,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       metaDescription:
         "Notes from real projects: where AI pays off in logistics and lead generation, what it cannot fix, and what to measure before you automate anything.",
     },
+    systems: {
+      label: "Systems",
+      h1: "Systems we build, one job at a time",
+      intro: "Customer records, stock, scheduling, client portals. What each one costs, which ready-made tools to try first, and when your own system is worth it.",
+      metaTitle: "Custom CRM, inventory, scheduling and client portals · PRIONATION",
+      metaDescription: "Custom CRM, inventory, scheduling and client portal systems: published prices, the ready-made tools to try first, and when building your own pays off.",
+    },
   },
   fr: {
     guides: {
@@ -99,6 +106,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       metaDescription:
         "Des retours de projets réels : où l'IA est rentable en logistique et en génération de leads, ce qu'elle ne corrige pas, et quoi mesurer avant d'automatiser.",
     },
+    systems: {
+      label: "Systèmes",
+      h1: "Les systèmes que nous construisons, un métier à la fois",
+      intro: "Clients, stock, planning, espace client. Ce que coûte chaque système, les outils standard à essayer d'abord, et quand le vôtre vaut la peine.",
+      metaTitle: "CRM, stock, planning et espace client sur mesure · PRIONATION",
+      metaDescription: "CRM, gestion de stock, planning et espace client sur mesure : les prix publiés, les outils standard à essayer d'abord, et quand développer le vôtre.",
+    },
   },
   id: {
     guides: {
@@ -136,6 +150,13 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       metaTitle: "AI untuk logistik dan generasi lead: catatan lapangan · PRIONATION",
       metaDescription:
         "Catatan dari proyek nyata: di mana AI menguntungkan di logistik dan generasi lead, apa yang tak bisa diperbaikinya, dan apa yang diukur sebelum otomasi.",
+    },
+    systems: {
+      label: "Sistem",
+      h1: "Sistem yang kami bangun, satu pekerjaan demi satu",
+      intro: "Data pelanggan, stok, jadwal, portal pelanggan. Berapa biaya masing-masing, tool siap pakai yang perlu dicoba dulu, dan kapan sistem sendiri sepadan.",
+      metaTitle: "CRM, stok, jadwal, dan portal pelanggan custom · PRIONATION",
+      metaDescription: "CRM, stok, jadwal, dan portal pelanggan custom: harga yang dipublikasikan, tool siap pakai yang perlu dicoba dulu, dan kapan membuat sendiri sepadan.",
     },
   },
 };
@@ -351,6 +372,20 @@ export const GUIDE_CLUSTERS: {
       id: "Yang dibutuhkan kafe, restoran, dan bisnis pengiriman dari software-nya.",
     },
     slugs: ["cafe-bakery-restaurant-software", "bakery-management-software", "custom-delivery-transport-software"],
+  },
+  {
+    id: "2027",
+    title: {
+      en: "Preparing for 2027",
+      fr: "Préparer 2027",
+      id: "Bersiap untuk 2027",
+    },
+    blurb: {
+      en: "The dates already fixed, what we expect, and what to do first.",
+      fr: "Les dates déjà fixées, ce que nous prévoyons, et par quoi commencer.",
+      id: "Tanggal yang sudah pasti, perkiraan kami, dan apa yang dikerjakan lebih dulu.",
+    },
+    slugs: ["business-software-trends-2027", "e-invoicing-2027"],
   },
 ];
 

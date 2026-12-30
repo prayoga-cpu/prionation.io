@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.31.1";
+export const CURRENT_VERSION = "3.32.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,21 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.32.0",
+    bump: "minor",
+    date: "2026-12-30",
+    title: "Systems pages, a brief builder, a stock template, a CRM calculator and two guides for 2027",
+    items: [
+      "New section: Systems, in English, French and Indonesian. Four pages answer the searches owners make by name: a custom CRM, a custom stock system, custom scheduling and booking, and a client portal. Each one lists what other companies publish as prices, with the source and the date it was read, says when to buy a ready-made tool instead, and shows a real screen of a system we built.",
+      "New on the CRM page: a calculator that compares buying and building over three years. It opens on published prices from Salesforce and SolGuruz, which visitors replace with their own quotes, and it says from how many users building costs no more.",
+      "New on the stock page: a free Excel template in three languages, with items, movements and a ten-question check. The quantity in stock is calculated from the movements and items to reorder are marked. It downloads directly, with no email and no form.",
+      "The software brief guide now lets visitors write the brief on the page and download it as a Word file. The file is made in the browser: nothing typed is sent or saved.",
+      "Two guides for 2027. One separates the dates already fixed (e-invoicing in France and Germany, the end of extended Windows 10 updates, the European AI rules) from seven predictions, each with the sign that would prove it wrong. The other explains e-invoicing in France and Germany and includes a three-question check that gives the dates for one company.",
+      "The footer links to the Systems pages in the reader's language, and its section names are translated. On the French and Indonesian home pages, the article cards at the bottom were still in English; they are now in the page's language.",
+      "On phones, the new pages follow the site's mobile standard: 16 px inputs so iOS does not zoom, 12 px card padding and no sideways scrolling.",
+    ],
+  },
   {
     version: "3.31.1",
     bump: "patch",

@@ -40,7 +40,7 @@ export async function GET(
 
   const items = getPublishedPages()
     .map((p) => {
-      const section = p.section as "showcases" | "frameworks" | "guides" | "intelligence";
+      const section = p.section;
       const text = content[section]?.[p.slug];
       return {
         url: `${SITE_URL}/${locale}/${p.section}/${p.slug}`,

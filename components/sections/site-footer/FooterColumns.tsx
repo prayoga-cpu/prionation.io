@@ -1,9 +1,10 @@
 "use client";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/routing";
 import { Dot } from "../../ui/Atoms";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
+import { HUBS, hubLocale } from "@/lib/content/hubs";
 
 // Below 640px a link is a 32px-tall tap target and the list drops its 8px gap.
 const LINK_CLS = "text-[13px] text-muted hover:text-white transition-colors max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8";
@@ -86,6 +87,8 @@ function publishedLinks(section: PageSection) {
 
 export function FooterColumns() {
   const t = useTranslations("Footer");
+  const pages = useTranslations("Pages");
+  const hubs = HUBS[hubLocale(useLocale())];
   const isHome = usePathname() === "/";
 
   const showcaseLinks = publishedLinks("showcases");
@@ -114,6 +117,14 @@ export function FooterColumns() {
               Development Partner
             </SectionLink>
           </li>
+          {/* Localized names: these are the words buyers search for. */}
+          {getPublishedPages("systems").map((p) => (
+            <li key={p.slug}>
+              <Link href={`/systems/${p.slug}`} className={LINK_CLS}>
+                {pages(`systems.${p.slug}.navLabel`)}
+              </Link>
+            </li>
+          ))}
         </ul>
       </div>
 
@@ -215,23 +226,28 @@ export function FooterColumns() {
 
 
           <li>
+            <Link href="/systems" className={LINK_CLS}>
+              {hubs.systems.label}
+            </Link>
+          </li>
+          <li>
             <Link href="/showcases" className={LINK_CLS}>
-              Showcases
+              {hubs.showcases.label}
             </Link>
           </li>
           <li>
             <Link href="/frameworks" className={LINK_CLS}>
-              Frameworks
+              {hubs.frameworks.label}
             </Link>
           </li>
           <li>
             <Link href="/guides" className={LINK_CLS}>
-              Guides
+              {hubs.guides.label}
             </Link>
           </li>
           <li>
             <Link href="/intelligence" className={LINK_CLS}>
-              Intelligence
+              {hubs.intelligence.label}
             </Link>
           </li>
         </ul>
