@@ -2350,6 +2350,179 @@ export const pagesId: LocalePages = {
         }
       ]
     },
+    "choose-custom-software-development-company": {
+      "navLabel": "Memilih software house",
+      "seoTitle": "Cara memilih software house untuk software custom · PRIONATION",
+      "metaDescription": "Sepuluh pertanyaan untuk software house sebelum tanda tangan kontrak: hak atas kode, akun, harga tetap, siapa yang mengerjakan, dan jawaban yang harus ditolak.",
+      "badge": "Panduan · Memilih",
+      "tldr": "Untuk memilih software house, mintalah melihat sesuatu yang sudah berjalan untuk kasus Anda sendiri sebelum mengeluarkan seluruh anggaran. Lalu pastikan empat hal secara tertulis: hak atas kode dialihkan kepada Anda, akun atas nama Anda, harga mencakup hasil yang jelas, dan Anda tahu siapa yang mengerjakan serta siapa yang memperbaiki setelah rilis. Bandingkan dua atau tiga vendor dengan brief satu halaman yang sama.",
+      "h1": "Cara memilih software house: 10 pertanyaan sebelum tanda tangan kontrak",
+      "intro": [
+        "Kebanyakan saran tentang topik ini ditulis untuk kepala IT. Panduan ini untuk pemilik bisnis yang belum pernah memesan software dan harus menilai pekerjaan yang tidak ia kuasai.",
+        "Kami termasuk vendor yang bisa Anda pilih, jadi bacalah tulisan kami dengan sikap kritis yang sama. Semua pertanyaan di bawah boleh diajukan kepada kami, dan jawaban kami ada di bagian akhir."
+      ],
+      "sections": [
+        {
+          "h2": "Freelancer, agensi, studio kecil, atau aplikasi siap pakai?",
+          "body": [
+            "Pilihan pertama adalah jenis vendornya, bukan namanya. Setiap jenis cocok untuk situasi yang berbeda."
+          ],
+          "table": {
+            "head": [
+              "Pilihan",
+              "Cocok bila",
+              "Risiko utama",
+              "Yang perlu dicek"
+            ],
+            "rows": [
+              [
+                "Freelancer",
+                "Satu pekerjaan yang jelas, anggaran kecil, ada orang di pihak Anda yang mengawasi",
+                "Hanya satu orang: sakit atau proyek lain bisa menghentikan pekerjaan",
+                "Siapa yang bisa meneruskan, dan di mana kode disimpan"
+              ],
+              [
+                "Studio kecil",
+                "Satu sistem yang menjalankan bagian inti bisnis",
+                "Kapasitas terbatas, sehingga tanggal mulai bisa bergeser",
+                "Apakah orang yang Anda temui juga yang membangun"
+              ],
+              [
+                "Agensi besar",
+                "Banyak tim, aturan pengadaan ketat, banyak integrasi",
+                "Proyek Anda kecil bagi mereka, dan biaya manajemen masuk ke harga",
+                "Siapa yang mengerjakan sehari-hari"
+              ],
+              [
+                "Aplikasi siap pakai",
+                "Cara kerja Anda sama dengan bisnis lain",
+                "Tim mencari jalan sendiri untuk menutup kekurangannya",
+                "Apakah semua data bisa diekspor"
+              ],
+              [
+                "Merekrut developer",
+                "Software adalah bagian tetap dari yang Anda jual",
+                "Gaji sepanjang tahun, dan pengetahuan ada pada satu orang",
+                "Siapa yang memeriksa hasil kerjanya"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "10 pertanyaan sebelum tanda tangan kontrak",
+          "body": [
+            "Kirim pertanyaan yang sama ke setiap vendor dan minta jawaban tertulis. Penolakan sering lebih berguna daripada jawabannya."
+          ],
+          "table": {
+            "head": [
+              "Pertanyaan",
+              "Jawaban yang baik",
+              "Jawaban yang harus ditolak"
+            ],
+            "rows": [
+              [
+                "1. Bisakah saya melihatnya berjalan untuk kasus saya sebelum berkomitmen?",
+                "Demo dengan data atau layar Anda sendiri",
+                "Slide presentasi dan daftar teknologi"
+              ],
+              [
+                "2. Siapa pemilik kodenya?",
+                "Anda, dengan pengalihan hak tertulis di kontrak",
+                "\"Anda dapat lisensi\" atau \"nanti kita lihat\""
+              ],
+              [
+                "3. Akun atas nama siapa?",
+                "Nama Anda: domain, hosting, database, pembayaran",
+                "\"Semua kami yang urus\", tanpa akses"
+              ],
+              [
+                "4. Harga ini mencakup apa saja?",
+                "Daftar yang termasuk dan yang tidak",
+                "Satu angka total tanpa rincian"
+              ],
+              [
+                "5. Bagaimana kalau saya berubah pikiran?",
+                "Harga per perubahan, disetujui sebelum dikerjakan",
+                "\"Kami fleksibel\""
+              ],
+              [
+                "6. Siapa yang mengerjakan?",
+                "Nama orangnya, dan kesempatan berbicara dengannya",
+                "\"Tim kami\""
+              ],
+              [
+                "7. Seberapa sering saya melihat kemajuannya?",
+                "Sesuatu yang bisa dicoba setiap satu atau dua minggu",
+                "Tanggal serah terima berbulan-bulan lagi"
+              ],
+              [
+                "8. Bagaimana data lama saya dipindahkan?",
+                "Impor percobaan, diperiksa tim Anda",
+                "\"Bisa diinput ulang\""
+              ],
+              [
+                "9. Siapa yang memperbaiki gangguan setelah rilis, dan seberapa cepat?",
+                "Masa garansi, kontak, dan batas waktu tertulis",
+                "\"Telepon saja\""
+              ],
+              [
+                "10. Kapan Anda menyarankan saya untuk tidak membangun?",
+                "Contoh nyata",
+                "\"Custom selalu lebih baik\""
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Siapa pemilik kodenya: membayar saja tidak cukup",
+          "body": [
+            "Banyak pemilik bisnis mengira melunasi tagihan berarti software menjadi miliknya. Menurut hukum Indonesia, belum tentu.",
+            "Pasal 36 Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta menyebutkan bahwa, kecuali diperjanjikan lain, pemegang hak cipta atas ciptaan berdasarkan pesanan adalah pihak yang membuatnya. Pasal 16 menyebut perjanjian tertulis sebagai salah satu cara mengalihkan hak cipta.",
+            "Jadi mintalah pasal pengalihan hak di kontrak, tanyakan kapan berlakunya (saat serah terima, setiap pembayaran, atau pelunasan), dan bagaimana status bagian yang dipakai ulang vendor dari proyek lain. Minta ahli hukum membaca pasal itu. Halaman ini bukan nasihat hukum."
+          ]
+        },
+        {
+          "h2": "Membandingkan penawaran yang tidak mirip",
+          "body": [
+            "Tiga vendor bisa memberi tiga angka yang jauh berbeda untuk kalimat yang sama, karena masing-masing membayangkan proyek yang berbeda. Tulis dulu brief satu halaman: pekerjaan yang ingin dibenahi, orangnya, datanya, alat yang tetap dipakai, aturannya, dan tanggalnya. Template brief software kami yang gratis bisa membantu.",
+            "Lalu bandingkan baris demi baris: yang termasuk, yang tidak termasuk, pemindahan data, pelatihan, hosting, dukungan, dan harga perubahan. Panduan harga Clutch 2026 menunjukkan betapa lebarnya pasar, jadi harga yang jauh di bawah yang lain biasanya berarti ada yang tidak dihitung. Tanyakan apa."
+          ]
+        },
+        {
+          "h2": "Tanda bahaya",
+          "body": [
+            "Waspadalah bila vendor memberi harga pasti setelah satu panggilan singkat, meminta sebagian besar uang sebelum ada yang bisa dilihat, tidak mengizinkan Anda berbicara dengan orang yang membangun, atau menyetujui semua yang Anda katakan.",
+            "Cek referensinya sendiri. Tanyakan dua hal kepada klien lama: apa yang pernah bermasalah, dan bagaimana penyelesaiannya. Setiap proyek pasti pernah menemui masalah."
+          ]
+        },
+        {
+          "h2": "Jawaban kami sendiri",
+          "body": [
+            "PRIONATION adalah studio kecil untuk bisnis dengan 20 sampai 200 orang. Anda melihat demo yang berjalan lebih dulu: Blueprint Sprint berlangsung dua minggu, biayanya €300, dan menghasilkan demo, blueprint, serta roadmap yang tetap milik Anda bila berhenti di situ. Pada 2026, 62% sprint ini berlanjut menjadi versi pertama.",
+            "Akun dan kode adalah milik Anda, versi pertama memakai harga tetap, dan kami menyarankan untuk tidak membangun bila aplikasi siap pakai sudah cukup. Kami bukan pilihan yang tepat bila Anda butuh tim besar di lokasi, game mobile, atau harga termurah."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Bagaimana cara memilih software house?",
+          "a": "Pilih dua atau tiga vendor, kirim brief satu halaman yang sama, dan minta masing-masing menunjukkan sesuatu yang berjalan untuk kasus Anda. Lalu pastikan secara tertulis soal hak atas kode, nama pemilik akun, cakupan harga, dan siapa yang memperbaiki setelah rilis."
+        },
+        {
+          "q": "Kalau sudah dibayar, apakah kodenya milik saya?",
+          "a": "Belum tentu. Menurut Pasal 36 UU Hak Cipta, karya pesanan menjadi hak pembuatnya kecuali diperjanjikan lain. Minta pasal pengalihan hak di kontrak dan minta ahli hukum memeriksanya."
+        },
+        {
+          "q": "Lebih baik freelancer atau software house?",
+          "a": "Freelancer cocok untuk satu pekerjaan yang jelas dengan anggaran kecil. Software house cocok untuk sistem yang dipakai bisnis setiap hari, karena lebih dari satu orang bisa merawatnya. Untuk keduanya, tanyakan siapa yang bisa meneruskan."
+        },
+        {
+          "q": "Berapa penawaran yang perlu diminta?",
+          "a": "Dua atau tiga sudah cukup bila semuanya menjawab brief yang sama. Lebih banyak penawaran untuk permintaan yang tidak jelas hanya menambah angka yang tidak bisa dibandingkan."
+        }
+      ]
+    },
+
     "bakery-management-software": {
       "navLabel": "Aplikasi toko roti",
       "seoTitle": "Aplikasi manajemen toko roti: produksi, HPP, stok, dan kasir · PRIONATION",

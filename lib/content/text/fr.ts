@@ -2368,6 +2368,179 @@ export const pagesFr: LocalePages = {
         }
       ]
     },
+    "choose-custom-software-development-company": {
+      "navLabel": "Choisir son prestataire",
+      "seoTitle": "Choisir une agence de développement logiciel sur mesure · PRIONATION",
+      "metaDescription": "Dix questions à poser à une agence de développement logiciel avant de signer : propriété du code, comptes, forfait, équipe, suivi, et les réponses à refuser.",
+      "badge": "Guide · Choisir",
+      "tldr": "Pour choisir une agence de développement logiciel sur mesure, demandez à voir quelque chose qui fonctionne sur votre propre cas avant d'engager tout le budget. Vérifiez ensuite quatre points par écrit : le code vous est cédé, les comptes sont à votre nom, le prix couvre un résultat défini, et vous savez qui fait le travail et qui corrige après le lancement. Comparez deux ou trois prestataires sur le même cahier des charges d'une page.",
+      "h1": "Comment choisir une agence de développement logiciel sur mesure : 10 questions avant de signer",
+      "intro": [
+        "La plupart des conseils sur ce sujet s'adressent à des directeurs techniques. Ce guide est fait pour un dirigeant qui n'a jamais acheté de logiciel et doit juger un métier qu'il ne pratique pas.",
+        "Nous faisons partie des prestataires que vous pourriez choisir : lisez-nous avec la même méfiance. Chaque question ci-dessous peut nous être posée, et nos réponses figurent en fin de page."
+      ],
+      "sections": [
+        {
+          "h2": "Freelance, agence, petit studio ou logiciel du marché ?",
+          "body": [
+            "Le premier choix porte sur le type de prestataire, pas sur son nom. Chacun convient à une situation différente."
+          ],
+          "table": {
+            "head": [
+              "Option",
+              "Convient quand",
+              "Risque principal",
+              "À vérifier"
+            ],
+            "rows": [
+              [
+                "Freelance",
+                "Un besoin précis, un petit budget, quelqu'un chez vous pour suivre",
+                "Une seule personne : une maladie ou un autre contrat arrête tout",
+                "Qui peut reprendre, et où se trouve le code"
+              ],
+              [
+                "Petit studio",
+                "Un système qui fait tourner une partie essentielle de l'entreprise",
+                "Une capacité limitée, donc une date de début qui peut bouger",
+                "Si les personnes rencontrées sont celles qui construisent"
+              ],
+              [
+                "Grande agence ou ESN",
+                "Plusieurs équipes, des règles d'achat strictes, beaucoup de connexions",
+                "Un petit projet pour eux, et des niveaux de gestion dans le prix",
+                "Qui travaille dessus au quotidien"
+              ],
+              [
+                "Logiciel du marché",
+                "Votre façon de travailler est celle de tout le monde",
+                "L'équipe contourne ce qui manque",
+                "Si vous pouvez exporter toutes vos données"
+              ],
+              [
+                "Recruter un développeur",
+                "Le logiciel fait partie de ce que vous vendez",
+                "Un salaire toute l'année et le savoir d'une seule personne",
+                "Qui relit son travail"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Les 10 questions à poser avant de signer",
+          "body": [
+            "Envoyez les mêmes questions à chaque prestataire et demandez des réponses écrites. Un refus en dit souvent plus qu'une réponse."
+          ],
+          "table": {
+            "head": [
+              "Question",
+              "Une bonne réponse",
+              "Une réponse à refuser"
+            ],
+            "rows": [
+              [
+                "1. Puis-je le voir fonctionner sur mon cas avant de m'engager ?",
+                "Une démo avec vos données ou vos écrans",
+                "Une présentation et une liste de technologies"
+              ],
+              [
+                "2. À qui appartient le code ?",
+                "À vous, avec une cession écrite au contrat",
+                "« Vous avez une licence » ou « on verra à la fin »"
+              ],
+              [
+                "3. À quel nom sont les comptes ?",
+                "Au vôtre : domaine, hébergement, base de données, paiements",
+                "« On gère tout pour vous », sans accès"
+              ],
+              [
+                "4. Que couvre exactement le prix ?",
+                "Une liste de ce qui est compris et de ce qui ne l'est pas",
+                "Un total sans détail"
+              ],
+              [
+                "5. Que se passe-t-il si je change d'avis ?",
+                "Un prix par modification, accepté avant le travail",
+                "« Nous sommes souples »"
+              ],
+              [
+                "6. Qui fera le travail ?",
+                "Des noms, et un échange avec ces personnes",
+                "« Notre équipe »"
+              ],
+              [
+                "7. À quel rythme verrai-je l'avancement ?",
+                "Quelque chose à essayer toutes les semaines ou deux",
+                "Une livraison dans plusieurs mois"
+              ],
+              [
+                "8. Comment mes données seront-elles reprises ?",
+                "Un import d'essai, contrôlé par votre équipe",
+                "« Vous pourrez les ressaisir »"
+              ],
+              [
+                "9. Qui corrige une panne après le lancement, et en combien de temps ?",
+                "Une durée, un contact et un délai par écrit",
+                "« Appelez-nous »"
+              ],
+              [
+                "10. Dans quel cas me conseilleriez-vous de ne rien construire ?",
+                "Un exemple réel",
+                "« Le sur-mesure est toujours mieux »"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "À qui appartient le code : payer ne suffit pas",
+          "body": [
+            "Beaucoup de dirigeants pensent que payer la facture rend le logiciel propriété de l'entreprise. Ce n'est pas le cas : sans cession écrite, les droits restent en principe à celui qui a écrit le code.",
+            "L'article L131-3 du Code de la propriété intellectuelle demande que chaque droit cédé soit mentionné séparément, avec son étendue, sa destination, le lieu et la durée. Les juges ne sont pas tous d'accord sur son application stricte aux logiciels ; raison de plus pour rédiger la clause en détail.",
+            "Demandez donc une clause de cession, le moment où elle prend effet (à la livraison, à chaque paiement ou au dernier), et le sort des éléments que le prestataire réutilise d'un projet à l'autre. Faites relire cette clause par un avocat : cette page n'est pas un conseil juridique."
+          ]
+        },
+        {
+          "h2": "Comparer des devis qui ne se ressemblent pas",
+          "body": [
+            "Trois prestataires peuvent donner trois montants très différents pour la même phrase, parce que chacun a imaginé un projet différent. Rédigez d'abord un cahier des charges d'une page : le travail à améliorer, les personnes, les données, les outils à garder, les règles et la date. Notre modèle gratuit de cahier des charges vous y aide.",
+            "Comparez ensuite ligne par ligne : ce qui est compris, ce qui est exclu, la reprise des données, la formation, l'hébergement, le suivi et le prix d'une modification. Les tarifs publiés par Codeur.com montrent à quel point le marché est large : un prix très inférieur aux autres signifie en général qu'il manque quelque chose. Demandez quoi."
+          ]
+        },
+        {
+          "h2": "Les signaux d'alerte",
+          "body": [
+            "Méfiez-vous d'un prix ferme donné après un seul court appel, d'une demande de payer l'essentiel avant d'avoir rien vu, d'un refus de vous laisser parler à la personne qui construit, ou d'un prestataire d'accord avec tout ce que vous dites.",
+            "Vérifiez vous-même les références. Demandez deux choses à un ancien client : ce qui s'est mal passé, et comment cela a été réglé. Tout projet rencontre un problème à un moment ou à un autre."
+          ]
+        },
+        {
+          "h2": "Nos propres réponses",
+          "body": [
+            "PRIONATION est un petit studio pour les entreprises de 20 à 200 personnes. Vous voyez d'abord une démo qui fonctionne : le Blueprint Sprint dure deux semaines, coûte 300 € et vous laisse une démo, un plan détaillé et une feuille de route, que vous gardez si vous vous arrêtez là. En 2026, 62 % de ces sprints ont débouché sur une première version.",
+            "Les comptes et le code sont à vous, la première version a un prix fixe, et nous déconseillons de construire quand un logiciel du marché suffit. Nous ne sommes pas le bon choix s'il vous faut une grande équipe sur place, un jeu mobile ou le prix le plus bas."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Comment choisir une agence de développement logiciel ?",
+          "a": "Retenez deux ou trois prestataires, envoyez-leur le même cahier des charges d'une page et demandez à chacun de montrer quelque chose qui fonctionne sur votre cas. Vérifiez ensuite par écrit la cession du code, le nom des comptes, ce que couvre le prix et qui corrige après le lancement."
+        },
+        {
+          "q": "Suis-je propriétaire du code si je l'ai payé ?",
+          "a": "Pas automatiquement. Avec un prestataire extérieur, il faut une cession écrite qui énumère les droits transmis. Faites relire la clause par un avocat."
+        },
+        {
+          "q": "Freelance ou agence pour un logiciel sur mesure ?",
+          "a": "Un freelance convient à un besoin précis avec un petit budget. Un studio ou une agence convient à un système dont l'entreprise dépend chaque jour, car plusieurs personnes peuvent le maintenir. Dans les deux cas, demandez qui peut reprendre."
+        },
+        {
+          "q": "Combien de devis faut-il demander ?",
+          "a": "Deux ou trois suffisent si tous répondent au même cahier des charges. Davantage de devis sur une demande vague ne donne que des montants impossibles à comparer."
+        }
+      ]
+    },
+
     "bakery-management-software": {
       "navLabel": "Logiciel boulangerie",
       "seoTitle": "Logiciel de gestion boulangerie : production, marge, stock · PRIONATION",

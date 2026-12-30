@@ -730,6 +730,28 @@ export const pages: PageMeta[] = [
     ],
   },
   {
+    slug: "choose-custom-software-development-company",
+    section: "guides",
+    status: "published",
+    seoTitle: "How to choose a custom software development company \u00b7 PRIONATION",
+    metaDescription:
+      "Ten questions to ask a custom software development company before you sign: code ownership, accounts, fixed price, who does the work, and the answers to refuse.",
+    ogTitle: "How to choose a custom software development company \u00b7 PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.9,
+    changeFreq: "monthly",
+    tier1Keywords: ["custom software development company", "agence développement logiciel sur mesure", "cara memilih software house"],
+    interlinkTo: [
+      "/guides/custom-operations-system-cost",
+      "/guides/scope-system-to-replace-spreadsheets",
+      "/guides/fixed-price-vs-hourly-custom-software",
+      "/guides/custom-software-development-steps",
+    ],
+  },
+  {
     slug: "bakery-management-software",
     section: "guides",
     status: "published",

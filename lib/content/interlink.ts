@@ -96,6 +96,14 @@ export const INTERLINKS: Interlink[] = [
     },
   },
   {
+    href: "/guides/choose-custom-software-development-company",
+    phrases: {
+      en: ["choose a custom software development company"],
+      fr: ["choisir une agence de développement logiciel"],
+      id: ["memilih software house"],
+    },
+  },
+  {
     href: "/guides/bakery-management-software",
     phrases: {
       en: ["bakery management software"],

@@ -2333,6 +2333,179 @@ export const pagesEn: LocalePages = {
         }
       ]
     },
+    "choose-custom-software-development-company": {
+      "navLabel": "Choosing a software company",
+      "seoTitle": "How to choose a custom software development company · PRIONATION",
+      "metaDescription": "Ten questions to ask a custom software development company before you sign: code ownership, accounts, fixed price, who does the work, and the answers to refuse.",
+      "badge": "Guide · Choosing",
+      "tldr": "To choose a custom software development company, ask to see something working on your own case before you commit to the full budget. Then check four points in writing: the code is transferred to you, the accounts are in your name, the price covers a defined result, and you know who does the work and who fixes it after launch. Compare two or three companies on the same one-page brief. The best proposal is the one that says what it will not do.",
+      "h1": "How to choose a custom software development company: 10 questions before you sign",
+      "intro": [
+        "Most advice on this subject is written for technical directors. This guide is for an owner who has never bought software before and has to judge people whose work they cannot read.",
+        "We are one of the companies you could choose, so read us with the same suspicion. Every question below can be put to us, and our own answers are near the end."
+      ],
+      "sections": [
+        {
+          "h2": "Freelancer, agency, small studio or ready-made software?",
+          "body": [
+            "The first choice is the kind of supplier, not the name. Each one fits a different situation."
+          ],
+          "table": {
+            "head": [
+              "Option",
+              "Fits when",
+              "Main risk",
+              "What to check"
+            ],
+            "rows": [
+              [
+                "Freelancer",
+                "One clear job, a small budget, someone on your side to follow it",
+                "One person: illness or a better contract stops the work",
+                "Who can take over, and where the code is kept"
+              ],
+              [
+                "Small studio",
+                "One system that runs a core part of the business",
+                "Limited capacity, so the start date may move",
+                "Whether the people you meet are the people who build"
+              ],
+              [
+                "Large agency",
+                "Several teams, strict purchasing rules, heavy integration",
+                "Your project is small for them, and layers of management are in the price",
+                "Who works on it day to day"
+              ],
+              [
+                "Ready-made software",
+                "Your process is the same as everyone else's",
+                "Your team works around the gaps",
+                "Whether you can export all your data"
+              ],
+              [
+                "Hiring a developer",
+                "Software is a permanent part of what you sell",
+                "Salary all year, and one person's knowledge",
+                "Who reviews the work"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "The 10 questions to ask before you sign",
+          "body": [
+            "Send the same questions to every company on your list, and ask for written answers. The refusal is often more useful than the answer."
+          ],
+          "table": {
+            "head": [
+              "Question",
+              "A good answer",
+              "An answer to refuse"
+            ],
+            "rows": [
+              [
+                "1. Can I see it working on my case before I commit?",
+                "A demo with your own data or your own screens",
+                "A slide deck and a list of technologies"
+              ],
+              [
+                "2. Who owns the code?",
+                "You do, with a transfer written into the contract",
+                "\"You get a licence\" or \"we will see at the end\""
+              ],
+              [
+                "3. In whose name are the accounts?",
+                "Yours: domain, hosting, database, payments",
+                "\"We manage all that for you\", with no access"
+              ],
+              [
+                "4. What exactly does the price cover?",
+                "A list of what is included and what is not",
+                "One total with no list"
+              ],
+              [
+                "5. What happens when I change my mind?",
+                "A price for each change, agreed before the work",
+                "\"We are flexible\""
+              ],
+              [
+                "6. Who will do the work?",
+                "Names, and a call with them",
+                "\"Our team\""
+              ],
+              [
+                "7. How often will I see progress?",
+                "Something to click every week or two",
+                "A delivery date months away"
+              ],
+              [
+                "8. How will my existing data be moved?",
+                "A trial import, checked by your team",
+                "\"You can re-enter it\""
+              ],
+              [
+                "9. Who fixes a fault after launch, and how fast?",
+                "A period, a contact and a delay in writing",
+                "\"Call us\""
+              ],
+              [
+                "10. When would you advise me not to build?",
+                "A real example",
+                "\"Custom is always better\""
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Who owns the code: paying is not enough",
+          "body": [
+            "Many owners believe that paying the invoice makes the software theirs. In several countries it does not. The rights stay with whoever wrote the code until a written document transfers them.",
+            "In the United Kingdom, an assignment of copyright has no effect unless it is in writing and signed by the person giving it up (Copyright, Designs and Patents Act 1988, section 90). In France, article L131-3 of the intellectual property code asks for each right transferred to be named separately, with its scope, place and duration. In Indonesia, article 36 of the 2014 copyright law gives commissioned work to the party that made it, unless the contract says otherwise.",
+            "So ask for a transfer clause, ask when it takes effect (on delivery, on each payment or on the last one), and ask what happens to parts the company reuses from other projects. Have a lawyer in your country read that clause. This page is not legal advice."
+          ]
+        },
+        {
+          "h2": "How to compare quotes that look nothing alike",
+          "body": [
+            "Three companies can quote three very different amounts for the same sentence, because each imagined a different project. Write a one-page brief first: the job to fix, the people, the data, the tools to keep, the rules and the date. Our free software project brief template walks you through it.",
+            "Then compare line by line: what is included, what is excluded, data migration, training, hosting, support and the price of a change. Clutch's 2026 pricing guide shows how wide the market is, so a price far below the others usually means something was left out. Ask what."
+          ]
+        },
+        {
+          "h2": "Warning signs",
+          "body": [
+            "Be careful when a company gives a firm price after one short call, asks for most of the money before anything can be seen, will not let you speak to the person who builds, or agrees with everything you say.",
+            "Check references yourself. Ask a past client two things: what went wrong, and how it was handled. Every project has a problem at some point, so a client who remembers none has not been asked properly."
+          ]
+        },
+        {
+          "h2": "Our own answers",
+          "body": [
+            "PRIONATION is a small studio for businesses of 20 to 200 people. You see a working demo first: the Blueprint Sprint takes two weeks, costs €300 and gives you a demo, a blueprint and a roadmap that you keep if you stop there. In 2026, 62% of these sprints went on to a first version.",
+            "The accounts and the code are yours, the first version has a fixed price, and we advise against building when a ready-made app does the job. We are the wrong choice if you need a large team on site, a mobile game or the lowest price."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do I choose a custom software development company?",
+          "a": "Shortlist two or three, send them the same one-page brief, and ask each to show something working on your case. Then check in writing who owns the code, whose name the accounts are in, what the price covers and who fixes faults after launch."
+        },
+        {
+          "q": "Do I own the code if I paid for it?",
+          "a": "Not automatically. In the UK, France and Indonesia the rights stay with the maker unless a written contract transfers them. Ask for a transfer clause and have a lawyer read it."
+        },
+        {
+          "q": "Is a freelancer or an agency better for custom software?",
+          "a": "A freelancer suits one clear job with a small budget. A studio or agency suits a system the business depends on every day, because more than one person can keep it running. In both cases, check who can take over."
+        },
+        {
+          "q": "How many quotes should I ask for?",
+          "a": "Two or three are enough if all of them answer the same brief. More quotes on a vague request only give you more numbers that cannot be compared."
+        }
+      ]
+    },
+
     "bakery-management-software": {
       "navLabel": "Bakery software",
       "seoTitle": "Bakery management software: production, margin and stock · PRIONATION",

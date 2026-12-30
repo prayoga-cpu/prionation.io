@@ -354,6 +354,31 @@ const ID_HOLIDAYS_2027: Source = {
   locales: ["id"],
 };
 
+// Read 2026-12-30: who owns commissioned code.
+const UK_COPYRIGHT: Source = {
+  title: "Copyright, Designs and Patents Act 1988, section 90",
+  publisher: "legislation.gov.uk",
+  url: "https://www.legislation.gov.uk/ukpga/1988/48/section/90",
+  mention: "Copyright, Designs and Patents Act 1988",
+  locales: ["en"],
+};
+
+const FR_CPI: Source = {
+  title: "Article L131-3 du Code de la propriété intellectuelle",
+  publisher: "marche-public.fr",
+  url: "https://marche-public.fr/Marches-publics/Textes/Codes/CPI/CPI_article_131_3.htm",
+  mention: "L131-3",
+  locales: ["en", "fr"],
+};
+
+const ID_HAK_CIPTA: Source = {
+  title: "Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta",
+  publisher: "JDIH BPK",
+  url: "https://peraturan.bpk.go.id/Details/38690/uu-no-28-tahun-2014",
+  mention: "2014",
+  locales: ["en", "id"],
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
@@ -361,6 +386,7 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-software-for-small-business": [SME_DEFINITION, CLUTCH_PRICING],
   "guides/custom-operations-system-cost": [CLUTCH_PRICING, KOLONELL_COST, CODEUR_RATES],
   "guides/custom-software-development-steps": [CLUTCH_PRICING, KOLONELL_COST],
+  "guides/choose-custom-software-development-company": [UK_COPYRIGHT, FR_CPI, ID_HAK_CIPTA, { ...CLUTCH_PRICING, locales: ["en", "id"] }, { ...CODEUR_RATES, locales: ["fr"] }],
   "guides/fixed-price-vs-hourly-custom-software": [CLUTCH_PRICING, CODEUR_RATES],
   "guides/erp-cost-for-small-business": [ODOO_PRICING, BC_PRICING_US, BC_PRICING_FR, EBP_PRICING, ACCURATE_PRICING, JURNAL_PRICING],
   "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP, FRANCE_NUM_2026],

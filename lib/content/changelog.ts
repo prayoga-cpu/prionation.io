@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.35.1";
+export const CURRENT_VERSION = "3.36.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,16 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.36.0",
+    bump: "minor",
+    date: "2026-12-30",
+    title: "Guide: how to choose a custom software development company",
+    items: [
+      "New guide in English, French and Indonesian for owners who are about to hire someone: five kinds of supplier compared, ten questions with the answers to accept and refuse, how to compare quotes, and our own answers to the same questions.",
+      "It explains who owns the code after you pay for it, with the wording of the UK, French and Indonesian copyright laws linked as sources.",
+    ],
+  },
   {
     version: "3.35.1",
     bump: "patch",

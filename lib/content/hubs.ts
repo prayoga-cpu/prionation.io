@@ -375,6 +375,7 @@ export const GUIDE_CLUSTERS: {
       id: "Dari brief satu halaman sampai versi pertama yang dipakai tim Anda.",
     },
     slugs: [
+      "choose-custom-software-development-company",
       "custom-software-development-steps",
       "scope-system-to-replace-spreadsheets",
       "mvp-first-version-of-your-system",
