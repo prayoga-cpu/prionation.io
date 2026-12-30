@@ -1,0 +1,800 @@
+{
+  "customer-list-template": {
+    "en": [
+      {
+        "src": "/template-images/customer-list-template-1.webp",
+        "sheet": "Customers",
+        "height": 310
+      },
+      {
+        "src": "/template-images/customer-list-template-2.webp",
+        "sheet": "Summary",
+        "height": 402
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/fichier-client-excel-1.webp",
+        "sheet": "Clients",
+        "height": 310
+      },
+      {
+        "src": "/template-images/fichier-client-excel-2.webp",
+        "sheet": "Synthèse",
+        "height": 402
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-data-pelanggan-1.webp",
+        "sheet": "Pelanggan",
+        "height": 324
+      },
+      {
+        "src": "/template-images/template-data-pelanggan-2.webp",
+        "sheet": "Ringkasan",
+        "height": 402
+      }
+    ]
+  },
+  "invoice-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/invoice-tracker-template-1.webp",
+        "sheet": "Invoices",
+        "height": 362
+      },
+      {
+        "src": "/template-images/invoice-tracker-template-2.webp",
+        "sheet": "Payments",
+        "height": 370
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-factures-clients-1.webp",
+        "sheet": "Factures",
+        "height": 362
+      },
+      {
+        "src": "/template-images/suivi-factures-clients-2.webp",
+        "sheet": "Paiements",
+        "height": 370
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-piutang-invoice-1.webp",
+        "sheet": "Invoice",
+        "height": 362
+      },
+      {
+        "src": "/template-images/template-piutang-invoice-2.webp",
+        "sheet": "Pembayaran",
+        "height": 370
+      }
+    ]
+  },
+  "order-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/order-tracker-template-1.webp",
+        "sheet": "Orders",
+        "height": 318
+      },
+      {
+        "src": "/template-images/order-tracker-template-2.webp",
+        "sheet": "Summary",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-commandes-clients-1.webp",
+        "sheet": "Commandes",
+        "height": 332
+      },
+      {
+        "src": "/template-images/suivi-commandes-clients-2.webp",
+        "sheet": "Synthèse",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-orderan-1.webp",
+        "sheet": "Pesanan",
+        "height": 332
+      },
+      {
+        "src": "/template-images/template-orderan-2.webp",
+        "sheet": "Ringkasan",
+        "height": 675
+      }
+    ]
+  },
+  "staff-roster-template": {
+    "en": [
+      {
+        "src": "/template-images/staff-roster-template-1.webp",
+        "sheet": "Staff",
+        "height": 423
+      },
+      {
+        "src": "/template-images/staff-roster-template-2.webp",
+        "sheet": "Week 1",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/planning-equipe-excel-1.webp",
+        "sheet": "Équipe",
+        "height": 446
+      },
+      {
+        "src": "/template-images/planning-equipe-excel-2.webp",
+        "sheet": "Semaine 1",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/jadwal-shift-karyawan-1.webp",
+        "sheet": "Karyawan",
+        "height": 423
+      },
+      {
+        "src": "/template-images/jadwal-shift-karyawan-2.webp",
+        "sheet": "Minggu 1",
+        "height": 675
+      }
+    ]
+  },
+  "cash-book-template": {
+    "en": [
+      {
+        "src": "/template-images/cash-book-template-1.webp",
+        "sheet": "Entries",
+        "height": 401
+      },
+      {
+        "src": "/template-images/cash-book-template-2.webp",
+        "sheet": "Months",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/livre-de-caisse-excel-1.webp",
+        "sheet": "Écritures",
+        "height": 401
+      },
+      {
+        "src": "/template-images/livre-de-caisse-excel-2.webp",
+        "sheet": "Mois",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/buku-kas-excel-1.webp",
+        "sheet": "Transaksi",
+        "height": 401
+      },
+      {
+        "src": "/template-images/buku-kas-excel-2.webp",
+        "sheet": "Bulanan",
+        "height": 675
+      }
+    ]
+  },
+  "purchase-order-template": {
+    "en": [
+      {
+        "src": "/template-images/purchase-order-template-1.webp",
+        "sheet": "Order to print",
+        "height": 675
+      },
+      {
+        "src": "/template-images/purchase-order-template-2.webp",
+        "sheet": "Orders",
+        "height": 344
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/bon-de-commande-excel-1.webp",
+        "sheet": "Bon à imprimer",
+        "height": 675
+      },
+      {
+        "src": "/template-images/bon-de-commande-excel-2.webp",
+        "sheet": "Commandes",
+        "height": 361
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-purchase-order-1.webp",
+        "sheet": "PO siap cetak",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-purchase-order-2.webp",
+        "sheet": "Daftar PO",
+        "height": 361
+      }
+    ]
+  },
+  "quote-template": {
+    "en": [
+      {
+        "src": "/template-images/quote-template-1.webp",
+        "sheet": "Quote to print",
+        "height": 675
+      },
+      {
+        "src": "/template-images/quote-template-2.webp",
+        "sheet": "Quotes",
+        "height": 371
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/modele-devis-excel-1.webp",
+        "sheet": "Devis à imprimer",
+        "height": 675
+      },
+      {
+        "src": "/template-images/modele-devis-excel-2.webp",
+        "sheet": "Devis",
+        "height": 389
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-penawaran-harga-1.webp",
+        "sheet": "Penawaran siap cetak",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-penawaran-harga-2.webp",
+        "sheet": "Penawaran",
+        "height": 389
+      }
+    ]
+  },
+  "timesheet-template": {
+    "en": [
+      {
+        "src": "/template-images/timesheet-template-1.webp",
+        "sheet": "Hours",
+        "height": 389
+      },
+      {
+        "src": "/template-images/timesheet-template-2.webp",
+        "sheet": "Projects",
+        "height": 402
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-des-heures-excel-1.webp",
+        "sheet": "Heures",
+        "height": 389
+      },
+      {
+        "src": "/template-images/suivi-des-heures-excel-2.webp",
+        "sheet": "Projets",
+        "height": 423
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-timesheet-karyawan-1.webp",
+        "sheet": "Jam kerja",
+        "height": 405
+      },
+      {
+        "src": "/template-images/template-timesheet-karyawan-2.webp",
+        "sheet": "Proyek",
+        "height": 402
+      }
+    ]
+  },
+  "job-cost-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/job-cost-tracker-template-1.webp",
+        "sheet": "Jobs",
+        "height": 287
+      },
+      {
+        "src": "/template-images/job-cost-tracker-template-2.webp",
+        "sheet": "Schedule",
+        "height": 341
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-de-chantier-excel-1.webp",
+        "sheet": "Chantiers",
+        "height": 272
+      },
+      {
+        "src": "/template-images/suivi-de-chantier-excel-2.webp",
+        "sheet": "Planning",
+        "height": 341
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-laporan-proyek-1.webp",
+        "sheet": "Proyek",
+        "height": 287
+      },
+      {
+        "src": "/template-images/template-laporan-proyek-2.webp",
+        "sheet": "Jadwal",
+        "height": 341
+      }
+    ]
+  },
+  "maintenance-log-template": {
+    "en": [
+      {
+        "src": "/template-images/maintenance-log-template-1.webp",
+        "sheet": "Equipment",
+        "height": 310
+      },
+      {
+        "src": "/template-images/maintenance-log-template-2.webp",
+        "sheet": "Log",
+        "height": 383
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-maintenance-excel-1.webp",
+        "sheet": "Équipements",
+        "height": 310
+      },
+      {
+        "src": "/template-images/suivi-maintenance-excel-2.webp",
+        "sheet": "Journal",
+        "height": 383
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-jadwal-maintenance-1.webp",
+        "sheet": "Alat",
+        "height": 310
+      },
+      {
+        "src": "/template-images/template-jadwal-maintenance-2.webp",
+        "sheet": "Catatan",
+        "height": 383
+      }
+    ]
+  },
+  "cash-flow-forecast-template": {
+    "en": [
+      {
+        "src": "/template-images/cash-flow-forecast-template-1.webp",
+        "sheet": "Settings",
+        "height": 629
+      },
+      {
+        "src": "/template-images/cash-flow-forecast-template-2.webp",
+        "sheet": "Forecast",
+        "height": 637
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/plan-de-tresorerie-excel-1.webp",
+        "sheet": "Réglages",
+        "height": 629
+      },
+      {
+        "src": "/template-images/plan-de-tresorerie-excel-2.webp",
+        "sheet": "Prévisionnel",
+        "height": 637
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-cash-flow-1.webp",
+        "sheet": "Pengaturan",
+        "height": 629
+      },
+      {
+        "src": "/template-images/template-cash-flow-2.webp",
+        "sheet": "Proyeksi",
+        "height": 637
+      }
+    ]
+  },
+  "invoice-template": {
+    "en": [
+      {
+        "src": "/template-images/invoice-template-1.webp",
+        "sheet": "Invoice to print",
+        "height": 675
+      },
+      {
+        "src": "/template-images/invoice-template-2.webp",
+        "sheet": "Invoices",
+        "height": 325
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/modele-facture-excel-1.webp",
+        "sheet": "Facture à imprimer",
+        "height": 675
+      },
+      {
+        "src": "/template-images/modele-facture-excel-2.webp",
+        "sheet": "Factures",
+        "height": 325
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/contoh-invoice-excel-1.webp",
+        "sheet": "Invoice siap cetak",
+        "height": 675
+      },
+      {
+        "src": "/template-images/contoh-invoice-excel-2.webp",
+        "sheet": "Daftar invoice",
+        "height": 342
+      }
+    ]
+  },
+  "delivery-note-template": {
+    "en": [
+      {
+        "src": "/template-images/delivery-note-template-1.webp",
+        "sheet": "Note to print",
+        "height": 675
+      },
+      {
+        "src": "/template-images/delivery-note-template-2.webp",
+        "sheet": "Deliveries",
+        "height": 342
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/modele-bon-de-livraison-excel-1.webp",
+        "sheet": "Bon à imprimer",
+        "height": 675
+      },
+      {
+        "src": "/template-images/modele-bon-de-livraison-excel-2.webp",
+        "sheet": "Livraisons",
+        "height": 342
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-surat-jalan-excel-1.webp",
+        "sheet": "Surat jalan siap cetak",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-surat-jalan-excel-2.webp",
+        "sheet": "Pengiriman",
+        "height": 342
+      }
+    ]
+  },
+  "expense-report-template": {
+    "en": [
+      {
+        "src": "/template-images/expense-report-template-1.webp",
+        "sheet": "Expenses",
+        "height": 318
+      },
+      {
+        "src": "/template-images/expense-report-template-2.webp",
+        "sheet": "Report to print",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/note-de-frais-excel-1.webp",
+        "sheet": "Dépenses",
+        "height": 332
+      },
+      {
+        "src": "/template-images/note-de-frais-excel-2.webp",
+        "sheet": "Note à imprimer",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-laporan-pengeluaran-excel-1.webp",
+        "sheet": "Pengeluaran",
+        "height": 332
+      },
+      {
+        "src": "/template-images/template-laporan-pengeluaran-excel-2.webp",
+        "sheet": "Laporan siap cetak",
+        "height": 675
+      }
+    ]
+  },
+  "leave-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/leave-tracker-template-1.webp",
+        "sheet": "Requests",
+        "height": 410
+      },
+      {
+        "src": "/template-images/leave-tracker-template-2.webp",
+        "sheet": "Calendar",
+        "height": 295
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/planning-conges-excel-1.webp",
+        "sheet": "Demandes",
+        "height": 391
+      },
+      {
+        "src": "/template-images/planning-conges-excel-2.webp",
+        "sheet": "Calendrier",
+        "height": 295
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-cuti-karyawan-excel-1.webp",
+        "sheet": "Pengajuan",
+        "height": 391
+      },
+      {
+        "src": "/template-images/template-cuti-karyawan-excel-2.webp",
+        "sheet": "Kalender",
+        "height": 295
+      }
+    ]
+  },
+  "gantt-chart-template": {
+    "en": [
+      {
+        "src": "/template-images/gantt-chart-template-1.webp",
+        "sheet": "Gantt chart",
+        "height": 363
+      },
+      {
+        "src": "/template-images/gantt-chart-template-2.webp",
+        "sheet": "Tasks",
+        "height": 405
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/diagramme-de-gantt-excel-1.webp",
+        "sheet": "Diagramme de Gantt",
+        "height": 363
+      },
+      {
+        "src": "/template-images/diagramme-de-gantt-excel-2.webp",
+        "sheet": "Tâches",
+        "height": 405
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-gantt-chart-excel-1.webp",
+        "sheet": "Gantt chart",
+        "height": 363
+      },
+      {
+        "src": "/template-images/template-gantt-chart-excel-2.webp",
+        "sheet": "Tugas",
+        "height": 405
+      }
+    ]
+  },
+  "asset-register-template": {
+    "en": [
+      {
+        "src": "/template-images/asset-register-template-1.webp",
+        "sheet": "Assets",
+        "height": 310
+      },
+      {
+        "src": "/template-images/asset-register-template-2.webp",
+        "sheet": "By category",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/inventaire-materiel-excel-1.webp",
+        "sheet": "Matériel",
+        "height": 310
+      },
+      {
+        "src": "/template-images/inventaire-materiel-excel-2.webp",
+        "sheet": "Par catégorie",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-inventaris-barang-excel-1.webp",
+        "sheet": "Inventaris",
+        "height": 326
+      },
+      {
+        "src": "/template-images/template-inventaris-barang-excel-2.webp",
+        "sheet": "Per kategori",
+        "height": 675
+      }
+    ]
+  },
+  "sales-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/sales-tracker-template-1.webp",
+        "sheet": "Dashboard",
+        "height": 675
+      },
+      {
+        "src": "/template-images/sales-tracker-template-2.webp",
+        "sheet": "Deals",
+        "height": 355
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/tableau-de-bord-commercial-excel-1.webp",
+        "sheet": "Tableau de bord",
+        "height": 675
+      },
+      {
+        "src": "/template-images/tableau-de-bord-commercial-excel-2.webp",
+        "sheet": "Affaires",
+        "height": 355
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-laporan-penjualan-sales-excel-1.webp",
+        "sheet": "Dashboard",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-laporan-penjualan-sales-excel-2.webp",
+        "sheet": "Prospek",
+        "height": 355
+      }
+    ]
+  },
+  "loan-amortization-template": {
+    "en": [
+      {
+        "src": "/template-images/loan-amortization-template-1.webp",
+        "sheet": "Schedule",
+        "height": 675
+      },
+      {
+        "src": "/template-images/loan-amortization-template-2.webp",
+        "sheet": "Loan",
+        "height": 596
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/tableau-amortissement-excel-1.webp",
+        "sheet": "Échéancier",
+        "height": 675
+      },
+      {
+        "src": "/template-images/tableau-amortissement-excel-2.webp",
+        "sheet": "Emprunt",
+        "height": 596
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-cicilan-pinjaman-excel-1.webp",
+        "sheet": "Jadwal cicilan",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-cicilan-pinjaman-excel-2.webp",
+        "sheet": "Pinjaman",
+        "height": 596
+      }
+    ]
+  },
+  "break-even-template": {
+    "en": [
+      {
+        "src": "/template-images/break-even-template-1.webp",
+        "sheet": "Result",
+        "height": 564
+      },
+      {
+        "src": "/template-images/break-even-template-2.webp",
+        "sheet": "Products",
+        "height": 354
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/seuil-de-rentabilite-excel-1.webp",
+        "sheet": "Résultat",
+        "height": 564
+      },
+      {
+        "src": "/template-images/seuil-de-rentabilite-excel-2.webp",
+        "sheet": "Produits",
+        "height": 354
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-bep-excel-1.webp",
+        "sheet": "Hasil",
+        "height": 564
+      },
+      {
+        "src": "/template-images/template-bep-excel-2.webp",
+        "sheet": "Produk",
+        "height": 354
+      }
+    ]
+  },
+  "stock-inventory-template": {
+    "en": [
+      {
+        "src": "/template-images/stock-template-1.webp",
+        "sheet": "Items",
+        "height": 338
+      },
+      {
+        "src": "/template-images/stock-template-2.webp",
+        "sheet": "Movements",
+        "height": 499
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/modele-gestion-stock-1.webp",
+        "sheet": "Articles",
+        "height": 338
+      },
+      {
+        "src": "/template-images/modele-gestion-stock-2.webp",
+        "sheet": "Mouvements",
+        "height": 499
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-stok-barang-1.webp",
+        "sheet": "Barang",
+        "height": 338
+      },
+      {
+        "src": "/template-images/template-stok-barang-2.webp",
+        "sheet": "Mutasi",
+        "height": 499
+      }
+    ]
+  }
+}

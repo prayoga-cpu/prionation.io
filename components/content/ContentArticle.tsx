@@ -1,5 +1,6 @@
 import { type ReactNode } from "react";
 import Image from "next/image";
+import { templateImages } from "@/lib/content/template-images";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { TrackedLink } from "./TrackedLink";
@@ -140,6 +141,9 @@ export function ContentArticle({
   // Systems pages: a real screen of the system, and the service it sells.
   const system = section === "systems" ? SYSTEM_PAGES[slug] : undefined;
 
+  // Template pages: the pictures of the workbook shown on the page.
+  const pictures = section === "templates" ? templateImages(slug, locale) : [];
+
   // Primary sources the text cites (lib/content/sources.ts).
   const sources = sourcesFor(section, slug, locale);
 
@@ -156,7 +160,9 @@ export function ContentArticle({
       ? showcaseImages.length > 1
         ? showcaseImages.map((p) => `${SITE_URL}${p}`)
         : `${SITE_URL}${showcaseImages[0]}`
-      : `${SITE_URL}${system?.image ?? "/og.png"}`,
+      : pictures.length
+        ? pictures.map((p) => `${SITE_URL}${p.src}`)
+        : `${SITE_URL}${system?.image ?? "/og.png"}`,
     inLanguage: locale,
     ...(datePublished ? { datePublished } : {}),
     ...(dateModified ? { dateModified } : {}),

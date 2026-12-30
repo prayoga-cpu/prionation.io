@@ -41,7 +41,7 @@ export default async function Page({
   return (
     <>
       <ContentHeader />
-      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} widget={<TemplateDownload slug={slug} locale={locale} />} />
+      <ContentArticle section={SECTION} slug={slug} schemaType={page.schema} datePublished={page.publishedAt} dateModified={page.updatedAt || page.publishedAt} related={related} intro={content.intro} sections={content.sections} faq={content.faq} widget={<TemplateDownload slug={slug} locale={locale} name={content.navLabel ?? content.h1} />} />
       <SiteFooter />
     </>
   );

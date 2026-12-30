@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import previews from "@/lib/content/template-previews.json";
 import { getPublishedPages } from "@/lib/content/pages";
+import { templateImages } from "@/lib/content/template-images";
 import { pagesContent } from "@/lib/content/text";
 import nextConfig from "@/next.config";
 
@@ -20,6 +21,18 @@ describe("template pages", () => {
       expect(readFileSync(path).subarray(0, 2).toString(), f).toBe("PK"); // a zip, as every .xlsx is
     }
     expect(readdirSync(join(process.cwd(), "public/templates")).length).toBe(files.length);
+  });
+
+  it("show two pictures drawn from the file, in every language", () => {
+    for (const slug of slugs) for (const l of LOCALES) {
+      const pictures = templateImages(slug, l);
+      expect(pictures.length, `${l} ${slug}`).toBe(2);
+      for (const p of pictures) {
+        expect(previews[slug as keyof typeof previews][l].sheets, p.src).toContain(p.sheet);
+        expect(p.height, p.src).toBeGreaterThan(150);
+        expect(readFileSync(join(process.cwd(), "public", p.src)).subarray(8, 12).toString(), p.src).toBe("WEBP");
+      }
+    }
   });
 
   it("show rows as wide as their header", () => {

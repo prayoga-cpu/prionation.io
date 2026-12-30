@@ -2,6 +2,7 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/seo/site";
 import { getPublishedPages, latestPublishedDate } from "@/lib/content/pages";
 import { SITEMAP_SECTIONS, SITEMAP_IDS } from "@/lib/seo/sitemap-sections";
+import { templateImages } from "@/lib/content/template-images";
 
 // Child sitemaps served at /sitemap/<id>.xml (referenced by the index at
 // /sitemap.xml). id 0 = core/standalone pages; 1..N = one content section each.
@@ -19,6 +20,8 @@ type Entry = {
   changefreq: "weekly" | "monthly";
   priority: number;
   lastmod?: string;
+  // Pictures shown on the page, per locale (Google image sitemap).
+  images?: (locale: string) => string[];
 };
 
 function coreEntries(): Entry[] {
@@ -53,6 +56,7 @@ function sectionEntries(index: number): Entry[] {
     changefreq: p.changeFreq,
     priority: p.sitemapPriority,
     lastmod: p.updatedAt || p.publishedAt || undefined,
+    images: section === "templates" ? (locale: string) => templateImages(p.slug, locale).map((i) => i.src) : undefined,
   }));
 }
 
@@ -79,6 +83,7 @@ function renderEntry(entry: Entry): string {
         `      <changefreq>${entry.changefreq}</changefreq>\n` +
         `      <priority>${entry.priority}</priority>\n` +
         `${alternates}\n` +
+        (entry.images?.(locale) ?? []).map((src) => `      <image:image><image:loc>${esc(`${SITE_URL}${src}`)}</image:loc></image:image>\n`).join("") +
         `  </url>`
       );
     })
@@ -95,7 +100,7 @@ export async function GET(
 
   const body =
     `<?xml version="1.0" encoding="UTF-8"?>\n` +
-    `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n` +
+    `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n` +
     entries.map(renderEntry).join("\n") +
     `\n</urlset>\n`;
 
