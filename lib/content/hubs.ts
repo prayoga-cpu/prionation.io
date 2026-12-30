@@ -71,9 +71,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Templates",
       h1: "Free Excel templates for running a small business",
-      intro: "Stock, customers, invoices, orders, rosters and cash. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
+      intro: "Purchasing, quotes, customers, invoices, projects, rosters, hours and cash. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
       metaTitle: "Free Excel templates: stock, CRM, invoices, roster, cash · PRIONATION",
-      metaDescription: "Six free Excel templates with working formulas: inventory, customer list, invoice tracker, order tracker, staff roster and cash book. No email needed.",
+      metaDescription: "Twelve free Excel templates with working formulas: inventory, purchase orders, quotes, invoices, timesheets, job costs, cash flow and more. No email.",
     },
   },
   fr: {
@@ -123,9 +123,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Modèles Excel",
       h1: "Modèles Excel gratuits pour gérer une petite entreprise",
-      intro: "Stock, clients, factures, commandes, planning et caisse. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
+      intro: "Achats, devis, clients, factures, chantiers, planning, heures et trésorerie. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
       metaTitle: "Modèles Excel gratuits : stock, clients, factures, planning · PRIONATION",
-      metaDescription: "Six modèles Excel gratuits avec formules : gestion de stock, fichier client, suivi des factures, des commandes, planning équipe et livre de caisse. Sans e-mail.",
+      metaDescription: "Douze modèles Excel gratuits avec formules : stock, bon de commande, devis, factures, heures, chantier, trésorerie et plus. Sans e-mail.",
     },
   },
   id: {
@@ -175,9 +175,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Template Excel",
       h1: "Template Excel gratis untuk mengelola usaha kecil",
-      intro: "Stok, pelanggan, piutang, pesanan, jadwal shift, dan kas. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
+      intro: "Pembelian, penawaran, pelanggan, piutang, proyek, jadwal shift, jam kerja, dan kas. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
       metaTitle: "Template Excel gratis: stok, pelanggan, piutang, kas · PRIONATION",
-      metaDescription: "Enam template Excel gratis dengan rumus: stok barang, data pelanggan, piutang, orderan, jadwal shift karyawan, dan buku kas. Tanpa email.",
+      metaDescription: "Dua belas template Excel gratis dengan rumus: stok barang, purchase order, penawaran, piutang, timesheet, proyek, cash flow, dan lainnya. Tanpa email.",
     },
   },
 };

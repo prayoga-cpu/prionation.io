@@ -217,4 +217,52 @@ export const INTERLINKS: Interlink[] = [
       id: ["buku kas Excel"],
     },
   },
+  {
+    href: "/templates/purchase-order-template",
+    phrases: {
+      en: ["free purchase order template"],
+      fr: ["modèle de bon de commande Excel"],
+      id: ["template purchase order Excel"],
+    },
+  },
+  {
+    href: "/templates/quote-template",
+    phrases: {
+      en: ["free quote template"],
+      fr: ["modèle de devis Excel"],
+      id: ["template penawaran harga Excel"],
+    },
+  },
+  {
+    href: "/templates/timesheet-template",
+    phrases: {
+      en: ["free timesheet template"],
+      fr: ["suivi des heures Excel"],
+      id: ["template timesheet Excel"],
+    },
+  },
+  {
+    href: "/templates/job-cost-tracker-template",
+    phrases: {
+      en: ["free job costing template"],
+      fr: ["suivi de chantier Excel"],
+      id: ["template laporan proyek Excel"],
+    },
+  },
+  {
+    href: "/templates/maintenance-log-template",
+    phrases: {
+      en: ["free maintenance log"],
+      fr: ["suivi de maintenance Excel"],
+      id: ["template jadwal maintenance Excel"],
+    },
+  },
+  {
+    href: "/templates/cash-flow-forecast-template",
+    phrases: {
+      en: ["free cash flow forecast template"],
+      fr: ["plan de trésorerie Excel"],
+      id: ["template cash flow Excel"],
+    },
+  },
 ];

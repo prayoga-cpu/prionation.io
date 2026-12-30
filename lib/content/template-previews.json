@@ -882,6 +882,1032 @@
    "statusCol": -1
   }
  },
+ "purchase-order-template": {
+  "en": {
+   "file": "/templates/purchase-order-template.xlsx",
+   "sheets": [
+    "Order to print",
+    "Orders",
+    "Lines",
+    "Suppliers",
+    "Help"
+   ],
+   "title": "Orders",
+   "head": [
+    "Number",
+    "Supplier",
+    "Date",
+    "Expected on",
+    "Total ex tax",
+    "Total incl. tax",
+    "Status"
+   ],
+   "rows": [
+    [
+     "PO-001",
+     "Harbour Packaging",
+     "01/12/2026",
+     "08/12/2026",
+     "156.00",
+     "171.60",
+     "Received"
+    ],
+    [
+     "PO-002",
+     "Bright Coffee Roasters",
+     "14/12/2026",
+     "21/12/2026",
+     "360.00",
+     "396.00",
+     "Part received"
+    ],
+    [
+     "PO-003",
+     "Harbour Packaging",
+     "28/12/2026",
+     "05/01/2027",
+     "186.00",
+     "204.60",
+     "Ordered"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "fr": {
+   "file": "/templates/bon-de-commande-excel.xlsx",
+   "sheets": [
+    "Bon à imprimer",
+    "Commandes",
+    "Lignes",
+    "Fournisseurs",
+    "Aide"
+   ],
+   "title": "Commandes",
+   "head": [
+    "Numéro",
+    "Fournisseur",
+    "Date",
+    "Livraison prévue",
+    "Total HT",
+    "Total TTC",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "PO-001",
+     "Emballages du Port",
+     "01/12/2026",
+     "08/12/2026",
+     "156,00",
+     "187,20",
+     "Reçue"
+    ],
+    [
+     "PO-002",
+     "Torréfaction Lumière",
+     "14/12/2026",
+     "21/12/2026",
+     "360,00",
+     "432,00",
+     "Reçue en partie"
+    ],
+    [
+     "PO-003",
+     "Emballages du Port",
+     "28/12/2026",
+     "05/01/2027",
+     "186,00",
+     "223,20",
+     "Commandée"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "id": {
+   "file": "/templates/template-purchase-order.xlsx",
+   "sheets": [
+    "PO siap cetak",
+    "Daftar PO",
+    "Rincian",
+    "Pemasok",
+    "Bantuan"
+   ],
+   "title": "Daftar PO",
+   "head": [
+    "Nomor",
+    "Pemasok",
+    "Tanggal",
+    "Perkiraan tiba",
+    "Total sebelum PPN",
+    "Total dengan PPN",
+    "Status"
+   ],
+   "rows": [
+    [
+     "PO-001",
+     "Kemasan Bali Jaya",
+     "01/12/2026",
+     "08/12/2026",
+     "2.340.000,00",
+     "2.597.400,00",
+     "Diterima"
+    ],
+    [
+     "PO-002",
+     "Kopi Pagi Roastery",
+     "14/12/2026",
+     "21/12/2026",
+     "5.400.000,00",
+     "5.994.000,00",
+     "Diterima sebagian"
+    ],
+    [
+     "PO-003",
+     "Kemasan Bali Jaya",
+     "28/12/2026",
+     "05/01/2027",
+     "2.790.000,00",
+     "3.096.900,00",
+     "Dipesan"
+    ]
+   ],
+   "statusCol": 6
+  }
+ },
+ "quote-template": {
+  "en": {
+   "file": "/templates/quote-template.xlsx",
+   "sheets": [
+    "Quote to print",
+    "Quotes",
+    "Lines",
+    "Customers",
+    "Summary",
+    "Help"
+   ],
+   "title": "Quotes",
+   "head": [
+    "Number",
+    "Customer",
+    "Date",
+    "Valid (days)",
+    "Total ex tax",
+    "Total incl. tax",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Q-001",
+     "Hill Street Bakery",
+     "20/11/2026",
+     "30",
+     "1,020.00",
+     "1,122.00",
+     "Accepted"
+    ],
+    [
+     "Q-002",
+     "Marlow Joinery",
+     "10/12/2026",
+     "30",
+     "780.00",
+     "858.00",
+     "Follow up"
+    ],
+    [
+     "Q-003",
+     "Hill Street Bakery",
+     "28/12/2026",
+     "30",
+     "190.00",
+     "209.00",
+     "Sent"
+    ],
+    [
+     "Q-004",
+     "Marlow Joinery",
+     "05/11/2026",
+     "30",
+     "630.00",
+     "693.00",
+     "Refused"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "fr": {
+   "file": "/templates/modele-devis-excel.xlsx",
+   "sheets": [
+    "Devis à imprimer",
+    "Devis",
+    "Lignes",
+    "Clients",
+    "Synthèse",
+    "Aide"
+   ],
+   "title": "Devis",
+   "head": [
+    "Numéro",
+    "Client",
+    "Date",
+    "Validité (jours)",
+    "Total HT",
+    "Total TTC",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Q-001",
+     "Boulangerie du Pont",
+     "20/11/2026",
+     "30",
+     "1 020,00",
+     "1 224,00",
+     "Accepté"
+    ],
+    [
+     "Q-002",
+     "Menuiserie Marlot",
+     "10/12/2026",
+     "30",
+     "780,00",
+     "936,00",
+     "À relancer"
+    ],
+    [
+     "Q-003",
+     "Boulangerie du Pont",
+     "28/12/2026",
+     "30",
+     "190,00",
+     "228,00",
+     "Envoyé"
+    ],
+    [
+     "Q-004",
+     "Menuiserie Marlot",
+     "05/11/2026",
+     "30",
+     "630,00",
+     "756,00",
+     "Refusé"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "id": {
+   "file": "/templates/template-penawaran-harga.xlsx",
+   "sheets": [
+    "Penawaran siap cetak",
+    "Penawaran",
+    "Rincian",
+    "Pelanggan",
+    "Ringkasan",
+    "Bantuan"
+   ],
+   "title": "Penawaran",
+   "head": [
+    "Nomor",
+    "Pelanggan",
+    "Tanggal",
+    "Berlaku (hari)",
+    "Total sebelum PPN",
+    "Total dengan PPN",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Q-001",
+     "Toko Roti Melati",
+     "20/11/2026",
+     "30",
+     "15.300.000,00",
+     "16.983.000,00",
+     "Diterima"
+    ],
+    [
+     "Q-002",
+     "Mebel Jati Makmur",
+     "10/12/2026",
+     "30",
+     "11.700.000,00",
+     "12.987.000,00",
+     "Perlu ditindaklanjuti"
+    ],
+    [
+     "Q-003",
+     "Toko Roti Melati",
+     "28/12/2026",
+     "30",
+     "2.850.000,00",
+     "3.163.500,00",
+     "Terkirim"
+    ],
+    [
+     "Q-004",
+     "Mebel Jati Makmur",
+     "05/11/2026",
+     "30",
+     "9.450.000,00",
+     "10.489.500,00",
+     "Ditolak"
+    ]
+   ],
+   "statusCol": 6
+  }
+ },
+ "timesheet-template": {
+  "en": {
+   "file": "/templates/timesheet-template.xlsx",
+   "sheets": [
+    "Hours",
+    "Projects",
+    "People",
+    "Months",
+    "Help"
+   ],
+   "title": "Hours",
+   "head": [
+    "Date",
+    "Name",
+    "Project",
+    "Start",
+    "End",
+    "Break (min)",
+    "Hours"
+   ],
+   "rows": [
+    [
+     "14/12/2026",
+     "Alex",
+     "Hill Street shop",
+     "08:00",
+     "17:00",
+     "60",
+     "8.00"
+    ],
+    [
+     "14/12/2026",
+     "Sam",
+     "Hill Street shop",
+     "08:00",
+     "16:30",
+     "30",
+     "8.00"
+    ],
+    [
+     "15/12/2026",
+     "Alex",
+     "Marlow kitchen",
+     "08:00",
+     "12:00",
+     "0",
+     "4.00"
+    ],
+    [
+     "15/12/2026",
+     "Alex",
+     "Office",
+     "13:00",
+     "17:00",
+     "0",
+     "4.00"
+    ],
+    [
+     "16/12/2026",
+     "Sam",
+     "Marlow kitchen",
+     "20:00",
+     "02:00",
+     "30",
+     "5.50"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "fr": {
+   "file": "/templates/suivi-des-heures-excel.xlsx",
+   "sheets": [
+    "Heures",
+    "Projets",
+    "Équipe",
+    "Mois",
+    "Aide"
+   ],
+   "title": "Heures",
+   "head": [
+    "Date",
+    "Nom",
+    "Projet",
+    "Début",
+    "Fin",
+    "Pause (min)",
+    "Heures"
+   ],
+   "rows": [
+    [
+     "14/12/2026",
+     "Alex",
+     "Boutique du Pont",
+     "08:00",
+     "17:00",
+     "60",
+     "8,00"
+    ],
+    [
+     "14/12/2026",
+     "Sam",
+     "Boutique du Pont",
+     "08:00",
+     "16:30",
+     "30",
+     "8,00"
+    ],
+    [
+     "15/12/2026",
+     "Alex",
+     "Cuisine Marlot",
+     "08:00",
+     "12:00",
+     "0",
+     "4,00"
+    ],
+    [
+     "15/12/2026",
+     "Alex",
+     "Bureau",
+     "13:00",
+     "17:00",
+     "0",
+     "4,00"
+    ],
+    [
+     "16/12/2026",
+     "Sam",
+     "Cuisine Marlot",
+     "20:00",
+     "02:00",
+     "30",
+     "5,50"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "id": {
+   "file": "/templates/template-timesheet-karyawan.xlsx",
+   "sheets": [
+    "Jam kerja",
+    "Proyek",
+    "Karyawan",
+    "Bulanan",
+    "Bantuan"
+   ],
+   "title": "Jam kerja",
+   "head": [
+    "Tanggal",
+    "Nama",
+    "Proyek",
+    "Mulai",
+    "Selesai",
+    "Istirahat (menit)",
+    "Jam"
+   ],
+   "rows": [
+    [
+     "14/12/2026",
+     "Ayu",
+     "Toko Melati",
+     "08:00",
+     "17:00",
+     "60",
+     "8,00"
+    ],
+    [
+     "14/12/2026",
+     "Bagus",
+     "Toko Melati",
+     "08:00",
+     "16:30",
+     "30",
+     "8,00"
+    ],
+    [
+     "15/12/2026",
+     "Ayu",
+     "Dapur Makmur",
+     "08:00",
+     "12:00",
+     "0",
+     "4,00"
+    ],
+    [
+     "15/12/2026",
+     "Ayu",
+     "Kantor",
+     "13:00",
+     "17:00",
+     "0",
+     "4,00"
+    ],
+    [
+     "16/12/2026",
+     "Bagus",
+     "Dapur Makmur",
+     "20:00",
+     "02:00",
+     "30",
+     "5,50"
+    ]
+   ],
+   "statusCol": -1
+  }
+ },
+ "job-cost-tracker-template": {
+  "en": {
+   "file": "/templates/job-cost-tracker-template.xlsx",
+   "sheets": [
+    "Jobs",
+    "Costs",
+    "Tasks",
+    "Schedule",
+    "Help"
+   ],
+   "title": "Jobs",
+   "head": [
+    "Code",
+    "Job",
+    "Price ex tax",
+    "Planned cost",
+    "Spent",
+    "Done",
+    "Expected margin",
+    "Status"
+   ],
+   "rows": [
+    [
+     "J-01",
+     "Shop front, Hill Street",
+     "14,000.00",
+     "9,500.00",
+     "6,400.00",
+     "65%",
+     "4,153.85",
+     "Will go over"
+    ],
+    [
+     "J-02",
+     "Kitchen, Marlow",
+     "8,600.00",
+     "6,000.00",
+     "4,400.00",
+     "65%",
+     "1,830.77",
+     "Will go over"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "fr": {
+   "file": "/templates/suivi-de-chantier-excel.xlsx",
+   "sheets": [
+    "Chantiers",
+    "Dépenses",
+    "Tâches",
+    "Planning",
+    "Aide"
+   ],
+   "title": "Chantiers",
+   "head": [
+    "Code",
+    "Chantier",
+    "Prix HT",
+    "Coût prévu",
+    "Dépensé",
+    "Avancement",
+    "Marge estimée",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "C-01",
+     "Devanture rue du Pont",
+     "14 000,00",
+     "9 500,00",
+     "6 400,00",
+     "65 %",
+     "4 153,85",
+     "Va dépasser"
+    ],
+    [
+     "C-02",
+     "Cuisine Marlot",
+     "8 600,00",
+     "6 000,00",
+     "4 400,00",
+     "65 %",
+     "1 830,77",
+     "Va dépasser"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "id": {
+   "file": "/templates/template-laporan-proyek.xlsx",
+   "sheets": [
+    "Proyek",
+    "Biaya",
+    "Pekerjaan",
+    "Jadwal",
+    "Bantuan"
+   ],
+   "title": "Proyek",
+   "head": [
+    "Kode",
+    "Proyek",
+    "Nilai kontrak",
+    "Anggaran biaya",
+    "Terpakai",
+    "Progres",
+    "Perkiraan margin",
+    "Status"
+   ],
+   "rows": [
+    [
+     "P-01",
+     "Renovasi toko Melati",
+     "140.000.000,00",
+     "95.000.000,00",
+     "64.000.000,00",
+     "65%",
+     "41.538.461,54",
+     "Akan lewat"
+    ],
+    [
+     "P-02",
+     "Dapur Makmur",
+     "86.000.000,00",
+     "60.000.000,00",
+     "44.000.000,00",
+     "65%",
+     "18.307.692,31",
+     "Akan lewat"
+    ]
+   ],
+   "statusCol": 7
+  }
+ },
+ "maintenance-log-template": {
+  "en": {
+   "file": "/templates/maintenance-log-template.xlsx",
+   "sheets": [
+    "Equipment",
+    "Log",
+    "Help"
+   ],
+   "title": "Equipment",
+   "head": [
+    "Code",
+    "Equipment",
+    "Last service",
+    "Next service",
+    "Left (km or hours)",
+    "Status",
+    "Cost this year"
+   ],
+   "rows": [
+    [
+     "V-01",
+     "Van, white",
+     "09/03/2026",
+     "09/03/2027",
+     "1300",
+     "Soon",
+     "490.00"
+    ],
+    [
+     "M-01",
+     "Compressor",
+     "15/06/2026",
+     "12/12/2026",
+     "",
+     "Overdue",
+     "95.00"
+    ],
+    [
+     "M-02",
+     "Coffee machine",
+     "12/10/2026",
+     "10/01/2027",
+     "",
+     "Soon",
+     "140.00"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/suivi-maintenance-excel.xlsx",
+   "sheets": [
+    "Équipements",
+    "Journal",
+    "Aide"
+   ],
+   "title": "Équipements",
+   "head": [
+    "Code",
+    "Équipement",
+    "Dernier entretien",
+    "Prochain entretien",
+    "Reste (km ou heures)",
+    "Statut",
+    "Coût de l'année"
+   ],
+   "rows": [
+    [
+     "V-01",
+     "Fourgon blanc",
+     "09/03/2026",
+     "09/03/2027",
+     "1300",
+     "Bientôt",
+     "490,00"
+    ],
+    [
+     "M-01",
+     "Compresseur",
+     "15/06/2026",
+     "12/12/2026",
+     "",
+     "En retard",
+     "95,00"
+    ],
+    [
+     "M-02",
+     "Machine à café",
+     "12/10/2026",
+     "10/01/2027",
+     "",
+     "Bientôt",
+     "140,00"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-jadwal-maintenance.xlsx",
+   "sheets": [
+    "Alat",
+    "Catatan",
+    "Bantuan"
+   ],
+   "title": "Alat",
+   "head": [
+    "Kode",
+    "Alat",
+    "Servis terakhir",
+    "Servis berikutnya",
+    "Sisa (km atau jam)",
+    "Status",
+    "Biaya tahun ini"
+   ],
+   "rows": [
+    [
+     "V-01",
+     "Mobil pikap",
+     "09/03/2026",
+     "05/09/2026",
+     "1300",
+     "Terlambat",
+     "7.350.000,00"
+    ],
+    [
+     "M-01",
+     "Kompresor",
+     "15/06/2026",
+     "12/12/2026",
+     "",
+     "Terlambat",
+     "1.425.000,00"
+    ],
+    [
+     "M-02",
+     "Mesin kopi",
+     "12/10/2026",
+     "10/01/2027",
+     "",
+     "Segera",
+     "2.100.000,00"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "cash-flow-forecast-template": {
+  "en": {
+   "file": "/templates/cash-flow-forecast-template.xlsx",
+   "sheets": [
+    "Settings",
+    "Forecast",
+    "Help"
+   ],
+   "title": "Forecast",
+   "head": [
+    "Month",
+    "Total in",
+    "Total out",
+    "Balance at the end",
+    "Balance if sales fall",
+    "Alert"
+   ],
+   "rows": [
+    [
+     "January",
+     "13,700.00",
+     "16,370.00",
+     "6,330.00",
+     "4,890.00",
+     "OK"
+    ],
+    [
+     "February",
+     "16,500.00",
+     "16,070.00",
+     "6,760.00",
+     "2,520.00",
+     "OK"
+    ],
+    [
+     "March",
+     "18,000.00",
+     "19,670.00",
+     "5,090.00",
+     "-2,750.00",
+     "OK"
+    ],
+    [
+     "April",
+     "19,000.00",
+     "17,070.00",
+     "7,020.00",
+     "-4,620.00",
+     "OK"
+    ],
+    [
+     "May",
+     "20,200.00",
+     "23,470.00",
+     "3,750.00",
+     "-11,930.00",
+     "Below your minimum"
+    ],
+    [
+     "June",
+     "21,200.00",
+     "21,070.00",
+     "3,880.00",
+     "-16,040.00",
+     "Below your minimum"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/plan-de-tresorerie-excel.xlsx",
+   "sheets": [
+    "Réglages",
+    "Prévisionnel",
+    "Aide"
+   ],
+   "title": "Prévisionnel",
+   "head": [
+    "Mois",
+    "Total des entrées",
+    "Total des sorties",
+    "Solde en fin de mois",
+    "Solde si les ventes baissent",
+    "Alerte"
+   ],
+   "rows": [
+    [
+     "Janvier",
+     "13 700,00",
+     "16 370,00",
+     "6 330,00",
+     "4 890,00",
+     "OK"
+    ],
+    [
+     "Février",
+     "16 500,00",
+     "16 070,00",
+     "6 760,00",
+     "2 520,00",
+     "OK"
+    ],
+    [
+     "Mars",
+     "18 000,00",
+     "19 670,00",
+     "5 090,00",
+     "-2 750,00",
+     "OK"
+    ],
+    [
+     "Avril",
+     "19 000,00",
+     "17 070,00",
+     "7 020,00",
+     "-4 620,00",
+     "OK"
+    ],
+    [
+     "Mai",
+     "20 200,00",
+     "23 470,00",
+     "3 750,00",
+     "-11 930,00",
+     "Sous le minimum"
+    ],
+    [
+     "Juin",
+     "21 200,00",
+     "21 070,00",
+     "3 880,00",
+     "-16 040,00",
+     "Sous le minimum"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-cash-flow.xlsx",
+   "sheets": [
+    "Pengaturan",
+    "Proyeksi",
+    "Bantuan"
+   ],
+   "title": "Proyeksi",
+   "head": [
+    "Bulan",
+    "Total masuk",
+    "Total keluar",
+    "Saldo akhir bulan",
+    "Saldo kalau penjualan turun",
+    "Peringatan"
+   ],
+   "rows": [
+    [
+     "Januari",
+     "137.000.000,00",
+     "163.700.000,00",
+     "63.300.000,00",
+     "48.900.000,00",
+     "OK"
+    ],
+    [
+     "Februari",
+     "165.000.000,00",
+     "160.700.000,00",
+     "67.600.000,00",
+     "25.200.000,00",
+     "OK"
+    ],
+    [
+     "Maret",
+     "180.000.000,00",
+     "196.700.000,00",
+     "50.900.000,00",
+     "-27.500.000,00",
+     "OK"
+    ],
+    [
+     "April",
+     "190.000.000,00",
+     "170.700.000,00",
+     "70.200.000,00",
+     "-46.200.000,00",
+     "OK"
+    ],
+    [
+     "Mei",
+     "202.000.000,00",
+     "234.700.000,00",
+     "37.500.000,00",
+     "-119.300.000,00",
+     "Di bawah minimum"
+    ],
+    [
+     "Juni",
+     "212.000.000,00",
+     "210.700.000,00",
+     "38.800.000,00",
+     "-160.400.000,00",
+     "Di bawah minimum"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
  "stock-inventory-template": {
   "en": {
    "file": "/templates/stock-template.xlsx",

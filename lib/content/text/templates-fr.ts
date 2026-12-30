@@ -44,6 +44,7 @@ export const templatesFr: SectionContent = {
         body: [
           "Un fichier convient à une personne, un lieu et quelques centaines d'articles. Il fatigue quand deux personnes le modifient le même jour, quand une vente consomme plusieurs ingrédients ou pièces, ou quand la même vente se saisit à la caisse puis dans le fichier.",
           "Comparez d'abord les logiciels de stock du marché. Si aucun ne suit votre façon de travailler, regardez ce que fait un système de stock sur mesure, et son prix, avant de demander des devis.",
+          "Quand un article atteint son minimum, passez la commande avec notre modèle de bon de commande Excel : il imprime la page et suit ce qui est arrivé.",
         ],
       },
     ],
@@ -99,6 +100,7 @@ export const templatesFr: SectionContent = {
         body: [
           "Changez d'outil quand plusieurs commerciaux ont besoin du fichier en même temps, quand plus personne ne note ses appels, ou quand le devis, le chantier et la facture vivent dans trois autres fichiers.",
           "Un CRM du marché est souvent l'étape suivante. Si votre vente déclenche directement un chantier, une livraison ou une sortie de stock, lisez quel est le prix d'un CRM sur mesure et quand il se justifie.",
+          "Quand un contact demande un prix, notre modèle de devis Excel imprime l'offre et vous indique quand relancer.",
         ],
       },
     ],
@@ -257,6 +259,7 @@ export const templatesFr: SectionContent = {
         body: [
           "Le fichier ne connaît pas le droit du travail ni votre convention collective. Il ne signale ni le repos entre deux services, ni la durée maximale, ni les majorations. Vérifiez-les avant d'afficher le planning.",
           "Changez d'outil quand les échanges se font par message sans revenir dans le fichier, quand l'équipe travaille sur plusieurs sites, ou quand les heures se ressaisissent pour la paie. Les logiciels du marché couvrent la plupart des cas. Un logiciel de planning sur mesure se justifie quand les chantiers, les véhicules ou les qualifications décident de qui va où.",
+          "Le planning dit ce qui était prévu. Pour noter les heures réellement faites, utilisez notre fichier de suivi des heures Excel.",
         ],
       },
     ],
@@ -310,6 +313,7 @@ export const templatesFr: SectionContent = {
         body: [
           "Un fichier Excel se modifie sans laisser de trace : il peut donc être refusé comme pièce comptable officielle. Demandez à votre expert-comptable ce que vous devez tenir, et sous quelle forme. Il ne remplace pas non plus un logiciel de caisse pour encaisser vos clients.",
           "Il ne dit rien de votre marge sur chaque produit. Pour voir ventes, stock et coûts ensemble, il faut une caisse reliée au stock : notre guide pour choisir un logiciel pour un café ou un restaurant explique comment l'ensemble fonctionne.",
+          "Le livre de caisse montre ce qui s'est passé. Pour voir les douze prochains mois, utilisez notre plan de trésorerie Excel.",
         ],
       },
     ],
@@ -318,6 +322,354 @@ export const templatesFr: SectionContent = {
       { q: "Un auto-entrepreneur peut-il utiliser ce fichier ?", a: "Il aide à suivre l'argent au quotidien. Pour le livre des recettes demandé aux micro-entrepreneurs, vérifiez la forme et les mentions exigées sur le site officiel de l'administration ou auprès d'un comptable." },
       { q: "Comment commencer une nouvelle année ?", a: "Enregistrez une copie, effacez les écritures, changez l'année dans la feuille Mois et reportez le solde de fin comme solde de départ." },
       { q: "Peut-on ajouter la TVA ?", a: "Pas dans cette version. Vous pouvez ajouter une colonne, mais pour vos déclarations utilisez un logiciel de comptabilité ou votre comptable." },
+    ],
+  },
+
+  // batch 3.34.0
+  "purchase-order-template": {
+    navLabel: "Bon de commande Excel",
+    seoTitle: "Bon de commande Excel gratuit avec suivi des livraisons · PRIONATION",
+    metaDescription:
+      "Modèle de bon de commande Excel gratuit : une page à imprimer ou en PDF, vos fournisseurs, et un suivi des livraisons en retard ou partielles. Sans e-mail.",
+    badge: "Modèle · Achats",
+    tldr: "Ce fichier gratuit imprime vos bons de commande et les suit ensuite. Vous écrivez chaque commande une seule fois : la page à imprimer se remplit à partir du numéro, et le registre montre ce qui est arrivé, ce qui est en retard et le total commandé par fournisseur. Il contient 300 commandes et 900 lignes.",
+    h1: "Modèle de bon de commande Excel gratuit, avec suivi des livraisons",
+    intro: ["La plupart des modèles s'arrêtent à la jolie page. Une semaine plus tard, plus personne ne sait quelle commande est arrivée complète. Ici, la page et le suivi sont dans le même fichier."],
+    sections: [
+      {
+        h2: "Ce que contient le bon de commande",
+        body: [
+          "Quatre feuilles reliées par le même numéro.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Bon à imprimer", "Le numéro de la commande", "Fournisseur, adresse, jusqu'à 20 lignes, TVA et total"],
+            ["Commandes", "Numéro, fournisseur, date, livraison prévue, TVA", "Totaux, part reçue et statut"],
+            ["Lignes", "Article, quantité, prix unitaire, quantité reçue", "Le total de chaque ligne"],
+            ["Fournisseurs", "Nom, adresse, e-mail", "Le montant commandé à chacun"],
+          ],
+        },
+      },
+      {
+        h2: "Faire un bon de commande sur Excel",
+        body: [
+          "Ajoutez le fournisseur une fois. Dans Commandes, prenez le numéro suivant, choisissez le fournisseur et tapez la date de livraison attendue.",
+          "Dans Lignes, écrivez une ligne par article avec ce numéro : désignation, quantité, prix hors taxe. Ouvrez ensuite Bon à imprimer, choisissez le numéro en B4 et enregistrez la page en PDF.",
+          "Envoyez-le par e-mail et demandez au fournisseur de confirmer le prix et la date par écrit. Un bon de commande ne vous protège que si les deux parties sont d'accord.",
+        ],
+      },
+      {
+        h2: "Suivre ce qui arrive",
+        body: [
+          "À la livraison, comptez avant de signer, puis tapez la quantité reçue dans Lignes. Dans l'exemple, 12 paquets de café sur 20 sont arrivés : la commande PO-002 affiche « Reçue en partie ».",
+          "Une commande passe « En retard » quand la date est dépassée et que rien n'est arrivé. Triez par statut chaque lundi et appelez d'abord ces fournisseurs.",
+          "Comparez la facture au bon, pas à votre mémoire. Trois choses doivent correspondre : la quantité commandée, la quantité reçue, le prix convenu.",
+        ],
+      },
+      {
+        h2: "Quand le tableur ne suffit plus",
+        body: [
+          "Le fichier convient quand une seule personne achète. Il devient risqué quand plusieurs commandent sans se voir, quand quelqu'un doit valider au-delà d'un montant, ou quand le stock doit monter dès la livraison.",
+          "Regardez alors un outil où la commande, la livraison et le stock forment une seule fiche. Notre page sur les logiciels de stock sur mesure commence par les applications prêtes à l'emploi et leurs prix.",
+          "Pour les machines et véhicules que vous possédez déjà, notre fichier de suivi de maintenance Excel montre lequel doit être révisé ensuite.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Que doit contenir un bon de commande ?", a: "Un numéro unique, la date, votre entreprise et le fournisseur, les articles avec quantités et prix convenus, la TVA, le total, l'adresse et la date de livraison, et le nom de la personne qui valide." },
+      { q: "Quelle différence avec une facture ?", a: "Le bon de commande dit ce que vous voulez acheter. La facture, envoyée par le fournisseur, demande le paiement. Garder le même numéro sur les deux aide à voir les erreurs." },
+      { q: "Puis-je ajouter mon logo ?", a: "Oui. Dans Excel, choisissez Insertion puis Images, et placez-le en haut de la feuille Bon à imprimer." },
+      { q: "Fonctionne-t-il dans Google Sheets ?", a: "Oui. Importez le fichier dans Google Drive et ouvrez-le avec Google Sheets. Pour le PDF, passez par Fichier puis Télécharger." },
+    ],
+  },
+
+  "quote-template": {
+    navLabel: "Modèle de devis Excel",
+    seoTitle: "Modèle de devis Excel gratuit avec relances clients · PRIONATION",
+    metaDescription:
+      "Modèle de devis Excel gratuit : devis à imprimer ou en PDF, TVA et total calculés, et la liste des clients à relancer. Pour artisans et indépendants.",
+    badge: "Modèle · Devis",
+    tldr: "Ce fichier gratuit crée vos devis et vous rappelle de les relancer. Écrivez les lignes une fois, choisissez le numéro, et la page à imprimer se remplit avec la TVA et le total. Après sept jours sans réponse, le devis passe « À relancer ». Une synthèse montre combien vous en gagnez.",
+    h1: "Modèle de devis Excel gratuit, avec les relances à faire",
+    intro: ["Écrire le devis, c'est la moitié du travail. L'autre moitié, c'est rappeler au bon moment. C'est là que beaucoup de petites entreprises perdent des chantiers qu'elles auraient pu avoir."],
+    sections: [
+      {
+        h2: "Ce que contient le modèle de devis",
+        body: [
+          "Cinq feuilles reliées par le numéro du devis.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Devis à imprimer", "Le numéro du devis, vos conditions", "Client, lignes, TVA, total et date de fin de validité"],
+            ["Devis", "Numéro, client, date, validité, TVA, réponse", "Totaux et statut"],
+            ["Lignes", "Désignation, quantité, prix unitaire", "Le total de chaque ligne"],
+            ["Clients", "Nom, adresse, e-mail", "Le montant proposé à chacun"],
+            ["Synthèse", "Rien", "Nombre et montant par statut, part des devis acceptés"],
+          ],
+        },
+      },
+      {
+        h2: "Faire un devis sur Excel",
+        body: [
+          "Tapez une fois les informations de votre entreprise, à droite de la page à imprimer. Ajoutez le client, prenez le numéro suivant et fixez la durée de validité : 30 jours est courant.",
+          "Écrivez une ligne par tâche ou par produit. « Pose, demi-journée » est plus clair que « Main-d'œuvre », et un client qui comprend une ligne la discute rarement.",
+          "Choisissez le numéro dans Devis à imprimer, ajoutez vos conditions de paiement et l'acompte, puis enregistrez en PDF. Envoyez le PDF, jamais le fichier Excel : personne ne pourra modifier un montant.",
+        ],
+      },
+      {
+        h2: "Relancer sans agacer",
+        body: [
+          "Le statut change tout seul : Envoyé, puis À relancer après sept jours, puis Expiré. Quand le client répond, choisissez Accepté ou Refusé.",
+          "Téléphonez plutôt que d'écrire. Posez une question ouverte : « Que vous manque-t-il pour décider ? » Un prix trop haut, une date qui ne convient pas et un détail oublié demandent trois réponses différentes.",
+          "Notez pourquoi vous perdez. Après vingt devis refusés, une raison revient, et ce n'est pas toujours le prix.",
+        ],
+      },
+      {
+        h2: "Les mentions à vérifier",
+        body: [
+          "Certaines mentions sont obligatoires sur un devis, et elles changent selon le métier : assurance décennale dans le bâtiment, par exemple. Un micro-entrepreneur en franchise de TVA tape 0 % et ajoute la mention correspondante. Vérifiez la liste à jour sur le site officiel entreprendre.service-public.fr avant votre premier envoi.",
+        ],
+      },
+      {
+        h2: "Quand les devis demandent un vrai outil",
+        body: [
+          "Un fichier suffit pour une personne et quelques devis par semaine. Il ne suffit plus quand plusieurs personnes chiffrent avec des prix différents, quand le client veut accepter en ligne, ou quand un devis accepté est ressaisi en chantier, en commande puis en facture.",
+          "Comparez d'abord les logiciels de devis et les CRM existants. Si aucun ne suit vos règles de prix, notre page sur le CRM sur mesure explique ce que représente un développement.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Un devis signé engage-t-il ?", a: "En général oui : signé avec la mention « bon pour accord », il vaut contrat entre vous et le client. Écrivez la durée de validité, les conditions et ce qui n'est pas compris." },
+      { q: "Ce modèle convient-il à un auto-entrepreneur ?", a: "Oui. Tapez 0 % de TVA si vous êtes en franchise, et ajoutez la mention légale dans la zone des conditions." },
+      { q: "Comment numéroter les devis ?", a: "Avec une suite simple et sans doublon, par exemple D-2027-001. Le numéro relie toutes les feuilles : ne le changez plus après l'envoi." },
+      { q: "Combien de lignes peut contenir un devis ?", a: "La page à imprimer en affiche 20. Au-delà, regroupez les petites fournitures sur une ligne, ou faites deux devis." },
+    ],
+  },
+
+  "timesheet-template": {
+    navLabel: "Suivi des heures Excel",
+    seoTitle: "Suivi des heures Excel gratuit par salarié et projet · PRIONATION",
+    metaDescription:
+      "Tableau de suivi des heures de travail Excel gratuit : début, fin, pause, total par salarié, par mois et par projet, comparé aux heures prévues.",
+    badge: "Modèle · Heures",
+    tldr: "Ce fichier gratuit enregistre les heures travaillées et les additionne de trois façons : par personne, par mois et par projet. Tapez le début, la fin et la pause : le calcul est fait, même après minuit. Un projet passe en orange à 80 % des heures prévues. Il contient 2 500 lignes pour 40 personnes.",
+    h1: "Suivi des heures de travail Excel gratuit : par salarié, mois et projet",
+    intro: ["Des heures notées de mémoire le vendredi sont déjà fausses. Un bon relevé est assez court pour être rempli le jour même, et il vous apprend quelque chose en retour."],
+    sections: [
+      {
+        h2: "Ce que contient le suivi des heures",
+        body: [
+          "Une feuille à remplir chaque jour, trois qui additionnent.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Heures", "Date, nom, projet, début, fin, pause", "Les heures de chaque ligne"],
+            ["Projets", "Projet et heures prévues", "Heures passées, restantes et pourcentage"],
+            ["Équipe", "Nom et coût d'une heure", "Total des heures et coût"],
+            ["Mois", "L'année", "Les heures de chacun, mois par mois"],
+          ],
+        },
+      },
+      {
+        h2: "Bien le remplir",
+        body: [
+          "Commencez par l'équipe et les projets. Les noms viennent ensuite d'une liste : « Rue du Pont » et « r. du Pont » ne deviennent pas deux chantiers.",
+          "Écrivez une ligne par période. Quelqu'un qui change de projet après le déjeuner a deux lignes. Une intervention de 20 h à 2 h avec 30 minutes de pause compte pour 5,5 heures.",
+          "Créez un projet « Bureau » pour les devis, la route et le rangement. Sans lui, les heures non facturées restent invisibles, et ce sont souvent elles qui expliquent un mois chargé sans bénéfice.",
+        ],
+      },
+      {
+        h2: "Ce que les totaux vous apprennent",
+        body: [
+          "Dans l'exemple, la boutique du Pont a consommé 16 heures sur 40. Si le travail est à moitié fait, tout va bien. S'il est au quart, parlez au client maintenant, pas à la fin.",
+          "Dans Équipe, tapez le vrai coût d'une heure, charges comprises. Le fichier montre alors ce que les heures de chacun ont coûté depuis le début.",
+          "Le premier de chaque mois, lisez la feuille Mois avec une question : qui a travaillé beaucoup plus que les autres, et pourquoi ?",
+        ],
+      },
+      {
+        h2: "Les limites d'un relevé sur Excel",
+        body: [
+          "Le fichier ne calcule ni les majorations d'heures supplémentaires, ni les jours fériés, ni les repos obligatoires, et une ligne ancienne peut être modifiée. Vérifiez avec votre comptable ce que vous devez conserver comme décompte du temps de travail.",
+          "Quand l'équipe travaille sur plusieurs sites, oublie de le remplir ou doit pointer sur son téléphone, une application de pointage coûte quelques euros par personne. Si les heures doivent alimenter le planning, le chantier et la facture, regardez un système construit autour de ce trajet.",
+          "S'il vous faut aussi les matériaux, la sous-traitance et la marge par projet, prenez notre fichier de suivi de chantier Excel.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Comment calculer des heures de travail sur Excel ?", a: "Soustrayez le début de la fin, multipliez par 24 et retirez la pause. Après minuit, ajoutez d'abord un jour à l'heure de fin. Le modèle fait les deux." },
+      { q: "Faut-il une feuille par salarié ?", a: "Mieux vaut une seule liste. Vous filtrez par nom, et les totaux mensuels se font sans rien copier." },
+      { q: "Peut-on s'en servir pour la paie ?", a: "Comme base, oui : il donne les heures par personne et par mois. Les majorations et les congés restent à calculer par vous ou votre cabinet de paie." },
+      { q: "Comment passer à une nouvelle année ?", a: "Enregistrez une copie, effacez les lignes de Heures et changez l'année dans la feuille Mois. L'équipe et les projets restent." },
+    ],
+  },
+
+  "job-cost-tracker-template": {
+    navLabel: "Suivi de chantier Excel",
+    seoTitle: "Suivi de chantier Excel gratuit : coûts, marge, planning · PRIONATION",
+    metaDescription:
+      "Tableau de suivi de chantier Excel gratuit : coût prévu, dépensé, avancement, marge estimée et planning des tâches par semaine. Pour artisans et PME.",
+    badge: "Modèle · Chantiers",
+    tldr: "Ce fichier gratuit suit chaque chantier, du prix à la marge finale. Vous notez les dépenses et l'avancement ; il estime le coût final et vous prévient avant que le budget soit épuisé, pas après. Un planning dessine vos tâches semaine par semaine. Il contient 60 chantiers, 1 500 dépenses et 400 tâches.",
+    h1: "Suivi de chantier Excel gratuit : budget, avancement, marge et planning",
+    intro: ["Beaucoup d'entreprises découvrent si un chantier a gagné de l'argent quand la dernière facture est payée. Il est trop tard. Ce fichier pose la question pendant les travaux : à ce rythme, où va-t-on finir ?"],
+    sections: [
+      {
+        h2: "Ce que contient le suivi de chantier",
+        body: [
+          "Quatre feuilles reliées par le code du chantier.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Chantiers", "Code, client, prix, coût prévu", "Dépensé, avancement, coût final estimé, marge, statut"],
+            ["Dépenses", "Date, chantier, catégorie, fournisseur, montant", "Rien : c'est votre historique"],
+            ["Tâches", "Tâche, qui, début, jours ouvrés, avancement", "Date de fin, jours faits, statut"],
+            ["Planning", "Le premier lundi", "Une barre par tâche sur 20 semaines"],
+          ],
+        },
+      },
+      {
+        h2: "Le chiffre qui alerte à temps",
+        body: [
+          "Prenez l'exemple. La devanture était prévue à 9 500 € et 6 400 € sont dépensés : tout semble aller. Mais le travail n'est fait qu'à 65 %. À ce rythme, elle coûtera 6 400 ÷ 0,65, soit environ 9 850 €. Le budget sera dépassé, et il reste du temps pour agir.",
+          "Le statut affiche « Va dépasser » en orange bien avant « Budget dépassé » en rouge.",
+          "C'est un voyant, pas une prévision au centime. Des matériaux achetés le premier jour noircissent les premières semaines.",
+        ],
+      },
+      {
+        h2: "Lancer votre premier chantier",
+        body: [
+          "Commencez par un chantier en cours. Tapez le prix hors taxe et ce que vous comptiez dépenser, main-d'œuvre comprise.",
+          "Découpez-le en cinq à dix tâches. Pour chacune, tapez une date de début et un nombre de jours ouvrés. La date de fin saute les week-ends, mais pas les jours fériés : ajoutez un jour quand il y en a un.",
+          "Chaque vendredi, entrez les factures de la semaine, les journées travaillées et l'avancement de chaque tâche. Un quart d'heure suffit si vous le faites toutes les semaines.",
+        ],
+      },
+      {
+        h2: "Quand Excel ne suffit plus",
+        body: [
+          "Une personne peut suivre quelques chantiers dans ce fichier. Cela se complique quand les équipes veulent le planning sur leur téléphone, quand les achats se font sur place, ou quand les mêmes heures sont saisies pour le planning, la paie et la facture.",
+          "Essayez d'abord un logiciel de suivi de chantier existant. Si votre façon de travailler n'y entre pas, voyez ce que ferait un outil de planification conçu pour votre entreprise, et son prix.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Comment calculer la rentabilité d'un chantier ?", a: "Additionnez matériaux, main-d'œuvre, sous-traitance, location et divers, puis retirez ce total du prix hors taxe. Le résultat est la marge du chantier, avant vos frais généraux." },
+      { q: "Dois-je compter mes propres heures ?", a: "Oui, au prix d'un salarié qui vous remplacerait. Sinon, un chantier peut sembler rentable seulement parce que vous avez travaillé gratuitement." },
+      { q: "Le planning est-il un diagramme de Gantt ?", a: "Oui, dans une version simple : une ligne par tâche, une colonne par semaine. Les tâches ne sont pas liées entre elles : si l'une glisse, déplacez vous-même la suivante." },
+      { q: "Peut-on l'utiliser hors du bâtiment ?", a: "Oui. Renommez les catégories de dépenses. Il convient à un événement, une installation, une réparation ou un projet informatique." },
+    ],
+  },
+
+  "maintenance-log-template": {
+    navLabel: "Suivi de maintenance Excel",
+    seoTitle: "Suivi de maintenance Excel gratuit : machines, véhicules · PRIONATION",
+    metaDescription:
+      "Tableau de suivi de maintenance préventive Excel gratuit : prochain entretien par date ou par km, alertes de retard, historique et coût par machine.",
+    badge: "Modèle · Maintenance",
+    tldr: "Ce fichier gratuit vous dit quelle machine ou quel véhicule a besoin d'un entretien. Vous notez chaque intervention avec sa date et, s'il y en a un, le relevé du compteur. Il calcule la prochaine date, la distance restante et le coût de l'année. Il contient 150 équipements et 1 500 interventions.",
+    h1: "Suivi de maintenance Excel gratuit pour machines et véhicules",
+    intro: ["Une machine tombe rarement en panne au bon moment. Un simple journal n'évite pas toutes les pannes, mais il évite celles d'un entretien que tout le monde avait oublié."],
+    sections: [
+      {
+        h2: "Ce que contient le suivi de maintenance",
+        body: [
+          "Deux feuilles : ce que vous possédez, et ce qui a été fait dessus.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Équipements", "Code, nom, lieu, entretien tous les tant de jours ou de km", "Dernier et prochain entretien, distance restante, statut, coût de l'année"],
+            ["Journal", "Date, code, type, relevé, travail, coût", "Rien : c'est votre historique"],
+          ],
+        },
+      },
+      {
+        h2: "Comment le prochain entretien est calculé",
+        body: [
+          "La prochaine date est celle du dernier entretien plus l'intervalle que vous avez tapé. Pour un véhicule ou une machine à compteur, le fichier utilise aussi les kilomètres ou les heures de marche. La première limite atteinte décide.",
+          "Dans l'exemple, le fourgon a été entretenu le 9 mars à 48 200 km, avec un entretien tous les 15 000 km. Une réparation plus récente note 61 900 km. Il reste 1 300 km : le fourgon affiche « Bientôt », alors que sa date est encore loin.",
+          "Orange : dans les 30 jours, ou moins de 10 % de la distance. Rouge : en retard.",
+        ],
+      },
+      {
+        h2: "Le mettre en place en un après-midi",
+        body: [
+          "Faites le tour avec un téléphone et photographiez chaque plaque. Donnez un code court à chaque équipement, comme V-01 ou M-02, et écrivez-le dessus au feutre.",
+          "Reprenez les intervalles de la notice du fabricant. Si elle est perdue, elle se trouve souvent sur le site de la marque. Ajoutez les contrôles obligatoires comme des lignes à part, par exemple « V-01 contrôle technique », avec leur propre fréquence.",
+          "Notez chaque passage, même une réparation de cinq minutes. Au bout d'un an, la colonne des coûts montre la machine qu'il faut arrêter de réparer.",
+        ],
+      },
+      {
+        h2: "Quand le tableur ne suffit plus",
+        body: [
+          "Un journal Excel dépend de quelqu'un qui l'ouvre. Il n'envoie pas de message le jour venu, et un technicien sur place ne peut pas facilement y ajouter une photo.",
+          "Si vous entretenez le matériel de vos clients ou si vous avez plusieurs techniciens, regardez un logiciel de GMAO. Si pièces, stock et interventions doivent fonctionner ensemble, lisez notre page sur la gestion de stock sur mesure.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Que noter dans un suivi de maintenance ?", a: "La date, la machine, le type d'intervention, le travail effectué, la personne, le coût et le relevé du compteur. Ajoutez les heures d'arrêt quand une panne bloque la production." },
+      { q: "Convient-il à un parc de véhicules ?", a: "Oui, pour un petit parc. Faites une ligne par véhicule et notez le kilométrage à chaque plein ou réparation : le prochain entretien suit l'usage réel." },
+      { q: "Qu'est-ce que la maintenance préventive ?", a: "Entretenir une machine à intervalles prévus, avant la panne. L'inverse, attendre la panne, coûte souvent plus cher parce que tout le reste s'arrête aussi." },
+      { q: "Le fichier envoie-t-il des rappels ?", a: "Non, Excel ne le fait pas seul. Mettez un rappel hebdomadaire dans votre agenda pour l'ouvrir et trier par statut." },
+    ],
+  },
+
+  "cash-flow-forecast-template": {
+    navLabel: "Plan de trésorerie Excel",
+    seoTitle: "Plan de trésorerie Excel gratuit sur 12 mois · PRIONATION",
+    metaDescription:
+      "Plan de trésorerie Excel gratuit sur 12 mois : délais de paiement des clients, solde le plus bas, mois d'alerte et test avec des ventes en baisse.",
+    badge: "Modèle · Trésorerie",
+    tldr: "Ce fichier gratuit montre l'argent qu'il vous restera à la fin de chacun des douze prochains mois. Il tient compte des clients qui paient en retard, signale le mois où l'argent manque, et refait le calcul avec des ventes plus basses. Vous pouvez agir avant l'appel de la banque.",
+    h1: "Plan de trésorerie Excel gratuit : prévisionnel sur 12 mois",
+    intro: ["Une entreprise rentable peut manquer d'argent. Cela arrive quand les clients paient à 60 jours et que les salaires partent à 30. Un plan de trésorerie montre le trou tant qu'on peut encore agir."],
+    sections: [
+      {
+        h2: "Ce que contient le plan de trésorerie",
+        body: [
+          "Deux feuilles : vos hypothèses et les douze mois.",
+        ],
+        table: {
+          head: ["Feuille", "Ce que vous saisissez", "Ce qui se calcule"],
+          rows: [
+            ["Réglages", "Premier mois, solde bancaire, vitesse de paiement, solde minimum accepté", "Solde le plus bas de l'année, son mois et l'argent à trouver"],
+            ["Prévisionnel", "Ventes, autres entrées, dix types de dépenses", "Encaissements, totaux, solde et alertes"],
+          ],
+        },
+      },
+      {
+        h2: "Construire votre prévisionnel de trésorerie",
+        body: [
+          "Partez du solde bancaire du premier du mois. Regardez ensuite les factures de l'an dernier : quelle part a été payée le mois même, un mois après, deux mois après ? Tapez ces pourcentages dans Réglages.",
+          "Tapez les ventes au mois de la facture. Le fichier déplace l'argent au mois où il arrive.",
+          "Tapez les dépenses au mois où l'argent part, TVA comprise. L'assurance annuelle va dans un seul mois, la TVA dans le mois où vous la payez. Le remboursement d'emprunt compte en entier, capital compris.",
+        ],
+      },
+      {
+        h2: "Lire le résultat",
+        body: [
+          "Dans l'exemple, l'année commence avec 9 000 € en banque et un minimum de 5 000 €. Le solde tient jusqu'en avril, puis tombe à 3 750 € en mai, quand un matériel est payé. Décaler cet achat de quelques mois, ou le financer, règle le problème.",
+          "La dernière ligne refait l'année avec 20 % de ventes en moins et les mêmes dépenses. Dans l'exemple, elle passe sous zéro en mars. Aucune entreprise ne garderait toutes ses dépenses à l'identique, mais cette ligne dit combien de temps vous avez pour réagir.",
+          "L'argent à trouver, dans Réglages, est le montant à évoquer avec votre banque. Le bon moment pour en parler, c'est avant d'en avoir besoin.",
+        ],
+      },
+      {
+        h2: "Le garder vivant",
+        body: [
+          "Une fois par mois, remplacez la prévision par les vrais chiffres et relisez les trois mois suivants. Dix minutes par mois valent mieux qu'un fichier parfait fait une seule fois.",
+          "Si rassembler les chiffres prend plus de temps que les lire, le problème n'est plus le modèle. Factures, commandes et paiements sont à des endroits différents, et les relier fait gagner ce temps chaque mois.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Quelle différence entre bénéfice et trésorerie ?", a: "Le bénéfice compare ventes et dépenses, quelle que soit la date de paiement. La trésorerie suit l'argent qui entre et sort de la banque. On peut faire un bénéfice et ne pas pouvoir payer les salaires." },
+      { q: "Sur combien de mois prévoir ?", a: "Douze mois pour la vue d'ensemble, trois mois dans le détail. Au-delà, les suppositions pèsent plus que les faits." },
+      { q: "Faut-il saisir hors taxe ou toutes taxes comprises ?", a: "Toutes taxes comprises : vos clients vous paient TTC et vous payez vos fournisseurs TTC. Ajoutez ensuite la TVA à payer comme une dépense." },
+      { q: "Puis-je le montrer à ma banque ?", a: "Oui, et cela aide. Joignez une page qui explique vos hypothèses : comment vous avez estimé les ventes et pourquoi les clients paient à ce rythme." },
     ],
   },
 };

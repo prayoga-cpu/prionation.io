@@ -45,6 +45,7 @@ export const templatesEn: SectionContent = {
         body: [
           "A file works well for one person, one place and a few hundred items. It struggles when two people update it on the same day, when one sale uses several ingredients or parts, or when the till and the file both need the same sale typed in.",
           "At that point compare stock apps first. If none follows the way you work, look at what a custom inventory system does and costs before you ask for quotes.",
+          "When an item reaches its minimum, write the order with our free purchase order template: it prints the page and tracks what has arrived.",
         ],
       },
     ],
@@ -100,6 +101,7 @@ export const templatesEn: SectionContent = {
         body: [
           "Move on when several salespeople need the file at once, when nobody writes the calls down because it takes too long, or when the quote, the job and the invoice live in three other files.",
           "A ready-made CRM is usually the next step. If your sale leads straight into a job, a delivery or a stock movement, read what a custom CRM costs and when it makes sense.",
+          "When someone on the list asks for a price, our free quote template prints the offer and shows you when to follow up.",
         ],
       },
     ],
@@ -258,6 +260,7 @@ export const templatesEn: SectionContent = {
         body: [
           "The file does not know the law. It will not warn you about rest between two shifts, the weekly maximum or overtime rates. Check those against your own rules before you publish.",
           "Change tool when swaps happen by message and never reach the file, when people work in several places, or when hours are typed again for payroll. Ready-made roster apps cover most cases. Custom scheduling software makes sense when jobs, vehicles or qualifications decide who can work where.",
+          "The roster says what was planned. To record the hours actually worked, use our free timesheet template.",
         ],
       },
     ],
@@ -311,6 +314,7 @@ export const templatesEn: SectionContent = {
         body: [
           "An Excel file can be changed without a trace, so it may not be accepted as an official record. Rules differ from one country to another: ask your accountant what you must keep, and in which form.",
           "It also knows nothing about your margin on each product. When you need to see sales, stock and cost together, the cash book is the wrong tool, and a till linked to stock is the right one. Our guide to software for a café or restaurant explains how these fit together.",
+          "The cash book shows what has happened. To see the next twelve months, use our free cash flow forecast template.",
         ],
       },
     ],
@@ -319,6 +323,348 @@ export const templatesEn: SectionContent = {
       { q: "Can I use one file for cash and bank?", a: "Yes, if you only want one overall balance. If you need the exact amount in the till, keep one file for cash and another for the bank." },
       { q: "How do I start a new year?", a: "Save a copy, clear the entries, change the year on the Months sheet and type last year's closing balance as the opening balance." },
       { q: "Can I add VAT or sales tax?", a: "Not in this version. You can add a column for it, but for VAT returns use accounting software or your accountant." },
+    ],
+  },
+
+  // batch 3.34.0
+  "purchase-order-template": {
+    navLabel: "Purchase order template",
+    seoTitle: "Free Excel purchase order template with order tracking · PRIONATION",
+    metaDescription:
+      "Free Excel purchase order template: a page to print or save as PDF, a list of suppliers, and a register that shows late and part-received orders. No email.",
+    badge: "Template · Purchasing",
+    tldr: "This free workbook prints a purchase order and keeps track of it afterwards. You write each order once; the printable page fills itself in from the number, and the register shows what has arrived, what is late and how much you ordered from each supplier. It holds 300 orders and 900 lines.",
+    h1: "Free Excel purchase order template that also tracks deliveries",
+    intro: ["Most purchase order templates are a pretty page and nothing else. A week later nobody knows which order arrived in full. This one keeps the page and the follow-up in the same file."],
+    sections: [
+      {
+        h2: "What is in the purchase order template",
+        body: [
+          "Four working sheets that share the same order number.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Order to print", "The order number", "Supplier, address, up to 20 lines, tax and total"],
+            ["Orders", "Number, supplier, date, expected delivery, tax rate", "Totals, share received and status"],
+            ["Lines", "Item, quantity, unit price, quantity received", "The total of each line"],
+            ["Suppliers", "Name, address, email", "What you have ordered from each one"],
+          ],
+        },
+      },
+      {
+        h2: "How to create a purchase order in Excel",
+        body: [
+          "Add the supplier once. On Orders, take the next number, choose the supplier and type the date you expect delivery.",
+          "On Lines, write one line per item with that number: description, quantity and price excluding tax. Then open Order to print, choose the number in cell B4 and save the page as PDF.",
+          "Send it by email and ask the supplier to confirm the price and the date in writing. A purchase order protects you only when both sides agree on it.",
+        ],
+      },
+      {
+        h2: "How it follows what arrives",
+        body: [
+          "When goods arrive, count them before you sign, then type the quantity received on Lines. In the example, 12 bags of coffee out of 20 came in, so order PO-002 reads Part received.",
+          "An order turns to Late when its delivery date has passed and nothing has been received. Sort by status every Monday and call those suppliers first.",
+          "Compare the supplier's invoice with the order, not with your memory. Three things must match: quantity ordered, quantity received, price agreed.",
+        ],
+      },
+      {
+        h2: "When orders outgrow a spreadsheet",
+        body: [
+          "The file is fine when one person buys. It becomes risky when several people order without seeing each other, when somebody must approve amounts above a limit, or when stock has to go up the moment goods arrive.",
+          "At that point look at an inventory system where the order, the delivery and the stock are the same record. Our page on custom inventory software shows ready-made apps and prices first.",
+          "For the machines and vehicles you already own, our free maintenance log shows which one needs a service next.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What should a purchase order include?", a: "A unique number, the date, your company and the supplier, the items with quantity and agreed price, tax, the total, the delivery address and date, and who approved it." },
+      { q: "What is the difference between a purchase order and an invoice?", a: "You send the purchase order to say what you want to buy. The supplier sends the invoice to ask for payment. Keeping both under the same number makes mistakes easy to spot." },
+      { q: "Can I add my logo?", a: "Yes. In Excel, choose Insert, then Pictures, and place it at the top of the Order to print sheet." },
+      { q: "Does it work in Google Sheets?", a: "Yes. Upload the file to Google Drive and open it with Google Sheets. To save an order as PDF there, use File, then Download." },
+    ],
+  },
+
+  "quote-template": {
+    navLabel: "Quote template",
+    seoTitle: "Free Excel quote template with follow-up reminders · PRIONATION",
+    metaDescription:
+      "Free Excel quote template: a quote to print or save as PDF, tax and total worked out, plus a list that tells you which customers to follow up. No email.",
+    badge: "Template · Quotes",
+    tldr: "This free workbook creates your quotes and reminds you to follow them up. Write the lines once, choose the quote number, and the page to print fills in with tax and total. After seven days without an answer, the quote is marked Follow up. A summary shows how many you win.",
+    h1: "Free Excel quote template that tells you who to follow up",
+    intro: ["Writing the quote is half the job. The other half is calling back at the right moment, and that is where many small companies lose work they could have won."],
+    sections: [
+      {
+        h2: "What is in the quote template",
+        body: [
+          "Five sheets, linked by the quote number.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Quote to print", "The quote number, your terms", "Customer, lines, tax, total and expiry date"],
+            ["Quotes", "Number, customer, date, days valid, tax rate, answer", "Totals and status"],
+            ["Lines", "Description, quantity, unit price", "The total of each line"],
+            ["Customers", "Name, address, email", "What you have quoted to each one"],
+            ["Summary", "Nothing", "Quotes and amounts by status, and the share you win"],
+          ],
+        },
+      },
+      {
+        h2: "How to make a quote in Excel",
+        body: [
+          "Fill in your company details once, on the right of the printable page. Add the customer, take the next number and set how long the price holds: 30 days is common.",
+          "Write one line per task or product. 'Fitting, half day' is clearer than 'Labour', and a customer who understands a line rarely argues about it.",
+          "Choose the number on Quote to print, add your payment terms and deposit, and save it as PDF. Send the PDF, never the Excel file, so nobody can change a figure.",
+        ],
+      },
+      {
+        h2: "Following up without being annoying",
+        body: [
+          "The status changes on its own: Sent, then Follow up after seven days, then Expired. When the customer answers, choose Accepted or Refused.",
+          "Call rather than write. Ask one open question, such as 'What would you need to decide?'. A price that is too high, a date that does not fit and a missing detail call for three different replies.",
+          "Write down why you lose. After twenty refused quotes you will see a pattern, and it is often not the price.",
+        ],
+      },
+      {
+        h2: "Signs that quotes need their own tool",
+        body: [
+          "A file is enough for one person and a few quotes a week. It is not when several people quote with different prices, when customers want to accept online, or when an accepted quote has to be typed again as a job, an order and an invoice.",
+          "Compare ready-made quoting and CRM tools first. If your prices follow rules that none of them can handle, our page on custom CRM systems explains what building one involves.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Is a quote legally binding?", a: "It depends on your country and on the wording. In many places a signed quote is a contract. Write the expiry date, the terms and what is not included, and ask a lawyer for a standard text if amounts are high." },
+      { q: "What is the difference between a quote and an estimate?", a: "A quote is a fixed price for defined work. An estimate is your best guess, and the final amount may change. Say clearly which one you are sending." },
+      { q: "Can I turn off tax?", a: "Yes. Type 0% as the tax rate for that quote. The total then equals the amount before tax." },
+      { q: "How many lines can a quote have?", a: "The printable page shows 20. For more, group small items on one line, or split the work into two quotes." },
+    ],
+  },
+
+  "timesheet-template": {
+    navLabel: "Timesheet template",
+    seoTitle: "Free Excel timesheet template by employee and project · PRIONATION",
+    metaDescription:
+      "Free Excel timesheet template: start, end and break, hours worked out for you, totals by employee, by month and by project against the hours you planned.",
+    badge: "Template · Hours",
+    tldr: "This free workbook records hours worked and adds them up three ways: by person, by month and by project. Type the start, the end and the break; the file does the maths, even past midnight. Projects turn orange at 80% of the planned hours. It holds 2,500 entries for 40 people.",
+    h1: "Free Excel timesheet template: hours by person, month and project",
+    intro: ["Hours written down on Friday from memory are wrong by Monday. A good timesheet is short enough to fill in the same day, and shows something useful in return."],
+    sections: [
+      {
+        h2: "What is in the timesheet template",
+        body: [
+          "One sheet to fill in every day, three that add up.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Hours", "Date, name, project, start, end, break", "Hours of each line"],
+            ["Projects", "Project and hours planned", "Hours used, hours left and percentage"],
+            ["People", "Name and cost of one hour", "Total hours and cost"],
+            ["Months", "The year", "Hours per person for each month"],
+          ],
+        },
+      },
+      {
+        h2: "How to fill it in",
+        body: [
+          "Add your people and projects first. Names and projects then come from a list, so 'Hill St' and 'Hill Street' cannot become two different jobs.",
+          "Write one line per period worked. Someone who changes project after lunch gets two lines. An evening job from 20:00 to 02:00 with a 30-minute break counts as 5.5 hours.",
+          "Create a project called Office for quotes, driving and tidying up. Without it, unpaid hours stay invisible, and they are often the reason a busy month makes no money.",
+        ],
+      },
+      {
+        h2: "What the totals tell you",
+        body: [
+          "In the example, the Hill Street shop has used 16 hours of the 40 planned. If the work is half finished, you are doing well. If it is a quarter finished, talk to the customer now, not at the end.",
+          "Type the real cost of an hour on People: wages plus what you pay on top. The file then shows what each person's hours have cost since the start of the sheet.",
+          "On the first of each month, read Months with one question in mind: who worked far more than the others, and why?",
+        ],
+      },
+      {
+        h2: "Limits of an Excel timesheet",
+        body: [
+          "The file does not work out overtime rates, public holidays or legal rest periods, and anyone can change a past line. Check what records your country asks employers to keep.",
+          "When people work on several sites, forget to fill it in, or need to clock in from a phone, a time-tracking app costs a few dollars per person. If hours must feed the schedule, the job and the invoice, look at a system built around that flow.",
+          "If you also need materials, subcontractors and margin per project, use our free job costing template.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "How do I calculate hours worked in Excel?", a: "Subtract the start from the end, multiply by 24 and take off the break. For work past midnight, add one day to the end time first. The template does both." },
+      { q: "Can each employee have a separate sheet?", a: "It is better to keep one list. You can filter by name, and the monthly totals work without copying anything." },
+      { q: "Can I use it for payroll?", a: "As a starting point, yes. It gives hours per person and month. Rates, overtime and leave still have to be worked out by you or your payroll provider." },
+      { q: "How do I start a new year?", a: "Save a copy, delete the lines on Hours and change the year on the Months sheet. People and projects stay." },
+    ],
+  },
+
+  "job-cost-tracker-template": {
+    navLabel: "Job cost tracker",
+    seoTitle: "Free Excel job costing template with weekly schedule · PRIONATION",
+    metaDescription:
+      "Free Excel job costing and project tracker template: planned cost, money spent, progress, expected margin and a weekly schedule of tasks for each job.",
+    badge: "Template · Jobs",
+    tldr: "This free workbook follows every job from price to final margin. You write costs and progress; the file estimates the final cost and warns you before the budget is gone, not after. A schedule draws your tasks week by week. It holds 60 jobs, 1,500 costs and 400 tasks.",
+    h1: "Free Excel job costing template: budget, progress and margin per job",
+    intro: ["Many small firms learn whether a job made money when the last invoice is paid. By then nothing can be changed. This file asks one question while the job is still running: at this rate, where will it end?"],
+    sections: [
+      {
+        h2: "What is in the job costing template",
+        body: [
+          "Four linked sheets. The job code connects them.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Jobs", "Code, customer, price, planned cost", "Money spent, progress, expected final cost, margin, status"],
+            ["Costs", "Date, job, category, supplier, amount", "Nothing: it is your record"],
+            ["Tasks", "Task, who, start, working days, progress", "End date, days done, status"],
+            ["Schedule", "The first Monday", "A bar for each task over 20 weeks"],
+          ],
+        },
+      },
+      {
+        h2: "The number that warns you early",
+        body: [
+          "Take the example. The shop front job was planned at 9,500 and 6,400 has been spent, so it looks safe. But only 65% of the work is done. At that pace it will cost 6,400 ÷ 0.65, about 9,850: over budget, while there is still time to act.",
+          "The status says Will go over in orange long before it says Over budget in red.",
+          "It is a warning light, not a forecast to the cent. Materials bought on the first day make the early weeks look worse than they are.",
+        ],
+      },
+      {
+        h2: "How to set up your first job",
+        body: [
+          "Start with a job that is running now. Type the price excluding tax and what you planned to spend, labour included.",
+          "Cut the work into five to ten tasks. For each one, type a start date and a number of working days. The end date skips weekends, but not public holidays, so add a day when there is one.",
+          "Every Friday, enter the week's invoices, the days worked, and how much of each task is done. Fifteen minutes is enough if you do it every week.",
+        ],
+      },
+      {
+        h2: "When you need more than Excel",
+        body: [
+          "One person can run a handful of jobs in this file. It gets harder when crews need the schedule on their phones, when purchases are made on site, or when the same hours are typed for the schedule, for payroll and for the invoice.",
+          "Try a ready-made job management app first. If your work does not fit one, see what a scheduling system built for your company would do and what it costs.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is job costing?", a: "Adding up everything a job costs you, such as materials, labour, subcontractors and hire, and comparing it with the price you charge. The difference is the job's margin." },
+      { q: "Should I include my own hours?", a: "Yes. Use what you would pay someone to replace you. Otherwise a job can look profitable only because you worked for free." },
+      { q: "Is there a Gantt chart?", a: "The Schedule sheet is a simple one: one row per task and one column per week. It does not link tasks to each other, so if one slips, move the next one yourself." },
+      { q: "Can I use it for projects that are not construction?", a: "Yes. Rename the cost categories on the Costs sheet. It works for events, fit-outs, repairs, and design or IT projects." },
+    ],
+  },
+
+  "maintenance-log-template": {
+    navLabel: "Maintenance log",
+    seoTitle: "Free Excel maintenance log: vehicles and equipment · PRIONATION",
+    metaDescription:
+      "Free Excel maintenance log template for equipment and vehicles: next service by date or by km, overdue alerts, repair history and cost per machine.",
+    badge: "Template · Maintenance",
+    tldr: "This free workbook tells you which machine or vehicle needs a service next. You log each service with its date and, if there is one, the reading on the counter. The file works out the next date, the distance left and the cost this year. It holds 150 items and 1,500 log lines.",
+    h1: "Free Excel maintenance log for equipment and vehicles",
+    intro: ["Machines rarely break at a good moment. A simple log does not stop every breakdown, but it does stop the ones caused by a service nobody remembered."],
+    sections: [
+      {
+        h2: "What is in the maintenance log",
+        body: [
+          "Two sheets: what you own, and what was done to it.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Equipment", "Code, name, place, service every so many days or km", "Last service, next service, distance left, status, cost this year"],
+            ["Log", "Date, code, type, reading, work done, cost", "Nothing: it is your history"],
+          ],
+        },
+      },
+      {
+        h2: "How the next service is worked out",
+        body: [
+          "The next date is the last service plus the interval you typed. For vehicles and machines with a counter, the file also uses kilometres or running hours, and whichever comes first decides.",
+          "In the example the van was serviced on 9 March at 48,200 km, with a service every 15,000 km. A later repair noted 61,900 km. That leaves 1,300 km, so the van reads Soon although its date is still months away.",
+          "Orange means within 30 days or less than 10% of the distance. Red means late.",
+        ],
+      },
+      {
+        h2: "Setting it up in an afternoon",
+        body: [
+          "Walk around with a phone and photograph every nameplate. Give each item a short code, such as V-01 or M-02, and write it on the machine with a marker.",
+          "Take the intervals from the maker's manual. If the manual is lost, the brand's website usually has it. Add legal inspections as their own lines, for example V-01-MOT, with their own interval.",
+          "Log every visit, even a five-minute fix. After a year, the cost column shows which machine you should stop repairing.",
+        ],
+      },
+      {
+        h2: "When a spreadsheet is no longer enough",
+        body: [
+          "A log in Excel depends on somebody opening it. It does not send a message when a date arrives, and a technician on site cannot easily add a photo.",
+          "If you look after customers' equipment, or have several technicians, look at maintenance software. If parts, stock and visits must work together, read our page on custom inventory systems.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What should a maintenance log include?", a: "The date, the machine, the type of work, what was done, who did it, the cost, and the counter reading if there is one. Add the hours of downtime when a breakdown stops production." },
+      { q: "Can I use it for a vehicle fleet?", a: "Yes, for a small one. Use one line per vehicle and note the odometer at each fuel stop or repair. The next service then follows real use." },
+      { q: "What is preventive maintenance?", a: "Servicing a machine at planned intervals, before it fails. The opposite is waiting for the breakdown, which often costs more because everything else stops too." },
+      { q: "Does the file send reminders?", a: "No. Excel cannot do that by itself. Put a weekly reminder in your calendar to open the file and sort by status." },
+    ],
+  },
+
+  "cash-flow-forecast-template": {
+    navLabel: "Cash-flow forecast",
+    seoTitle: "Free Excel cash flow forecast template, 12 months · PRIONATION",
+    metaDescription:
+      "Free Excel cash flow forecast template for 12 months: late-paying customers included, lowest balance, alert months, and a test with lower sales.",
+    badge: "Template · Cash",
+    tldr: "This free workbook shows how much money you will have at the end of each of the next twelve months. It takes into account that customers pay late, points out the month when cash runs short, and repeats the calculation with lower sales, so you can act before the bank calls.",
+    h1: "Free Excel cash flow forecast template for the next 12 months",
+    intro: ["A profitable company can run out of money. It happens when customers pay in 60 days and wages go out in 30. A cash flow forecast shows the gap while you can still do something about it."],
+    sections: [
+      {
+        h2: "What is in the cash flow template",
+        body: [
+          "Two sheets: your assumptions, and the twelve months.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Settings", "First month, bank balance, how fast customers pay, lowest balance you accept", "Lowest balance of the year, its month, and money to find"],
+            ["Forecast", "Sales, other money in, ten types of cost", "Cash received, total in and out, balance, alerts"],
+          ],
+        },
+      },
+      {
+        h2: "How to build your forecast",
+        body: [
+          "Start with the bank balance on the first of the month. Then look at last year's invoices: what share was paid in the same month, a month later, two months later? Type those percentages on Settings.",
+          "Enter sales in the month you will invoice them. The file moves the cash to the month it arrives.",
+          "Enter costs in the month the money leaves, tax included. Yearly insurance goes in one month. VAT or GST goes in the month you pay it. Loan repayments count in full, because the bank takes the capital too.",
+        ],
+      },
+      {
+        h2: "Reading the result",
+        body: [
+          "In the example, the year starts with 9,000 in the bank and a minimum of 5,000. The balance holds until April, then drops to 3,750 in May, when new equipment is paid for. Moving that purchase by a few months, or financing it, solves the problem.",
+          "The last line repeats the year with sales 20% lower and the same costs. In the example it goes below zero in March. No real company would leave every cost unchanged, but the line tells you how long you have to react.",
+          "The money to find on Settings is the amount to discuss with your bank, and the best time to discuss it is before you need it.",
+        ],
+      },
+      {
+        h2: "Keeping it alive",
+        body: [
+          "Once a month, replace the forecast with the real figures and look at the next three months again. Ten minutes a month is worth more than a perfect file made once.",
+          "If collecting the numbers takes longer than reading them, the problem is no longer the template. Invoices, orders and payments sit in different places, and connecting them saves the time every month.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is the difference between profit and cash flow?", a: "Profit compares sales with costs, whenever they are paid. Cash flow follows money going in and out of the bank. You can show a profit and still be unable to pay wages." },
+      { q: "How far ahead should I forecast?", a: "Twelve months for the overall picture, three months in detail. Beyond that, guesses weigh more than facts." },
+      { q: "Should amounts include tax?", a: "Yes. Your customers pay you with tax and you pay suppliers with tax. Then add the VAT or GST payment as its own cost." },
+      { q: "Can I show this to a bank?", a: "Yes, and it helps. Add a page that explains your assumptions: how you estimated sales, and why customers pay when they do." },
     ],
   },
 };

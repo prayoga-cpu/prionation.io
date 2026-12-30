@@ -44,6 +44,7 @@ export const templatesId: SectionContent = {
         body: [
           "File ini cocok untuk satu orang, satu tempat, dan beberapa ratus barang. File mulai kewalahan kalau dua orang mengubahnya di hari yang sama, kalau satu penjualan memakai beberapa bahan, atau kalau penjualan harus diketik di kasir lalu diketik lagi di file.",
           "Bandingkan dulu aplikasi stok yang sudah jadi. Kalau tidak ada yang cocok dengan cara kerja Anda, pelajari apa yang dilakukan sistem stok custom dan biayanya sebelum meminta penawaran.",
+          "Saat stok mencapai batas minimum, buat pesanan dengan template purchase order Excel kami: halamannya siap cetak dan barang yang datang ikut tercatat.",
         ],
       },
     ],
@@ -99,6 +100,7 @@ export const templatesId: SectionContent = {
         body: [
           "Pindahlah kalau beberapa sales membutuhkan file bersamaan, kalau tidak ada lagi yang mencatat telepon, atau kalau penawaran, pekerjaan, dan tagihan ada di tiga file lain.",
           "CRM siap pakai biasanya langkah berikutnya. Kalau penjualan Anda langsung menjadi pekerjaan, pengiriman, atau pengurangan stok, baca berapa biaya CRM custom dan kapan itu masuk akal.",
+          "Saat ada pelanggan yang meminta harga, template penawaran harga Excel kami mencetak suratnya dan menunjukkan kapan perlu dihubungi lagi.",
         ],
       },
     ],
@@ -258,6 +260,7 @@ export const templatesId: SectionContent = {
         body: [
           "File ini tidak mengenal aturan ketenagakerjaan. File ini tidak memberi peringatan soal waktu istirahat antar shift, batas jam per minggu, atau upah lembur. Periksa sendiri sebelum jadwal dibagikan.",
           "Ganti alat kalau tukar shift hanya lewat WhatsApp dan tidak pernah masuk ke file, kalau karyawan bekerja di beberapa outlet, atau kalau jam kerja diketik ulang untuk gaji. Aplikasi jadwal siap pakai cukup untuk sebagian besar bisnis. Sistem jadwal custom masuk akal kalau pekerjaan, kendaraan, atau keahlian menentukan siapa bekerja di mana.",
+          "Jadwal shift menunjukkan rencana. Untuk mencatat jam yang benar-benar dikerjakan, pakai template timesheet Excel kami.",
         ],
       },
     ],
@@ -311,6 +314,7 @@ export const templatesId: SectionContent = {
         body: [
           "Buku kas menunjukkan arus uang, bukan laba. Barang yang dibeli hari ini mungkin baru terjual bulan depan. Untuk laporan pajak atau pinjaman bank, tanyakan ke akuntan laporan apa yang diperlukan.",
           "Buku kas juga tidak tahu untung per produk. Kalau Anda perlu melihat penjualan, stok, dan modal sekaligus, Anda butuh kasir yang terhubung dengan stok. Panduan kami tentang aplikasi kasir dan stok untuk kafe menjelaskan caranya.",
+          "Buku kas menunjukkan yang sudah terjadi. Untuk melihat dua belas bulan ke depan, pakai template cash flow Excel kami.",
         ],
       },
     ],
@@ -319,6 +323,348 @@ export const templatesId: SectionContent = {
       { q: "Apa beda buku kas dan laporan laba rugi?", a: "Buku kas mencatat kapan uang bergerak. Laba rugi menghitung pendapatan dikurangi biaya dalam satu periode, termasuk yang belum dibayar. Buku kas adalah bahan untuk membuatnya." },
       { q: "Bagaimana memulai tahun baru?", a: "Simpan salinan, hapus transaksi, ganti tahun di sheet Bulanan, lalu isi saldo akhir tahun lalu sebagai saldo awal." },
       { q: "Bisakah dipakai di HP?", a: "Bisa, lewat aplikasi Google Sheets atau Excel. Mengisi satu baris per hari di HP cukup nyaman, tetapi ringkasannya lebih enak dibaca di laptop." },
+    ],
+  },
+
+  // batch 3.34.0
+  "purchase-order-template": {
+    navLabel: "Template purchase order",
+    seoTitle: "Template purchase order (PO) Excel gratis · PRIONATION",
+    metaDescription:
+      "Template purchase order Excel gratis: PO siap cetak atau PDF, daftar pemasok, serta catatan barang yang terlambat atau baru datang sebagian. Tanpa email.",
+    badge: "Template · Pembelian",
+    tldr: "File gratis ini mencetak PO dan mencatat kelanjutannya. Setiap pesanan ditulis satu kali: halaman cetak terisi dari nomornya, dan daftar PO menunjukkan mana yang sudah datang, mana yang terlambat, dan total belanja ke setiap pemasok. Muat 300 PO dan 900 baris barang.",
+    h1: "Template purchase order Excel gratis dengan catatan penerimaan barang",
+    intro: ["Kebanyakan template PO hanya halaman yang rapi. Seminggu kemudian tidak ada yang tahu pesanan mana yang sudah lengkap. Di file ini, halaman cetak dan catatannya ada di satu tempat."],
+    sections: [
+      {
+        h2: "Isi template purchase order",
+        body: [
+          "Empat sheet yang terhubung lewat nomor PO.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["PO siap cetak", "Nomor PO", "Pemasok, alamat, sampai 20 baris, PPN, dan total"],
+            ["Daftar PO", "Nomor, pemasok, tanggal, perkiraan tiba, PPN", "Total, persentase diterima, dan status"],
+            ["Rincian", "Barang, jumlah, harga satuan, jumlah diterima", "Total setiap baris"],
+            ["Pemasok", "Nama, alamat, email", "Total pesanan ke setiap pemasok"],
+          ],
+        },
+      },
+      {
+        h2: "Cara membuat PO di Excel",
+        body: [
+          "Tambahkan pemasok satu kali. Di Daftar PO, ambil nomor berikutnya, pilih pemasok, dan isi perkiraan tanggal tiba.",
+          "Di Rincian, tulis satu baris per barang dengan nomor itu: uraian, jumlah, dan harga sebelum PPN. Lalu buka PO siap cetak, pilih nomornya di sel B4, dan simpan sebagai PDF.",
+          "Kirim lewat email atau WhatsApp dan minta pemasok mengonfirmasi harga serta tanggal secara tertulis. PO baru melindungi Anda kalau kedua pihak setuju.",
+        ],
+      },
+      {
+        h2: "Mencatat barang yang datang",
+        body: [
+          "Saat barang tiba, hitung dulu sebelum tanda tangan surat jalan, lalu isi jumlah diterima di Rincian. Di contoh, baru 12 dari 20 kantong kopi yang datang, jadi PO-002 berstatus Diterima sebagian.",
+          "Status berubah menjadi Terlambat kalau tanggalnya lewat dan belum ada barang yang datang. Setiap Senin, urutkan menurut status dan hubungi pemasok itu lebih dulu.",
+          "Cocokkan tagihan dengan PO, bukan dengan ingatan. Tiga hal harus sama: jumlah dipesan, jumlah diterima, dan harga yang disepakati.",
+        ],
+      },
+      {
+        h2: "Kapan Excel tidak cukup lagi",
+        body: [
+          "File ini pas kalau hanya satu orang yang membeli. Mulai berisiko saat beberapa orang memesan tanpa saling tahu, saat pembelian di atas jumlah tertentu harus disetujui, atau saat stok harus langsung bertambah ketika barang datang.",
+          "Di titik itu, cari sistem yang menyatukan pesanan, penerimaan, dan stok. Halaman kami tentang sistem inventory custom dimulai dari aplikasi siap pakai dan harganya.",
+          "Untuk mesin dan kendaraan yang sudah Anda miliki, template jadwal maintenance Excel kami menunjukkan mana yang perlu diservis berikutnya.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Apa saja isi purchase order?", a: "Nomor unik, tanggal, data perusahaan dan pemasok, daftar barang dengan jumlah dan harga, PPN, total, alamat dan tanggal kirim, serta nama yang menyetujui." },
+      { q: "Apa bedanya PO dan invoice?", a: "PO dikirim pembeli untuk memesan. Invoice dikirim pemasok untuk menagih. Mencantumkan nomor PO di invoice membuat kesalahan mudah terlihat." },
+      { q: "Bisa menambahkan logo?", a: "Bisa. Di Excel, pilih Insert lalu Pictures, dan letakkan di bagian atas sheet PO siap cetak." },
+      { q: "Bagaimana kalau tidak kena PPN?", a: "Isi 0% di kolom PPN untuk PO itu. Totalnya akan sama dengan jumlah sebelum pajak." },
+    ],
+  },
+
+  "quote-template": {
+    navLabel: "Template penawaran harga",
+    seoTitle: "Template penawaran harga Excel gratis + pengingat · PRIONATION",
+    metaDescription:
+      "Template surat penawaran harga Excel gratis: siap cetak atau PDF, PPN dan total dihitung otomatis, plus daftar pelanggan yang perlu dihubungi lagi.",
+    badge: "Template · Penawaran",
+    tldr: "File gratis ini membuat surat penawaran harga dan mengingatkan Anda untuk menindaklanjutinya. Tulis rinciannya satu kali, pilih nomornya, dan halaman cetak terisi lengkap dengan PPN dan total. Setelah tujuh hari tanpa jawaban, statusnya berubah. Ringkasan menunjukkan berapa yang Anda menangkan.",
+    h1: "Template penawaran harga Excel gratis, lengkap dengan pengingat",
+    intro: ["Membuat penawaran baru setengah pekerjaan. Setengah lagi adalah menghubungi pelanggan di waktu yang tepat, dan di situlah banyak usaha kecil kehilangan pesanan."],
+    sections: [
+      {
+        h2: "Isi template penawaran harga",
+        body: [
+          "Lima sheet yang terhubung lewat nomor penawaran.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["Penawaran siap cetak", "Nomor penawaran dan syarat Anda", "Pelanggan, rincian, PPN, total, dan masa berlaku"],
+            ["Penawaran", "Nomor, pelanggan, tanggal, masa berlaku, PPN, jawaban", "Total dan status"],
+            ["Rincian", "Uraian, jumlah, harga satuan", "Total setiap baris"],
+            ["Pelanggan", "Nama, alamat, email", "Total penawaran ke setiap pelanggan"],
+            ["Ringkasan", "Tidak ada", "Jumlah dan nilai per status, persentase yang diterima"],
+          ],
+        },
+      },
+      {
+        h2: "Cara membuat penawaran harga di Excel",
+        body: [
+          "Isi data perusahaan satu kali di sebelah kanan halaman cetak. Tambahkan pelanggan, ambil nomor berikutnya, dan tentukan masa berlaku harga, misalnya 30 hari.",
+          "Tulis satu baris per pekerjaan atau barang. 'Pemasangan, setengah hari' lebih jelas daripada 'Jasa', dan pelanggan yang paham isi baris jarang menawarnya.",
+          "Pilih nomor di Penawaran siap cetak, tambahkan syarat pembayaran dan uang muka, lalu simpan sebagai PDF. Kirim PDF-nya, jangan file Excel, supaya angkanya tidak bisa diubah.",
+        ],
+      },
+      {
+        h2: "Menindaklanjuti tanpa mengganggu",
+        body: [
+          "Statusnya berubah sendiri: Terkirim, lalu Perlu ditindaklanjuti setelah tujuh hari, lalu Kedaluwarsa. Saat pelanggan menjawab, pilih Diterima atau Ditolak.",
+          "Telepon atau kirim pesan pribadi. Ajukan satu pertanyaan terbuka, misalnya 'Apa yang masih perlu dipertimbangkan?'. Harga terlalu tinggi, jadwal tidak cocok, dan rincian yang kurang jelas butuh jawaban yang berbeda.",
+          "Catat alasan setiap penolakan. Setelah dua puluh penawaran, polanya terlihat, dan sering kali bukan soal harga.",
+        ],
+      },
+      {
+        h2: "Kapan butuh alat khusus",
+        body: [
+          "File ini cukup untuk satu orang dengan beberapa penawaran per minggu. Tidak cukup lagi kalau beberapa sales memakai harga berbeda, pelanggan ingin menyetujui secara online, atau penawaran yang disetujui harus diketik ulang menjadi pesanan dan invoice.",
+          "Bandingkan dulu aplikasi penawaran dan CRM yang sudah ada. Kalau aturan harga Anda tidak cocok dengan semuanya, baca halaman kami tentang CRM custom.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Apa saja isi surat penawaran harga?", a: "Nomor, tanggal, data Anda dan pelanggan, rincian barang atau jasa, harga satuan, PPN, total, masa berlaku, syarat pembayaran, dan tempat tanda tangan." },
+      { q: "Apa bedanya penawaran dan estimasi?", a: "Penawaran adalah harga tetap untuk pekerjaan yang jelas. Estimasi adalah perkiraan yang masih bisa berubah. Tulis dengan jelas mana yang Anda kirim." },
+      { q: "Bagaimana memberi nomor penawaran?", a: "Pakai urutan sederhana tanpa duplikat, misalnya PH-2027-001. Jangan mengubahnya setelah dikirim karena nomor itu menghubungkan semua sheet." },
+      { q: "Berapa baris dalam satu penawaran?", a: "Halaman cetak menampilkan 20 baris. Kalau lebih, gabungkan barang kecil atau buat dua penawaran." },
+    ],
+  },
+
+  "timesheet-template": {
+    navLabel: "Template timesheet",
+    seoTitle: "Template timesheet karyawan Excel gratis · PRIONATION",
+    metaDescription:
+      "Template timesheet karyawan Excel gratis: jam mulai, selesai, dan istirahat, dengan total jam per orang, per bulan, dan per proyek. Tanpa daftar.",
+    badge: "Template · Jam kerja",
+    tldr: "File gratis ini mencatat jam kerja dan menjumlahkannya dengan tiga cara: per orang, per bulan, dan per proyek. Isi jam mulai, selesai, dan istirahat; hitungannya otomatis, juga lewat tengah malam. Proyek menjadi oranye saat 80% jam rencana terpakai. Muat 2.500 baris untuk 40 orang.",
+    h1: "Template timesheet Excel gratis: jam kerja per karyawan, bulan, dan proyek",
+    intro: ["Jam kerja yang ditulis hari Jumat dari ingatan biasanya sudah salah. Timesheet yang baik cukup singkat untuk diisi hari itu juga, dan memberi Anda informasi yang berguna."],
+    sections: [
+      {
+        h2: "Isi template timesheet",
+        body: [
+          "Satu sheet untuk diisi setiap hari, tiga sheet yang menjumlahkan.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["Jam kerja", "Tanggal, nama, proyek, mulai, selesai, istirahat", "Jam di setiap baris"],
+            ["Proyek", "Nama proyek dan jam rencana", "Jam terpakai, sisa, dan persentase"],
+            ["Karyawan", "Nama dan biaya per jam", "Total jam dan biaya"],
+            ["Bulanan", "Tahun", "Jam setiap orang per bulan"],
+          ],
+        },
+      },
+      {
+        h2: "Cara mengisinya",
+        body: [
+          "Mulai dari daftar karyawan dan proyek. Setelah itu nama dipilih dari daftar, jadi 'Toko Melati' dan 'Tk Melati' tidak menjadi dua proyek berbeda.",
+          "Tulis satu baris per periode kerja. Orang yang pindah proyek setelah makan siang mendapat dua baris. Kerja dari 20:00 sampai 02:00 dengan istirahat 30 menit dihitung 5,5 jam.",
+          "Buat proyek bernama 'Kantor' untuk membuat penawaran, perjalanan, dan beres-beres. Tanpa itu, jam yang tidak ditagih tidak terlihat, padahal sering kali itulah penyebab bulan yang sibuk tidak menghasilkan.",
+        ],
+      },
+      {
+        h2: "Yang bisa dibaca dari totalnya",
+        body: [
+          "Di contoh, Toko Melati sudah memakai 16 dari 40 jam rencana. Kalau pekerjaannya sudah setengah jadi, semuanya baik. Kalau baru seperempat, bicarakan dengan pelanggan sekarang, bukan di akhir.",
+          "Isi biaya per jam yang sebenarnya di sheet Karyawan: gaji ditambah tunjangan dan iuran yang Anda bayar, dibagi jam kerja sebulan. File akan menunjukkan total biaya jam setiap orang.",
+          "Setiap awal bulan, baca sheet Bulanan dengan satu pertanyaan: siapa yang bekerja jauh lebih banyak dari yang lain, dan kenapa?",
+        ],
+      },
+      {
+        h2: "Batas timesheet di Excel",
+        body: [
+          "File ini tidak menghitung upah lembur, hari libur, atau aturan istirahat, dan baris lama masih bisa diubah. Cek catatan apa yang wajib disimpan perusahaan menurut aturan ketenagakerjaan.",
+          "Kalau tim bekerja di beberapa lokasi, sering lupa mengisi, atau perlu absen dari HP, aplikasi absensi lebih cocok. Kalau jam kerja harus terhubung ke jadwal, proyek, dan invoice, pertimbangkan sistem yang dibangun mengikuti alur itu.",
+          "Kalau Anda juga perlu biaya material, subkontraktor, dan margin per proyek, pakai template laporan proyek Excel kami.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Bagaimana menghitung jam kerja di Excel?", a: "Kurangi jam selesai dengan jam mulai, kalikan 24, lalu kurangi istirahat. Kalau lewat tengah malam, tambahkan satu hari ke jam selesai. Template ini melakukan keduanya." },
+      { q: "Apa bedanya timesheet dan absensi?", a: "Absensi mencatat hadir atau tidak. Timesheet mencatat berapa jam dipakai dan untuk pekerjaan apa." },
+      { q: "Bisa untuk menghitung gaji?", a: "Bisa sebagai dasar: file ini memberi jam per orang per bulan. Tarif, lembur, dan potongan tetap Anda hitung sendiri." },
+      { q: "Bagaimana memulai tahun baru?", a: "Simpan salinan, hapus baris di Jam kerja, dan ganti tahun di sheet Bulanan. Daftar karyawan dan proyek tetap ada." },
+    ],
+  },
+
+  "job-cost-tracker-template": {
+    navLabel: "Template laporan proyek",
+    seoTitle: "Template laporan proyek Excel gratis + jadwal · PRIONATION",
+    metaDescription:
+      "Template laporan proyek Excel gratis: anggaran biaya, biaya terpakai, progres, perkiraan margin, dan jadwal pekerjaan per minggu untuk kontraktor.",
+    badge: "Template · Proyek",
+    tldr: "File gratis ini mengikuti setiap proyek dari nilai kontrak sampai margin akhir. Anda mencatat biaya dan progres; file memperkirakan biaya akhir dan memberi peringatan sebelum anggaran habis, bukan sesudahnya. Jadwal menggambar pekerjaan per minggu. Muat 60 proyek, 1.500 biaya, dan 400 pekerjaan.",
+    h1: "Template laporan proyek Excel gratis: anggaran, progres, margin, dan jadwal",
+    intro: ["Banyak usaha baru tahu proyeknya untung atau rugi setelah pembayaran terakhir. Saat itu tidak ada yang bisa diubah. File ini bertanya saat proyek masih berjalan: dengan laju seperti ini, berapa biaya akhirnya?"],
+    sections: [
+      {
+        h2: "Isi template laporan proyek",
+        body: [
+          "Empat sheet yang terhubung lewat kode proyek.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["Proyek", "Kode, pelanggan, nilai kontrak, anggaran biaya", "Terpakai, progres, perkiraan biaya akhir, margin, status"],
+            ["Biaya", "Tanggal, proyek, kategori, pemasok, jumlah", "Tidak ada: ini catatan Anda"],
+            ["Pekerjaan", "Pekerjaan, siapa, mulai, hari kerja, progres", "Tanggal selesai, hari tercapai, status"],
+            ["Jadwal", "Hari Senin pertama", "Satu batang per pekerjaan selama 20 minggu"],
+          ],
+        },
+      },
+      {
+        h2: "Angka yang memberi peringatan lebih awal",
+        body: [
+          "Lihat contohnya. Renovasi toko dianggarkan Rp 95 juta dan baru terpakai Rp 64 juta, jadi terlihat aman. Tetapi pekerjaannya baru 65% selesai. Dengan laju ini biayanya akan menjadi 64 ÷ 0,65, sekitar Rp 98,5 juta: lewat anggaran, dan masih ada waktu untuk bertindak.",
+          "Statusnya menulis 'Akan lewat' berwarna oranye jauh sebelum 'Lewat anggaran' berwarna merah.",
+          "Ini lampu peringatan, bukan ramalan yang pasti. Material yang dibeli di hari pertama membuat minggu-minggu awal terlihat lebih buruk.",
+        ],
+      },
+      {
+        h2: "Memulai proyek pertama",
+        body: [
+          "Mulai dari proyek yang sedang berjalan. Isi nilai kontrak sebelum PPN dan anggaran biaya, termasuk tenaga kerja. Kalau Anda punya RAB, pakai totalnya sebagai anggaran.",
+          "Bagi menjadi lima sampai sepuluh pekerjaan. Untuk setiap pekerjaan, isi tanggal mulai dan jumlah hari kerja. Tanggal selesai melewati Sabtu dan Minggu, tetapi tidak melewati hari libur nasional.",
+          "Setiap Jumat, masukkan nota minggu itu, upah harian, dan progres setiap pekerjaan. Lima belas menit cukup kalau rutin.",
+        ],
+      },
+      {
+        h2: "Kapan perlu lebih dari Excel",
+        body: [
+          "Satu orang bisa mengelola beberapa proyek di file ini. Menjadi sulit saat tukang perlu melihat jadwal di HP, belanja dilakukan di lapangan, atau jam yang sama diketik untuk jadwal, upah, dan tagihan.",
+          "Coba dulu aplikasi manajemen proyek yang sudah ada. Kalau cara kerja Anda tidak cocok, lihat apa yang bisa dilakukan sistem penjadwalan yang dibangun untuk perusahaan Anda.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Apa bedanya dengan RAB?", a: "RAB adalah rencana biaya sebelum proyek dimulai. File ini membandingkan rencana itu dengan biaya nyata selama proyek berjalan." },
+      { q: "Apakah ada kurva S?", a: "Tidak. Progres dihitung per proyek dari jumlah hari pekerjaan. Jadwal menampilkan batang per minggu, bukan kurva." },
+      { q: "Apakah jam kerja saya sendiri dihitung?", a: "Sebaiknya ya, seharga upah orang yang akan menggantikan Anda. Tanpa itu, proyek bisa terlihat untung hanya karena Anda bekerja gratis." },
+      { q: "Bisa untuk proyek selain bangunan?", a: "Bisa. Ganti nama kategori biaya. File ini cocok untuk acara, instalasi, perbaikan, desain, atau proyek IT." },
+    ],
+  },
+
+  "maintenance-log-template": {
+    navLabel: "Template jadwal maintenance",
+    seoTitle: "Template jadwal maintenance Excel gratis · PRIONATION",
+    metaDescription:
+      "Template jadwal maintenance mesin dan kendaraan Excel gratis: servis berikutnya menurut tanggal atau km, status terlambat, riwayat, dan biaya per alat.",
+    badge: "Template · Perawatan",
+    tldr: "File gratis ini memberi tahu mesin atau kendaraan mana yang perlu diservis berikutnya. Catat setiap servis dengan tanggal dan angka meterannya. File menghitung tanggal berikutnya, sisa jarak, dan biaya tahun ini. Muat 150 alat dan 1.500 catatan.",
+    h1: "Template jadwal maintenance mesin dan kendaraan Excel gratis",
+    intro: ["Mesin jarang rusak di waktu yang tepat. Catatan sederhana tidak mencegah semua kerusakan, tetapi mencegah yang terjadi karena servisnya terlupa."],
+    sections: [
+      {
+        h2: "Isi template maintenance",
+        body: [
+          "Dua sheet: apa yang Anda miliki, dan apa yang sudah dikerjakan.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["Alat", "Kode, nama, lokasi, servis setiap berapa hari atau km", "Servis terakhir dan berikutnya, sisa jarak, status, biaya tahun ini"],
+            ["Catatan", "Tanggal, kode, jenis, angka meteran, pekerjaan, biaya", "Tidak ada: ini riwayat Anda"],
+          ],
+        },
+      },
+      {
+        h2: "Cara servis berikutnya dihitung",
+        body: [
+          "Tanggal berikutnya adalah servis terakhir ditambah jarak hari yang Anda isi. Untuk kendaraan dan mesin yang punya meteran, file juga memakai kilometer atau jam pakai. Yang tercapai lebih dulu menentukan statusnya.",
+          "Di contoh, mobil pikap diservis pada 9 Maret di 48.200 km, dengan servis setiap 10.000 km atau 180 hari. Catatan perbaikan terakhir menulis 56.900 km, jadi sisanya 1.300 km. Tetapi 180 harinya sudah lewat sejak September, sehingga statusnya Terlambat.",
+          "Oranye berarti servis dalam 30 hari, atau sisa jarak kurang dari 10%. Merah berarti terlambat.",
+        ],
+      },
+      {
+        h2: "Menyiapkannya dalam satu sore",
+        body: [
+          "Berkeliling dengan HP dan foto setiap pelat nama mesin. Beri kode pendek seperti V-01 atau M-02, lalu tulis di alatnya dengan spidol.",
+          "Ambil jarak servis dari buku manual. Kalau hilang, biasanya ada di situs mereknya. Tambahkan juga AC, genset, dan APAR dengan jadwalnya sendiri. Untuk uji KIR kendaraan, buat baris terpisah.",
+          "Catat setiap kunjungan teknisi, termasuk perbaikan kecil. Setelah setahun, kolom biaya menunjukkan mesin mana yang lebih baik diganti.",
+        ],
+      },
+      {
+        h2: "Kapan Excel tidak cukup lagi",
+        body: [
+          "Catatan di Excel bergantung pada orang yang membukanya. File tidak mengirim pesan saat tanggalnya tiba, dan teknisi di lapangan sulit menambahkan foto.",
+          "Kalau Anda merawat alat milik pelanggan atau punya beberapa teknisi, lihat aplikasi maintenance. Kalau suku cadang, stok, dan kunjungan harus terhubung, baca halaman kami tentang sistem inventory custom.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Apa saja yang dicatat dalam maintenance?", a: "Tanggal, alat, jenis pekerjaan, apa yang dikerjakan, siapa, biaya, dan angka meteran kalau ada. Tambahkan jam berhenti kalau kerusakan menghentikan produksi." },
+      { q: "Bisa untuk kendaraan operasional?", a: "Bisa, untuk armada kecil. Satu baris per kendaraan, dan catat kilometer setiap isi bensin atau perbaikan." },
+      { q: "Apa itu preventive maintenance?", a: "Servis pada jarak waktu yang direncanakan, sebelum rusak. Menunggu sampai rusak sering lebih mahal karena pekerjaan lain ikut berhenti." },
+      { q: "Apakah file ini mengirim pengingat?", a: "Tidak. Excel tidak bisa melakukannya sendiri. Pasang pengingat mingguan di kalender HP untuk membuka file dan mengurutkan menurut status." },
+    ],
+  },
+
+  "cash-flow-forecast-template": {
+    navLabel: "Template cash flow",
+    seoTitle: "Template cash flow Excel gratis: proyeksi 12 bulan · PRIONATION",
+    metaDescription:
+      "Template cash flow Excel gratis untuk 12 bulan: memperhitungkan pelanggan yang telat bayar, saldo terendah, bulan rawan, dan tes penjualan turun.",
+    badge: "Template · Arus kas",
+    tldr: "File gratis ini menunjukkan berapa uang yang tersisa di akhir setiap bulan selama dua belas bulan ke depan. Pelanggan yang telat bayar ikut dihitung, bulan yang kekurangan uang diberi tanda, dan hitungan diulang dengan penjualan lebih rendah. Anda bisa bertindak sebelum uangnya habis.",
+    h1: "Template cash flow Excel gratis: proyeksi arus kas 12 bulan",
+    intro: ["Usaha yang untung tetap bisa kehabisan uang. Itu terjadi saat pelanggan membayar 60 hari kemudian sedangkan gaji keluar setiap bulan. Proyeksi cash flow menunjukkan lubangnya selagi masih bisa diatasi."],
+    sections: [
+      {
+        h2: "Isi template cash flow",
+        body: [
+          "Dua sheet: asumsi Anda dan dua belas bulan.",
+        ],
+        table: {
+          head: ["Sheet", "Yang Anda isi", "Yang dihitung otomatis"],
+          rows: [
+            ["Pengaturan", "Bulan pertama, saldo bank, kecepatan pelanggan membayar, saldo minimum", "Saldo terendah setahun, bulannya, dan dana yang perlu dicari"],
+            ["Proyeksi", "Penjualan, uang masuk lain, sepuluh jenis biaya", "Uang diterima, total masuk dan keluar, saldo, peringatan"],
+          ],
+        },
+      },
+      {
+        h2: "Cara membuat proyeksi cash flow",
+        body: [
+          "Mulai dari saldo bank pada tanggal 1. Lalu lihat invoice tahun lalu: berapa persen dibayar di bulan yang sama, sebulan kemudian, dua bulan kemudian? Isi persentasenya di Pengaturan.",
+          "Isi penjualan di bulan penagihan. File memindahkan uangnya ke bulan saat diterima.",
+          "Isi biaya di bulan uang benar-benar keluar. Sewa setahun masuk di satu bulan, THR di bulan pembayarannya, dan cicilan pinjaman dihitung penuh termasuk pokoknya.",
+        ],
+      },
+      {
+        h2: "Membaca hasilnya",
+        body: [
+          "Di contoh, tahun dimulai dengan Rp 90 juta di bank dan saldo minimum Rp 50 juta. Saldo aman sampai April, lalu turun ke Rp 37,5 juta di bulan Mei saat ada pembelian alat. Menunda pembelian itu beberapa bulan, atau mencicilnya, sudah menyelesaikan masalah.",
+          "Baris terakhir mengulang satu tahun dengan penjualan 20% lebih rendah dan biaya yang sama. Di contoh, saldonya minus mulai Maret. Tentu Anda akan mengurangi biaya, tetapi baris ini menunjukkan berapa lama waktu Anda untuk bertindak.",
+          "Dana yang perlu dicari di Pengaturan adalah angka untuk dibicarakan dengan bank atau pemodal, sebelum Anda membutuhkannya.",
+        ],
+      },
+      {
+        h2: "Menjaganya tetap berguna",
+        body: [
+          "Sebulan sekali, ganti proyeksi dengan angka nyata dan periksa lagi tiga bulan berikutnya. Sepuluh menit sebulan lebih berharga daripada file sempurna yang dibuat sekali saja.",
+          "Kalau mengumpulkan angkanya lebih lama daripada membacanya, masalahnya bukan lagi template. Invoice, pesanan, dan pembayaran ada di tempat berbeda, dan menghubungkannya menghemat waktu setiap bulan.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Apa bedanya laba dan cash flow?", a: "Laba membandingkan penjualan dan biaya, kapan pun dibayar. Cash flow mengikuti uang yang masuk dan keluar. Usaha bisa untung tetapi tidak mampu membayar gaji." },
+      { q: "Apa bedanya dengan buku kas?", a: "Buku kas mencatat yang sudah terjadi. Cash flow ini memperkirakan yang akan terjadi. Pakai buku kas untuk mengisi angka nyatanya." },
+      { q: "Berapa bulan ke depan yang ideal?", a: "Dua belas bulan untuk gambaran besar, tiga bulan untuk rincian. Lebih jauh dari itu, tebakan lebih banyak daripada fakta." },
+      { q: "Apakah PPN dihitung?", a: "Ya. Isi jumlah termasuk PPN karena itulah uang yang bergerak, lalu isi PPN yang disetor sebagai biaya tersendiri." },
     ],
   },
 };

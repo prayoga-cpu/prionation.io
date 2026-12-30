@@ -23,13 +23,19 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Templates (free Excel files)
 
-- [All templates](https://www.prionation.io/en/templates): Six free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
+- [All templates](https://www.prionation.io/en/templates): Twelve free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
 - [Free Excel inventory template with stock in, stock out and reorder alerts](https://www.prionation.io/en/templates/stock-inventory-template): Download a free Excel inventory template with formulas. Record stock in and out, see the quantity left for each item, and what to reorder. No email needed.
 - [Free Excel CRM template: customer list, status and follow-up reminders](https://www.prionation.io/en/templates/customer-list-template): A free Excel CRM template for a small team: customer list, status, next step with its date, and a log of every call and email. Download it without giving an email.
 - [Free Excel invoice tracker: what is paid, what is due and what is late](https://www.prionation.io/en/templates/invoice-tracker-template): Free Excel invoice tracker with formulas: due dates, part payments, balance still due and days late, plus a summary of who owes you what. No email needed.
 - [Free Excel order tracker with statuses, promised dates and late alerts](https://www.prionation.io/en/templates/order-tracker-template): Track customer orders in a free Excel template: status, total, promised date, days left and an alert when an order runs late. Monthly summary included.
 - [Free Excel staff roster template: four weeks, with hours counted for you](https://www.prionation.io/en/templates/staff-roster-template): Free Excel staff roster template for 30 people and 4 weeks. Type start and finish times: hours, breaks, contract difference and cost are calculated for you.
 - [Free Excel cash book template: income, expenses and a running balance](https://www.prionation.io/en/templates/cash-book-template): Free Excel cash book template with formulas: running balance, totals by month and by category. For income and expenses in a small business. No email needed.
+- [Free Excel purchase order template that also tracks deliveries](https://www.prionation.io/en/templates/purchase-order-template): Free Excel purchase order template: a page to print or save as PDF, a list of suppliers, and a register that shows late and part-received orders. No email.
+- [Free Excel quote template that tells you who to follow up](https://www.prionation.io/en/templates/quote-template): Free Excel quote template: a quote to print or save as PDF, tax and total worked out, plus a list that tells you which customers to follow up. No email.
+- [Free Excel timesheet template: hours by person, month and project](https://www.prionation.io/en/templates/timesheet-template): Free Excel timesheet template: start, end and break, hours worked out for you, totals by employee, by month and by project against the hours you planned.
+- [Free Excel job costing template: budget, progress and margin per job](https://www.prionation.io/en/templates/job-cost-tracker-template): Free Excel job costing and project tracker template: planned cost, money spent, progress, expected margin and a weekly schedule of tasks for each job.
+- [Free Excel maintenance log for equipment and vehicles](https://www.prionation.io/en/templates/maintenance-log-template): Free Excel maintenance log template for equipment and vehicles: next service by date or by km, overdue alerts, repair history and cost per machine.
+- [Free Excel cash flow forecast template for the next 12 months](https://www.prionation.io/en/templates/cash-flow-forecast-template): Free Excel cash flow forecast template for 12 months: late-paying customers included, lowest balance, alert months, and a test with lower sales.
 
 ## Showcases (case studies)
 
