@@ -102,6 +102,7 @@ export const templatesEn: SectionContent = {
           "Move on when several salespeople need the file at once, when nobody writes the calls down because it takes too long, or when the quote, the job and the invoice live in three other files.",
           "A ready-made CRM is usually the next step. If your sale leads straight into a job, a delivery or a stock movement, read what a custom CRM costs and when it makes sense.",
           "When someone on the list asks for a price, our free quote template prints the offer and shows you when to follow up.",
+          "To follow amounts and compare sales with a target, use our free sales tracker.",
         ],
       },
     ],
@@ -155,6 +156,7 @@ export const templatesEn: SectionContent = {
         body: [
           "It does not create invoices, and it does not replace your accounting software. In several European countries, invoices between businesses are moving to official electronic formats, so check the e-invoicing deadlines for 2027 before you choose a tool.",
           "If customers keep asking 'did you get my payment?' or 'can you resend the invoice?', the missing piece is not a better spreadsheet. It is a place where they can look themselves, such as a custom client portal.",
+          "If you still need to make the invoice itself, our free invoice template prints it and keeps the same kind of register.",
         ],
       },
     ],
@@ -207,6 +209,7 @@ export const templatesEn: SectionContent = {
         body: [
           "The file is too small when orders are copied into it from emails or a website, when the workshop prints it because they cannot open it, or when customers call to ask where their order is.",
           "Those are three different problems with one cause: the order lives in several places. A system where the order is entered once, and where the customer can check it in a custom client portal, removes the copying and most of the calls.",
+          "When an order leaves, print a free delivery note template for the customer to sign.",
         ],
       },
     ],
@@ -261,6 +264,7 @@ export const templatesEn: SectionContent = {
           "The file does not know the law. It will not warn you about rest between two shifts, the weekly maximum or overtime rates. Check those against your own rules before you publish.",
           "Change tool when swaps happen by message and never reach the file, when people work in several places, or when hours are typed again for payroll. Ready-made roster apps cover most cases. Custom scheduling software makes sense when jobs, vehicles or qualifications decide who can work where.",
           "The roster says what was planned. To record the hours actually worked, use our free timesheet template.",
+          "Before you publish the roster, check who is off with our free leave tracker.",
         ],
       },
     ],
@@ -315,6 +319,7 @@ export const templatesEn: SectionContent = {
           "An Excel file can be changed without a trace, so it may not be accepted as an official record. Rules differ from one country to another: ask your accountant what you must keep, and in which form.",
           "It also knows nothing about your margin on each product. When you need to see sales, stock and cost together, the cash book is the wrong tool, and a till linked to stock is the right one. Our guide to software for a café or restaurant explains how these fit together.",
           "The cash book shows what has happened. To see the next twelve months, use our free cash flow forecast template.",
+          "When staff pay with their own money, collect the receipts in our free expense report template rather than in the cash book.",
         ],
       },
     ],
@@ -547,6 +552,7 @@ export const templatesEn: SectionContent = {
         body: [
           "One person can run a handful of jobs in this file. It gets harder when crews need the schedule on their phones, when purchases are made on site, or when the same hours are typed for the schedule, for payroll and for the invoice.",
           "Try a ready-made job management app first. If your work does not fit one, see what a scheduling system built for your company would do and what it costs.",
+          "If one task must wait for another, our free Gantt chart template links them and moves the dates for you.",
         ],
       },
     ],
@@ -602,6 +608,7 @@ export const templatesEn: SectionContent = {
         body: [
           "A log in Excel depends on somebody opening it. It does not send a message when a date arrives, and a technician on site cannot easily add a photo.",
           "If you look after customers' equipment, or have several technicians, look at maintenance software. If parts, stock and visits must work together, read our page on custom inventory systems.",
+          "To know what each machine cost and who has it, keep our free asset register next to this log.",
         ],
       },
     ],
@@ -657,6 +664,7 @@ export const templatesEn: SectionContent = {
         body: [
           "Once a month, replace the forecast with the real figures and look at the next three months again. Ten minutes a month is worth more than a perfect file made once.",
           "If collecting the numbers takes longer than reading them, the problem is no longer the template. Invoices, orders and payments sit in different places, and connecting them saves the time every month.",
+          "Planning to borrow? Our free loan amortization schedule gives the monthly payment to enter here, and our free break-even template shows the sales you need to carry it.",
         ],
       },
     ],
@@ -665,6 +673,514 @@ export const templatesEn: SectionContent = {
       { q: "How far ahead should I forecast?", a: "Twelve months for the overall picture, three months in detail. Beyond that, guesses weigh more than facts." },
       { q: "Should amounts include tax?", a: "Yes. Your customers pay you with tax and you pay suppliers with tax. Then add the VAT or GST payment as its own cost." },
       { q: "Can I show this to a bank?", a: "Yes, and it helps. Add a page that explains your assumptions: how you estimated sales, and why customers pay when they do." },
+    ],
+  },
+
+  // batch 3.35.0
+  "invoice-template": {
+    navLabel: "Invoice template",
+    seoTitle: "Free Excel invoice template that tracks who has paid · PRIONATION",
+    metaDescription:
+      "Free Excel invoice template: choose a number, print or save the invoice as PDF, and see at a glance what is paid, part paid or overdue. No email needed.",
+    badge: "Template · Invoicing",
+    tldr: "This free workbook makes your invoices and remembers them. Write the lines once, choose the invoice number, and the page to print fills in with tax, total and what is left to pay. The register marks each invoice paid, part paid or overdue. It holds 300 invoices and 1,200 lines.",
+    h1: "Free Excel invoice template with a register of who has paid",
+    intro: ["Most free invoice templates are one page that you overwrite every time. After a few months you have forty files and no idea who still owes you money. Here, every invoice stays in one list."],
+    sections: [
+      {
+        h2: "What is in the invoice template",
+        body: [
+          "Four working sheets, connected by the invoice number.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Invoice to print", "The invoice number, your bank details", "Customer, up to 20 lines, tax, total, left to pay"],
+            ["Invoices", "Number, customer, dates, tax rate, money received", "Totals and status"],
+            ["Lines", "Description, quantity, unit price", "The total of each line"],
+            ["Customers", "Name, address, email", "What you have invoiced to each one"],
+          ],
+        },
+      },
+      {
+        h2: "How to make an invoice in Excel",
+        body: [
+          "Type your company details once, on the right of the page to print. Add the customer, then give the invoice the next number in your series, with its date and due date.",
+          "Write one line per product or job. Open Invoice to print, choose the number in cell B4 and save the page as PDF. Send the PDF, not the Excel file.",
+          "Numbers must follow each other without gaps. If you make a mistake on an invoice you have already sent, do not edit it: issue a credit note, which is an invoice with a negative quantity.",
+        ],
+      },
+      {
+        h2: "Knowing who owes you money",
+        body: [
+          "When a payment arrives, add it to Paid so far. In the example, invoice INV-003 is worth 693 and 300 has come in, so it reads Part paid. INV-002 went past its due date and turned red.",
+          "Look at the list every Monday and write to the red lines first. A short, polite message in the first week works better than a stern one after two months.",
+          "If chasing payments is your main worry and you already invoice from another tool, our invoice tracker template does only that part.",
+        ],
+      },
+      {
+        h2: "When Excel is not the right tool for invoices",
+        body: [
+          "Check your country's rules first. A growing number of countries require e-invoices sent through an approved system, and a PDF made in Excel does not count as one. Our guide to e-invoicing in 2027 covers France and Germany.",
+          "Even where a PDF is accepted, invoicing software is safer once you send more than a few invoices a week: it locks the numbers, sends reminders and passes the figures to your accountant. Many cost little. A custom system makes sense only when invoices must come out of your own orders or jobs.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What must an invoice include?", a: "Usually the word invoice, a unique number, the date, both companies' names and addresses, what was sold with quantity and price, the tax rate and amount, the total and the due date. Tax numbers and other wording depend on your country." },
+      { q: "Can I send an invoice without tax?", a: "Only if your business or that sale is exempt. Type 0% as the tax rate and add the sentence your tax office asks for in the notes at the bottom." },
+      { q: "Does it number invoices automatically?", a: "No. You type the next number yourself, so the series stays under your control. Keep one series per year, such as 2027-001." },
+      { q: "Can I use it in Google Sheets?", a: "Yes. Upload it to Google Drive and open it with Google Sheets. Use File, then Download, then PDF to save an invoice." },
+    ],
+  },
+
+  "delivery-note-template": {
+    navLabel: "Delivery note template",
+    seoTitle: "Free Excel delivery note template you can print · PRIONATION",
+    metaDescription:
+      "Free Excel delivery note template: print it for signature, compare what was ordered with what was sent, and see which notes never came back signed.",
+    badge: "Template · Deliveries",
+    tldr: "This free workbook prints delivery notes and keeps a record of them. Type the quantity ordered and the quantity loaded; the note shows what is still to come. When the signed copy returns, type the date. Notes that nobody signed stay orange. It holds 300 deliveries and 1,200 lines.",
+    h1: "Free Excel delivery note template, with a list of what is still to deliver",
+    intro: ["A delivery note has one job: to prove what arrived, and when. It only works if it is signed, and if somebody can find it six weeks later when the customer disputes the invoice."],
+    sections: [
+      {
+        h2: "What is in the delivery note template",
+        body: [
+          "Four working sheets that share the delivery number.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Note to print", "The delivery number", "Customer, address, items sent and still to come"],
+            ["Deliveries", "Number, customer, date, order number, parcels, date signed", "Quantities and status"],
+            ["Lines", "Item, quantity ordered, quantity sent", "What is still to deliver"],
+            ["Customers", "Name, address, email", "Items delivered to each one"],
+          ],
+        },
+      },
+      {
+        h2: "How to prepare a delivery note",
+        body: [
+          "Create the note while you load the van, not from the order. Type the quantity ordered and the quantity you really put in. If they differ, the page says so before the customer does.",
+          "Print two copies. One stays with the customer; the other comes back with a name, a date and a signature.",
+          "Prices do not belong on a delivery note. The person who signs is often not the person who buys.",
+        ],
+      },
+      {
+        h2: "What to do with the signed copy",
+        body: [
+          "Type the date in Signed on and photograph the paper the same day. Name the photo with the delivery number, so you can find it in seconds.",
+          "In the example, note DN-002 was ordered as two shelves and one was sent. It reads Delivered, items missing, and stays red until you send the rest.",
+          "If the customer writes that a box was damaged, copy the remark into your records and answer the same day. Many contracts and transport rules give only a few days to complain.",
+        ],
+      },
+      {
+        h2: "When paper notes slow you down",
+        body: [
+          "Paper is fine for a few deliveries a day. It gets heavy with several drivers, when the office waits for the evening to know what was delivered, or when invoices leave late because a note is missing.",
+          "Delivery apps let the customer sign on a phone and send the proof at once. If delivery must also update your stock and your orders, read our page on custom inventory systems, which compares ready-made apps first.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "Is a delivery note the same as an invoice?", a: "No. The delivery note lists what was handed over and is signed on arrival. The invoice asks for payment. The same order number on both makes them easy to match." },
+      { q: "Is a delivery note required by law?", a: "It depends on the country and the goods. Even where nothing requires it, it is your best evidence if a customer says something never arrived." },
+      { q: "What should a delivery note include?", a: "A number, the date, both addresses, the order number, each item with its quantity, the number of parcels, and room for remarks, a name and a signature." },
+      { q: "What is the difference with a packing slip?", a: "A packing slip sits in the box and helps the customer check the contents. A delivery note is usually signed and returned to the seller. The same page can serve for both." },
+    ],
+  },
+
+  "expense-report-template": {
+    navLabel: "Expense report template",
+    seoTitle: "Free Excel expense report template with mileage · PRIONATION",
+    metaDescription:
+      "Free Excel expense report template: receipts, tax and mileage in one file, totals by category for any person and period, ready to print, sign and pay back.",
+    badge: "Template · Expenses",
+    tldr: "This free workbook collects your team's expenses and turns them into a report to sign. Each receipt is one line; tax and net amount are worked out for you. Choose a name and two dates, and the report adds up every category, the mileage and what is still to pay back. It holds 1,000 receipts and 500 trips.",
+    h1: "Free Excel expense report template: receipts, tax and mileage",
+    intro: ["Expense claims go wrong for boring reasons: a lost receipt, a trip nobody wrote down, an amount paid back twice. This file is built around those three."],
+    sections: [
+      {
+        h2: "What is in the expense report template",
+        body: [
+          "Two sheets to fill in, one page to print, and one list of settings.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Expenses", "Date, name, category, reason, amount, tax rate", "Tax and amount before tax"],
+            ["Mileage", "Date, name, trip, distance", "The amount at that person's rate"],
+            ["Report to print", "A name and two dates", "Totals by category, mileage, and what to pay back"],
+            ["Lists", "People, categories, mileage rate", "Nothing: it feeds the menus"],
+          ],
+        },
+      },
+      {
+        h2: "How to fill in an expense report",
+        body: [
+          "Enter each receipt on the day you pay. Type the total with tax and the tax rate printed on the receipt: a restaurant bill and a train ticket often have different rates.",
+          "Write the line's receipt number on the paper itself, then photograph it. An orange cell means a number is missing.",
+          "For your own car, write the trip and why you made it. 'Client visit, office to Hill Street and back' answers the question before it is asked.",
+        ],
+      },
+      {
+        h2: "Checking and paying back",
+        body: [
+          "Choose the person and the month on Report to print. In the example, Alex spent 255.20 on receipts and drove 84 km at 0.50, so 297.20 is due.",
+          "The person signs, the manager signs, and the receipts are stapled behind. After the bank transfer, choose Yes in the Paid back column. The report then takes that amount off, so nobody is paid twice.",
+          "Mileage rates change every year and differ by country and vehicle. The rate in the file is only an example: take the current one from your tax office.",
+        ],
+      },
+      {
+        h2: "When to move on from Excel",
+        body: [
+          "The file suits a small team with a few claims a month. Expense apps read the receipt from a photo, apply your limits and send the total to accounting. They are worth the price once someone spends half a day a month retyping receipts.",
+          "Look for a ready-made app before anything else: this is a well-solved problem. Custom work is rarely needed, except to connect expenses to jobs you invoice to customers.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What counts as a business expense?", a: "Something you paid for the company's work, with proof: travel, hotels, supplies, meals with a customer. The exact limits come from your tax rules and your own company policy." },
+      { q: "How long should I keep the receipts?", a: "Several years. The period depends on your country, so ask your accountant. A clear photo is accepted in many places, but not everywhere." },
+      { q: "How do I calculate the tax in a receipt?", a: "Divide the total by one plus the rate, and subtract the result from the total. At 10%, 88 gives 80 before tax and 8 of tax. The template does it on every line." },
+      { q: "Can several people use the same file?", a: "Yes, if one person collects the receipts and fills it in. If everyone types in it, put it in Google Sheets or on a shared drive." },
+    ],
+  },
+
+  "leave-tracker-template": {
+    navLabel: "Leave tracker",
+    seoTitle: "Free Excel leave tracker 2027: requests and balances · PRIONATION",
+    metaDescription:
+      "Free Excel leave tracker template for 2027: requests, working days without holidays, days left per person and a calendar that shows who is away and when.",
+    badge: "Template · Team",
+    tldr: "This free workbook tracks your team's leave for 2027 or any other year. Each request is one line: the file counts the working days, takes off public holidays and tells you how many colleagues are already away. Balances and a four-week calendar follow. It holds 40 people and 800 requests.",
+    h1: "Free Excel leave tracker for 2027: balances, requests and calendar",
+    intro: ["The hard part of leave is not counting days. It is answering 'can I take that week?' without opening three calendars. This file puts the answer beside the request."],
+    sections: [
+      {
+        h2: "What is in the leave tracker",
+        body: [
+          "Four sheets. You mostly work on the first.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Requests", "Name, type, first and last day, your answer", "Working days, status, number of others away"],
+            ["Balances", "The year, days per person, days carried over", "Days taken, waiting and left, sick days"],
+            ["Calendar", "A Monday", "Who is away over the next four weeks"],
+            ["Holidays", "The public holidays of your country", "Nothing: they are taken off the count"],
+          ],
+        },
+      },
+      {
+        h2: "Setting it up for 2027",
+        body: [
+          "Type the public holidays first. If you skip this step, a week with a holiday costs someone a day too many.",
+          "Then list your people with the days they get in a year and what they bring over from 2026. Check your contracts: part-time staff and people who joined mid-year have a different number.",
+          "Write down your rules in one paragraph and share it: how early to ask, how many people may be away together, and until when old days can be used.",
+        ],
+      },
+      {
+        h2: "Answering a request",
+        body: [
+          "Add the request and look at Others away before you reply. In the example, Sam asks for 7 to 13 January. Alex and Priya are each away on some of those days, so the cell shows 2 in orange.",
+          "Requests without an answer stay orange. Try to reply within a week: people book flights.",
+          "The Calendar shows approved leave only. Print it on Friday and put it where the team can see it.",
+        ],
+      },
+      {
+        h2: "What the file does not do",
+        body: [
+          "It counts whole working days from Monday to Friday. Half days, weekend work and leave earned month by month need changes to the formulas. It is not legal advice either: minimum leave differs a lot from one country to the next.",
+          "Past about forty people, or with several managers approving, an HR app is easier: staff ask from their phone and the balance updates itself. If leave must fit with shifts and job sites, see our page on custom scheduling systems.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "How do I count leave days in Excel?", a: "Use the NETWORKDAYS function with the first day, the last day and a list of public holidays. It ignores Saturdays and Sundays. The template does it on every line." },
+      { q: "Can I use it after 2027?", a: "Yes. Save a copy, change the year on Balances, replace the holidays and clear the requests. Type the days left as the new carry-over." },
+      { q: "How do I handle someone who works part time?", a: "Give them the number of working days they are entitled to, and enter only the days they would have worked. Otherwise days off are counted as leave." },
+      { q: "Should colleagues see the reason for sick leave?", a: "No. Health information is private. Keep the full file for the person who manages leave and share only the calendar, which shows a square without a reason." },
+    ],
+  },
+
+  "gantt-chart-template": {
+    navLabel: "Gantt chart template",
+    seoTitle: "Free Excel Gantt chart template with linked tasks · PRIONATION",
+    metaDescription:
+      "Free Excel Gantt chart template: type tasks and working days, link each one to the task before, and see the plan by day, week or month. No macros.",
+    badge: "Template · Projects",
+    tldr: "This free workbook draws a Gantt chart from a simple list of tasks. Give each task a number of working days and the task that must finish first; the dates and the bars follow. Change one duration and everything after it moves. It holds 150 tasks and shows days, weeks or months.",
+    h1: "Free Excel Gantt chart template where linked tasks move together",
+    intro: ["Many Excel Gantt charts are coloured by hand. They look good on the first day and are wrong by the second week. In this one the bars are formulas, so the chart changes when the plan changes."],
+    sections: [
+      {
+        h2: "What is in the Gantt chart template",
+        body: [
+          "Two sheets: one to type in, one to look at.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Tasks", "Task, who, start date or previous task, working days, progress", "Start and end dates, status"],
+            ["Gantt chart", "The first day shown and the step", "A bar for each task over 24 columns"],
+          ],
+        },
+      },
+      {
+        h2: "How to build a Gantt chart in Excel",
+        body: [
+          "List the tasks in the order they happen. Ten to thirty is a good number. 'Build' is too vague to follow; 'Fit the counter' is not.",
+          "Give a date only to tasks that cannot start before it. For the others, type the number of the task that must finish first. They start on the next working day.",
+          "Estimate in working days and ask the person who will do the job. Then add a few spare days before the final date, in one place, rather than hiding some in every task.",
+        ],
+      },
+      {
+        h2: "Reading the chart",
+        body: [
+          "In the example, the materials take eight working days, so building cannot start before 31 December and the test begins on 21 January. The opening is fixed for 15 February, which leaves over two weeks to spare.",
+          "Green is done, orange is planned. A task turns red in the list when its end date has passed and it is not finished.",
+          "Change the step from 7 to 1 to see the next month day by day, or to 30 for a plan that covers two years.",
+        ],
+      },
+      {
+        h2: "Limits, and what comes next",
+        body: [
+          "Each task can wait for one other task only, and that task must be higher in the list. Weekends are skipped, public holidays are not. If those limits get in your way, a project app will serve you better than a cleverer spreadsheet.",
+          "If you repeat the same kind of project and also need costs, add our free job costing template. If the plan has to reach crews on their phones, read about custom scheduling systems.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is a Gantt chart?", a: "A chart with one line per task and time running from left to right. The bars show when each task starts and ends, and which ones overlap." },
+      { q: "Does Excel have a built-in Gantt chart?", a: "No. People usually adapt a bar chart or colour cells. This template uses formulas and colours, without macros, so it opens without a security warning." },
+      { q: "How do I show a deadline?", a: "Add a task of one working day with a typed date, such as Open the shop. It appears as a single mark on the chart." },
+      { q: "Can I use it in Google Sheets?", a: "Yes. The formulas and colours work there, and several people can update progress at the same time." },
+    ],
+  },
+
+  "asset-register-template": {
+    navLabel: "Asset register",
+    seoTitle: "Free Excel asset register template with value today · PRIONATION",
+    metaDescription:
+      "Free Excel asset register template: who has what, price paid, estimated value today, warranties about to end and objects nobody has seen for a year.",
+    badge: "Template · Equipment",
+    tldr: "This free workbook lists everything your business owns: computers, vehicles, machines, furniture and tools. It shows who has each object, what it cost, an estimate of its value today, and warns you when a warranty ends within 60 days. It holds 500 objects in 20 categories.",
+    h1: "Free Excel asset register: what you own, who has it, what it is worth",
+    intro: ["Ask who has the good drill, and three people point at each other. An asset register answers that, and it also helps with insurance, theft and the day someone leaves."],
+    sections: [
+      {
+        h2: "What is in the asset register",
+        body: [
+          "One long list and one page of totals.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Assets", "Code, object, category, who or where, date, price, years of use, warranty, last seen, state", "Loss per year, value today, alerts"],
+            ["By category", "Your categories", "Number, price paid and value today for each"],
+          ],
+        },
+      },
+      {
+        h2: "How to make an inventory of your equipment",
+        body: [
+          "Walk through the building with a phone, room by room. Photograph the nameplate or serial number, give the object a code and stick a label on it.",
+          "Set a lower limit so the list stays useful. Many small companies start at about 100, plus anything that is easy to steal or that holds data, such as phones.",
+          "Write a person's name for objects that move, and a place for those that do not. When somebody leaves, filter by their name and you have the list of things to collect.",
+        ],
+      },
+      {
+        h2: "What the value means",
+        body: [
+          "The file spreads the price evenly over the years you expect to use the object. In the example, a van bought for 18,000 and planned for five years loses 3,600 a year. After five years its value is zero, even if it still runs.",
+          "This helps you plan replacements: add up what will reach zero next year and you have a first budget.",
+          "It is not your official depreciation. Tax rules set their own periods and methods, and your accountant applies them.",
+        ],
+      },
+      {
+        h2: "When a list is no longer enough",
+        body: [
+          "The register depends on people telling you when something moves. With tools shared between crews, or hundreds of objects, scanning a code with a phone works better. Ready-made asset apps do that well.",
+          "If you also service these machines, pair this file with our free maintenance log. If equipment, stock and jobs must be tied together, look at custom inventory systems.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is an asset register?", a: "A list of the lasting things a business owns, with where they are, when they were bought and for how much. It is also called an equipment inventory or a fixed asset list." },
+      { q: "What is the difference between assets and stock?", a: "Assets stay and are used, such as a van or a laptop. Stock is bought to be sold or consumed. For stock, use our inventory template." },
+      { q: "How often should I check the list?", a: "Once a year at least, and twice for tools and electronics. Anything not seen for a year turns red in the file." },
+      { q: "What do I do when I sell something?", a: "Change its state to Sold or thrown away instead of deleting the line. The totals drop, and you keep a trace for your accountant." },
+    ],
+  },
+
+  "sales-tracker-template": {
+    navLabel: "Sales tracker",
+    seoTitle: "Free Excel sales tracker and pipeline dashboard · PRIONATION",
+    metaDescription:
+      "Free Excel sales tracker template: every open deal, its stage and next action, a dashboard of sales won against target, and results for each salesperson.",
+    badge: "Template · Sales",
+    tldr: "This free workbook follows each possible sale from first contact to signature. You type the amount, the stage and the date of the next action; the dashboard shows what is open, what was won each month against your target, and how each salesperson is doing. It holds 800 deals and 20 people.",
+    h1: "Free Excel sales tracker with a pipeline dashboard",
+    intro: ["Deals are seldom lost in the meeting. They are lost in the silence afterwards. That is why the most important column in this file is not the amount but the date of the next action."],
+    sections: [
+      {
+        h2: "What is in the sales tracker",
+        body: [
+          "One sheet to fill in, one to read, one to set up.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Deals", "Customer, salesperson, amount, stage, dates, next action", "Chance, weighted amount, alert"],
+            ["Dashboard", "The year", "Deals by stage, sales won by month, results by salesperson"],
+            ["Settings", "Stages and their chance, people, monthly target", "Nothing: it feeds the rest"],
+          ],
+        },
+      },
+      {
+        h2: "How to track sales in Excel",
+        body: [
+          "Add a line as soon as a conversation turns into a possible sale, with a rough amount. Move the stage only when something has really happened: 'Quote sent' means the customer has it.",
+          "End every call by agreeing on the next one, and type its date. A red alert means today or late. Orange means nobody has planned anything, which is worse.",
+          "When a deal closes, type the real date and choose Won or Lost. Be honest about lost ones: a pipeline full of dead deals hides the live ones.",
+        ],
+      },
+      {
+        h2: "Reading the dashboard",
+        body: [
+          "In the example, three deals worth 12,100 are open. Weighted by their chance, they are worth 5,850. That second figure is the one to plan with, because not everything will close.",
+          "The chances in Settings are only a starting point. After six months, count how many quotes you won and use your own numbers.",
+          "November reached 140% of its target, the other months nothing. With a few large deals a year, look at the quarter rather than the month.",
+        ],
+      },
+      {
+        h2: "From tracker to CRM",
+        body: [
+          "A file works while one or two people sell. It starts to hurt when two salespeople call the same customer, when emails and notes live elsewhere, or when you need to know who changed an amount.",
+          "Try a ready-made CRM next; several have free plans for small teams. If your sales process does not fit any of them, our page on custom CRM systems explains the options and what they cost.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is a sales pipeline?", a: "The list of all your open deals, sorted by how close they are to being signed. It shows whether you have enough work ahead, not only what you sold." },
+      { q: "What is a weighted amount?", a: "The amount multiplied by the chance of winning. A 6,000 deal at 70% counts as 4,200. It is useful for a whole list and meaningless for a single deal." },
+      { q: "Can I change the stages?", a: "Yes, on Settings. Rename the first four as you like. Keep Won and Lost in the last two rows, because the dashboard looks for them there." },
+      { q: "How is it different from your customer list template?", a: "The customer list follows people and companies. This one follows amounts and results. Start with the customer list if you mostly need to stay in touch." },
+    ],
+  },
+
+  "loan-amortization-template": {
+    navLabel: "Loan schedule",
+    seoTitle: "Free Excel loan amortization schedule, extra payments · PRIONATION",
+    metaDescription:
+      "Free Excel loan amortization schedule: monthly payment, interest and principal for up to 360 payments, and what an extra amount each month would save.",
+    badge: "Template · Finance",
+    tldr: "This free workbook works out the monthly payment of a loan and shows, line by line, how much goes to interest and how much repays the loan. Add an extra amount per month to see the interest saved and the new end date. It handles up to 360 monthly payments at a fixed rate.",
+    h1: "Free Excel loan amortization schedule with extra payments",
+    intro: ["Before you sign for a van or a machine, two questions matter: what will it really cost, and what happens if I can pay a little more? This file answers both in a minute."],
+    sections: [
+      {
+        h2: "What is in the loan template",
+        body: [
+          "Two sheets. You only type in the first.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Loan", "Amount, yearly rate, number of payments, first date, extra per month", "Monthly payment, total interest, interest saved, last payment date"],
+            ["Schedule", "Nothing", "Payment, interest, loan repaid and amount owed, month by month"],
+          ],
+        },
+      },
+      {
+        h2: "How to read an amortization schedule",
+        body: [
+          "In the example, 30,000 is borrowed over 60 months at 7.5% a year. The payment is 601.14 a month, before any extra. In the first month 187.50 of it is interest and the rest repays the loan.",
+          "The interest share shrinks every month, because it is calculated on what you still owe. That is why repaying early saves most at the start.",
+          "The last payment is slightly different from the others: it settles the rounding of all the previous ones.",
+        ],
+      },
+      {
+        h2: "What paying extra changes",
+        body: [
+          "Paying 100 more each month brings the total interest from 6,068.40 down to 5,018.58 and ends the loan ten months sooner.",
+          "Before you do it, ask the lender two things: is there a charge for early repayment, and will the extra shorten the loan or lower the payment? This file assumes it shortens the loan.",
+          "Keep a cash reserve first. A cheap loan repaid early is no help if you then need an expensive overdraft.",
+        ],
+      },
+      {
+        h2: "What it leaves out",
+        body: [
+          "Fees, insurance and guarantees are not included. To compare two offers, ask each lender for the yearly rate that includes all costs, called APR in many countries.",
+          "It covers fixed rates with monthly payments. For a variable rate, make a new copy each time the rate changes, starting with what you owe on that day.",
+          "To see whether your business can carry the payment, add it to our free cash flow forecast template.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "How do I calculate a loan payment in Excel?", a: "Use the PMT function: the rate divided by twelve, the number of months and the amount. The template writes the same maths out in full and adds the schedule." },
+      { q: "Is the whole payment a business cost?", a: "No. In most accounting systems only the interest is a cost. The part that repays the loan reduces your debt. Your cash, however, goes down by the full payment." },
+      { q: "Can I use it for a mortgage?", a: "Yes, for a fixed rate and up to 30 years. Property taxes and insurance, often collected with the payment, are not included." },
+      { q: "Why does my bank show a slightly different figure?", a: "Banks may count exact days, round differently or include insurance. A few cents is normal. If the gap is larger, ask what was added." },
+    ],
+  },
+
+  "break-even-template": {
+    navLabel: "Break-even template",
+    seoTitle: "Free Excel break-even template: sales needed per day · PRIONATION",
+    metaDescription:
+      "Free Excel break-even analysis template: sales you need per month and per open day, margin on each product, and a test of price cuts or higher rent.",
+    badge: "Template · Finance",
+    tldr: "This free workbook tells you how much you must sell to cover your costs, per month and per open day. Type your fixed costs and what each product costs and sells for. A second column tests a price cut or a rent rise before you decide. It holds 100 products and 40 costs.",
+    h1: "Free Excel break-even template: how much do you need to sell?",
+    intro: ["'We were busy and still made nothing' usually has a simple explanation, and it fits on one page. Break-even is the amount of sales at which you neither make nor lose money."],
+    sections: [
+      {
+        h2: "What is in the break-even template",
+        body: [
+          "Two sheets of facts, one page of answers.",
+        ],
+        table: {
+          head: ["Sheet", "What you type", "What it calculates"],
+          rows: [
+            ["Result", "Days open, and the changes you want to test", "Break-even per month and per day, profit, room before a loss"],
+            ["Products", "Price, cost of one sale, sales per month", "Margin on each product and in total"],
+            ["Fixed costs", "Rent, wages, insurance, software…", "The monthly total"],
+          ],
+        },
+      },
+      {
+        h2: "How to calculate your break-even point",
+        body: [
+          "First, list what you pay even if the door stays shut. Divide yearly bills by twelve. Include a normal wage for yourself: a business that only survives because you work for free has not reached break-even.",
+          "Next, type what one sale costs you: goods, parts, packaging, card fees, delivery. Leave out rent and wages, which you have already counted.",
+          "The file divides fixed costs by your margin on sales. In the example, 7,800 of fixed costs and a margin of 71% give about 10,965 a month, or 498 for each of 22 open days.",
+        ],
+      },
+      {
+        h2: "Testing a decision before you make it",
+        body: [
+          "The third column answers 'what if'. In the example, prices drop 5%, supplies rise 5% and fixed costs rise 10%. Profit falls from 2,180 to about 496 a month, although nothing dramatic has happened.",
+          "Try one change at a time to see which one matters most. For many small businesses it is the price, because a price cut comes straight out of the margin.",
+          "Put the daily figure on the wall. 'We need 498 today' is easier to act on than a yearly budget.",
+        ],
+      },
+      {
+        h2: "What to be careful about",
+        body: [
+          "Break-even assumes the mix of products stays the same. If you sell more of the low-margin ones, you need more sales to reach it. Update the quantities every quarter.",
+          "It says nothing about when the money arrives. A company above break-even can still run short of cash, so use it with our cash flow forecast template.",
+          "If gathering the numbers takes a day each month because sales, purchases and wages sit in different tools, connecting those tools is worth a look.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "What is the break-even formula?", a: "Fixed costs divided by the margin on sales. With 7,800 of fixed costs and a 71% margin, you need about 10,965 of sales. To count in units, divide fixed costs by the margin on one unit." },
+      { q: "What is the difference between fixed and variable costs?", a: "Fixed costs stay the same whether you sell or not, like rent. Variable costs come with each sale, like parts or packaging. If a cost does both, split it." },
+      { q: "Should prices include tax?", a: "No. Use prices and costs before VAT or GST if you can claim it back. If you cannot, use what you really pay." },
+      { q: "Are loan repayments a fixed cost?", a: "Only the interest belongs here. The rest is a cash matter, so put it in your cash flow forecast." },
     ],
   },
 };

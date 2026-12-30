@@ -23,7 +23,7 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Templates (free Excel files)
 
-- [All templates](https://www.prionation.io/en/templates): Twelve free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
+- [All templates](https://www.prionation.io/en/templates): Twenty-one free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
 - [Free Excel inventory template with stock in, stock out and reorder alerts](https://www.prionation.io/en/templates/stock-inventory-template): Download a free Excel inventory template with formulas. Record stock in and out, see the quantity left for each item, and what to reorder. No email needed.
 - [Free Excel CRM template: customer list, status and follow-up reminders](https://www.prionation.io/en/templates/customer-list-template): A free Excel CRM template for a small team: customer list, status, next step with its date, and a log of every call and email. Download it without giving an email.
 - [Free Excel invoice tracker: what is paid, what is due and what is late](https://www.prionation.io/en/templates/invoice-tracker-template): Free Excel invoice tracker with formulas: due dates, part payments, balance still due and days late, plus a summary of who owes you what. No email needed.
@@ -36,6 +36,15 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Free Excel job costing template: budget, progress and margin per job](https://www.prionation.io/en/templates/job-cost-tracker-template): Free Excel job costing and project tracker template: planned cost, money spent, progress, expected margin and a weekly schedule of tasks for each job.
 - [Free Excel maintenance log for equipment and vehicles](https://www.prionation.io/en/templates/maintenance-log-template): Free Excel maintenance log template for equipment and vehicles: next service by date or by km, overdue alerts, repair history and cost per machine.
 - [Free Excel cash flow forecast template for the next 12 months](https://www.prionation.io/en/templates/cash-flow-forecast-template): Free Excel cash flow forecast template for 12 months: late-paying customers included, lowest balance, alert months, and a test with lower sales.
+- [Free Excel invoice template with a register of who has paid](https://www.prionation.io/en/templates/invoice-template): Free Excel invoice template: choose a number, print or save the invoice as PDF, and see at a glance what is paid, part paid or overdue. No email needed.
+- [Free Excel delivery note template, with a list of what is still to deliver](https://www.prionation.io/en/templates/delivery-note-template): Free Excel delivery note template: print it for signature, compare what was ordered with what was sent, and see which notes never came back signed.
+- [Free Excel expense report template: receipts, tax and mileage](https://www.prionation.io/en/templates/expense-report-template): Free Excel expense report template: receipts, tax and mileage in one file, totals by category for any person and period, ready to print, sign and pay back.
+- [Free Excel leave tracker for 2027: balances, requests and calendar](https://www.prionation.io/en/templates/leave-tracker-template): Free Excel leave tracker template for 2027: requests, working days without holidays, days left per person and a calendar that shows who is away and when.
+- [Free Excel Gantt chart template where linked tasks move together](https://www.prionation.io/en/templates/gantt-chart-template): Free Excel Gantt chart template: type tasks and working days, link each one to the task before, and see the plan by day, week or month. No macros.
+- [Free Excel asset register: what you own, who has it, what it is worth](https://www.prionation.io/en/templates/asset-register-template): Free Excel asset register template: who has what, price paid, estimated value today, warranties about to end and objects nobody has seen for a year.
+- [Free Excel sales tracker with a pipeline dashboard](https://www.prionation.io/en/templates/sales-tracker-template): Free Excel sales tracker template: every open deal, its stage and next action, a dashboard of sales won against target, and results for each salesperson.
+- [Free Excel loan amortization schedule with extra payments](https://www.prionation.io/en/templates/loan-amortization-template): Free Excel loan amortization schedule: monthly payment, interest and principal for up to 360 payments, and what an extra amount each month would save.
+- [Free Excel break-even template: how much do you need to sell?](https://www.prionation.io/en/templates/break-even-template): Free Excel break-even analysis template: sales you need per month and per open day, margin on each product, and a test of price cuts or higher rent.
 
 ## Showcases (case studies)
 

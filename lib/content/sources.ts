@@ -322,6 +322,38 @@ const UK_MTD: Source = {
   mention: "Making Tax Digital",
 };
 
+const SP_FACTURE: Source = {
+  title: "Mentions obligatoires sur une facture",
+  publisher: "Service Public Entreprendre",
+  url: "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+  mention: "Service Public",
+  locales: ["fr"],
+};
+
+const SP_CONGES: Source = {
+  title: "Congés payés du salarié dans le secteur privé",
+  publisher: "Service Public",
+  url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+  mention: "Service Public",
+  locales: ["fr"],
+};
+
+const SP_BAREME: Source = {
+  title: "Frais professionnels : les barèmes kilométriques 2026 sont disponibles",
+  publisher: "Service Public",
+  url: "https://www.service-public.gouv.fr/particuliers/actualites/A14686",
+  mention: "barème kilométrique",
+  locales: ["fr"],
+};
+
+const ID_HOLIDAYS_2027: Source = {
+  title: "Pemerintah Tetapkan 18 Hari Libur Nasional dan 8 Cuti Bersama Tahun 2027",
+  publisher: "Kemenko PMK",
+  url: "https://kemenkopmk.go.id/node/6444",
+  mention: "18 hari libur nasional",
+  locales: ["id"],
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
@@ -341,6 +373,9 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "systems/custom-inventory-system": [ZOHO_INVENTORY, INFLOW_PRICING, CLEVEROAD_INVENTORY],
   "systems/custom-scheduling-system": [CALENDLY_PRICING, SIMPLYBOOK_PRICING, DEPUTY_PRICING, SKELLO_PRICING],
   "systems/custom-client-portal": [SUITEDASH_PRICING, SOFTR_PRICING, ASSEMBLY_PRICING, SCIENCESOFT_PORTAL],
+  "templates/invoice-template": [SP_FACTURE],
+  "templates/leave-tracker-template": [SP_CONGES, ID_HOLIDAYS_2027],
+  "templates/expense-report-template": [SP_BAREME],
 };
 
 export function sourcesFor(section: string, slug: string, locale?: string): Source[] {

@@ -71,9 +71,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Templates",
       h1: "Free Excel templates for running a small business",
-      intro: "Purchasing, quotes, customers, invoices, projects, rosters, hours and cash. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
+      intro: "Invoices, quotes, purchasing, deliveries, customers, sales, projects, team, equipment and finance. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
       metaTitle: "Free Excel templates: stock, CRM, invoices, roster, cash · PRIONATION",
-      metaDescription: "Twelve free Excel templates with working formulas: inventory, purchase orders, quotes, invoices, timesheets, job costs, cash flow and more. No email.",
+      metaDescription: "21 free Excel templates with working formulas: invoices, quotes, stock, Gantt chart, leave, expenses, sales, loans, cash flow and more. No email needed.",
     },
   },
   fr: {
@@ -123,9 +123,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Modèles Excel",
       h1: "Modèles Excel gratuits pour gérer une petite entreprise",
-      intro: "Achats, devis, clients, factures, chantiers, planning, heures et trésorerie. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
+      intro: "Factures, devis, achats, livraisons, clients, ventes, projets, équipe, matériel et finances. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
       metaTitle: "Modèles Excel gratuits : stock, clients, factures, planning · PRIONATION",
-      metaDescription: "Douze modèles Excel gratuits avec formules : stock, bon de commande, devis, factures, heures, chantier, trésorerie et plus. Sans e-mail.",
+      metaDescription: "21 modèles Excel gratuits avec formules : facture, devis, stock, Gantt, congés, note de frais, ventes, prêt, trésorerie et plus. Sans e-mail.",
     },
   },
   id: {
@@ -175,9 +175,9 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
     templates: {
       label: "Template Excel",
       h1: "Template Excel gratis untuk mengelola usaha kecil",
-      intro: "Pembelian, penawaran, pelanggan, piutang, proyek, jadwal shift, jam kerja, dan kas. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
+      intro: "Invoice, penawaran, pembelian, pengiriman, pelanggan, penjualan, proyek, karyawan, aset, dan keuangan. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
       metaTitle: "Template Excel gratis: stok, pelanggan, piutang, kas · PRIONATION",
-      metaDescription: "Dua belas template Excel gratis dengan rumus: stok barang, purchase order, penawaran, piutang, timesheet, proyek, cash flow, dan lainnya. Tanpa email.",
+      metaDescription: "21 template Excel gratis dengan rumus: invoice, penawaran, stok barang, Gantt chart, cuti, pengeluaran, penjualan, cicilan, cash flow, dan lainnya.",
     },
   },
 };

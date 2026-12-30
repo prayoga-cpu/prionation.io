@@ -265,4 +265,76 @@ export const INTERLINKS: Interlink[] = [
       id: ["template cash flow Excel"],
     },
   },
+  {
+    href: "/templates/invoice-template",
+    phrases: {
+      en: ["free invoice template"],
+      fr: ["modèle de facture Excel"],
+      id: ["contoh invoice Excel"],
+    },
+  },
+  {
+    href: "/templates/delivery-note-template",
+    phrases: {
+      en: ["free delivery note template"],
+      fr: ["modèle de bon de livraison Excel"],
+      id: ["template surat jalan Excel"],
+    },
+  },
+  {
+    href: "/templates/expense-report-template",
+    phrases: {
+      en: ["free expense report template"],
+      fr: ["modèle de note de frais Excel"],
+      id: ["template laporan pengeluaran Excel"],
+    },
+  },
+  {
+    href: "/templates/leave-tracker-template",
+    phrases: {
+      en: ["free leave tracker"],
+      fr: ["planning des congés Excel"],
+      id: ["template cuti karyawan Excel"],
+    },
+  },
+  {
+    href: "/templates/gantt-chart-template",
+    phrases: {
+      en: ["free Gantt chart template"],
+      fr: ["diagramme de Gantt Excel"],
+      id: ["template Gantt chart Excel"],
+    },
+  },
+  {
+    href: "/templates/asset-register-template",
+    phrases: {
+      en: ["free asset register"],
+      fr: ["inventaire de matériel Excel"],
+      id: ["template inventaris barang Excel"],
+    },
+  },
+  {
+    href: "/templates/sales-tracker-template",
+    phrases: {
+      en: ["free sales tracker"],
+      fr: ["tableau de bord commercial Excel"],
+      id: ["template laporan penjualan sales Excel"],
+    },
+  },
+  {
+    href: "/templates/loan-amortization-template",
+    phrases: {
+      en: ["free loan amortization schedule"],
+      fr: ["tableau d'amortissement Excel"],
+      id: ["template cicilan pinjaman Excel"],
+    },
+  },
+  {
+    href: "/templates/break-even-template",
+    phrases: {
+      en: ["free break-even template"],
+      fr: ["seuil de rentabilité sur Excel"],
+      id: ["template BEP Excel"],
+    },
+  },
 ];
