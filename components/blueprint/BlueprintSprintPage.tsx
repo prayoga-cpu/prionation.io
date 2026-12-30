@@ -11,6 +11,7 @@ import { Icon } from "@/components/icons";
 
 type Week = { label: string; title: string; body: string };
 type Fact = { label: string; title: string; body: string };
+type Question = { q: string; a: string };
 type Proof = { name: string; body: string; cta: string };
 
 // Index-aligned with messages/*.json → BlueprintSprint.proof.
@@ -28,6 +29,7 @@ export function BlueprintSprintPage() {
   const weeks = t.raw("weeks") as Week[];
   const facts = t.raw("facts") as Fact[];
   const proof = t.raw("proof") as Proof[];
+  const questions = t.raw("questions") as Question[];
   const [submitted, setSubmitted] = useState(false);
 
   return (
@@ -99,6 +101,17 @@ export function BlueprintSprintPage() {
               </Link>
             ))}
           </div>
+
+          {/* What buyers ask next, in people's words and in AI assistants' follow-ups */}
+          <h2 className={`${PIXEL_LABEL} mt-16 sm:mt-24 mb-5`}>{t("questions_label")}</h2>
+          <dl className="m-0 grid grid-cols-1 md:grid-cols-2 gap-2 sm:gap-5">
+            {questions.map((item) => (
+              <div key={item.q} className="bg-card border border-line-soft rounded-[16px] sm:rounded-[24px] p-3 sm:p-7">
+                <dt className="font-sans font-semibold text-white text-sm sm:text-[17px] leading-snug">{item.q}</dt>
+                <dd className="text-soft text-sm sm:text-[15px] leading-[1.6] m-0 mt-1.5 sm:mt-2.5">{item.a}</dd>
+              </div>
+            ))}
+          </dl>
 
           {/* Form */}
           <section id="start" className="mt-24 scroll-mt-[100px]">

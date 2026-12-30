@@ -379,6 +379,56 @@ const ID_HAK_CIPTA: Source = {
   locales: ["en", "id"],
 };
 
+// Read 2026-12-30: AI app builders and how buyers use AI assistants.
+const LOVABLE_PRICING: Source = {
+  title: "Lovable pricing",
+  publisher: "Lovable",
+  url: "https://lovable.dev/pricing",
+  mention: "Lovable",
+};
+
+const LOVABLE_SECURITY: Source = {
+  title: "Security overview",
+  publisher: "Lovable documentation",
+  url: "https://docs.lovable.dev/features/security",
+  mention: "Lovable",
+};
+
+const BOLT_PRICING: Source = {
+  title: "Bolt pricing",
+  publisher: "Bolt",
+  url: "https://bolt.new/pricing",
+  mention: "Bolt",
+};
+
+const REPLIT_PRICING: Source = {
+  title: "Replit pricing",
+  publisher: "Replit",
+  url: "https://replit.com/pricing",
+  mention: "Replit",
+};
+
+const BASE44_PRICING: Source = {
+  title: "Base44 pricing",
+  publisher: "Base44",
+  url: "https://base44.com/pricing",
+  mention: "Base44",
+};
+
+const VERACODE_AI: Source = {
+  title: "2025 GenAI Code Security Report",
+  publisher: "Veracode",
+  url: "https://www.veracode.com/blog/genai-code-security-report/",
+  mention: "Veracode",
+};
+
+const WYNTER_AI: Source = {
+  title: "How B2B Buyers Research Vendors with AI (2026 study)",
+  publisher: "Wynter",
+  url: "https://wynter.com/research/how-b2b-buyers-research-vendors-with-ai",
+  mention: "Wynter",
+};
+
 // Keyed by "<section>/<slug>".
 export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/turn-excel-spreadsheet-into-web-app": [EXCEL_LIMITS, PANKO, GOOGLE_SHEETS_LIMITS],
@@ -386,7 +436,8 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-software-for-small-business": [SME_DEFINITION, CLUTCH_PRICING],
   "guides/custom-operations-system-cost": [CLUTCH_PRICING, KOLONELL_COST, CODEUR_RATES],
   "guides/custom-software-development-steps": [CLUTCH_PRICING, KOLONELL_COST],
-  "guides/choose-custom-software-development-company": [UK_COPYRIGHT, FR_CPI, ID_HAK_CIPTA, { ...CLUTCH_PRICING, locales: ["en", "id"] }, { ...CODEUR_RATES, locales: ["fr"] }],
+  "guides/build-business-software-with-ai": [VERACODE_AI, LOVABLE_PRICING, BOLT_PRICING, REPLIT_PRICING, BASE44_PRICING, LOVABLE_SECURITY],
+  "guides/choose-custom-software-development-company": [WYNTER_AI, UK_COPYRIGHT, FR_CPI, ID_HAK_CIPTA, { ...CLUTCH_PRICING, locales: ["en", "id"] }, { ...CODEUR_RATES, locales: ["fr"] }],
   "guides/fixed-price-vs-hourly-custom-software": [CLUTCH_PRICING, CODEUR_RATES],
   "guides/erp-cost-for-small-business": [ODOO_PRICING, BC_PRICING_US, BC_PRICING_FR, EBP_PRICING, ACCURATE_PRICING, JURNAL_PRICING],
   "guides/erp-or-custom-software-for-small-business": [SME_DEFINITION, EUROSTAT_ERP, FRANCE_NUM_2026],

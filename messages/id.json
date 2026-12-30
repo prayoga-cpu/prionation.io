@@ -1014,6 +1014,15 @@
     "email_us": "ATAU EMAIL KAMI"
   },
   "BlueprintSprint": {
+    "questions_label": "Pertanyaan pemilik bisnis sebelum mulai",
+    "questions": [
+      { "q": "Berapa biaya sistem lengkap setelah sprint?", "a": "Tergantung isi blueprint, jadi kami memberi harga tetap setelah demo, bukan sebelumnya. €300 itu dipotong dari harganya, dan Anda bisa berhenti setelah sprint tanpa membayar lagi." },
+      { "q": "Bisa terhubung dengan alat apa saja?", "a": "Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp, dan lainnya. Alat yang sudah berjalan baik tetap dipakai, misalnya aplikasi akuntansi Anda." },
+      { "q": "Apa yang Anda perlukan dari saya?", "a": "Pesan singkat, panggilan 30 menit, dan melihat spreadsheet serta alat yang Anda pakai sekarang." },
+      { "q": "Kapan tim saya bisa memakainya?", "a": "Demo dalam 2 minggu. Versi pertama tayang dalam sekitar 6 minggu." },
+      { "q": "Siapa pemilik kode dan datanya?", "a": "Anda. Kode Anda, akun Anda, semua login diserahkan." },
+      { "q": "Kapan ini bukan pilihan yang tepat?", "a": "Bila aplikasi siap pakai sudah cocok dengan cara kerja Anda. Bila begitu, kami akan mengatakannya." }
+    ],
     "eyebrow": "BLUEPRINT SPRINT · 2 MINGGU · €300",
     "title": "Rencana dan demo yang berfungsi dalam 2 minggu, seharga €300",
     "who_label": "Untuk siapa",

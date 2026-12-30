@@ -96,6 +96,14 @@ export const INTERLINKS: Interlink[] = [
     },
   },
   {
+    href: "/guides/build-business-software-with-ai",
+    phrases: {
+      en: ["build it with AI", "AI app builder"],
+      fr: ["créer un logiciel avec l'IA"],
+      id: ["membuat aplikasi dengan AI"],
+    },
+  },
+  {
     href: "/guides/choose-custom-software-development-company",
     phrases: {
       en: ["choose a custom software development company"],

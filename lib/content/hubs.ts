@@ -338,6 +338,7 @@ export const GUIDE_CLUSTERS: {
     },
     slugs: [
       "custom-system-vs-no-code-vs-off-the-shelf",
+      "build-business-software-with-ai",
       "custom-software-for-small-business",
       "erp-or-custom-software-for-small-business",
       "custom-erp-for-small-business",

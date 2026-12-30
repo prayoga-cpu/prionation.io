@@ -2350,6 +2350,158 @@ export const pagesId: LocalePages = {
         }
       ]
     },
+    "build-business-software-with-ai": {
+      "navLabel": "Membuat dengan AI",
+      "seoTitle": "Membuat aplikasi bisnis dengan AI di 2027 · PRIONATION",
+      "metaDescription": "Apa yang bisa dibuat ChatGPT, Lovable, atau Replit untuk bisnis, berapa biayanya, lima pemeriksaan sebelum memasukkan data asli, dan kapan perlu bantuan.",
+      "badge": "Panduan · AI",
+      "tldr": "Ya, AI bisa membuat versi pertama aplikasi bisnis yang sederhana, sering kali dengan biaya di bawah $30 per bulan, dan itu cara termurah untuk mengetahui apa yang Anda inginkan. AI saja tidak cukup begitu aplikasi menyimpan data pelanggan, menerima pembayaran, atau menjalankan pekerjaan yang tidak boleh berhenti, karena harus ada yang memeriksa akses, cadangan data, dan kesalahan. Buat drafnya sendiri, coba dua minggu dengan data contoh, lalu putuskan: dipakai terus, diperiksa, atau dibangun ulang.",
+      "h1": "Membuat aplikasi bisnis dengan AI: apa yang berhasil, apa yang rusak, dan kapan perlu bantuan",
+      "intro": [
+        "Sekarang Anda bisa menjelaskan aplikasi dengan kata-kata biasa dan mendapat layar yang bisa diklik pada hari yang sama. Jadi wajar bertanya apakah Anda masih perlu membayar orang.",
+        "Kami membuat software custom dan memakai AI untuk mengerjakannya, jadi kami diuntungkan bila Anda memakai jasa. Karena itu kami berusaha jelas tentang kapan Anda tidak memerlukannya."
+      ],
+      "sections": [
+        {
+          "h2": "Buat sendiri dengan AI, minta diperiksa, atau serahkan: tabelnya",
+          "body": [
+            "Jawabannya lebih bergantung pada akibat bila aplikasi salah daripada pada ukuran aplikasinya."
+          ],
+          "table": {
+            "head": [
+              "Situasi Anda",
+              "Jalan terbaik",
+              "Alasannya"
+            ],
+            "rows": [
+              [
+                "Kalkulator, formulir, daftar kecil untuk diri sendiri",
+                "Buat dengan AI",
+                "Kesalahan hanya menghabiskan sepuluh menit"
+              ],
+              [
+                "Prototipe untuk menunjukkan ide ke tim",
+                "Buat dengan AI",
+                "Layar menjelaskan ide lebih baik daripada kata-kata"
+              ],
+              [
+                "Alat internal untuk beberapa orang, tanpa data pribadi",
+                "Buat, lalu minta diperiksa",
+                "Harus ada yang menguji akses dan cadangan data"
+              ],
+              [
+                "Data pelanggan, data karyawan, atau data kesehatan",
+                "Dibangun atau diperiksa penuh oleh ahlinya",
+                "Bila bocor, Anda yang bertanggung jawab, bukan AI"
+              ],
+              [
+                "Pembayaran, stok, atau pesanan inti bisnis",
+                "Dibangun oleh ahlinya",
+                "Harus tetap jalan pada hari tersibuk"
+              ],
+              [
+                "Pekerjaan standar seperti akuntansi atau gaji",
+                "Beli aplikasi siap pakai",
+                "Sudah ada, dan aturannya berubah tiap tahun"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Biaya alat pembuat aplikasi AI",
+          "body": [
+            "Ini harga awal yang tertera di situs masing-masing, dibaca pada 30 Desember 2026. Kebanyakan memakai sistem kredit, jadi satu sore penuh perbaikan bisa menghabiskan jatah sebulan."
+          ],
+          "table": {
+            "head": [
+              "Alat",
+              "Paket berbayar pertama",
+              "Yang perlu diketahui"
+            ],
+            "rows": [
+              [
+                "Lovable",
+                "Pro, $5 per bulan untuk 20 kredit",
+                "Business mulai $50 per bulan untuk 100 kredit"
+              ],
+              [
+                "Bolt",
+                "Pro, $25 per bulan",
+                "Ada paket gratis dengan batas harian"
+              ],
+              [
+                "Replit",
+                "Core, $20 per bulan",
+                "Pro, untuk pemakaian profesional, $100 per bulan"
+              ],
+              [
+                "Base44",
+                "Starter, $16 per bulan, ditagih tahunan",
+                "Ada paket gratis dengan 25 kredit pesan"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Bagian yang rusak pada aplikasi buatan AI",
+          "body": [
+            "Tampilannya jarang bermasalah. Yang rusak adalah bagian yang tidak terlihat. Pada 2025 Veracode menguji kode dari lebih dari 100 model AI, dan 45% sampelnya gagal dalam uji keamanan. Dokumentasi Lovable sendiri menyebut aturan akses database yang tidak ada sebagai salah satu risiko umum, dan menyediakan pemeriksaan sebelum aplikasi dipublikasikan.",
+            "Tiga masalah paling sering muncul: siapa pun yang punya tautan bisa membaca data, kata sandi atau kunci tertinggal di halaman, dan perubahan di satu layar diam-diam merusak layar lain. Semuanya tidak terlihat saat demo."
+          ]
+        },
+        {
+          "h2": "Lima pemeriksaan sebelum memasukkan data asli",
+          "body": [
+            "1. Buka aplikasi di jendela privat tanpa masuk akun. Apakah ada yang seharusnya tidak terlihat?",
+            "2. Buat dua akun dan coba buka data akun pertama dari akun kedua.",
+            "3. Ekspor semuanya, hapus satu data, lalu lihat apakah bisa dikembalikan.",
+            "4. Cari tahu hosting dan database memakai akun siapa. Seharusnya akun Anda.",
+            "5. Minta orang yang menulis software memeriksanya selama satu jam. Bila aplikasi akan menyimpan nama, alamat, atau pembayaran, jangan lewati langkah ini."
+          ]
+        },
+        {
+          "h2": "Prompt untuk versi pertama yang lebih baik",
+          "body": [
+            "Kebanyakan orang mengetik satu kalimat lalu seharian memperbaiki. Tempel teks ini dan isi tanda kurungnya.",
+            "\"Saya menjalankan [jenis bisnis] dengan [jumlah] orang. Sekarang kami mengerjakan [pekerjaan] di [alat], dan masalahnya [masalah]. Buat versi pertama untuk [pengguna] yang hanya melakukan ini: [tiga tindakan]. Datanya [daftar]. Hanya [peran] yang boleh melihat [bagian sensitif]. Sebelum mulai, ajukan pertanyaan yang kamu perlukan, dan sebutkan apa yang tidak dilakukan versi ini.\"",
+            "Teks yang sama bisa menjadi brief untuk manusia. Template brief software kami yang gratis berisi versi yang lebih lengkap."
+          ]
+        },
+        {
+          "h2": "Prediksi kami untuk 2027",
+          "body": [
+            "Ini pendapat, bukan fakta. Kami memperkirakan kebanyakan pemilik bisnis akan datang ke pertemuan pertama dengan sesuatu yang mereka buat memakai AI, dan itu kabar baik: prototipe kasar menjelaskan lebih banyak daripada dokumen sepuluh halaman.",
+            "Kami memperkirakan harga draf pertama terus turun, sedangkan biaya untuk membuatnya aman, terhubung, dan terawat turun jauh lebih sedikit. Kami keliru bila alat pembuat AI mulai menanggung keamanan dan kehilangan data di dalam kontraknya. Bila itu terjadi sebelum akhir 2027, lebih banyak bisnis sebaiknya membuat sendiri."
+          ]
+        },
+        {
+          "h2": "Kapan perlu bantuan",
+          "body": [
+            "Berhentilah membuat sendirian bila masalah yang sama muncul untuk ketiga kalinya, bila tim kedua ingin memakai alat itu, atau bila Anda ragu mengubahnya karena takut rusak.",
+            "Bawa prototipenya, apa pun kondisinya. Blueprint Sprint bisa dimulai dari situ: dua minggu dan €300 untuk blueprint, roadmap, dan demo yang berjalan untuk kasus Anda. Kadang jawaban jujurnya adalah aplikasi siap pakai sudah cukup."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apakah ChatGPT bisa membuat software untuk bisnis saya?",
+          "a": "Bisa menulis kode untuk alat kecil dan menjelaskan cara menjalankannya. Alat pembuat aplikasi AI juga mengurus hosting. Untuk aplikasi dengan data pelanggan atau pembayaran, minta orang yang menulis software memeriksa hasilnya."
+        },
+        {
+          "q": "Lebih murah membuat aplikasi dengan AI atau memakai developer?",
+          "a": "Versi pertamanya jauh lebih murah: paket yang tertera mulai dari $5 sampai $25 per bulan. Biayanya muncul kemudian, berupa waktu, perbaikan, dan risiko. Bandingkan untuk satu tahun, bukan minggu pertama."
+        },
+        {
+          "q": "Apakah aplikasi buatan AI aman?",
+          "a": "Tidak otomatis. Menurut Veracode, 45% sampel kode buatan AI gagal dalam uji keamanannya pada 2025. Uji akses tanpa login, coba dengan dua akun, dan minta diperiksa sebelum memasukkan data asli."
+        },
+        {
+          "q": "Bisakah developer meneruskan aplikasi yang saya buat dengan AI?",
+          "a": "Biasanya bisa, asalkan kode dan datanya dapat diekspor. Kadang membangun ulang lebih cepat, dan prototipe tetap menghemat waktu karena menunjukkan persis apa yang Anda inginkan."
+        }
+      ]
+    },
+
     "choose-custom-software-development-company": {
       "navLabel": "Memilih software house",
       "seoTitle": "Cara memilih software house untuk software custom · PRIONATION",
@@ -2407,6 +2559,13 @@ export const pagesId: LocalePages = {
               ]
             ]
           }
+        },
+        {
+          "h2": "Memakai ChatGPT untuk menyusun daftar",
+          "body": [
+            "Banyak pembeli kini memulai dari asisten AI. Dalam studi Wynter tahun 2026, 67% dari 200 pembeli bisnis mengatakan AI memasukkan perusahaan yang belum mereka pertimbangkan ke dalam daftar. Pertanyaan pertama mereka biasanya hanya memuat satu keterangan tentang diri mereka, sehingga asisten menebak sisanya.",
+            "Beri faktanya: \"Saya menjalankan [jenis bisnis] dengan [jumlah] orang di [negara]. Kami perlu [pekerjaan] dan harus tetap memakai [alat]. Anggaran kami [kisaran]. Sarankan lima vendor yang mengerjakan ini untuk bisnis seukuran kami, jelaskan alasannya, beri halaman sumbernya, dan sebutkan apa yang tidak bisa kamu pastikan.\" Lalu buka halaman-halaman itu. Asisten bisa menyebut perusahaan yang sudah tutup, atau mengulang klaim perusahaan itu sendiri."
+          ]
         },
         {
           "h2": "10 pertanyaan sebelum tanda tangan kontrak",

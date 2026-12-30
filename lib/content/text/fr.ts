@@ -2368,6 +2368,158 @@ export const pagesFr: LocalePages = {
         }
       ]
     },
+    "build-business-software-with-ai": {
+      "navLabel": "Créer avec l'IA",
+      "seoTitle": "Créer un logiciel avec l'IA : ce qui marche en 2027 · PRIONATION",
+      "metaDescription": "Ce que ChatGPT, Lovable ou Replit peuvent créer pour une entreprise, ce que cela coûte, cinq contrôles avant d'y mettre de vraies données, et quand se faire aider.",
+      "badge": "Guide · IA",
+      "tldr": "Oui, l'IA peut créer une première version d'un logiciel simple, souvent pour moins de 30 $ par mois, et c'est la façon la moins chère de découvrir ce que vous voulez. Elle ne suffit plus dès que l'outil contient des données de clients, encaisse des paiements ou fait tourner un travail qui ne peut pas s'arrêter : quelqu'un doit contrôler les accès, les sauvegardes et les erreurs. Créez le brouillon vous-même, essayez-le deux semaines avec des données inventées, puis décidez de le garder, de le faire vérifier ou de le faire reconstruire.",
+      "h1": "Créer un logiciel avec l'IA pour son entreprise : ce qui marche, ce qui casse et quand se faire aider",
+      "intro": [
+        "On peut aujourd'hui décrire une application avec ses mots et obtenir des écrans cliquables le jour même. Avant de payer un prestataire, il est donc normal de se demander si vous en avez besoin.",
+        "Nous créons des logiciels sur mesure et utilisons l'IA pour le faire : nous avons intérêt à ce que vous fassiez appel à quelqu'un. Nous avons donc essayé d'être précis sur les cas où ce n'est pas utile."
+      ],
+      "sections": [
+        {
+          "h2": "Le créer avec l'IA, le faire vérifier ou le confier : le tableau",
+          "body": [
+            "La bonne réponse dépend moins de la taille de l'outil que de ce qui se passe quand il se trompe."
+          ],
+          "table": {
+            "head": [
+              "Votre situation",
+              "La bonne voie",
+              "Pourquoi"
+            ],
+            "rows": [
+              [
+                "Un calculateur, un formulaire, une petite liste pour vous",
+                "Le créer avec l'IA",
+                "Une erreur vous coûte dix minutes"
+              ],
+              [
+                "Un prototype pour montrer votre idée à l'équipe",
+                "Le créer avec l'IA",
+                "Rien n'explique mieux une idée qu'un écran"
+              ],
+              [
+                "Un outil interne pour quelques personnes, sans données personnelles",
+                "Le créer, puis le faire vérifier",
+                "Quelqu'un doit tester les accès et les sauvegardes"
+              ],
+              [
+                "Des données de clients, de salariés ou de santé",
+                "Le faire créer ou entièrement relire",
+                "En cas de fuite, c'est vous le responsable, pas l'IA"
+              ],
+              [
+                "Les paiements, le stock ou les commandes dont dépend l'activité",
+                "Le faire créer",
+                "Il doit fonctionner le jour où vous êtes débordé"
+              ],
+              [
+                "Un travail standard comme la comptabilité ou la paie",
+                "Acheter un logiciel existant",
+                "Il existe déjà, et les règles changent chaque année"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Combien coûtent les outils de création par IA",
+          "body": [
+            "Voici les prix d'entrée publiés sur chaque site, relevés le 30 décembre 2026. La plupart comptent des crédits : un long après-midi de corrections peut en consommer un mois."
+          ],
+          "table": {
+            "head": [
+              "Outil",
+              "Premier abonnement payant",
+              "À savoir"
+            ],
+            "rows": [
+              [
+                "Lovable",
+                "Pro, 5 $ par mois pour 20 crédits",
+                "Business à partir de 50 $ par mois pour 100 crédits"
+              ],
+              [
+                "Bolt",
+                "Pro, 25 $ par mois",
+                "Une offre gratuite avec des limites quotidiennes"
+              ],
+              [
+                "Replit",
+                "Core, 20 $ par mois",
+                "Pro, pour un usage professionnel, à 100 $ par mois"
+              ],
+              [
+                "Base44",
+                "Starter, 16 $ par mois, facturé à l'année",
+                "Une offre gratuite avec 25 crédits de message"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Ce qui casse dans un logiciel créé par l'IA",
+          "body": [
+            "Les écrans posent rarement problème. Ce sont les parties invisibles qui cassent. Veracode a testé en 2025 le code de plus de 100 modèles d'IA : 45 % des échantillons ont échoué à ses tests de sécurité. La documentation de Lovable cite elle-même l'absence de règles d'accès à la base de données parmi les risques courants, et propose des contrôles à lancer avant de publier.",
+            "Trois défauts reviennent souvent : toute personne qui a le lien peut lire les données, un mot de passe ou une clé reste dans la page, et la modification d'un écran en casse un autre sans prévenir. Aucun ne se voit pendant une démo."
+          ]
+        },
+        {
+          "h2": "Cinq contrôles avant d'y mettre de vraies données",
+          "body": [
+            "1. Ouvrez l'application dans une fenêtre privée, sans vous connecter. Voyez-vous quelque chose que vous ne devriez pas voir ?",
+            "2. Créez deux comptes et essayez d'ouvrir les fiches du premier depuis le second.",
+            "3. Exportez tout, supprimez une fiche et vérifiez que vous pouvez la retrouver.",
+            "4. Cherchez à quel nom sont l'hébergement et la base de données. Ce doit être le vôtre.",
+            "5. Demandez à une personne qui développe d'y consacrer une heure. Si l'outil doit contenir des noms, des adresses ou des paiements, ne sautez pas cette étape."
+          ]
+        },
+        {
+          "h2": "Un prompt pour une meilleure première version",
+          "body": [
+            "La plupart des gens écrivent une phrase et passent la journée à corriger. Collez plutôt ce texte et remplissez les crochets.",
+            "« Je dirige une entreprise de [activité] avec [nombre] personnes. Aujourd'hui, nous faisons [travail] dans [outil], et le problème est [problème]. Crée une première version pour [utilisateurs] qui fait seulement ceci : [trois actions]. Les données sont [liste]. Seuls [rôles] peuvent voir [partie sensible]. Avant de commencer, pose-moi les questions dont tu as besoin et liste ce que cette version ne fera pas. »",
+            "Le même texte sert de cahier des charges pour un humain. Notre modèle gratuit de cahier des charges en propose une version plus complète."
+          ]
+        },
+        {
+          "h2": "Nos prédictions pour 2027",
+          "body": [
+            "Ce sont des opinions, pas des faits. Nous pensons que la plupart des dirigeants arriveront au premier rendez-vous avec quelque chose qu'ils ont créé grâce à l'IA, et c'est une bonne nouvelle : un prototype imparfait en dit plus qu'un document de dix pages.",
+            "Nous pensons que le prix d'un premier brouillon continuera de baisser, et que le prix pour le rendre sûr, connecté et entretenu baissera beaucoup moins. Nous aurons eu tort si les outils d'IA acceptent dans leurs contrats la responsabilité de la sécurité et des pertes de données. Si cela arrive avant fin 2027, davantage d'entreprises devraient créer seules."
+          ]
+        },
+        {
+          "h2": "Quand se faire aider",
+          "body": [
+            "Arrêtez de créer seul quand le même défaut revient une troisième fois, quand une deuxième équipe veut utiliser l'outil, ou quand vous n'osez plus le modifier de peur de le casser.",
+            "Apportez le prototype, quel que soit son état. Un Blueprint Sprint peut partir de là : deux semaines et 300 € pour un plan, une feuille de route et une démo qui fonctionne sur votre cas. Parfois, la réponse honnête est qu'un logiciel du marché suffit."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "ChatGPT peut-il créer un logiciel pour mon entreprise ?",
+          "a": "Il peut écrire le code d'un petit outil et expliquer comment le lancer. Un outil de création par IA s'occupe aussi de l'hébergement. Dès qu'il y a des données de clients ou des paiements, faites vérifier le résultat par une personne qui développe."
+        },
+        {
+          "q": "Est-ce moins cher de créer une application avec l'IA que de payer un développeur ?",
+          "a": "La première version, oui : les abonnements publiés commencent entre 5 $ et 25 $ par mois. Le coût vient ensuite, en temps, en corrections et en risques. Comparez sur une année, pas sur la première semaine."
+        },
+        {
+          "q": "Une application créée avec l'IA est-elle sécurisée ?",
+          "a": "Pas par défaut. Selon Veracode, 45 % des échantillons de code écrits par l'IA ont échoué à ses tests de sécurité en 2025. Testez l'accès sans connexion, essayez avec deux comptes et faites relire avant d'ajouter de vraies données."
+        },
+        {
+          "q": "Un développeur peut-il reprendre une application créée avec l'IA ?",
+          "a": "En général oui, si vous pouvez exporter le code et les données. Il est parfois plus rapide de reconstruire, et le prototype fait quand même gagner du temps : il montre exactement ce que vous voulez."
+        }
+      ]
+    },
+
     "choose-custom-software-development-company": {
       "navLabel": "Choisir son prestataire",
       "seoTitle": "Choisir une agence de développement logiciel sur mesure · PRIONATION",
@@ -2425,6 +2577,13 @@ export const pagesFr: LocalePages = {
               ]
             ]
           }
+        },
+        {
+          "h2": "Utiliser ChatGPT pour établir la liste",
+          "body": [
+            "Beaucoup d'acheteurs commencent aujourd'hui par un assistant IA. Dans une étude de Wynter de 2026, 67 % des 200 acheteurs interrogés disent que l'IA a ajouté à leur liste une entreprise à laquelle ils n'avaient pas pensé. Leur première question ne contenait en général qu'une seule précision sur eux : l'assistant devinait le reste.",
+            "Donnez-lui les faits : « Je dirige une entreprise de [activité] avec [nombre] personnes, en [pays]. Nous avons besoin de [travail] et devons garder [outils]. Notre budget est de [fourchette]. Propose cinq prestataires qui font cela pour des entreprises de notre taille, explique pourquoi chacun convient, donne la page où tu l'as lu et dis ce que tu n'as pas pu vérifier. » Ouvrez ensuite ces pages : un assistant peut citer une entreprise fermée, ou répéter ce qu'elle dit d'elle-même."
+          ]
         },
         {
           "h2": "Les 10 questions à poser avant de signer",

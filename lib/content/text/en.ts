@@ -2333,6 +2333,158 @@ export const pagesEn: LocalePages = {
         }
       ]
     },
+    "build-business-software-with-ai": {
+      "navLabel": "Building with AI",
+      "seoTitle": "Can AI build your business software in 2027? · PRIONATION",
+      "metaDescription": "What ChatGPT and AI app builders like Lovable or Replit can build for a business, what they cost, five checks before real data goes in, and when to hire someone.",
+      "badge": "Guide · AI",
+      "tldr": "Yes, AI can build a working first version of simple business software, often for less than $30 a month, and it is the cheapest way to find out what you want. It is not enough on its own once the tool holds customer data, takes payments or runs work that cannot stop, because someone must check access, backups and mistakes. A good route is to build the draft yourself, use it for two weeks with invented data, then decide whether to keep it, have it checked or have it rebuilt.",
+      "h1": "Can AI build your business software in 2027? What works, what breaks and when to hire",
+      "intro": [
+        "You can now describe an app in plain words and get screens you can click the same day. So before paying anyone, it is fair to ask whether you need them.",
+        "We build custom software and use AI to do it, so we gain if you decide to hire. We have tried to be exact about when you should not."
+      ],
+      "sections": [
+        {
+          "h2": "Build it with AI, have it checked, or hire: a table",
+          "body": [
+            "The right answer depends less on the size of the tool than on what happens when it is wrong."
+          ],
+          "table": {
+            "head": [
+              "Your situation",
+              "Best route",
+              "Why"
+            ],
+            "rows": [
+              [
+                "A calculator, a form, a small list for yourself",
+                "Build it with AI",
+                "A mistake costs you ten minutes"
+              ],
+              [
+                "A prototype to show your team what you mean",
+                "Build it with AI",
+                "Nothing explains an idea better than a screen"
+              ],
+              [
+                "An internal tool for a few people, no personal data",
+                "Build it, then have it checked",
+                "Someone should test access and backups"
+              ],
+              [
+                "Customer data, staff files or health data",
+                "Have it built or fully reviewed",
+                "You are responsible for a leak, not the AI"
+              ],
+              [
+                "Payments, stock or orders the business runs on",
+                "Have it built",
+                "It must work on the day you are busiest"
+              ],
+              [
+                "A standard job such as accounting or payroll",
+                "Buy a ready-made app",
+                "It exists, and the rules change every year"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "What AI app builders cost",
+          "body": [
+            "These are the entry prices published on each site, read on 30 December 2026. Most plans count credits, so a long afternoon of corrections can use up a month."
+          ],
+          "table": {
+            "head": [
+              "Tool",
+              "First paid plan",
+              "What to know"
+            ],
+            "rows": [
+              [
+                "Lovable",
+                "Pro, $5 a month for 20 credits",
+                "Business starts at $50 a month for 100 credits"
+              ],
+              [
+                "Bolt",
+                "Pro, $25 a month",
+                "A free plan with daily limits"
+              ],
+              [
+                "Replit",
+                "Core, $20 a month",
+                "Pro, for professional builds, is $100 a month"
+              ],
+              [
+                "Base44",
+                "Starter, $16 a month, billed yearly",
+                "A free plan with 25 message credits"
+              ]
+            ]
+          }
+        },
+        {
+          "h2": "Where AI-built software breaks",
+          "body": [
+            "The screens are rarely the problem. The parts you cannot see are. Veracode tested code from more than 100 AI models in 2025 and found that 45% of the samples failed its security tests. Lovable's own documentation lists missing access rules in the database among the common risks, and offers checks to run before you publish.",
+            "Three faults come back most often: anyone with the link can read the data, a password or key is left inside the page, and a change to one screen quietly breaks another. None of them shows in a demo."
+          ]
+        },
+        {
+          "h2": "Five checks before real data goes in",
+          "body": [
+            "1. Open the app in a private window without signing in. Can you see anything you should not?",
+            "2. Create two accounts and try to open the first one's records from the second.",
+            "3. Export everything, delete one record, and see whether you can get it back.",
+            "4. Find out whose account holds the hosting and the database. It should be yours.",
+            "5. Ask someone who writes software to spend an hour on it. If the tool will hold names, addresses or payments, do not skip this one."
+          ]
+        },
+        {
+          "h2": "A prompt that gives a better first version",
+          "body": [
+            "Most people type one sentence and spend the day correcting. Paste this instead and fill in the brackets.",
+            "\"I run a [type of business] with [number] people. Today we do [job] in [tool], and the problem is [problem]. Build a first version for [who uses it] that does only this: [three actions]. The data is [list]. Only [roles] may see [sensitive part]. Before you build, ask me the questions you need answered, and list what this version will not do.\"",
+            "The same text works as a brief for a human. Our free software project brief template has the longer version."
+          ]
+        },
+        {
+          "h2": "Our predictions for 2027",
+          "body": [
+            "These are opinions, not facts. We expect most owners to arrive at a first meeting with something they built using AI, and we think that is good news: a rough prototype says more than a ten-page document.",
+            "We expect the price of a first draft to keep falling, and the price of making it safe, connected and maintained to fall far less. We would be wrong if AI builders began to take responsibility for security and data loss in their contracts. If that happens by the end of 2027, more businesses should build alone."
+          ]
+        },
+        {
+          "h2": "When to bring it to someone",
+          "body": [
+            "Stop building alone when the same fault comes back a third time, when a second team wants to use the tool, or when you hesitate to change it because it might break.",
+            "Bring the prototype, whatever its state. In a Blueprint Sprint we start from it: two weeks and €300 for a blueprint, a roadmap and a working demo on your own case. Sometimes the honest answer is that a ready-made app does the job."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can ChatGPT build software for my business?",
+          "a": "It can write the code for a small tool and explain how to run it. An AI app builder also hosts it for you. For anything that holds customer data or takes payments, have the result checked by someone who writes software."
+        },
+        {
+          "q": "Is it cheaper to build an app with AI than to hire a developer?",
+          "a": "The first version is much cheaper: published plans start between $5 and $25 a month. The cost comes later, in your own time, corrections and risk, so compare a full year and not the first week."
+        },
+        {
+          "q": "Is an app built with AI secure?",
+          "a": "Not by default. Veracode found that 45% of AI-written code samples failed its security tests in 2025. Check access without signing in, test with two accounts and have it reviewed before you add real data."
+        },
+        {
+          "q": "Can a developer take over an app I built with AI?",
+          "a": "Usually, yes, if you can export the code and the data. Sometimes rebuilding is quicker, and the prototype still saves time because it shows exactly what you want."
+        }
+      ]
+    },
+
     "choose-custom-software-development-company": {
       "navLabel": "Choosing a software company",
       "seoTitle": "How to choose a custom software development company · PRIONATION",
@@ -2390,6 +2542,13 @@ export const pagesEn: LocalePages = {
               ]
             ]
           }
+        },
+        {
+          "h2": "Using ChatGPT to make the shortlist",
+          "body": [
+            "Many buyers now start with an AI assistant. In a 2026 study by Wynter, 67% of 200 business buyers said the AI put a company they had not considered on their shortlist. The same study found that the usual first question contained only one detail about the buyer, so the assistant had to guess the rest.",
+            "Give it the facts: \"I run a [type of business] with [number] people in [country]. We need [job] and must keep [tools]. Our budget is [range]. Suggest five companies that do this for businesses our size, say why each one fits, give me the page where you read it, and say what you could not verify.\" Then open those pages. An assistant can name a company that closed, or repeat what the company says about itself."
+          ]
         },
         {
           "h2": "The 10 questions to ask before you sign",

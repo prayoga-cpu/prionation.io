@@ -730,6 +730,28 @@ export const pages: PageMeta[] = [
     ],
   },
   {
+    slug: "build-business-software-with-ai",
+    section: "guides",
+    status: "published",
+    seoTitle: "Can AI build your business software in 2027? \u00b7 PRIONATION",
+    metaDescription:
+      "What ChatGPT and AI app builders like Lovable or Replit can build for a business, what they cost, five checks before real data goes in, and when to hire someone.",
+    ogTitle: "Can AI build your business software in 2027? \u00b7 PRIONATION",
+    audience: "owner",
+    schema: "Article",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    sitemapPriority: 0.9,
+    changeFreq: "monthly",
+    tier1Keywords: ["can chatgpt build software", "créer un logiciel avec ia", "membuat aplikasi dengan ai"],
+    interlinkTo: [
+      "/guides/choose-custom-software-development-company",
+      "/guides/custom-system-vs-no-code-vs-off-the-shelf",
+      "/guides/business-software-trends-2027",
+      "/guides/mvp-first-version-of-your-system",
+    ],
+  },
+  {
     slug: "choose-custom-software-development-company",
     section: "guides",
     status: "published",

@@ -1014,6 +1014,15 @@
     "email_us": "OR EMAIL US"
   },
   "BlueprintSprint": {
+    "questions_label": "Questions owners ask before they start",
+    "questions": [
+      { "q": "What does the full system cost after the sprint?", "a": "It depends on what the blueprint contains, so we give a fixed price after the demo and not before. The €300 counts toward it, and you can stop after the sprint without paying anything more." },
+      { "q": "Which tools can it connect to?", "a": "Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp and more. You keep the tools that work, such as your accounting software." },
+      { "q": "What do you need from me?", "a": "A short message, a 30-minute call, and a look at the spreadsheets and tools you use today." },
+      { "q": "How long until my team can use it?", "a": "A demo in 2 weeks. A first version is live in about 6 weeks." },
+      { "q": "Who owns the code and the data?", "a": "You do. Your code, your accounts, all logins handed over." },
+      { "q": "When is it the wrong choice?", "a": "When a ready-made app already fits the way you work. If that is the case, we say so." }
+    ],
     "eyebrow": "BLUEPRINT SPRINT · 2 WEEKS · €300",
     "title": "A plan and a working demo in 2 weeks, for €300",
     "who_label": "Who it is for",

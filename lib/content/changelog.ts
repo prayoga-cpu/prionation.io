@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.36.0";
+export const CURRENT_VERSION = "3.37.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.37.0",
+    bump: "minor",
+    date: "2026-12-30",
+    title: "Can AI build it, and what buyers ask next",
+    items: [
+      "New guide in English, French and Indonesian: what an owner can build with ChatGPT or an AI app builder, what four of them cost, five checks before real data goes in, a prompt to paste, and when to hire. Our predictions for 2027 are labelled as opinions.",
+      "The guide to choosing a software company now shows how to use an AI assistant for the shortlist, with a prompt that makes it cite its pages.",
+      "The Blueprint Sprint page answers the six questions owners ask next: price after the sprint, tools it connects to, what we need, timing, ownership, and when it is the wrong choice. On phones it is a compact list.",
+    ],
+  },
   {
     version: "3.36.0",
     bump: "minor",
