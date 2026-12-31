@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.37.0";
+export const CURRENT_VERSION = "3.37.1";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,17 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.37.1",
+    bump: "patch",
+    date: "2026-12-31",
+    title: "Guides brought up to date for January 2027",
+    items: [
+      "The 2027 guide now lists seven fixed dates instead of five: the end of France's simplified VAT scheme and the new French activity codes were added, each with its official source.",
+      "The e-invoicing guide explains what the VAT change means for how often your platform sends data.",
+      "The guide to replacing Excel is dated 2027 in all three languages.",
+    ],
+  },
   {
     version: "3.37.0",
     bump: "minor",

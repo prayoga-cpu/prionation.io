@@ -1650,10 +1650,10 @@ export const pagesId: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Mengganti Excel: 6 pilihan",
-      "seoTitle": "Mengganti Excel 2026: 6 pilihan, dari Airtable sampai sistem custom · PRIONATION",
-      "metaDescription": "Enam cara mengganti spreadsheet di 2026, dari spreadsheet bersama dan Airtable sampai software custom: cocok untuk apa, batasnya, dan cara memilih.",
+      "seoTitle": "Mengganti Excel 2027: 6 pilihan, dari Airtable sampai sistem custom · PRIONATION",
+      "metaDescription": "Enam cara mengganti spreadsheet di 2027, dari spreadsheet bersama dan Airtable sampai software custom: cocok untuk apa, batasnya, dan cara memilih.",
       "badge": "Panduan · Mengganti Excel",
-      "tldr": "Ada enam cara mengganti file Excel di 2026: membagikannya secara online, menerbitkannya dengan konverter, memindahkannya ke database no-code, menambahkan app builder di atasnya, membeli software siap pakai untuk pekerjaan itu, atau membangun sistem sendiri. Pilihan yang ringan lebih sering tepat daripada yang diakui developer. Bangun sistem sendiri ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
+      "tldr": "Ada enam cara mengganti file Excel di 2027: membagikannya secara online, menerbitkannya dengan konverter, memindahkannya ke database no-code, menambahkan app builder di atasnya, membeli software siap pakai untuk pekerjaan itu, atau membangun sistem sendiri. Pilihan yang ringan lebih sering tepat daripada yang diakui developer. Bangun sistem sendiri ketika beberapa orang, aturan tegas, dan tool lain bergantung pada file tersebut.",
       "h1": "Mengganti Excel dengan aplikasi untuk perusahaan: enam pilihan dibandingkan, dari spreadsheet bersama sampai software custom",
       "intro": [
         "Jika Anda mencari konverter spreadsheet ke aplikasi, Anda akan menemukan produk yang menjanjikan aplikasi dalam hitungan menit. Sebagian memang menepatinya, dan untuk banyak file itu sudah cukup.",
@@ -1663,7 +1663,7 @@ export const pagesId: LocalePages = {
         {
           "h2": "Enam pilihan sekilas",
           "body": [
-            "Mulailah dari apa yang dilakukan file Anda hari ini, bukan dari tool-nya. Inilah enam cara pemilik bisnis mengganti spreadsheet di 2026, dari yang paling ringan sampai yang paling lengkap."
+            "Mulailah dari apa yang dilakukan file Anda hari ini, bukan dari tool-nya. Inilah enam cara pemilik bisnis mengganti spreadsheet di 2027, dari yang paling ringan sampai yang paling lengkap."
           ],
           "table": {
             "head": [

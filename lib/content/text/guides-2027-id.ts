@@ -6,10 +6,10 @@ export const guides2027Id: SectionContent = {
     navLabel: "Software bisnis di 2027",
     seoTitle: "Tren software bisnis 2027: 7 prediksi untuk pemilik usaha · PRIONATION",
     metaDescription:
-      "Lima tanggal yang sudah pasti di 2027 dan tujuh prediksi untuk bisnis 20 sampai 200 orang: apa yang perlu dibeli, dibangun, atau dibiarkan saja.",
+      "Tujuh tanggal yang sudah pasti di 2027 dan tujuh prediksi untuk bisnis 20 sampai 200 orang: apa yang perlu dibeli, dibangun, atau dibiarkan saja.",
     badge: "Panduan · 2027",
     tldr: "Sebagian perubahan 2027 sudah pasti: faktur elektronik menjadi wajib bagi perusahaan kecil di Prancis dan perusahaan lebih besar di Jerman, dan pembaruan keamanan Windows 10 berakhir pada Oktober. Selebihnya prediksi. Menurut kami: AI akan dinilai dari satu tugas yang selesai, bukan dari demo; pemilik bisnis akan mengurangi tool, bukan menambah; dan keunggulan ada pada bisnis yang datanya berada di satu tempat.",
-    h1: "Software bisnis di 2027: lima tanggal pasti dan tujuh prediksi",
+    h1: "Software bisnis di 2027: tujuh tanggal pasti dan tujuh prediksi",
     intro: [
       "Kebanyakan artikel prediksi mencampur fakta, harapan, dan iklan. Artikel ini memisahkannya. Pertama, tanggal yang sudah ditetapkan, masing-masing dengan sumbernya. Lalu pendapat kami, masing-masing dengan tanda yang akan membuktikan kami salah.",
       "Panduan ini ditulis untuk pemilik bisnis dengan 20 sampai 200 orang. Anda tidak perlu mengikuti teknologi. Anda perlu tahu apa yang dikerjakan di bulan Januari, dan apa yang bisa menunggu.",
@@ -28,6 +28,8 @@ export const guides2027Id: SectionContent = {
             ["April 2027", "Inggris: Making Tax Digital for Income Tax meluas ke penghasilan terkait di atas £30,000", "Pekerja mandiri dan pemilik properti sewa"],
             ["1 September 2027", "Prancis: perusahaan kecil, menengah, dan mikro wajib menerbitkan faktur elektronik lewat platform yang disetujui negara", "Perusahaan yang berdiri di Prancis dan dikenai PPN"],
             ["2 Desember 2027", "Uni Eropa: kewajiban ketat dimulai untuk sistem AI yang tergolong berisiko tinggi", "Antara lain perusahaan yang memakai AI untuk merekrut atau menilai orang"],
+            ["1 Januari 2027", "Prancis: skema PPN sederhana dihapus. Laporan PPN menjadi per tiga bulan, atau per bulan jika omzet di atas €1 juta", "Perusahaan kecil di Prancis yang melapor PPN setahun sekali"],
+            ["1 Januari 2027", "Prancis: semua perusahaan mendapat kode kegiatan usaha baru (APE)", "Semua perusahaan yang terdaftar di Prancis"],
           ],
         },
       },
@@ -146,6 +148,7 @@ export const guides2027Id: SectionContent = {
         body: [
           "Anda tidak bisa mengirim faktur elektronik langsung ke pelanggan. Faktur melewati 'plateforme agréée', penyedia yang terdaftar di administrasi pajak untuk tiga tahun dan bisa diperpanjang. Platform ini mengirim dan menerima faktur, mengubahnya ke format yang bisa dipakai pelanggan, dan meneruskan data yang diwajibkan ke kantor pajak.",
           "Software Anda mungkin menyebut dirinya 'solusi yang kompatibel'. Itu boleh, tetapi software itu sendiri tidak berhak mengirim faktur dan harus terhubung ke platform yang disetujui. Ajukan dua pertanyaan tertulis ke pemasok: platform mana yang dipakai, dan berapa biayanya untuk kami?",
+          "Satu perubahan lagi mulai 1 Januari 2027: Prancis menghapus skema PPN sederhana. Jika perusahaan Anda memakainya, laporan PPN kini dibuat per tiga bulan, atau per bulan jika omzet di atas €1 juta. Beri tahu platform Anda, karena ini menentukan seberapa sering data dikirim: sebulan sekali untuk laporan per tiga bulan, dan setiap sepuluh hari untuk data penjualan jika laporannya per bulan.",
         ],
       },
       {

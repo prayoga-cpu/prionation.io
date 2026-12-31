@@ -9,10 +9,10 @@ export const guides2027En: SectionContent = {
     navLabel: "Business software in 2027",
     seoTitle: "Small business software trends 2027: 7 predictions · PRIONATION",
     metaDescription:
-      "Five dates already fixed for 2027 and seven predictions for owners of 20 to 200 people: what to buy, build or leave alone, and what would prove us wrong.",
+      "Seven dates already fixed for 2027 and seven predictions for owners of 20 to 200 people: what to buy, build or leave alone, and what would prove us wrong.",
     badge: "Guide · 2027",
     tldr: "Two things are certain for 2027: e-invoicing becomes compulsory for small companies in France and for larger ones in Germany, and security updates for Windows 10 end in October. The rest is prediction. Ours: AI will be judged on one finished task rather than on a demo, owners will cut tools instead of adding them, and the advantage will go to companies whose data sits in one place.",
-    h1: "Business software in 2027: five fixed dates and seven predictions",
+    h1: "Business software in 2027: seven fixed dates and seven predictions",
     intro: [
       "Most prediction articles mix facts, hopes and adverts. This one separates them. First come the dates that are already decided, each with its source. Then come our opinions, each with the sign that would prove us wrong.",
       "It is written for owners of companies with 20 to 200 people. You do not need to follow technology. You need to know what to do in January, and what can wait.",
@@ -31,6 +31,8 @@ export const guides2027En: SectionContent = {
             ["1 September 2027", "France: small, medium and micro companies must issue e-invoices through an approved platform", "Companies established in France that charge VAT"],
             ["12 October 2027", "Extended security updates for Windows 10 end for consumer devices", "Anyone with an old PC at the till or in the workshop"],
             ["2 December 2027", "European Union: strict duties start for AI systems classed as high risk", "Companies that use AI to hire or assess people, among others"],
+            ["1 January 2027", "France: the simplified VAT scheme ends. Businesses on it move to quarterly VAT returns, or monthly above €1 million in sales", "Small companies in France that filed VAT once a year"],
+            ["1 January 2027", "France: every business gets a new activity code (APE)", "Every business registered in France"],
           ],
         },
       },
@@ -149,6 +151,7 @@ export const guides2027En: SectionContent = {
         body: [
           "You cannot send an e-invoice directly to your customer. It goes through a 'plateforme agréée', a provider registered by the tax administration for three years at a time. The platform sends and receives invoices, converts them to a format the customer can use, and passes the required data to the tax office.",
           "Your current software may call itself a 'compatible solution'. That is allowed, but on its own it may not transmit invoices. It has to be connected to an approved platform. Ask your supplier two questions in writing: which approved platform do you use, and what will it cost us?",
+          "One more thing from 1 January 2027: France ends its simplified VAT scheme. If you were on it, you now file quarterly, or monthly once sales pass €1 million. Tell your platform about the change, because it decides how often your data is sent: once a month on the quarterly scheme, every ten days for sales data on the monthly one.",
         ],
       },
       {

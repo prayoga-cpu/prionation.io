@@ -285,6 +285,18 @@ const FR_EINVOICING: Source = {
   url: "https://entreprendre.service-public.gouv.fr/actualites/A15683",
   mention: "2027",
 };
+const FR_VAT_2027: Source = {
+  title: "Suppression du régime simplifié de TVA au 1er janvier 2027",
+  publisher: "Service-Public.fr (Entreprendre)",
+  url: "https://entreprendre.service-public.gouv.fr/actualites/A19171",
+  mention: "2027",
+};
+const FR_NAF_2025: Source = {
+  title: "Vers une nouvelle nomenclature : la NAF 2025",
+  publisher: "Insee",
+  url: "https://www.insee.fr/fr/information/8181066",
+  mention: "APE",
+};
 const FR_PLATFORMS: Source = {
   title: "Facturation électronique et plateformes agréées",
   publisher: "impots.gouv.fr",
@@ -444,8 +456,8 @@ export const PAGE_SOURCES: Record<string, Source[]> = {
   "guides/custom-erp-for-small-business": [EUROSTAT_ERP],
   "guides/move-off-airtable-to-your-own-system": [AIRTABLE_PLANS],
   "guides/mvp-first-version-of-your-system": [RIES_MVP],
-  "guides/business-software-trends-2027": [FR_EINVOICING, DE_EINVOICING, WINDOWS_10_ESU, EU_AI_ACT, EU_AI_TIMELINE, UK_MTD],
-  "guides/e-invoicing-2027": [FR_EINVOICING, FR_PLATFORMS, DE_EINVOICING],
+  "guides/business-software-trends-2027": [FR_EINVOICING, FR_VAT_2027, FR_NAF_2025, DE_EINVOICING, WINDOWS_10_ESU, EU_AI_ACT, EU_AI_TIMELINE, UK_MTD],
+  "guides/e-invoicing-2027": [FR_EINVOICING, FR_VAT_2027, FR_PLATFORMS, DE_EINVOICING],
   "systems/custom-crm": [SOLGURUZ_CRM, GALAXY_CRM, SALESFORCE_PRICING, HUBSPOT_PRICING, CODEUR_CRM],
   "systems/custom-inventory-system": [ZOHO_INVENTORY, INFLOW_PRICING, CLEVEROAD_INVENTORY],
   "systems/custom-scheduling-system": [CALENDLY_PRICING, SIMPLYBOOK_PRICING, DEPUTY_PRICING, SKELLO_PRICING],

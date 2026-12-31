@@ -1638,10 +1638,10 @@ export const pagesEn: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Replace Excel: 6 options",
-      "seoTitle": "Replace Excel in 2026: 6 options, from Airtable to custom software · PRIONATION",
-      "metaDescription": "Six ways to replace a spreadsheet in 2026, from a shared sheet and Airtable to custom software: what each fits, where each stops and how to choose in ten minutes.",
+      "seoTitle": "Replace Excel in 2027: 6 options, from Airtable to custom software · PRIONATION",
+      "metaDescription": "Six ways to replace a spreadsheet in 2027, from a shared sheet and Airtable to custom software: what each fits, where each stops and how to choose in ten minutes.",
       "badge": "Guide · Replace Excel",
-      "tldr": "There are six ways to replace an Excel file in 2026: share it online, publish it with a converter, move it to a no-code database, put an app builder on top, buy ready-made software for the job, or build your own system. The lighter options are the right choice more often than developers admit. Build your own system when several people, firm rules and other tools depend on the file.",
+      "tldr": "There are six ways to replace an Excel file in 2027: share it online, publish it with a converter, move it to a no-code database, put an app builder on top, buy ready-made software for the job, or build your own system. The lighter options are the right choice more often than developers admit. Build your own system when several people, firm rules and other tools depend on the file.",
       "h1": "Replace Excel in your business: six options compared, from a shared sheet to custom software",
       "intro": [
         "If you look for a spreadsheet-to-app converter, you will find products that promise an app in minutes. Some of them deliver exactly that, and for many files it is enough.",
@@ -1651,7 +1651,7 @@ export const pagesEn: LocalePages = {
         {
           "h2": "The six options at a glance",
           "body": [
-            "Start from what your file does today, not from the tool. These are the six ways owners replace a spreadsheet in 2026, from the lightest to the most complete."
+            "Start from what your file does today, not from the tool. These are the six ways owners replace a spreadsheet in 2027, from the lightest to the most complete."
           ],
           "table": {
             "head": [

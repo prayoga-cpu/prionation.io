@@ -6,10 +6,10 @@ export const guides2027Fr: SectionContent = {
     navLabel: "Logiciels de gestion en 2027",
     seoTitle: "Logiciels de gestion en 2027 : 7 tendances pour les PME · PRIONATION",
     metaDescription:
-      "Cinq dates déjà fixées pour 2027 et sept prédictions pour les dirigeants de PME : quoi acheter, développer ou laisser, et ce qui nous donnerait tort.",
+      "Sept dates déjà fixées pour 2027 et sept prédictions pour les dirigeants de PME : quoi acheter, développer ou laisser, et ce qui nous donnerait tort.",
     badge: "Guide · 2027",
     tldr: "Deux choses sont certaines pour 2027 : l'émission de factures électroniques devient obligatoire pour les PME en France, et les mises à jour de sécurité de Windows 10 s'arrêtent en octobre. Le reste est de la prédiction. La nôtre : l'IA sera jugée sur une tâche finie et non sur une démo, les dirigeants supprimeront des outils au lieu d'en ajouter, et l'avantage ira aux entreprises dont les données sont au même endroit.",
-    h1: "Les logiciels de gestion en 2027 : cinq dates fixées et sept prédictions",
+    h1: "Les logiciels de gestion en 2027 : sept dates fixées et sept prédictions",
     intro: [
       "La plupart des articles de prédictions mélangent faits, espoirs et publicité. Celui-ci les sépare. D'abord les dates déjà décidées, chacune avec sa source. Ensuite nos avis, chacun avec le signe qui nous donnerait tort.",
       "Il est écrit pour les dirigeants d'entreprises de 20 à 200 personnes. Vous n'avez pas à suivre la technologie. Vous devez savoir quoi faire en janvier, et ce qui peut attendre.",
@@ -28,6 +28,8 @@ export const guides2027Fr: SectionContent = {
             ["Avril 2027", "Royaume-Uni : Making Tax Digital for Income Tax s'étend aux revenus concernés de plus de 30 000 £", "Les indépendants et bailleurs"],
             ["12 octobre 2027", "Fin des mises à jour de sécurité étendues de Windows 10 pour le grand public", "Toute entreprise qui garde un vieux PC à la caisse ou à l'atelier"],
             ["2 décembre 2027", "Union européenne : début des obligations strictes pour les systèmes d'IA classés à haut risque", "Entre autres, celles qui utilisent l'IA pour recruter ou évaluer"],
+            ["1er janvier 2027", "France : fin du régime simplifié de TVA. La déclaration devient trimestrielle, ou mensuelle au-dessus d'un million d'euros de chiffre d'affaires", "Les PME qui déclaraient la TVA une fois par an"],
+            ["1er janvier 2027", "France : toutes les entreprises reçoivent un nouveau code APE (NAF 2025)", "Toute entreprise immatriculée en France"],
           ],
         },
       },
@@ -146,6 +148,7 @@ export const guides2027Fr: SectionContent = {
         body: [
           "Vous ne pouvez pas envoyer une facture électronique directement à votre client. Elle passe par une plateforme agréée, un prestataire immatriculé par l'administration fiscale pour trois ans renouvelables. Elle émet et reçoit les factures, les convertit dans un format qui convient au client, et transmet les données exigées à l'administration.",
           "Votre logiciel actuel se présente peut-être comme une « solution compatible ». C'est permis, mais seul, il n'a pas le droit de transmettre les factures : il doit être relié à une plateforme agréée. Posez deux questions par écrit à votre éditeur : quelle plateforme agréée utilisez-vous, et combien cela nous coûtera-t-il ?",
+          "Autre changement au 1er janvier 2027 : le régime simplifié de TVA est supprimé. Si vous y étiez, vous déclarez maintenant chaque trimestre, ou chaque mois au-dessus d'un million d'euros de chiffre d'affaires. Prévenez votre plateforme, car cela fixe la fréquence d'envoi : une fois par mois en régime trimestriel, et tous les dix jours pour les données de vente en régime mensuel.",
         ],
       },
       {

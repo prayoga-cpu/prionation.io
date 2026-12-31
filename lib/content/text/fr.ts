@@ -1665,10 +1665,10 @@ export const pagesFr: LocalePages = {
 
     "replace-excel-with-web-app": {
       "navLabel": "Remplacer Excel : 6 options",
-      "seoTitle": "Remplacer Excel en 2026 : 6 options, d'Airtable au sur mesure · PRIONATION",
-      "metaDescription": "Six façons de remplacer un tableur en 2026, du fichier partagé et d'Airtable au sur mesure : à quoi chacune sert, ses limites, comment choisir en dix minutes.",
+      "seoTitle": "Remplacer Excel en 2027 : 6 options, d'Airtable au sur mesure · PRIONATION",
+      "metaDescription": "Six façons de remplacer un tableur en 2027, du fichier partagé et d'Airtable au sur mesure : à quoi chacune sert, ses limites, comment choisir en dix minutes.",
       "badge": "Guide · Remplacer Excel",
-      "tldr": "Il y a six façons de remplacer un fichier Excel en 2026 : le partager en ligne, le publier avec un convertisseur, le passer dans une base no-code, y ajouter un constructeur d'applications, acheter un logiciel standard pour le métier, ou construire votre propre système. Les options légères sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez votre propre système quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
+      "tldr": "Il y a six façons de remplacer un fichier Excel en 2027 : le partager en ligne, le publier avec un convertisseur, le passer dans une base no-code, y ajouter un constructeur d'applications, acheter un logiciel standard pour le métier, ou construire votre propre système. Les options légères sont le bon choix plus souvent que les développeurs ne l'admettent. Construisez votre propre système quand plusieurs personnes, des règles strictes et d'autres outils dépendent du fichier.",
       "h1": "Remplacer Excel dans votre entreprise : six options comparées, du tableur partagé au logiciel sur mesure",
       "intro": [
         "Si vous cherchez un convertisseur de tableur en application, vous trouverez des produits qui promettent une application en quelques minutes. Certains tiennent exactement cette promesse, et pour beaucoup de fichiers cela suffit.",
@@ -1678,7 +1678,7 @@ export const pagesFr: LocalePages = {
         {
           "h2": "Les six options en un coup d'œil",
           "body": [
-            "Partez de ce que fait votre fichier aujourd'hui, pas de l'outil. Voici les six façons dont les dirigeants remplacent un tableur en 2026, de la plus légère à la plus complète."
+            "Partez de ce que fait votre fichier aujourd'hui, pas de l'outil. Voici les six façons dont les dirigeants remplacent un tableur en 2027, de la plus légère à la plus complète."
           ],
           "table": {
             "head": [
