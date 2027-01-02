@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useState } from "react";
 import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/analytics/events";
@@ -103,7 +104,7 @@ export function BriefBuilder({ locale }: { locale: string }) {
               {t.status[done]}{" "}
               {done !== "failed" && (
                 <Link
-                  href="/#engage"
+                  href={bookHref("quote", "tool/brief-builder")}
                   onClick={() => trackEvent("guide_cta_click", { section: "guides", slug: "brief-builder", locale, place: done })}
                   className="font-semibold underline underline-offset-4 decoration-accent hover:text-accent transition-colors"
                 >

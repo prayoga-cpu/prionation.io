@@ -1,0 +1,926 @@
+{
+ "stock-inventory-template": {
+  "en": [
+   [
+    "Take a sale off the stock by itself",
+    "Connect to your till or online shop, so a sale lowers the stock"
+   ],
+   [
+    "Let two people count at the same time",
+    "Give each person their own login, on a phone, in the storeroom"
+   ],
+   [
+    "Warn you before you run out",
+    "Send an alert or prepare the supplier order when an item is low"
+   ]
+  ],
+  "fr": [
+   [
+    "Retirer une vente du stock toute seule",
+    "Se relier à votre caisse ou à votre boutique, pour qu'une vente baisse le stock"
+   ],
+   [
+    "Laisser deux personnes compter en même temps",
+    "Donner un accès à chacun, sur téléphone, dans la réserve"
+   ],
+   [
+    "Vous prévenir avant la rupture",
+    "Envoyer une alerte ou préparer la commande fournisseur"
+   ]
+  ],
+  "id": [
+   [
+    "Mengurangi stok sendiri saat ada penjualan",
+    "Terhubung ke kasir atau toko online, jadi penjualan langsung mengurangi stok"
+   ],
+   [
+    "Dipakai dua orang menghitung bersamaan",
+    "Memberi akses untuk tiap orang, lewat HP, langsung di gudang"
+   ],
+   [
+    "Memberi tahu sebelum barang habis",
+    "Mengirim peringatan atau menyiapkan pesanan ke pemasok"
+   ]
+  ]
+ },
+ "customer-list-template": {
+  "en": [
+   [
+    "Remind a salesperson on the right day",
+    "Send each person their calls for the day"
+   ],
+   [
+    "Keep the emails with the customer",
+    "Show calls, emails, quotes and invoices on one customer page"
+   ],
+   [
+    "Hide some customers from some people",
+    "Decide who sees, edits or exports which customers"
+   ]
+  ],
+  "fr": [
+   [
+    "Rappeler un client au bon commercial, le bon jour",
+    "Envoyer à chacun ses relances du jour"
+   ],
+   [
+    "Garder les e-mails avec le client",
+    "Montrer appels, e-mails, devis et factures sur une seule fiche"
+   ],
+   [
+    "Cacher certains clients à certaines personnes",
+    "Choisir qui voit, modifie ou exporte quels clients"
+   ]
+  ],
+  "id": [
+   [
+    "Mengingatkan sales di hari yang tepat",
+    "Mengirim daftar pelanggan yang harus dihubungi hari itu"
+   ],
+   [
+    "Menyimpan email bersama data pelanggan",
+    "Menampilkan telepon, email, penawaran, dan invoice di satu halaman"
+   ],
+   [
+    "Menyembunyikan pelanggan dari orang tertentu",
+    "Mengatur siapa yang boleh melihat, mengubah, atau mengekspor"
+   ]
+  ]
+ },
+ "invoice-tracker-template": {
+  "en": [
+   [
+    "Send the reminder for you",
+    "Send a polite reminder when an invoice is late"
+   ],
+   [
+    "See that the money has arrived",
+    "Match bank payments with invoices"
+   ],
+   [
+    "Show a salesperson that the customer still owes you",
+    "Show unpaid invoices on the customer page before the next order"
+   ]
+  ],
+  "fr": [
+   [
+    "Envoyer la relance à votre place",
+    "Envoyer une relance polie dès qu'une facture est en retard"
+   ],
+   [
+    "Voir que l'argent est arrivé",
+    "Rapprocher les paiements de la banque et les factures"
+   ],
+   [
+    "Prévenir le commercial que le client vous doit de l'argent",
+    "Afficher les impayés sur la fiche client avant la commande suivante"
+   ]
+  ],
+  "id": [
+   [
+    "Mengirim pengingat untuk Anda",
+    "Mengirim pengingat yang sopan saat invoice terlambat"
+   ],
+   [
+    "Tahu bahwa uang sudah masuk",
+    "Mencocokkan pembayaran bank dengan invoice"
+   ],
+   [
+    "Memberi tahu sales bahwa pelanggan masih berutang",
+    "Menampilkan tagihan yang belum dibayar sebelum pesanan berikutnya"
+   ]
+  ]
+ },
+ "order-tracker-template": {
+  "en": [
+   [
+    "Tell the customer where the order is",
+    "Give customers a page or a message with the status"
+   ],
+   [
+    "Receive orders by itself",
+    "Collect orders from your website, email or WhatsApp in one list"
+   ],
+   [
+    "Turn the order into an invoice",
+    "Create the delivery note and invoice from the same data"
+   ]
+  ],
+  "fr": [
+   [
+    "Dire au client où en est sa commande",
+    "Donner au client une page ou un message avec le statut"
+   ],
+   [
+    "Recevoir les commandes toute seule",
+    "Réunir les commandes du site, des e-mails et de WhatsApp dans une seule liste"
+   ],
+   [
+    "Transformer la commande en facture",
+    "Créer le bon de livraison et la facture avec les mêmes données"
+   ]
+  ],
+  "id": [
+   [
+    "Memberi tahu pelanggan posisi pesanannya",
+    "Memberi pelanggan halaman atau pesan berisi status"
+   ],
+   [
+    "Menerima pesanan sendiri",
+    "Mengumpulkan pesanan dari website, email, dan WhatsApp di satu daftar"
+   ],
+   [
+    "Mengubah pesanan menjadi invoice",
+    "Membuat surat jalan dan invoice dari data yang sama"
+   ]
+  ]
+ },
+ "staff-roster-template": {
+  "en": [
+   [
+    "Tell people their shift has changed",
+    "Send the roster to each phone, and again when it changes"
+   ],
+   [
+    "Let staff ask for a day off or swap",
+    "Collect requests and let a manager approve them"
+   ],
+   [
+    "Compare planned and worked hours",
+    "Record clock-in times next to the plan"
+   ]
+  ],
+  "fr": [
+   [
+    "Prévenir l'équipe qu'un horaire a changé",
+    "Envoyer le planning sur chaque téléphone, et à chaque changement"
+   ],
+   [
+    "Recevoir une demande de congé ou d'échange",
+    "Recueillir les demandes et les faire valider par un responsable"
+   ],
+   [
+    "Comparer les heures prévues et travaillées",
+    "Enregistrer les pointages à côté du planning"
+   ]
+  ],
+  "id": [
+   [
+    "Memberi tahu tim bahwa shift berubah",
+    "Mengirim jadwal ke HP masing-masing, juga saat ada perubahan"
+   ],
+   [
+    "Menerima permintaan libur atau tukar shift",
+    "Mengumpulkan permintaan untuk disetujui manajer"
+   ],
+   [
+    "Membandingkan jam rencana dan jam kerja nyata",
+    "Mencatat absensi di samping jadwal"
+   ]
+  ]
+ },
+ "cash-book-template": {
+  "en": [
+   [
+    "Read your bank account",
+    "Import bank lines and suggest a category"
+   ],
+   [
+    "Add up several places or tills",
+    "Show every location on one screen"
+   ],
+   [
+    "Keep a trace of who changed a line",
+    "Record who wrote or corrected each line, and when"
+   ]
+  ],
+  "fr": [
+   [
+    "Lire votre compte en banque",
+    "Importer les lignes de la banque et proposer une catégorie"
+   ],
+   [
+    "Additionner plusieurs lieux ou caisses",
+    "Montrer tous vos établissements sur un seul écran"
+   ],
+   [
+    "Garder la trace de qui a modifié une ligne",
+    "Noter qui a écrit ou corrigé chaque ligne, et quand"
+   ]
+  ],
+  "id": [
+   [
+    "Membaca rekening bank Anda",
+    "Mengimpor mutasi bank dan mengusulkan kategori"
+   ],
+   [
+    "Menjumlahkan beberapa cabang atau kas",
+    "Menampilkan semua lokasi di satu layar"
+   ],
+   [
+    "Menyimpan jejak siapa yang mengubah baris",
+    "Mencatat siapa yang menulis atau mengoreksi, dan kapan"
+   ]
+  ]
+ },
+ "purchase-order-template": {
+  "en": [
+   [
+    "Ask the manager to approve",
+    "Send an order above a limit to the right person"
+   ],
+   [
+    "Know what is already in stock",
+    "Fill the order from the items that are low"
+   ],
+   [
+    "Compare the order with the supplier's invoice",
+    "Flag a price or quantity that does not match"
+   ]
+  ],
+  "fr": [
+   [
+    "Demander l'accord du responsable",
+    "Envoyer une commande au-dessus d'un seuil à la bonne personne"
+   ],
+   [
+    "Savoir ce qu'il reste en stock",
+    "Remplir la commande avec les articles trop bas"
+   ],
+   [
+    "Comparer la commande et la facture du fournisseur",
+    "Signaler un prix ou une quantité qui ne correspond pas"
+   ]
+  ],
+  "id": [
+   [
+    "Meminta persetujuan atasan",
+    "Mengirim pesanan di atas batas tertentu ke orang yang tepat"
+   ],
+   [
+    "Tahu stok yang masih ada",
+    "Mengisi pesanan dari barang yang hampir habis"
+   ],
+   [
+    "Membandingkan pesanan dengan invoice pemasok",
+    "Menandai harga atau jumlah yang tidak cocok"
+   ]
+  ]
+ },
+ "quote-template": {
+  "en": [
+   [
+    "Tell you the customer opened the quote",
+    "Show when a quote is opened, accepted or about to expire"
+   ],
+   [
+    "Apply your own price rules",
+    "Calculate with your discounts, options and minimum margins"
+   ],
+   [
+    "Turn a yes into a job",
+    "Create the order, the schedule and the invoice from the quote"
+   ]
+  ],
+  "fr": [
+   [
+    "Vous dire que le client a ouvert le devis",
+    "Montrer quand un devis est ouvert, accepté ou près d'expirer"
+   ],
+   [
+    "Appliquer vos propres règles de prix",
+    "Calculer avec vos remises, vos options et vos marges minimales"
+   ],
+   [
+    "Transformer un oui en chantier",
+    "Créer la commande, le planning et la facture à partir du devis"
+   ]
+  ],
+  "id": [
+   [
+    "Memberi tahu bahwa pelanggan membuka penawaran",
+    "Menunjukkan kapan penawaran dibuka, diterima, atau hampir habis masa berlakunya"
+   ],
+   [
+    "Memakai aturan harga Anda sendiri",
+    "Menghitung dengan diskon, opsi, dan margin minimum Anda"
+   ],
+   [
+    "Mengubah persetujuan menjadi pekerjaan",
+    "Membuat pesanan, jadwal, dan invoice dari penawaran"
+   ]
+  ]
+ },
+ "timesheet-template": {
+  "en": [
+   [
+    "Collect hours from people on site",
+    "Let each person record hours on a phone"
+   ],
+   [
+    "Get a manager's approval",
+    "Send the week to a manager, then lock it"
+   ],
+   [
+    "Bill the hours",
+    "Turn approved hours into invoice lines, by customer"
+   ]
+  ],
+  "fr": [
+   [
+    "Recueillir les heures sur le terrain",
+    "Laisser chacun saisir ses heures sur son téléphone"
+   ],
+   [
+    "Obtenir la validation d'un responsable",
+    "Envoyer la semaine au responsable, puis la verrouiller"
+   ],
+   [
+    "Facturer les heures",
+    "Transformer les heures validées en lignes de facture, par client"
+   ]
+  ],
+  "id": [
+   [
+    "Mengumpulkan jam kerja dari lapangan",
+    "Setiap orang mencatat jam kerja lewat HP"
+   ],
+   [
+    "Mendapat persetujuan atasan",
+    "Mengirim catatan mingguan ke atasan, lalu menguncinya"
+   ],
+   [
+    "Menagih jam kerja",
+    "Mengubah jam yang disetujui menjadi baris invoice per pelanggan"
+   ]
+  ]
+ },
+ "job-cost-tracker-template": {
+  "en": [
+   [
+    "Add a receipt from the site",
+    "Take a photo of a receipt and attach it to the job"
+   ],
+   [
+    "Update labour cost by itself",
+    "Add the hours recorded by the team to each job"
+   ],
+   [
+    "Warn you while you can still act",
+    "Alert you when a job passes a share of its budget"
+   ]
+  ],
+  "fr": [
+   [
+    "Ajouter un ticket depuis le chantier",
+    "Photographier un ticket et l'attacher au chantier"
+   ],
+   [
+    "Mettre à jour la main-d'œuvre toute seule",
+    "Ajouter à chaque chantier les heures saisies par l'équipe"
+   ],
+   [
+    "Vous prévenir tant qu'il est encore temps",
+    "Alerter quand un chantier dépasse une part de son budget"
+   ]
+  ],
+  "id": [
+   [
+    "Menambah nota dari lokasi proyek",
+    "Memotret nota dan melampirkannya ke proyek"
+   ],
+   [
+    "Memperbarui biaya tenaga kerja sendiri",
+    "Menambahkan jam kerja tim ke tiap proyek"
+   ],
+   [
+    "Memperingatkan saat Anda masih bisa bertindak",
+    "Memberi tahu saat proyek melewati batas anggaran tertentu"
+   ]
+  ]
+ },
+ "maintenance-log-template": {
+  "en": [
+   [
+    "Remind the technician",
+    "Send the jobs due this week to the right person"
+   ],
+   [
+    "Show the history next to the machine",
+    "Open a machine's page by scanning a code on it"
+   ],
+   [
+    "Let anyone report a breakdown",
+    "Receive a report with a photo and assign it"
+   ]
+  ],
+  "fr": [
+   [
+    "Prévenir le technicien",
+    "Envoyer les interventions de la semaine à la bonne personne"
+   ],
+   [
+    "Montrer l'historique devant la machine",
+    "Ouvrir la fiche d'une machine en scannant un code collé dessus"
+   ],
+   [
+    "Laisser tout le monde signaler une panne",
+    "Recevoir un signalement avec photo et l'attribuer"
+   ]
+  ],
+  "id": [
+   [
+    "Mengingatkan teknisi",
+    "Mengirim pekerjaan minggu ini ke orang yang tepat"
+   ],
+   [
+    "Menampilkan riwayat di depan mesin",
+    "Membuka halaman mesin dengan memindai kode di mesin itu"
+   ],
+   [
+    "Menerima laporan kerusakan dari siapa saja",
+    "Menerima laporan dengan foto lalu menugaskannya"
+   ]
+  ]
+ },
+ "cash-flow-forecast-template": {
+  "en": [
+   [
+    "Update itself with what was really paid",
+    "Read invoices and bank lines every day"
+   ],
+   [
+    "Test two scenarios side by side",
+    "Compare a good and a bad month without copying the file"
+   ],
+   [
+    "Warn you about a low week",
+    "Send a message when the balance will fall under your limit"
+   ]
+  ],
+  "fr": [
+   [
+    "Se mettre à jour avec ce qui est vraiment payé",
+    "Lire chaque jour les factures et les lignes de banque"
+   ],
+   [
+    "Tester deux scénarios côte à côte",
+    "Comparer un bon et un mauvais mois sans copier le fichier"
+   ],
+   [
+    "Vous prévenir d'une semaine difficile",
+    "Envoyer un message quand le solde passera sous votre limite"
+   ]
+  ],
+  "id": [
+   [
+    "Memperbarui diri dengan pembayaran nyata",
+    "Membaca invoice dan mutasi bank setiap hari"
+   ],
+   [
+    "Menguji dua skenario berdampingan",
+    "Membandingkan bulan baik dan buruk tanpa menyalin file"
+   ],
+   [
+    "Memperingatkan minggu yang sulit",
+    "Mengirim pesan saat saldo akan turun di bawah batas Anda"
+   ]
+  ]
+ },
+ "invoice-template": {
+  "en": [
+   [
+    "Number invoices safely when two people write them",
+    "Give the next number to one invoice only"
+   ],
+   [
+    "Send structured e-invoices",
+    "Connect to an approved platform where the law asks for one"
+   ],
+   [
+    "Know whether it was paid",
+    "Follow each invoice until the payment arrives"
+   ]
+  ],
+  "fr": [
+   [
+    "Numéroter sans doublon quand deux personnes facturent",
+    "Réserver chaque numéro à une seule facture"
+   ],
+   [
+    "Envoyer une vraie facture électronique",
+    "Se relier à une plateforme agréée, obligatoire pour les PME en septembre 2027"
+   ],
+   [
+    "Savoir si elle est payée",
+    "Suivre chaque facture jusqu'au paiement"
+   ]
+  ],
+  "id": [
+   [
+    "Memberi nomor tanpa ganda saat dua orang membuat invoice",
+    "Memberi setiap nomor hanya untuk satu invoice"
+   ],
+   [
+    "Mengirim faktur elektronik terstruktur",
+    "Terhubung ke sistem yang diwajibkan di negara Anda"
+   ],
+   [
+    "Tahu apakah sudah dibayar",
+    "Mengikuti setiap invoice sampai pembayaran masuk"
+   ]
+  ]
+ },
+ "delivery-note-template": {
+  "en": [
+   [
+    "Collect a signature",
+    "Let the customer sign on the driver's phone"
+   ],
+   [
+    "Prove the delivery",
+    "Keep the time, a photo and the signature together"
+   ],
+   [
+    "Plan the round",
+    "Give each driver the day's stops in order"
+   ]
+  ],
+  "fr": [
+   [
+    "Recueillir une signature",
+    "Faire signer le client sur le téléphone du livreur"
+   ],
+   [
+    "Prouver la livraison",
+    "Garder ensemble l'heure, une photo et la signature"
+   ],
+   [
+    "Organiser la tournée",
+    "Donner à chaque livreur ses arrêts dans l'ordre"
+   ]
+  ],
+  "id": [
+   [
+    "Mengambil tanda tangan",
+    "Pelanggan menandatangani di HP pengantar"
+   ],
+   [
+    "Membuktikan pengiriman",
+    "Menyimpan waktu, foto, dan tanda tangan bersama"
+   ],
+   [
+    "Menyusun rute",
+    "Memberi tiap pengantar daftar tujuan secara berurutan"
+   ]
+  ]
+ },
+ "expense-report-template": {
+  "en": [
+   [
+    "Read a receipt",
+    "Read the amount and date from a photo, for you to check"
+   ],
+   [
+    "Get an approval",
+    "Send the report to the manager and tell the employee the answer"
+   ],
+   [
+    "Check your rules",
+    "Flag an expense above your limit or sent twice"
+   ]
+  ],
+  "fr": [
+   [
+    "Lire un justificatif",
+    "Lire le montant et la date sur une photo, à vérifier par vous"
+   ],
+   [
+    "Obtenir une validation",
+    "Envoyer la note au responsable et prévenir le salarié de la réponse"
+   ],
+   [
+    "Vérifier vos règles",
+    "Signaler une dépense trop élevée ou envoyée deux fois"
+   ]
+  ],
+  "id": [
+   [
+    "Membaca nota",
+    "Membaca jumlah dan tanggal dari foto, lalu Anda periksa"
+   ],
+   [
+    "Mendapat persetujuan",
+    "Mengirim laporan ke atasan dan memberi tahu karyawan hasilnya"
+   ],
+   [
+    "Memeriksa aturan Anda",
+    "Menandai pengeluaran yang melebihi batas atau dikirim dua kali"
+   ]
+  ]
+ },
+ "leave-tracker-template": {
+  "en": [
+   [
+    "Receive a leave request",
+    "Let staff ask on their phone and see their own balance"
+   ],
+   [
+    "Get the manager's answer",
+    "Ask the right manager, then tell the employee"
+   ],
+   [
+    "Show gaps before you say yes",
+    "Show who else is away, next to the roster"
+   ]
+  ],
+  "fr": [
+   [
+    "Recevoir une demande de congé",
+    "Laisser chacun demander sur son téléphone et voir son solde"
+   ],
+   [
+    "Obtenir la réponse du responsable",
+    "Demander au bon responsable, puis prévenir le salarié"
+   ],
+   [
+    "Montrer les trous avant de dire oui",
+    "Afficher les autres absents, à côté du planning"
+   ]
+  ],
+  "id": [
+   [
+    "Menerima pengajuan cuti",
+    "Karyawan mengajukan lewat HP dan melihat sisa cutinya"
+   ],
+   [
+    "Mendapat jawaban atasan",
+    "Meminta persetujuan atasan yang tepat, lalu memberi tahu karyawan"
+   ],
+   [
+    "Menunjukkan kekurangan orang sebelum disetujui",
+    "Menampilkan siapa lagi yang cuti, di samping jadwal"
+   ]
+  ]
+ },
+ "gantt-chart-template": {
+  "en": [
+   [
+    "Move later tasks when one is late",
+    "Shift the tasks that depend on it"
+   ],
+   [
+    "Tell people their task is next",
+    "Notify the person in charge when the work is ready"
+   ],
+   [
+    "Compare several projects",
+    "Show who is overloaded across all projects"
+   ]
+  ],
+  "fr": [
+   [
+    "Décaler la suite quand une tâche est en retard",
+    "Déplacer les tâches qui en dépendent"
+   ],
+   [
+    "Prévenir la personne suivante",
+    "Avertir le responsable quand son travail peut commencer"
+   ],
+   [
+    "Comparer plusieurs projets",
+    "Montrer qui est surchargé, tous projets réunis"
+   ]
+  ],
+  "id": [
+   [
+    "Menggeser tugas berikutnya saat ada keterlambatan",
+    "Memindahkan tugas yang bergantung padanya"
+   ],
+   [
+    "Memberi tahu orang berikutnya",
+    "Mengabari penanggung jawab saat pekerjaannya bisa dimulai"
+   ],
+   [
+    "Membandingkan beberapa proyek",
+    "Menunjukkan siapa yang kelebihan beban di semua proyek"
+   ]
+  ]
+ },
+ "asset-register-template": {
+  "en": [
+   [
+    "Show who has the item now",
+    "Record a hand-over by scanning a code"
+   ],
+   [
+    "Keep the papers with the item",
+    "Attach the invoice, warranty and photos"
+   ],
+   [
+    "Warn you before a warranty ends",
+    "Send a reminder before each date"
+   ]
+  ],
+  "fr": [
+   [
+    "Montrer qui a le matériel en ce moment",
+    "Enregistrer une remise en scannant un code"
+   ],
+   [
+    "Garder les papiers avec le matériel",
+    "Joindre la facture, la garantie et les photos"
+   ],
+   [
+    "Prévenir avant la fin d'une garantie",
+    "Envoyer un rappel avant chaque date"
+   ]
+  ],
+  "id": [
+   [
+    "Menunjukkan siapa yang memegang barang saat ini",
+    "Mencatat serah terima dengan memindai kode"
+   ],
+   [
+    "Menyimpan dokumen bersama barangnya",
+    "Melampirkan nota, garansi, dan foto"
+   ],
+   [
+    "Memperingatkan sebelum garansi habis",
+    "Mengirim pengingat sebelum setiap tanggal"
+   ]
+  ]
+ },
+ "sales-tracker-template": {
+  "en": [
+   [
+    "Fill itself with today's sales",
+    "Read sales from your till, shop or invoices"
+   ],
+   [
+    "Let each salesperson see only their own",
+    "Show each person their numbers, and you the whole team"
+   ],
+   [
+    "Explain why a month is low",
+    "Go from the total to the customers and products behind it"
+   ]
+  ],
+  "fr": [
+   [
+    "Se remplir avec les ventes du jour",
+    "Lire les ventes de votre caisse, boutique ou facturation"
+   ],
+   [
+    "Montrer à chaque commercial ses seuls chiffres",
+    "Montrer à chacun ses résultats, et à vous toute l'équipe"
+   ],
+   [
+    "Expliquer pourquoi un mois est faible",
+    "Passer du total aux clients et aux produits concernés"
+   ]
+  ],
+  "id": [
+   [
+    "Mengisi diri dengan penjualan hari ini",
+    "Membaca penjualan dari kasir, toko, atau invoice"
+   ],
+   [
+    "Membatasi sales hanya melihat datanya sendiri",
+    "Menampilkan angka tiap orang, dan seluruh tim untuk Anda"
+   ],
+   [
+    "Menjelaskan mengapa satu bulan turun",
+    "Dari total langsung ke pelanggan dan produk penyebabnya"
+   ]
+  ]
+ },
+ "loan-amortization-template": {
+  "en": [
+   [
+    "Follow several loans together",
+    "Show all loans, their next payments and the total owed"
+   ],
+   [
+    "Check that the payment left the bank",
+    "Compare each due date with the bank line"
+   ],
+   [
+    "Put loans in your cash forecast",
+    "Add every payment to the weeks ahead"
+   ]
+  ],
+  "fr": [
+   [
+    "Suivre plusieurs emprunts ensemble",
+    "Montrer tous les emprunts, les prochaines échéances et le total dû"
+   ],
+   [
+    "Vérifier que l'échéance est bien passée",
+    "Comparer chaque date avec la ligne de banque"
+   ],
+   [
+    "Mettre les emprunts dans votre trésorerie",
+    "Ajouter chaque échéance aux semaines à venir"
+   ]
+  ],
+  "id": [
+   [
+    "Mengikuti beberapa pinjaman sekaligus",
+    "Menampilkan semua pinjaman, cicilan berikutnya, dan total utang"
+   ],
+   [
+    "Memeriksa bahwa cicilan sudah terbayar",
+    "Mencocokkan tiap jatuh tempo dengan mutasi bank"
+   ],
+   [
+    "Memasukkan cicilan ke arus kas",
+    "Menambahkan setiap cicilan ke minggu-minggu berikutnya"
+   ]
+  ]
+ },
+ "break-even-template": {
+  "en": [
+   [
+    "Use your real costs of the day",
+    "Read purchases, wages and sales from your own tools"
+   ],
+   [
+    "Show the margin of every order",
+    "Calculate the margin while the quote is being written"
+   ],
+   [
+    "Follow the target during the month",
+    "Show each day how far you are from break-even"
+   ]
+  ],
+  "fr": [
+   [
+    "Utiliser vos vrais coûts du jour",
+    "Lire les achats, les salaires et les ventes dans vos outils"
+   ],
+   [
+    "Montrer la marge de chaque commande",
+    "Calculer la marge pendant que le devis s'écrit"
+   ],
+   [
+    "Suivre l'objectif pendant le mois",
+    "Montrer chaque jour ce qui manque pour atteindre le seuil"
+   ]
+  ],
+  "id": [
+   [
+    "Memakai biaya nyata hari ini",
+    "Membaca pembelian, gaji, dan penjualan dari sistem Anda"
+   ],
+   [
+    "Menampilkan margin setiap pesanan",
+    "Menghitung margin saat penawaran dibuat"
+   ],
+   [
+    "Mengikuti target selama bulan berjalan",
+    "Menunjukkan setiap hari berapa lagi menuju titik impas"
+   ]
+  ]
+ }
+}

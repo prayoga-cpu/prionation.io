@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useState, useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
@@ -512,7 +513,7 @@ export function AnchorPage() {
               {t("ctaBody")}
             </p>
             <Link
-              href="/#engage"
+              href={bookHref("quote", "ai-product-engineering")}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors"
             >
               {t("ctaButton")} <span className="text-[12px] opacity-80">→</span>

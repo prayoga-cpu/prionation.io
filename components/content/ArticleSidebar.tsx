@@ -1,6 +1,7 @@
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { HUBS, UI, hubLocale } from "@/lib/content/hubs";
+import { bookHref } from "@/lib/content/next-step";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
 
 const SECTIONS: PageSection[] = ["systems", "templates", "guides", "showcases", "frameworks", "intelligence"];
@@ -83,7 +84,7 @@ export function ArticleSidebar({
           {ui.sidebarCta}
         </p>
         <Link
-          href="/#engage"
+          href={bookHref("quote", `${section}/${currentSlug}`)}
           className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-accent text-white font-sans font-semibold text-[12px] hover:bg-accent/90 transition-colors"
         >
           {common("ctaButton")} <span aria-hidden="true" className="opacity-80">→</span>

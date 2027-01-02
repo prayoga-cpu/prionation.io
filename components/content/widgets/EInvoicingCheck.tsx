@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useRef, useState } from "react";
 import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/analytics/events";
@@ -186,7 +187,7 @@ export function EInvoicingCheck({ locale }: { locale: string }) {
             <p className="text-muted text-[12px] leading-[1.5] mb-4">{t.note}</p>
             {country !== "other" && (
               <Link
-                href="/#engage"
+                href={bookHref("quote", "tool/e-invoicing-check")}
                 onClick={() => trackEvent("guide_cta_click", { section: "guides", slug: "e-invoicing-2027", locale, place: "check" })}
                 className="inline-flex items-center gap-2 px-5 h-9 rounded-full bg-accent text-white font-sans font-semibold text-[13px] hover:bg-accent/90 transition-colors"
               >

@@ -16,6 +16,9 @@ import { HUBS, UI, formatDay, hubLocale } from "@/lib/content/hubs";
 import { sourcesFor } from "@/lib/content/sources";
 import { SYSTEM_PAGES } from "@/lib/content/systems";
 import { OwnerBridge } from "./OwnerBridge";
+import { NextStepButtons } from "./NextStepButtons";
+import { TemplateNextStep } from "./TemplateNextStep";
+import { bookHref } from "@/lib/content/next-step";
 
 type Section = { h2: string; body: string[]; table?: { head: string[]; rows: string[][] } };
 type Faq = { q: string; a: string };
@@ -290,7 +293,12 @@ export function ContentArticle({
             </div>
 
             {/* Template pages: people came for the file, so it comes first. */}
-            {section === "templates" && widget && <div className="mb-8 sm:mb-12">{widget}</div>}
+            {section === "templates" && widget && (
+              <div className="mb-8 sm:mb-12">
+                {widget}
+                <TemplateNextStep slug={slug} locale={locale} />
+              </div>
+            )}
 
             {/* Systems pages answer a buying search: a next step before the reading,
                 then a real screen of a system we built. */}
@@ -298,7 +306,7 @@ export function ContentArticle({
               <>
                 <div className="-mt-3 mb-8 sm:-mt-6 sm:mb-10 flex flex-wrap items-center gap-x-5 gap-y-2">
                   <TrackedLink
-                    href="/#engage"
+                    href={bookHref("quote", `${section}/${slug}`)}
                     event="guide_cta_click"
                     params={{ section, slug, locale, place: "top" }}
                     className="inline-flex items-center gap-2 px-5 h-10 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors"
@@ -415,7 +423,7 @@ export function ContentArticle({
                     <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
                       {common("midCtaText")}{" "}
                       <TrackedLink
-                        href="/#engage"
+                        href={bookHref("quote", `${section}/${slug}`)}
                         event="guide_cta_click"
                         params={{ section, slug, locale, place: "mid" }}
                         className="text-white font-semibold underline underline-offset-4 decoration-accent hover:text-accent transition-colors"
@@ -495,9 +503,7 @@ export function ContentArticle({
               <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-7">
                 {common("ctaBody")}
               </p>
-              <TrackedLink href="/#engage" event="guide_cta_click" params={{ section, slug, locale, place: "end" }} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
-                {common("ctaButton")} <span className="text-[12px] opacity-80">→</span>
-              </TrackedLink>
+              <NextStepButtons from={`${section}/${slug}`} place="end" className="justify-center" />
             </div>
           </article>
 

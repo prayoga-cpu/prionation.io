@@ -13,6 +13,7 @@ import { getAttribution } from "@/lib/analytics/attribution";
 import { trackingAllowed } from "@/lib/analytics/consent";
 import { TEAM_SIZES } from "@/lib/forms/team-sizes";
 import { CONTACT_EMAIL } from "@/lib/seo/site";
+import { bookHref } from "@/lib/content/next-step";
 
 const isDev = process.env.NODE_ENV !== "production";
 const securityEnabled = process.env.NEXT_PUBLIC_SECURITY_ENABLED !== "false";
@@ -63,7 +64,7 @@ function FError({ children }: { children: React.ReactNode }) {
 // emails are on, the form says so before the visitor sends it.
 const FOLLOWUPS_ON = process.env.NEXT_PUBLIC_FOLLOWUP_EMAILS === "on";
 
-export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => void; placement: string }) {
+export function BlueprintForm({ onSubmitted, placement, topic }: { onSubmitted: () => void; placement: string; topic?: string }) {
   const t = useTranslations("BlueprintForm");
   const locale = useLocale();
   const teamSizeLabels = t.raw("team_sizes") as string[];
@@ -132,6 +133,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
           company: form.company.trim(),
           teamSize: form.teamSize,
           bottleneck: form.bottleneck.trim(),
+          ...(topic ? { source: `From ${topic}` } : {}),
           ...attribution,
           landingLocale: attribution.landingLocale ?? locale,
           locale,
@@ -154,6 +156,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
         trackEvent("intake_submit", {
           teamSize: form.teamSize,
           placement,
+          topic: topic ?? "-",
           contact: form.email.trim() ? (whatsappValue() ? "both" : "email") : "whatsapp",
           channel: attribution.channel ?? "unknown",
         });
@@ -295,7 +298,7 @@ export function BlueprintForm({ onSubmitted, placement }: { onSubmitted: () => v
       <div className="mt-14 pt-8 border-t border-line grid grid-cols-1 sm:grid-cols-2 gap-6 relative z-20">
         <div>
           <div className="font-pixel text-[9px] tracking-[0.16em] text-muted uppercase mb-1.5">{t("call_label")}</div>
-          <a href={`/${locale}#engage?tab=meet`} className="max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8 text-accent hover:opacity-85 text-[14px] transition-opacity">
+          <a href={`/${locale}${bookHref("call", topic)}`} className="max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8 text-accent hover:opacity-85 text-[14px] transition-opacity">
             {t("call_cta")} <span aria-hidden="true">→</span>
           </a>
         </div>

@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useEffect, useRef, useState } from "react";
 import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/analytics/events";
@@ -187,7 +188,7 @@ export function SheetCheck({ locale }: { locale: string }) {
             <p className="text-soft text-[14px] leading-[1.65] mb-4">{t.verdicts[verdict].body}</p>
             {verdict !== "keep" && (
               <Link
-                href="/#engage"
+                href={bookHref("quote", "tool/sheet-check")}
                 onClick={() => trackEvent("guide_cta_click", { section: "guides", slug: "sheet-check", locale })}
                 className="inline-flex items-center gap-2 px-5 h-9 rounded-full bg-accent text-white font-sans font-semibold text-[13px] hover:bg-accent/90 transition-colors"
               >

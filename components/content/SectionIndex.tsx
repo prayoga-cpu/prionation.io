@@ -1,3 +1,4 @@
+import { bookHref } from "@/lib/content/next-step";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { getPublishedPages, type PageMeta, type PageSection } from "@/lib/content/pages";
@@ -193,7 +194,7 @@ export function SectionIndex({
           <p className="text-soft text-[14px] leading-[1.7] max-w-[48ch] mx-auto mb-6 sm:mb-7">
             {common("ctaBody")}
           </p>
-          <Link href="/#engage" className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
+          <Link href={bookHref("quote", "hub")} className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-accent text-white font-sans font-semibold text-[14px] hover:bg-accent/90 transition-colors">
             {common("ctaButton")} <span aria-hidden="true" className="text-[12px] opacity-80">→</span>
           </Link>
         </div>

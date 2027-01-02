@@ -1,3 +1,4 @@
+import { bookHref } from "@/lib/content/next-step";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { LocaleSwitcher } from "@/components/ui/LocaleSwitcher";
@@ -40,7 +41,7 @@ export function ContentHeader() {
           <LocaleSwitcher />
         </div>
         <Link
-          href="/#engage"
+          href={bookHref("quote")}
           className="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-[9px] rounded-full bg-white text-[#08090d] font-semibold text-[12px] sm:text-[13px] whitespace-nowrap transition-all duration-fast hover:bg-[#e6e6f0]"
         >
           {t("cta")} <span className="text-[12px] opacity-80">→</span>

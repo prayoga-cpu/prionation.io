@@ -31,6 +31,7 @@ function coreEntries(): Entry[] {
   return [
     { path: "", changefreq: "weekly", priority: 1.0, lastmod },
     { path: "/blueprint-sprint", changefreq: "monthly", priority: 0.95, lastmod },
+    { path: "/book", changefreq: "monthly", priority: 0.8, lastmod },
     {
       path: "/ai-product-engineering-for-mid-market-companies",
       changefreq: "monthly",

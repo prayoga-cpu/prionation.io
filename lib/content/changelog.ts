@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.37.1";
+export const CURRENT_VERSION = "3.38.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,19 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.38.0",
+    bump: "minor",
+    date: "2027-01-02",
+    title: "From a free file to a conversation",
+    items: [
+      "New page to book a 30-minute call or ask for a quote, in English, French and Indonesian. It opens on the right form and remembers which free file or guide you came from.",
+      "Every free template now says what the file cannot do, next to what a system of your own could, in all three languages.",
+      "After a download, the page shows where to go the day the file is too small. The download stays free, with no email.",
+      "The booking calendar is now in French and Indonesian. It was in English for everyone. On phones it uses the compact layout.",
+      "Buttons in guides and calculators go straight to the form instead of the home page.",
+    ],
+  },
   {
     version: "3.37.1",
     bump: "patch",

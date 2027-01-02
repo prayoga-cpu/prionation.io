@@ -76,9 +76,10 @@ export async function POST(req: NextRequest) {
         name: p.fullName,
         email: p.email,
         timeZone: p.timezone,
-        notes: `WhatsApp: ${phone}\nSource: prionation.io${p.channel ? ` (${p.channel})` : ''}`,
+        notes: `WhatsApp: ${phone}\nSource: prionation.io${p.channel ? ` (${p.channel})` : ''}${p.topic ? `\nAbout: ${p.topic}` : ''}`,
         metadata: {
           ...(p.channel ? { channel: p.channel } : {}),
+          ...(p.topic ? { topic: p.topic } : {}),
           ...(p.utmSource ? { utm_source: p.utmSource.slice(0, 500) } : {}),
           ...(p.utmCampaign ? { utm_campaign: p.utmCampaign.slice(0, 500) } : {}),
         },

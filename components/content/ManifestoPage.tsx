@@ -1,3 +1,4 @@
+import { bookHref } from "@/lib/content/next-step";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { OwnerBridge } from "./OwnerBridge";
@@ -187,7 +188,7 @@ export function ManifestoPage() {
               <h3 className="font-sans font-extrabold text-[16px] sm:text-[28px] text-white mb-3">{t("ctaTitle")}</h3>
               <p className="text-muted text-[15px] mb-8">{t("ctaBody")}</p>
               <Link
-                href="/#engage"
+                href={bookHref("quote", "manifesto")}
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-accent text-white font-sans font-bold text-[15px] hover:bg-accent/90 transition-transform hover:scale-105"
               >
                 {t("ctaButton")} <span className="opacity-80">→</span>

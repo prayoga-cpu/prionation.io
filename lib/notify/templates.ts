@@ -221,6 +221,7 @@ export async function sendBookingNotification(p: BookingPayload, cal?: CalBookin
     ${field("Date", p.selectedDate)}
     ${field("Time", p.selectedTime)}
     ${field("Timezone", esc(p.timezone))}
+    ${p.topic ? field("Came from", esc(p.topic)) : ""}
     ${cal?.meetingUrl ? field("Video link", `<a href="${esc(cal.meetingUrl)}" style="color:${T.accent};">${esc(cal.meetingUrl)}</a>`) : ""}
     <tr>
       <td colspan="2" style="padding:16px 0 0;">
@@ -248,6 +249,7 @@ export async function sendBookingNotification(p: BookingPayload, cal?: CalBookin
       `Name: ${p.fullName} <${p.email}>`,
       `WhatsApp: ${p.countryCode}${p.whatsapp}`,
       `When: ${p.selectedDate} at ${p.selectedTime} (${p.timezone})`,
+      ...(p.topic ? [`Came from: ${p.topic}`] : []),
       ...(cal?.meetingUrl ? [`Video link: ${cal.meetingUrl}`] : []),
       "",
       cal ? "Already confirmed: no action needed." : "Action: confirm by replying or messaging WhatsApp.",

@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useState } from "react";
 import { Link } from "@/i18n/routing";
 import { readinessVerdict, type ReadinessText } from "@/lib/content/widgets";
@@ -99,7 +100,7 @@ export function BuildReadinessChecklist({ t }: { t: ReadinessText }) {
         )}
 
         <Link
-          href="/#engage"
+          href={bookHref("quote", "tool/readiness")}
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-accent text-white font-sans font-semibold text-[13px] hover:bg-accent/90 transition-colors"
         >
           {t.cta} <span aria-hidden="true" className="text-[11px] opacity-80">→</span>

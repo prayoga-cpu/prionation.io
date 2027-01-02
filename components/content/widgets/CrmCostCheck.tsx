@@ -1,5 +1,6 @@
 "use client";
 
+import { bookHref } from "@/lib/content/next-step";
 import { useMemo, useRef, useState } from "react";
 import { Link } from "@/i18n/routing";
 import { trackEvent } from "@/lib/analytics/events";
@@ -192,7 +193,7 @@ export function CrmCostCheck({ locale }: { locale: string }) {
         )}
         <p className="text-muted text-[12px] leading-snug mb-4">{t.caveat}</p>
         <Link
-          href="/#engage"
+          href={bookHref("quote", "tool/crm-cost")}
           onClick={() => trackEvent("guide_cta_click", { section: "systems", slug: "custom-crm", locale, place: "calculator" })}
           className="inline-flex items-center gap-2 px-5 h-9 rounded-full bg-accent text-white font-sans font-semibold text-[13px] hover:bg-accent/90 transition-colors"
         >

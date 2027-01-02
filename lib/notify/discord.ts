@@ -93,6 +93,7 @@ export function sendBookingToDiscord(p: BookingPayload, cal?: CalBookingRef) {
         { name: "Date", value: p.selectedDate, inline: true },
         { name: "Time", value: p.selectedTime, inline: true },
         { name: "Timezone", value: p.timezone, inline: true },
+        ...(p.topic ? [{ name: "Came from", value: p.topic }] : []),
         ...(cal?.meetingUrl ? [{ name: "Video link", value: cal.meetingUrl }] : []),
       ],
       {

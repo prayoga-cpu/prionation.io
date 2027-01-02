@@ -80,6 +80,8 @@ export const bookingSchema = z.object({
   channel: z.string().max(40).optional(),
   utmSource: z.string().max(200).optional(),
   utmCampaign: z.string().max(200).optional(),
+  // The free file, guide or tool the visitor came from (lib/content/next-step.ts).
+  topic: z.string().regex(/^[a-z0-9-]+(\/[a-z0-9-]+)?$/).max(120).optional(),
   turnstileToken,
   honeypot,
 });
