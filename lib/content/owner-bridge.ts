@@ -26,4 +26,7 @@ export const OWNER_TOOLS: ReadonlySet<string> = new Set([
   "selling-price-calculator",
   "manual-work-cost-calculator",
   "software-comparison-tool",
+  "invoice-generator",
+  "safety-stock-calculator",
+  "sku-generator",
 ]);

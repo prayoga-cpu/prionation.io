@@ -1670,5 +1670,137 @@
     "Memenuhi satu kebutuhan yang tidak ditangani produk mana pun"
    ]
   ]
+ },
+ "invoice-generator": {
+  "en": [
+   [
+    "Remember your customers and the last number",
+    "Number each invoice and fill in the customer for you"
+   ],
+   [
+    "Know who has paid",
+    "Show what is unpaid and send the reminder"
+   ],
+   [
+    "Create the invoice from the job",
+    "Turn an order, a delivery or hours into an invoice"
+   ]
+  ],
+  "fr": [
+   [
+    "Retenir vos clients et le dernier numéro",
+    "Numéroter chaque facture et remplir le client pour vous"
+   ],
+   [
+    "Savoir qui a payé",
+    "Afficher les impayés et envoyer la relance"
+   ],
+   [
+    "Créer la facture à partir du travail",
+    "Transformer une commande, une livraison ou des heures en facture"
+   ]
+  ],
+  "id": [
+   [
+    "Mengingat pelanggan dan nomor terakhir",
+    "Memberi nomor invoice dan mengisi data pelanggan"
+   ],
+   [
+    "Tahu siapa yang sudah bayar",
+    "Menampilkan yang belum lunas dan mengirim pengingat"
+   ],
+   [
+    "Membuat invoice dari pekerjaan",
+    "Mengubah pesanan, pengiriman, atau jam kerja menjadi invoice"
+   ]
+  ]
+ },
+ "safety-stock-calculator": {
+  "en": [
+   [
+    "See today's stock",
+    "Read each sale and delivery as it happens"
+   ],
+   [
+    "Warn you",
+    "Send an alert on the day to order"
+   ],
+   [
+    "Prepare the order",
+    "Fill in the purchase order for each supplier"
+   ]
+  ],
+  "fr": [
+   [
+    "Voir le stock du jour",
+    "Lire chaque vente et chaque livraison au fur et à mesure"
+   ],
+   [
+    "Vous prévenir",
+    "Envoyer une alerte le jour où il faut commander"
+   ],
+   [
+    "Préparer la commande",
+    "Remplir le bon de commande pour chaque fournisseur"
+   ]
+  ],
+  "id": [
+   [
+    "Melihat stok hari ini",
+    "Membaca setiap penjualan dan barang masuk saat terjadi"
+   ],
+   [
+    "Mengingatkan Anda",
+    "Mengirim peringatan di hari Anda harus memesan"
+   ],
+   [
+    "Menyiapkan pesanan",
+    "Mengisi purchase order untuk setiap supplier"
+   ]
+  ]
+ },
+ "sku-generator": {
+  "en": [
+   [
+    "Check the codes you already use",
+    "Refuse a code that exists"
+   ],
+   [
+    "Print the label",
+    "Create the code and its barcode label together"
+   ],
+   [
+    "Follow the product",
+    "Link the code to its stock, purchases and sales"
+   ]
+  ],
+  "fr": [
+   [
+    "Vérifier les références déjà utilisées",
+    "Refuser une référence qui existe"
+   ],
+   [
+    "Imprimer l'étiquette",
+    "Créer la référence et son étiquette à code-barres ensemble"
+   ],
+   [
+    "Suivre le produit",
+    "Relier la référence au stock, aux achats et aux ventes"
+   ]
+  ],
+  "id": [
+   [
+    "Memeriksa kode yang sudah dipakai",
+    "Menolak kode yang sudah ada"
+   ],
+   [
+    "Mencetak label",
+    "Membuat kode dan label barcode sekaligus"
+   ],
+   [
+    "Mengikuti produknya",
+    "Menghubungkan kode dengan stok, pembelian, dan penjualan"
+   ]
+  ]
  }
 }

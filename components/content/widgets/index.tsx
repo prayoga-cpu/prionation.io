@@ -5,8 +5,14 @@ import { BuildReadinessChecklist } from "./BuildReadinessChecklist";
 import { SellingPriceTool } from "./SellingPriceTool";
 import { ManualWorkTool } from "./ManualWorkTool";
 import { SoftwareComparisonTool } from "./SoftwareComparisonTool";
+import { InvoiceTool } from "./InvoiceTool";
+import { SafetyStockTool } from "./SafetyStockTool";
+import { SkuTool } from "./SkuTool";
 
 const WIDGET_SLUGS = new Set<string>([
+  "invoice-generator",
+  "safety-stock-calculator",
+  "sku-generator",
   "selling-price-calculator",
   "manual-work-cost-calculator",
   "software-comparison-tool",
@@ -42,6 +48,12 @@ export function FrameworkWidget({
       return <ManualWorkTool locale={locale} />;
     case "software-comparison-tool":
       return <SoftwareComparisonTool locale={locale} />;
+    case "invoice-generator":
+      return <InvoiceTool locale={locale} />;
+    case "safety-stock-calculator":
+      return <SafetyStockTool locale={locale} />;
+    case "sku-generator":
+      return <SkuTool locale={locale} />;
     default:
       return null;
   }

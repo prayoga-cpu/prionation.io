@@ -466,6 +466,30 @@ export const INTERLINKS: Interlink[] = [
     },
   },
   {
+    href: "/frameworks/safety-stock-calculator",
+    phrases: {
+      en: ["safety stock calculator"],
+      fr: ["calcul du stock de sécurité"],
+      id: ["kalkulator safety stock"],
+    },
+  },
+  {
+    href: "/frameworks/sku-generator",
+    phrases: {
+      en: ["SKU generator"],
+      fr: ["générateur de SKU"],
+      id: ["generator SKU"],
+    },
+  },
+  {
+    href: "/frameworks/invoice-generator",
+    phrases: {
+      en: ["online invoice generator"],
+      fr: ["générateur de facture"],
+      id: ["buat invoice online"],
+    },
+  },
+  {
     href: "/frameworks/selling-price-calculator",
     phrases: {
       en: ["online selling price calculator"],

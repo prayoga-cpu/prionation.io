@@ -143,4 +143,178 @@ export const toolsFr: SectionContent = {
       { q: "Combien de critères faut-il ?", a: "Cinq à huit. Au-delà, les petits noient les deux ou trois qui comptent." },
     ],
   },
+
+  // v3.40.0
+  "safety-stock-calculator": {
+    navLabel: "Calcul du stock de sécurité",
+    seoTitle: "Calcul du stock de sécurité et du point de commande · PRIONATION",
+    metaDescription: "Calcul gratuit du stock de sécurité : ventes par jour, meilleur jour et délais de livraison donnent le stock de sécurité, le point de commande et la date.",
+    badge: "Outil gratuit · Stock",
+    tldr: "Tapez vos ventes par jour, votre meilleur jour, le délai de livraison habituel et le plus long. Le calculateur donne le stock de sécurité, le niveau auquel commander et les jours qu'il vous reste. Il accepte cinq produits, sans e-mail et sans rien enregistrer.",
+    h1: "Calcul du stock de sécurité et du point de commande",
+    intro: [
+      "Commander trop tard vide le rayon. Commander trop tôt bloque votre argent dans des cartons. Deux chiffres par produit règlent la question : le stock de sécurité et le point de commande."
+    ],
+    sections: [
+      {
+        h2: "Les deux formules",
+        body: [
+          "Stock de sécurité = (meilleur jour × délai le plus long) − (jour moyen × délai habituel). Il couvre la mauvaise semaine, quand les ventes montent et que le fournisseur est en retard.",
+          "Point de commande = (jour moyen × délai habituel) + stock de sécurité. Quand le stock descend à ce chiffre, commandez.",
+          "L'exemple : le café se vend à 12 paquets par jour, 20 le meilleur jour. La livraison prend 5 jours, 8 au pire. Le stock de sécurité est de 160 − 60 = 100 paquets, et le point de commande de 160. Avec 140 en stock, la commande est déjà en retard."
+        ]
+      },
+      {
+        h2: "Quand utiliser la loi normale",
+        body: [
+          "Si vous avez quelques mois de ventes par jour, la deuxième méthode immobilise moins de stock. Elle multiplie trois valeurs : un coefficient pour le taux de service, l'écart type des ventes par jour et la racine carrée du délai.",
+          "Le coefficient est de 1,28 pour 90 %, 1,65 pour 95 %, 2,05 pour 98 % et 2,33 pour 99 %. Dans Excel, la fonction ECARTYPE donne l'écart type.",
+          "Elle suppose des ventes réparties autour de la moyenne et un délai stable. Pour un produit de saison ou un fournisseur souvent en retard, gardez la méthode simple."
+        ]
+      },
+      {
+        h2: "Les erreurs qui faussent le résultat",
+        body: [
+          "Compter les jours de rupture comme des jours sans vente. Ils font baisser la moyenne, et la rupture revient.",
+          "Prendre une commande exceptionnelle comme meilleur jour. Écartez-la et traitez ces commandes à part.",
+          "Utiliser le délai promis par le fournisseur. Mesurez de la commande au rayon sur vos cinq dernières livraisons."
+        ]
+      },
+      {
+        h2: "Quand cinq produits ne suffisent plus",
+        body: [
+          "Notre modèle de stock gratuit dans Excel contient la liste complète, avec les mouvements et une alerte par produit.",
+          "La limite d'un fichier : quelqu'un doit saisir chaque vente. Quand une caisse, une boutique et un entrepôt modifient le même stock, un logiciel de stock sur mesure les lit et recalcule le point de commande chaque jour."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Quel est un bon stock de sécurité ?",
+        a: "Il n'y a pas de chiffre unique. Il dépend de la variation de vos ventes et du retard possible du fournisseur. Un produit régulier et livré à l'heure n'en demande presque pas."
+      },
+      {
+        q: "À quelle fréquence refaire le calcul ?",
+        a: "Tous les trois mois, et avant chaque saison. Aussi quand un fournisseur change son délai."
+      },
+      {
+        q: "Est-ce valable pour des matières premières ?",
+        a: "Oui. Utilisez la quantité consommée par jour à la place de la quantité vendue."
+      }
+    ]
+  },
+  "sku-generator": {
+    navLabel: "Générateur de SKU",
+    seoTitle: "Générateur de SKU gratuit : références produits · PRIONATION",
+    metaDescription: "Générateur de SKU gratuit : tapez produits, couleurs et tailles, et obtenez une référence courte et unique pour chaque variante, à copier dans Excel.",
+    badge: "Outil gratuit · Stock",
+    tldr: "Tapez une catégorie, vos produits et jusqu'à deux options, comme la couleur et la taille. Le générateur crée une référence courte par combinaison et l'allonge quand deux seraient identiques. Il en affiche 50, à copier dans Excel. Gratuit et sans e-mail.",
+    h1: "Générateur de SKU : une référence claire par produit et par option",
+    intro: [
+      "Une bonne référence dit ce qu'il y a dans le carton, sans ordinateur. Voici un générateur pour les créer, et les règles qui les gardent utiles pendant des années."
+    ],
+    sections: [
+      {
+        h2: "Comment les références sont construites",
+        body: [
+          "Chaque partie garde les trois premières lettres, sans accent : Chemises, Oxford, Bleu, M devient CHE-OXF-BLE-M.",
+          "Quand deux mots commencent pareil, le code s'allonge jusqu'à les distinguer. Vert et Verveine deviennent VERT et VERV, jamais deux fois VER.",
+          "L'ordre va du général au précis : catégorie, produit, première option, deuxième option. Triés dans un tableur, les mêmes produits restent ensemble."
+        ]
+      },
+      {
+        h2: "Cinq règles pour des références qui durent",
+        body: [
+          "Restez court : moins de 16 caractères, pour tenir sur une étiquette et se lire à voix haute.",
+          "Utilisez des lettres, des chiffres et un seul séparateur. Pas d'espace, de barre oblique ni d'accent.",
+          "Ne commencez pas par zéro. Excel le supprime quand il lit le code comme un nombre.",
+          "Laissez de côté ce qui change : prix, fournisseur, rayon ou année.",
+          "Ne réutilisez jamais la référence d'un produit arrêté. Les anciennes factures y renvoient encore."
+        ]
+      },
+      {
+        h2: "SKU, code-barres et numéro de série",
+        body: [
+          "Le SKU est à vous : vous le choisissez, pour votre propre stock. Le numéro du code-barres (EAN) identifie le produit dans tous les magasins et s'obtient auprès de GS1. Le numéro de série identifie un seul exemplaire.",
+          "Vous pouvez imprimer votre SKU en code-barres pour un usage interne. Pour vendre chez la plupart des distributeurs ou places de marché, il vous faut aussi un numéro GS1."
+        ]
+      },
+      {
+        h2: "Où garder la liste",
+        body: [
+          "Collez les références dans notre modèle de stock gratuit, une ligne par code, avec la quantité et le seuil de commande.",
+          "Si plusieurs personnes ajoutent des produits chaque semaine, deux d'entre elles créeront un jour le même code. Un logiciel de stock sur mesure l'évite en créant le code lui-même, et peut imprimer l'étiquette en même temps."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Existe-t-il un format officiel de SKU ?",
+        a: "Non. Chaque entreprise choisit le sien. L'important est que chaque code soit unique et construit de la même façon."
+      },
+      {
+        q: "Puis-je utiliser ces références sur Shopify ?",
+        a: "Oui. Elles ne contiennent que des lettres, des chiffres et le séparateur choisi. Collez-les dans le champ SKU de chaque variante."
+      },
+      {
+        q: "Et si j'ai plus de 50 combinaisons ?",
+        a: "La page affiche les 50 premières. Créez-les une catégorie ou un produit à la fois."
+      }
+    ]
+  },
+  "invoice-generator": {
+    navLabel: "Générateur de facture",
+    seoTitle: "Générateur de facture gratuit : PDF, sans compte · PRIONATION",
+    metaDescription: "Générateur de facture et de devis gratuit : remplissez les lignes et la TVA, puis enregistrez en PDF. Sans compte ni filigrane, rien ne quitte votre navigateur.",
+    badge: "Outil gratuit · Factures",
+    tldr: "Remplissez votre entreprise, votre client et jusqu'à dix lignes avec leur taux de TVA. La page calcule le total, et vous imprimez ou enregistrez en PDF. Elle fait aussi les devis. Sans compte ni filigrane, et ce que vous tapez ne quitte pas votre navigateur.",
+    h1: "Générateur de facture et de devis gratuit, en PDF",
+    intro: [
+      "Il vous faut une facture propre aujourd'hui, pas un abonnement. Remplissez la page, enregistrez le PDF et envoyez-le."
+    ],
+    sections: [
+      {
+        h2: "Ce qu'une facture doit contenir",
+        body: [
+          "La base : un numéro unique, la date, vos coordonnées et votre SIRET, celles du client, la désignation, la quantité, le prix unitaire hors taxe, la TVA par taux et le total.",
+          "D'autres mentions sont obligatoires selon votre cas : numéro de TVA, date de la vente, date de paiement, pénalités de retard, indemnité de 40 € entre professionnels, ou mention de franchise de TVA. La liste à jour est sur Service-Public Entreprendre. Écrivez-les dans la case « Paiement et mentions »."
+        ]
+      },
+      {
+        h2: "Comment le total est calculé",
+        body: [
+          "Chaque ligne est d'abord arrondie au centime. La TVA est ensuite calculée une fois par taux, sur la somme des lignes, et non ligne par ligne.",
+          "L'exemple : 180 plus 3 heures à 45 font 315 hors taxe. Avec 20 % de TVA, on ajoute 63, soit 378 au total."
+        ]
+      },
+      {
+        h2: "Numéroter sans erreur",
+        body: [
+          "Utilisez une seule suite, sans trou ni doublon : 2027-001, 2027-002. Cette page ne retient pas le dernier numéro : notez-le.",
+          "Ne modifiez jamais une facture envoyée. Annulez-la par un avoir et faites-en une nouvelle."
+        ]
+      },
+      {
+        h2: "Quand une page comme celle-ci ne suffit plus",
+        body: [
+          "Au-delà de quelques factures par semaine, le temps part ailleurs : retrouver le dernier numéro, voir qui a payé, relancer. Notre suivi des factures gratuit dans Excel s'en charge pour une personne.",
+          "Quand les factures viennent de commandes, de livraisons ou d'heures, un outil à vous peut les créer à partir de ces données, les envoyer et relancer les retards. Lisez aussi notre guide sur la facture électronique en 2027 : entre entreprises françaises, un PDF envoyé par e-mail ne remplacera pas une facture électronique."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Est-ce vraiment gratuit ?",
+        a: "Oui. Sans compte, sans essai et sans filigrane. Nous créons des logiciels de gestion sur mesure, et c'est ainsi que certains dirigeants nous découvrent."
+      },
+      {
+        q: "Voyez-vous mes clients ou mes montants ?",
+        a: "Non. Le document est créé et imprimé par votre navigateur. Nous comptons seulement que l'outil a été utilisé."
+      },
+      {
+        q: "Puis-je revenir modifier une facture ?",
+        a: "Non. Rien n'est enregistré : les cases sont vides quand vous rouvrez la page. Gardez le PDF, ou prenez le modèle de facture Excel gratuit si vous voulez un fichier modifiable."
+      }
+    ]
+  },
 };

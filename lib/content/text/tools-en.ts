@@ -143,4 +143,178 @@ export const toolsEn: SectionContent = {
       { q: "How many criteria should I use?", a: "Five to eight. With more, the small ones drown the two or three that matter." },
     ],
   },
+
+  // v3.40.0
+  "safety-stock-calculator": {
+    navLabel: "Safety stock calculator",
+    seoTitle: "Safety stock and reorder point calculator, free · PRIONATION",
+    metaDescription: "Free safety stock calculator: type daily sales, your best day and delivery times to get the safety stock, the reorder point and the day to place the order.",
+    badge: "Free tool · Stock",
+    tldr: "Type the sales per day, your best day, the usual delivery time and the longest one. The calculator gives the safety stock, the stock level at which to order, and how many days you have left. It works for five products, needs no email and saves nothing.",
+    h1: "Safety stock and reorder point calculator",
+    intro: [
+      "Order too late and the shelf is empty. Order too early and your money sits in boxes. Two numbers per product settle it: the safety stock and the reorder point."
+    ],
+    sections: [
+      {
+        h2: "The two formulas",
+        body: [
+          "Safety stock = (best day × longest delivery) − (average day × usual delivery). It covers the bad week when sales peak and the supplier is late.",
+          "Reorder point = (average day × usual delivery) + safety stock. When stock falls to that number, order.",
+          "The example: coffee sells 12 bags a day, 20 on the best day. Delivery takes 5 days, 8 at worst. Safety stock is 160 − 60 = 100 bags, and the reorder point is 160. With 140 in stock, the order is already late."
+        ]
+      },
+      {
+        h2: "When to use the service level method",
+        body: [
+          "If you have a few months of daily sales, the second method wastes less stock. It multiplies three things: a factor for the service level, the standard deviation of daily sales, and the square root of the delivery time.",
+          "The factor is 1.28 for 90%, 1.65 for 95%, 2.05 for 98% and 2.33 for 99%. In a spreadsheet, STDEV gives the deviation.",
+          "It assumes that sales vary evenly around the average and that delivery time is steady. For seasonal products or a supplier who is often late, keep the simple method."
+        ]
+      },
+      {
+        h2: "Mistakes that make the result wrong",
+        body: [
+          "Counting days when you were out of stock as days with no sales. They pull the average down, and you run out again.",
+          "Taking one exceptional order as the best day. Leave it out, and handle orders like that separately.",
+          "Using the supplier's promised time. Measure from the order to the shelf on your last five deliveries."
+        ]
+      },
+      {
+        h2: "When five products are not enough",
+        body: [
+          "Our free stock template in Excel holds the full list, with movements and an alert per product.",
+          "The limit of any file is that someone has to type each sale. When a till, a shop and a warehouse all change the same stock, a custom inventory system reads them and works out the reorder point each day."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "What is a good safety stock?",
+        a: "There is no single number. It depends on how much your sales vary and how late your supplier can be. A product that never varies and arrives on time needs almost none."
+      },
+      {
+        q: "How often should I recalculate?",
+        a: "Every three months, and before each season. Also when a supplier changes its delivery time."
+      },
+      {
+        q: "Does it work for raw materials?",
+        a: "Yes. Use the quantity consumed per day instead of the quantity sold."
+      }
+    ]
+  },
+  "sku-generator": {
+    navLabel: "SKU generator",
+    seoTitle: "SKU generator: free codes for products and variants · PRIONATION",
+    metaDescription: "Free SKU generator: type your products, colours and sizes and get a short, unique code for each one, ready to copy into Excel. No account, nothing saved.",
+    badge: "Free tool · Stock",
+    tldr: "Type a category, your products and up to two options such as colour and size. The generator builds one short code for each combination and lengthens a code when two would be the same. It shows up to 50 codes, ready to copy into Excel. Free, with no email.",
+    h1: "SKU generator: one clear code for every product and option",
+    intro: [
+      "A good SKU tells a person what is in the box without a computer. Here is a generator that builds them, and the few rules that keep them useful for years."
+    ],
+    sections: [
+      {
+        h2: "How the codes are built",
+        body: [
+          "Each part keeps the first three letters, without accents: Shirts, Oxford, Blue, M becomes SHI-OXF-BLU-M.",
+          "When two words start the same way, the code grows until they differ. Green and Grey become GREE and GREY, never GRE twice.",
+          "The order goes from general to precise: category, product, first option, second option. Sorted in a spreadsheet, the same products stay together."
+        ]
+      },
+      {
+        h2: "Five rules for codes that last",
+        body: [
+          "Keep them short: under 16 characters, so they fit on a label and can be read aloud.",
+          "Use letters, digits and one separator. No spaces, no slashes, no accents.",
+          "Do not start with zero. Excel removes it when it reads the code as a number.",
+          "Leave out what changes: price, supplier, shelf or year.",
+          "Never reuse the code of a product you stopped selling. Old invoices still point to it."
+        ]
+      },
+      {
+        h2: "SKU, barcode and serial number",
+        body: [
+          "The SKU is yours: you choose it, for your own stock. The barcode number (EAN or UPC) identifies the product in every shop and is issued through GS1. A serial number identifies one single item.",
+          "You can print your own SKU as a barcode for use inside your business. To sell through most retailers or marketplaces, you need a GS1 number as well."
+        ]
+      },
+      {
+        h2: "Where to keep the list",
+        body: [
+          "Paste the codes into our free stock template, one line per code, with the quantity and the reorder level.",
+          "If products are added every week by several people, two of them will one day create the same code. A custom inventory system prevents that by creating the code itself, and can print the label at the same time."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Is there a standard format for SKUs?",
+        a: "No. Each business chooses its own. What matters is that every code is unique and built the same way."
+      },
+      {
+        q: "Can I use these codes on Shopify or another shop?",
+        a: "Yes. They use only letters, digits and a separator you choose. Paste them in the SKU field of each variant."
+      },
+      {
+        q: "What if I have more than 50 combinations?",
+        a: "The page shows the first 50. Make them one category or one product at a time."
+      }
+    ]
+  },
+  "invoice-generator": {
+    navLabel: "Invoice generator",
+    seoTitle: "Free invoice generator: PDF, no sign-up, no watermark · PRIONATION",
+    metaDescription: "Free invoice and quote generator: fill in your details, lines and tax, then print or save as PDF. No account, no watermark, and nothing leaves your browser.",
+    badge: "Free tool · Invoices",
+    tldr: "Fill in your business, your customer and up to ten lines with their tax rate. The page adds everything up, and you print it or save it as a PDF. It makes quotes too. There is no account and no watermark, and what you type never leaves your browser.",
+    h1: "Free invoice and quote generator: fill in, save as PDF, send",
+    intro: [
+      "You need one clean invoice today, not a subscription. Fill in the page, save the PDF and send it."
+    ],
+    sections: [
+      {
+        h2: "What an invoice needs",
+        body: [
+          "Almost everywhere: the word invoice, a unique number, the date, your name and address, the customer's name and address, what was sold, the quantity, the price, the tax and the total.",
+          "Many countries ask for more, such as a tax or company number, the delivery date or the late payment terms. Check the official site of your tax office, and put those details in the notes."
+        ]
+      },
+      {
+        h2: "How the total is worked out",
+        body: [
+          "Each line is rounded to the cent first. Tax is then worked out once per rate on the sum of its lines, and not line by line. That keeps the total equal to what your accountant finds.",
+          "The example: 180 plus 3 hours at 45 makes 315. With 20% tax, 63 is added and the total is 378."
+        ]
+      },
+      {
+        h2: "Numbering without mistakes",
+        body: [
+          "Use one sequence without gaps or repeats, such as 2027-001, 2027-002. This page does not remember the last number, so write it down.",
+          "Never edit an invoice that you have sent. Cancel it with a credit note and make a new one."
+        ]
+      },
+      {
+        h2: "When a page like this is no longer enough",
+        body: [
+          "Past a few invoices a week, the time goes into the rest: finding the last number, checking who paid, sending reminders. Our free invoice tracker in Excel handles that for one person.",
+          "When invoices come from orders, deliveries or hours, a system of your own can create them from that data, send them and chase late payers. In France and Germany, also read our guide on the e-invoicing dates: a PDF by email is not an e-invoice there."
+        ]
+      }
+    ],
+    faq: [
+      {
+        q: "Is it really free?",
+        a: "Yes. No account, no trial and no watermark. We build custom business software, and this page is how some owners find us."
+      },
+      {
+        q: "Do you see my customers or amounts?",
+        a: "No. The document is built and printed by your own browser. We only count that the tool was used."
+      },
+      {
+        q: "Can I come back and edit an invoice?",
+        a: "No. Nothing is saved, so the boxes are empty when you reopen the page. Keep the PDF, or use the free Excel invoice template if you want a file to edit."
+      }
+    ]
+  },
 };

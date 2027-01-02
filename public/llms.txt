@@ -75,6 +75,9 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 ## Free online tools
 
 - [Frameworks overview](https://www.prionation.io/en/frameworks): Calculators and checklists, free, no email needed
+- [Free invoice and quote generator: fill in, save as PDF, send](https://www.prionation.io/en/frameworks/invoice-generator): Free invoice and quote generator: fill in your details, lines and tax, then print or save as PDF. No account, no watermark, and nothing leaves your browser.
+- [Safety stock and reorder point calculator](https://www.prionation.io/en/frameworks/safety-stock-calculator): Free safety stock calculator: type daily sales, your best day and delivery times to get the safety stock, the reorder point and the day to place the order.
+- [SKU generator: one clear code for every product and option](https://www.prionation.io/en/frameworks/sku-generator): Free SKU generator: type your products, colours and sizes and get a short, unique code for each one, ready to copy into Excel. No account, nothing saved.
 - [Selling price calculator: what each product costs you, and what to charge](https://www.prionation.io/en/frameworks/selling-price-calculator): Free online selling price calculator. Type materials, minutes of work and overheads: see what each product really costs, what to charge and which ones lose money.
 - [Manual work cost calculator: what retyping and chasing cost you in a year](https://www.prionation.io/en/frameworks/manual-work-cost-calculator): Free calculator: add up the weekly tasks your team does by hand, see the hours and cost per year, and how long a system would take to pay for itself.
 - [Software comparison tool: score three products on what you really need](https://www.prionation.io/en/frameworks/software-comparison-tool): Free software comparison tool: score three products on what your business needs, mark the must-haves, and see which one wins and which ones are ruled out.

@@ -1,6 +1,6 @@
 import { parseAmount } from "./erp-quote";
 
-// Arithmetic of the three free online tools under /frameworks. Each one is free,
+// Arithmetic of three free online tools under /frameworks. Each one is free,
 // needs no email and saves nothing. Each also has a fixed size: past it, the
 // matching Excel file holds more, and a system of your own has no such limit
 // (components/content/widgets/ToolLimit.tsx says so when the limit is reached).

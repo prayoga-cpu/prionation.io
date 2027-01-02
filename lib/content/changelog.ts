@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.39.0";
+export const CURRENT_VERSION = "3.40.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,18 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.40.0",
+    bump: "minor",
+    date: "2027-01-02",
+    title: "Three more free online tools: invoices, safety stock and SKU codes",
+    items: [
+      "Invoice and quote generator: fill in up to ten lines with their tax rate, then print or save as PDF. No account and no watermark; the document is built in the browser and nothing is sent.",
+      "Safety stock and reorder point calculator for five products, with two methods: peak sales and longest delay, or a service level.",
+      "SKU generator: one short, unique code for each product and option, ready to copy into Excel.",
+      "Each tool is in English, French and Indonesian, sized for phones, and says what it cannot do.",
+    ],
+  },
   {
     version: "3.39.0",
     bump: "minor",
