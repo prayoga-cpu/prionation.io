@@ -43,7 +43,10 @@ describe("internal links", () => {
 
   it("give every systems, template and 2027 page a link inside another page's text, in every language", () => {
     const added = INTERLINKS.filter((l) => l.href.startsWith("/systems/") || l.href.startsWith("/templates/") || l.href.includes("2027"));
-    expect(added.length).toBe(27);
+    const targets = new Set(added.map((l) => l.href));
+    for (const section of ["systems", "templates"] as const) {
+      for (const p of getPublishedPages(section)) expect(targets.has(`/${section}/${p.slug}`), p.slug).toBe(true);
+    }
     for (const l of LOCALES) {
       const texts = pages.map((p) => ({ path: `/${p.section}/${p.slug}`, text: JSON.stringify(pagesContent[l][p.section]?.[p.slug]?.sections ?? "").toLowerCase() }));
       for (const link of added) {

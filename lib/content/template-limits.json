@@ -922,5 +922,753 @@
     "Menunjukkan setiap hari berapa lagi menuju titik impas"
    ]
   ]
+ },
+ "project-tracker-template": {
+  "en": [
+   [
+    "Tell people when a task is theirs or late",
+    "Send each person their list and a reminder before the date"
+   ],
+   [
+    "Show customers where their project stands",
+    "Give each customer a page with progress and documents"
+   ],
+   [
+    "Keep the history of who changed what",
+    "Record every change with a name and a time"
+   ]
+  ],
+  "fr": [
+   [
+    "Prévenir chacun de ses tâches et de ses retards",
+    "Envoyer à chacun sa liste et un rappel avant la date"
+   ],
+   [
+    "Montrer au client où en est son projet",
+    "Donner à chaque client une page avec l'avancement et les documents"
+   ],
+   [
+    "Garder l'historique des changements",
+    "Noter chaque modification avec un nom et une heure"
+   ]
+  ],
+  "id": [
+   [
+    "Mengingatkan orang tentang tugasnya",
+    "Mengirim daftar tugas dan pengingat sebelum tenggat"
+   ],
+   [
+    "Menunjukkan progres kepada klien",
+    "Memberi setiap klien halaman berisi progres dan dokumennya"
+   ],
+   [
+    "Menyimpan riwayat perubahan",
+    "Mencatat setiap perubahan dengan nama dan jam"
+   ]
+  ]
+ },
+ "production-schedule-template": {
+  "en": [
+   [
+    "Move orders when a machine stops",
+    "Suggest a new plan as soon as a station is unavailable"
+   ],
+   [
+    "Check that the materials are in stock",
+    "Reserve parts and flag what is missing before the job starts"
+   ],
+   [
+    "Let the workshop report from the floor",
+    "Record quantities on a tablet at each station"
+   ]
+  ],
+  "fr": [
+   [
+    "Déplacer les ordres quand une machine s'arrête",
+    "Proposer un nouveau planning dès qu'un poste est indisponible"
+   ],
+   [
+    "Vérifier que les matières sont en stock",
+    "Réserver les composants et signaler ce qui manque avant de lancer"
+   ],
+   [
+    "Laisser l'atelier saisir depuis son poste",
+    "Noter les quantités sur une tablette à chaque poste"
+   ]
+  ],
+  "id": [
+   [
+    "Menjadwal ulang saat mesin berhenti",
+    "Menyusun jadwal baru begitu satu stasiun tidak bisa dipakai"
+   ],
+   [
+    "Memeriksa stok bahan",
+    "Memesan komponen dan memberi tahu yang kurang sebelum mulai"
+   ],
+   [
+    "Menerima data langsung dari lantai produksi",
+    "Mencatat jumlah jadi lewat tablet di setiap stasiun"
+   ]
+  ]
+ },
+ "vendor-comparison-template": {
+  "en": [
+   [
+    "Collect the same answers from every vendor",
+    "Send one form and fill in the comparison as replies arrive"
+   ],
+   [
+    "Follow suppliers after the contract",
+    "Track prices, delivery times and problems for each supplier"
+   ],
+   [
+    "Build what no vendor offers",
+    "Cover the one job that every product misses"
+   ]
+  ],
+  "fr": [
+   [
+    "Recueillir les mêmes réponses de chacun",
+    "Envoyer un formulaire et remplir le comparatif à mesure des réponses"
+   ],
+   [
+    "Suivre les fournisseurs après la signature",
+    "Suivre les prix, les délais et les incidents de chacun"
+   ],
+   [
+    "Construire ce qu'aucun fournisseur ne propose",
+    "Couvrir le besoin que tous les produits laissent de côté"
+   ]
+  ],
+  "id": [
+   [
+    "Mengumpulkan jawaban yang sama dari tiap vendor",
+    "Mengirim formulir dan mengisi perbandingan saat jawaban masuk"
+   ],
+   [
+    "Memantau supplier setelah kontrak",
+    "Mencatat harga, waktu kirim, dan masalah tiap supplier"
+   ],
+   [
+    "Membuat yang tidak dijual vendor mana pun",
+    "Menutup satu kebutuhan yang tidak ada di semua produk"
+   ]
+  ]
+ },
+ "kpi-dashboard-template": {
+  "en": [
+   [
+    "Fetch the figures from your tools",
+    "Read sales, orders and payments every night"
+   ],
+   [
+    "Warn you during the month",
+    "Send an alert the day a figure leaves its target"
+   ],
+   [
+    "Show each manager only their figures",
+    "Give each person their own view, on a phone too"
+   ]
+  ],
+  "fr": [
+   [
+    "Aller chercher les chiffres dans vos outils",
+    "Lire chaque nuit les ventes, les commandes et les paiements"
+   ],
+   [
+    "Vous alerter en cours de mois",
+    "Envoyer une alerte le jour où un chiffre s'écarte de l'objectif"
+   ],
+   [
+    "Montrer à chaque responsable ses chiffres",
+    "Donner à chacun sa vue, y compris sur téléphone"
+   ]
+  ],
+  "id": [
+   [
+    "Mengambil angka dari sistem Anda",
+    "Membaca penjualan, pesanan, dan pembayaran setiap malam"
+   ],
+   [
+    "Memberi tahu di tengah bulan",
+    "Mengirim peringatan di hari angka menjauh dari target"
+   ],
+   [
+    "Menampilkan angka sesuai tugas tiap orang",
+    "Memberi setiap manajer tampilannya sendiri, juga di ponsel"
+   ]
+  ]
+ },
+ "work-order-template": {
+  "en": [
+   [
+    "Reach technicians on their phone",
+    "Show each one their jobs, with map, photos and signature"
+   ],
+   [
+    "Turn a finished job into an invoice",
+    "Prepare the invoice from the hours and the parts"
+   ],
+   [
+    "Plan the day's route",
+    "Group jobs by area and by skill"
+   ]
+  ],
+  "fr": [
+   [
+    "Joindre les techniciens sur leur téléphone",
+    "Montrer à chacun ses interventions, avec plan, photos et signature"
+   ],
+   [
+    "Transformer une intervention en facture",
+    "Préparer la facture à partir des heures et des pièces"
+   ],
+   [
+    "Organiser la tournée du jour",
+    "Regrouper les interventions par secteur et par compétence"
+   ]
+  ],
+  "id": [
+   [
+    "Sampai ke ponsel teknisi",
+    "Menampilkan pekerjaan hari ini dengan peta, foto, dan tanda tangan"
+   ],
+   [
+    "Mengubah pekerjaan menjadi tagihan",
+    "Menyiapkan tagihan dari jam kerja dan suku cadang"
+   ],
+   [
+    "Menyusun rute hari itu",
+    "Mengelompokkan pekerjaan menurut lokasi dan keahlian"
+   ]
+  ]
+ },
+ "action-plan-template": {
+  "en": [
+   [
+    "Remind people of their actions",
+    "Send each person their list on Monday morning"
+   ],
+   [
+    "Update the goal's figure by itself",
+    "Read it from your sales, orders or support tools"
+   ],
+   [
+    "Keep past decisions",
+    "Store what was decided, by whom and why"
+   ]
+  ],
+  "fr": [
+   [
+    "Rappeler à chacun ses actions",
+    "Envoyer à chacun sa liste le lundi matin"
+   ],
+   [
+    "Mettre à jour le chiffre d'un objectif",
+    "Le lire dans vos ventes, vos commandes ou vos tickets"
+   ],
+   [
+    "Garder la trace des décisions",
+    "Conserver ce qui a été décidé, par qui et pourquoi"
+   ]
+  ],
+  "id": [
+   [
+    "Mengingatkan setiap orang",
+    "Mengirim daftar tindakan ke tiap orang setiap Senin pagi"
+   ],
+   [
+    "Memperbarui angka target sendiri",
+    "Membacanya dari penjualan, pesanan, atau tiket Anda"
+   ],
+   [
+    "Menyimpan catatan keputusan",
+    "Mencatat apa yang diputuskan, oleh siapa, dan alasannya"
+   ]
+  ]
+ },
+ "price-calculator-template": {
+  "en": [
+   [
+    "Follow your suppliers' prices",
+    "Update each cost when a purchase invoice arrives"
+   ],
+   [
+    "Price an order made to measure",
+    "Calculate size, options and quantity while you talk to the customer"
+   ],
+   [
+    "Send the quote",
+    "Turn the price into a quote the customer can sign online"
+   ]
+  ],
+  "fr": [
+   [
+    "Suivre les prix de vos fournisseurs",
+    "Mettre à jour chaque coût à l'arrivée d'une facture d'achat"
+   ],
+   [
+    "Chiffrer une commande sur mesure",
+    "Calculer taille, options et quantité pendant l'échange avec le client"
+   ],
+   [
+    "Envoyer le devis",
+    "Transformer le prix en devis que le client signe en ligne"
+   ]
+  ],
+  "id": [
+   [
+    "Mengikuti harga supplier",
+    "Memperbarui biaya saat faktur pembelian masuk"
+   ],
+   [
+    "Menghitung pesanan khusus",
+    "Menghitung ukuran, pilihan, dan jumlah saat pelanggan menunggu"
+   ],
+   [
+    "Mengirim penawaran",
+    "Mengubah harga menjadi penawaran yang ditandatangani online"
+   ]
+  ]
+ },
+ "business-budget-template": {
+  "en": [
+   [
+    "Import the real figures",
+    "Read bank lines and invoices, and place them in the right budget line"
+   ],
+   [
+    "Share one budget between several managers",
+    "Give each manager their lines, and add everything up"
+   ],
+   [
+    "Show a commitment before the invoice",
+    "Count purchase orders as soon as they are signed"
+   ]
+  ],
+  "fr": [
+   [
+    "Importer les chiffres réels",
+    "Lire les lignes de banque et les factures, et les ranger dans le bon poste"
+   ],
+   [
+    "Partager un budget entre responsables",
+    "Donner à chacun ses postes et additionner le tout"
+   ],
+   [
+    "Voir une dépense avant la facture",
+    "Compter les bons de commande dès leur signature"
+   ]
+  ],
+  "id": [
+   [
+    "Mengambil angka realisasi",
+    "Membaca mutasi bank dan faktur, lalu memasukkannya ke baris yang benar"
+   ],
+   [
+    "Membagi anggaran antar manajer",
+    "Memberi tiap orang barisnya dan menjumlahkan semuanya"
+   ],
+   [
+    "Melihat biaya sebelum faktur datang",
+    "Menghitung purchase order sejak disetujui"
+   ]
+  ]
+ },
+ "attendance-sheet-template": {
+  "en": [
+   [
+    "Let people clock in on their phone",
+    "Record the time and the place, without retyping"
+   ],
+   [
+    "Prepare the payroll figures",
+    "Send hours, overtime and absences to your payroll software"
+   ],
+   [
+    "Warn you when someone is missing",
+    "Alert the manager ten minutes after the start"
+   ]
+  ],
+  "fr": [
+   [
+    "Laisser chacun pointer sur son téléphone",
+    "Enregistrer l'heure et le lieu, sans ressaisie"
+   ],
+   [
+    "Préparer la paie",
+    "Envoyer heures, heures supplémentaires et absences au logiciel de paie"
+   ],
+   [
+    "Vous prévenir d'une absence",
+    "Alerter le responsable dix minutes après l'heure prévue"
+   ]
+  ],
+  "id": [
+   [
+    "Absen lewat ponsel",
+    "Mencatat jam dan lokasi tanpa diketik ulang"
+   ],
+   [
+    "Menyiapkan penggajian",
+    "Mengirim jam kerja, lembur, dan ketidakhadiran ke sistem gaji"
+   ],
+   [
+    "Memberi tahu saat ada yang tidak datang",
+    "Mengabari atasan sepuluh menit setelah jam masuk"
+   ]
+  ]
+ },
+ "packing-list-template": {
+  "en": [
+   [
+    "Fill in from the order",
+    "Prepare the packing list from the order, with known weights"
+   ],
+   [
+    "Print labels and book the carrier",
+    "Connect to the carrier for labels and tracking"
+   ],
+   [
+    "Lower the stock when it ships",
+    "Remove the goods from stock as soon as the boxes leave"
+   ]
+  ],
+  "fr": [
+   [
+    "Se remplir à partir de la commande",
+    "Préparer la liste depuis la commande, avec les poids connus"
+   ],
+   [
+    "Imprimer les étiquettes et réserver le transport",
+    "Se relier au transporteur pour les étiquettes et le suivi"
+   ],
+   [
+    "Baisser le stock au départ",
+    "Sortir la marchandise du stock dès que les colis partent"
+   ]
+  ],
+  "id": [
+   [
+    "Terisi dari pesanan",
+    "Membuat packing list dari pesanan dengan berat yang sudah tersimpan"
+   ],
+   [
+    "Mencetak label dan memesan kurir",
+    "Terhubung ke ekspedisi untuk label dan pelacakan"
+   ],
+   [
+    "Mengurangi stok saat barang keluar",
+    "Mengeluarkan barang dari stok begitu koli dikirim"
+   ]
+  ]
+ },
+ "bill-of-materials-template": {
+  "en": [
+   [
+    "Take parts out of stock as you produce",
+    "Lower the stock when a production order is closed"
+   ],
+   [
+    "Handle assemblies inside assemblies",
+    "Manage several levels and several versions of a product"
+   ],
+   [
+    "Order from suppliers",
+    "Prepare purchase orders by supplier from what is missing"
+   ]
+  ],
+  "fr": [
+   [
+    "Sortir les composants du stock à la production",
+    "Baisser le stock quand un ordre de fabrication est terminé"
+   ],
+   [
+    "Gérer des sous-ensembles",
+    "Suivre plusieurs niveaux et plusieurs versions d'un produit"
+   ],
+   [
+    "Commander chez les fournisseurs",
+    "Préparer les bons de commande par fournisseur à partir des manques"
+   ]
+  ],
+  "id": [
+   [
+    "Mengurangi stok saat produksi",
+    "Mengeluarkan komponen dari stok saat produksi selesai"
+   ],
+   [
+    "Menangani rakitan bertingkat",
+    "Mencatat beberapa tingkat dan versi produk"
+   ],
+   [
+    "Memesan ke supplier",
+    "Menyiapkan purchase order per supplier dari komponen yang kurang"
+   ]
+  ]
+ },
+ "bank-reconciliation-template": {
+  "en": [
+   [
+    "Fetch the lines from the bank",
+    "Connect to the bank and read new lines every day"
+   ],
+   [
+    "Match when the reference is missing",
+    "Suggest a match by customer, date and amount"
+   ],
+   [
+    "Mark the invoice as paid",
+    "Update the invoice and stop the reminders by itself"
+   ]
+  ],
+  "fr": [
+   [
+    "Récupérer les lignes de la banque",
+    "Se relier à la banque et lire les nouvelles lignes chaque jour"
+   ],
+   [
+    "Rapprocher sans référence",
+    "Proposer une correspondance par client, date et montant"
+   ],
+   [
+    "Marquer la facture comme payée",
+    "Mettre la facture à jour et arrêter les relances"
+   ]
+  ],
+  "id": [
+   [
+    "Mengambil mutasi dari bank",
+    "Terhubung ke bank dan membaca baris baru setiap hari"
+   ],
+   [
+    "Mencocokkan tanpa referensi",
+    "Menyarankan pasangan dari nama, tanggal, dan jumlah"
+   ],
+   [
+    "Menandai invoice sudah dibayar",
+    "Memperbarui invoice dan menghentikan pengingatnya"
+   ]
+  ]
+ },
+ "skills-matrix-template": {
+  "en": [
+   [
+    "Use skills when planning shifts",
+    "Refuse a roster that leaves a skill uncovered"
+   ],
+   [
+    "Store the certificates",
+    "Keep each document with the person and its end date"
+   ],
+   [
+    "Warn people before the date",
+    "Send a reminder to the employee and the manager"
+   ]
+  ],
+  "fr": [
+   [
+    "Utiliser les compétences dans le planning",
+    "Refuser un planning qui laisse une compétence sans personne"
+   ],
+   [
+    "Conserver les attestations",
+    "Ranger chaque document avec la personne et sa date de fin"
+   ],
+   [
+    "Prévenir avant la date",
+    "Envoyer un rappel au salarié et au responsable"
+   ]
+  ],
+  "id": [
+   [
+    "Memakai keahlian di jadwal kerja",
+    "Menolak jadwal yang membuat satu keahlian kosong"
+   ],
+   [
+    "Menyimpan sertifikat",
+    "Menyimpan tiap dokumen bersama orang dan tanggal habisnya"
+   ],
+   [
+    "Mengingatkan sebelum habis",
+    "Mengirim pengingat ke karyawan dan atasannya"
+   ]
+  ]
+ },
+ "booking-schedule-template": {
+  "en": [
+   [
+    "Let customers book online",
+    "Show free times and take the booking day and night"
+   ],
+   [
+    "Take a deposit and send a reminder",
+    "Charge a deposit, then confirm by email or SMS"
+   ],
+   [
+    "Block a booking before it clashes",
+    "Refuse the second booking instead of turning it red"
+   ]
+  ],
+  "fr": [
+   [
+    "Laisser les clients réserver en ligne",
+    "Montrer les créneaux libres et prendre la réservation jour et nuit"
+   ],
+   [
+    "Prendre un acompte et envoyer un rappel",
+    "Encaisser l'acompte, puis confirmer par e-mail ou SMS"
+   ],
+   [
+    "Empêcher un conflit",
+    "Refuser la seconde réservation au lieu de la passer en rouge"
+   ]
+  ],
+  "id": [
+   [
+    "Menerima booking online",
+    "Menampilkan jam kosong dan menerima booking siang dan malam"
+   ],
+   [
+    "Menerima uang muka dan mengirim pengingat",
+    "Menerima uang muka, lalu konfirmasi lewat WhatsApp atau email"
+   ],
+   [
+    "Mencegah bentrok",
+    "Menolak booking kedua, bukan hanya memberi warna merah"
+   ]
+  ]
+ },
+ "selling-price-calculator": {
+  "en": [
+   [
+    "Keep your products for next time",
+    "Store every product, its cost and its price history"
+   ],
+   [
+    "Follow your suppliers' prices",
+    "Recalculate when a purchase price changes"
+   ],
+   [
+    "Send the customer a quote",
+    "Turn the price into a quote to accept online"
+   ]
+  ],
+  "fr": [
+   [
+    "Garder vos produits pour la prochaine fois",
+    "Conserver chaque produit, son coût et l'historique de ses prix"
+   ],
+   [
+    "Suivre les prix de vos fournisseurs",
+    "Recalculer dès qu'un prix d'achat change"
+   ],
+   [
+    "Envoyer un devis au client",
+    "Transformer le prix en devis à accepter en ligne"
+   ]
+  ],
+  "id": [
+   [
+    "Menyimpan produk untuk lain kali",
+    "Menyimpan setiap produk, biaya, dan riwayat harganya"
+   ],
+   [
+    "Mengikuti harga supplier",
+    "Menghitung ulang saat harga beli berubah"
+   ],
+   [
+    "Mengirim penawaran ke pelanggan",
+    "Mengubah harga menjadi penawaran yang disetujui online"
+   ]
+  ]
+ },
+ "manual-work-cost-calculator": {
+  "en": [
+   [
+    "Measure the real hours",
+    "Record the time each step takes while the work is done"
+   ],
+   [
+    "Do the work for you",
+    "Copy the order, send the reminder and build the report"
+   ],
+   [
+    "Show the result month after month",
+    "Compare the hours before and after, on your own data"
+   ]
+  ],
+  "fr": [
+   [
+    "Mesurer les vraies heures",
+    "Relever le temps de chaque étape pendant le travail"
+   ],
+   [
+    "Faire le travail à votre place",
+    "Recopier la commande, envoyer la relance, préparer le rapport"
+   ],
+   [
+    "Montrer le résultat mois après mois",
+    "Comparer les heures avant et après, sur vos données"
+   ]
+  ],
+  "id": [
+   [
+    "Mengukur jam sebenarnya",
+    "Mencatat lamanya setiap langkah saat pekerjaan berjalan"
+   ],
+   [
+    "Mengerjakannya untuk Anda",
+    "Menyalin pesanan, mengirim pengingat, dan membuat laporan"
+   ],
+   [
+    "Menunjukkan hasil tiap bulan",
+    "Membandingkan jam sebelum dan sesudah dari data Anda"
+   ]
+  ]
+ },
+ "software-comparison-tool": {
+  "en": [
+   [
+    "Keep the comparison for your colleagues",
+    "Let each person score, then compare the answers"
+   ],
+   [
+    "Check what the vendor says",
+    "Test your real order on a working demo"
+   ],
+   [
+    "Fill the gap they all leave",
+    "Cover the one need no product handles"
+   ]
+  ],
+  "fr": [
+   [
+    "Garder la comparaison pour vos collègues",
+    "Laisser chacun noter, puis comparer les réponses"
+   ],
+   [
+    "Vérifier ce que dit l'éditeur",
+    "Tester votre vraie commande sur une démo qui fonctionne"
+   ],
+   [
+    "Combler ce qu'ils oublient tous",
+    "Couvrir le besoin qu'aucun logiciel ne traite"
+   ]
+  ],
+  "id": [
+   [
+    "Menyimpan perbandingan untuk rekan kerja",
+    "Membiarkan tiap orang menilai, lalu membandingkan jawabannya"
+   ],
+   [
+    "Memeriksa kata vendor",
+    "Mencoba pesanan nyata Anda di demo yang berfungsi"
+   ],
+   [
+    "Menutup celah yang ada di semuanya",
+    "Memenuhi satu kebutuhan yang tidak ditangani produk mana pun"
+   ]
+  ]
  }
 }

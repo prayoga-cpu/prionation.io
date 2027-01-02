@@ -1016,12 +1016,30 @@
   "BlueprintSprint": {
     "questions_label": "Ce que les dirigeants demandent avant de commencer",
     "questions": [
-      { "q": "Combien coûte le système complet après le sprint ?", "a": "Cela dépend de ce que contient le plan : nous donnons donc un prix fixe après la démo, pas avant. Les 300 € en sont déduits, et vous pouvez vous arrêter après le sprint sans rien payer de plus." },
-      { "q": "À quels outils peut-il se connecter ?", "a": "Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp et d'autres. Vous gardez les outils qui fonctionnent, comme votre logiciel de comptabilité." },
-      { "q": "De quoi avez-vous besoin de ma part ?", "a": "Un court message, un appel de 30 minutes, et un aperçu des tableurs et des outils que vous utilisez aujourd'hui." },
-      { "q": "Quand mon équipe pourra-t-elle l'utiliser ?", "a": "Une démo en 2 semaines. Une première version est en ligne en 6 semaines environ." },
-      { "q": "À qui appartiennent le code et les données ?", "a": "À vous. Votre code, vos comptes, tous les accès remis." },
-      { "q": "Dans quel cas est-ce le mauvais choix ?", "a": "Quand un logiciel du marché convient déjà à votre façon de travailler. Si c'est le cas, nous vous le disons." }
+      {
+        "q": "Combien coûte le système complet après le sprint ?",
+        "a": "Cela dépend de ce que contient le plan : nous donnons donc un prix fixe après la démo, pas avant. Les 300 € en sont déduits, et vous pouvez vous arrêter après le sprint sans rien payer de plus."
+      },
+      {
+        "q": "À quels outils peut-il se connecter ?",
+        "a": "Stripe, Notion, Google Sheets, Airtable, Slack, WhatsApp et d'autres. Vous gardez les outils qui fonctionnent, comme votre logiciel de comptabilité."
+      },
+      {
+        "q": "De quoi avez-vous besoin de ma part ?",
+        "a": "Un court message, un appel de 30 minutes, et un aperçu des tableurs et des outils que vous utilisez aujourd'hui."
+      },
+      {
+        "q": "Quand mon équipe pourra-t-elle l'utiliser ?",
+        "a": "Une démo en 2 semaines. Une première version est en ligne en 6 semaines environ."
+      },
+      {
+        "q": "À qui appartiennent le code et les données ?",
+        "a": "À vous. Votre code, vos comptes, tous les accès remis."
+      },
+      {
+        "q": "Dans quel cas est-ce le mauvais choix ?",
+        "a": "Quand un logiciel du marché convient déjà à votre façon de travailler. Si c'est le cas, nous vous le disons."
+      }
     ],
     "eyebrow": "BLUEPRINT SPRINT · 2 SEMAINES · 300 €",
     "title": "Un plan et une démo fonctionnelle en 2 semaines, pour 300 €",
@@ -1157,7 +1175,11 @@
     "limits_own": "Votre propre système peut",
     "limits_note": "L'appel est gratuit. Si le fichier vous suffit, nous vous le dirons.",
     "after_title": "Votre fichier se télécharge.",
-    "after_body": "Si vous finissez par saisir deux fois la même chose, ou si trois personnes se partagent le fichier, montrez-le-nous. Nous vous dirons ce qui peut devenir automatique."
+    "after_body": "Si vous finissez par saisir deux fois la même chose, ou si trois personnes se partagent le fichier, montrez-le-nous. Nous vous dirons ce qui peut devenir automatique.",
+    "tool_limits_title": "Ce que cet outil gratuit ne fait pas",
+    "tool_limits_intro": "Il donne une première réponse en deux minutes. Voici les trois points où un calculateur s'arrête.",
+    "tool_limits_file": "L'outil ne peut pas",
+    "tool_limits_note": "L'appel est gratuit. Si un logiciel du marché vous suffit, nous vous le dirons."
   },
   "MeetUs": {
     "title": "Réservez un échange de 30 minutes",

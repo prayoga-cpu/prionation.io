@@ -19,3 +19,11 @@ export const OWNER_BRIDGE: Record<string, string> = {
 export function ownerGuideFor(key: string): string | undefined {
   return OWNER_BRIDGE[key];
 }
+
+// Free tools written for owners: no "this page is for technical teams" bridge.
+// The tool comes first on the page, with what it cannot do right under it.
+export const OWNER_TOOLS: ReadonlySet<string> = new Set([
+  "selling-price-calculator",
+  "manual-work-cost-calculator",
+  "software-comparison-tool",
+]);

@@ -1721,7 +1721,7 @@
    ],
    "rows": [
     [
-     "January",
+     "Jan",
      "13,700.00",
      "16,370.00",
      "6,330.00",
@@ -1729,7 +1729,7 @@
      "OK"
     ],
     [
-     "February",
+     "Feb",
      "16,500.00",
      "16,070.00",
      "6,760.00",
@@ -1737,7 +1737,7 @@
      "OK"
     ],
     [
-     "March",
+     "Mar",
      "18,000.00",
      "19,670.00",
      "5,090.00",
@@ -1745,7 +1745,7 @@
      "OK"
     ],
     [
-     "April",
+     "Apr",
      "19,000.00",
      "17,070.00",
      "7,020.00",
@@ -1761,7 +1761,7 @@
      "Below your minimum"
     ],
     [
-     "June",
+     "Jun",
      "21,200.00",
      "21,070.00",
      "3,880.00",
@@ -1789,7 +1789,7 @@
    ],
    "rows": [
     [
-     "Janvier",
+     "Janv.",
      "13 700,00",
      "16 370,00",
      "6 330,00",
@@ -1797,7 +1797,7 @@
      "OK"
     ],
     [
-     "Février",
+     "Févr.",
      "16 500,00",
      "16 070,00",
      "6 760,00",
@@ -1813,7 +1813,7 @@
      "OK"
     ],
     [
-     "Avril",
+     "Avr.",
      "19 000,00",
      "17 070,00",
      "7 020,00",
@@ -1857,7 +1857,7 @@
    ],
    "rows": [
     [
-     "Januari",
+     "Jan",
      "137.000.000,00",
      "163.700.000,00",
      "63.300.000,00",
@@ -1865,7 +1865,7 @@
      "OK"
     ],
     [
-     "Februari",
+     "Feb",
      "165.000.000,00",
      "160.700.000,00",
      "67.600.000,00",
@@ -1873,7 +1873,7 @@
      "OK"
     ],
     [
-     "Maret",
+     "Mar",
      "180.000.000,00",
      "196.700.000,00",
      "50.900.000,00",
@@ -1881,7 +1881,7 @@
      "OK"
     ],
     [
-     "April",
+     "Apr",
      "190.000.000,00",
      "170.700.000,00",
      "70.200.000,00",
@@ -1897,7 +1897,7 @@
      "Di bawah minimum"
     ],
     [
-     "Juni",
+     "Jun",
      "212.000.000,00",
      "210.700.000,00",
      "38.800.000,00",
@@ -3499,6 +3499,2566 @@
     ]
    ],
    "statusCol": -1
+  }
+ },
+ "project-tracker-template": {
+  "en": {
+   "file": "/templates/project-tracker-template.xlsx",
+   "sheets": [
+    "Projects",
+    "Tasks",
+    "People",
+    "Help"
+   ],
+   "title": "Projects",
+   "head": [
+    "Project",
+    "Lead",
+    "Deadline",
+    "Tasks",
+    "Done",
+    "Late",
+    "Progress",
+    "Status"
+   ],
+   "rows": [
+    [
+     "New website",
+     "Alex",
+     "29/01/2027",
+     "3",
+     "1",
+     "1",
+     "50%",
+     "At risk"
+    ],
+    [
+     "Shop refit",
+     "Sam",
+     "26/02/2027",
+     "2",
+     "0",
+     "0",
+     "30%",
+     "On track"
+    ],
+    [
+     "Hire two people",
+     "Nina",
+     "15/01/2027",
+     "2",
+     "1",
+     "0",
+     "50%",
+     "On track"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "fr": {
+   "file": "/templates/suivi-de-projet-excel.xlsx",
+   "sheets": [
+    "Projets",
+    "Tâches",
+    "Équipe",
+    "Aide"
+   ],
+   "title": "Projets",
+   "head": [
+    "Projet",
+    "Responsable",
+    "Échéance",
+    "Tâches",
+    "Terminées",
+    "En retard",
+    "Avancement",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Nouveau site web",
+     "Alex",
+     "29/01/2027",
+     "3",
+     "1",
+     "1",
+     "50 %",
+     "À surveiller"
+    ],
+    [
+     "Travaux du magasin",
+     "Sam",
+     "26/02/2027",
+     "2",
+     "0",
+     "0",
+     "30 %",
+     "Dans les temps"
+    ],
+    [
+     "Recruter deux personnes",
+     "Nina",
+     "15/01/2027",
+     "2",
+     "1",
+     "0",
+     "50 %",
+     "Dans les temps"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "id": {
+   "file": "/templates/template-project-tracker.xlsx",
+   "sheets": [
+    "Proyek",
+    "Tugas",
+    "Tim",
+    "Bantuan"
+   ],
+   "title": "Proyek",
+   "head": [
+    "Proyek",
+    "Penanggung jawab",
+    "Tenggat",
+    "Tugas",
+    "Selesai",
+    "Terlambat",
+    "Progres",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Website baru",
+     "Alex",
+     "29/01/2027",
+     "3",
+     "1",
+     "1",
+     "50%",
+     "Perlu perhatian"
+    ],
+    [
+     "Renovasi toko",
+     "Sam",
+     "26/02/2027",
+     "2",
+     "0",
+     "0",
+     "30%",
+     "Sesuai rencana"
+    ],
+    [
+     "Rekrut dua orang",
+     "Nina",
+     "15/01/2027",
+     "2",
+     "1",
+     "0",
+     "50%",
+     "Sesuai rencana"
+    ]
+   ],
+   "statusCol": 7
+  }
+ },
+ "production-schedule-template": {
+  "en": {
+   "file": "/templates/production-schedule-template.xlsx",
+   "sheets": [
+    "Orders",
+    "Load",
+    "Products",
+    "Help"
+   ],
+   "title": "Orders",
+   "head": [
+    "Order",
+    "Product",
+    "Quantity",
+    "Station",
+    "Planned day",
+    "Made",
+    "Hours left",
+    "Status"
+   ],
+   "rows": [
+    [
+     "PO-101",
+     "Oak table",
+     "6",
+     "Cutting",
+     "29/12/2026",
+     "4",
+     "4",
+     "Late"
+    ],
+    [
+     "PO-102",
+     "Oak chair",
+     "24",
+     "Assembly",
+     "30/12/2026",
+     "0",
+     "12.5",
+     "Today"
+    ],
+    [
+     "PO-103",
+     "Wall shelf",
+     "30",
+     "Finishing",
+     "30/12/2026",
+     "30",
+     "0",
+     "Done"
+    ],
+    [
+     "PO-104",
+     "Oak table",
+     "4",
+     "Assembly",
+     "04/01/2027",
+     "0",
+     "8.75",
+     "Planned"
+    ],
+    [
+     "PO-105",
+     "Oak chair",
+     "12",
+     "Finishing",
+     "05/01/2027",
+     "0",
+     "6.5",
+     "Planned"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "fr": {
+   "file": "/templates/planning-de-production-excel.xlsx",
+   "sheets": [
+    "Ordres",
+    "Charge",
+    "Produits",
+    "Aide"
+   ],
+   "title": "Ordres",
+   "head": [
+    "Ordre",
+    "Produit",
+    "Quantité",
+    "Poste",
+    "Jour prévu",
+    "Fabriqué",
+    "Heures restantes",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "OF-101",
+     "Table en chêne",
+     "6",
+     "Découpe",
+     "29/12/2026",
+     "4",
+     "4",
+     "En retard"
+    ],
+    [
+     "OF-102",
+     "Chaise en chêne",
+     "24",
+     "Montage",
+     "30/12/2026",
+     "0",
+     "12,5",
+     "Aujourd'hui"
+    ],
+    [
+     "OF-103",
+     "Étagère murale",
+     "30",
+     "Finition",
+     "30/12/2026",
+     "30",
+     "0",
+     "Terminé"
+    ],
+    [
+     "OF-104",
+     "Table en chêne",
+     "4",
+     "Montage",
+     "04/01/2027",
+     "0",
+     "8,75",
+     "Prévu"
+    ],
+    [
+     "OF-105",
+     "Chaise en chêne",
+     "12",
+     "Finition",
+     "05/01/2027",
+     "0",
+     "6,5",
+     "Prévu"
+    ]
+   ],
+   "statusCol": 7
+  },
+  "id": {
+   "file": "/templates/template-jadwal-produksi.xlsx",
+   "sheets": [
+    "Pesanan",
+    "Beban",
+    "Produk",
+    "Bantuan"
+   ],
+   "title": "Pesanan",
+   "head": [
+    "Nomor",
+    "Produk",
+    "Jumlah",
+    "Stasiun",
+    "Hari produksi",
+    "Sudah jadi",
+    "Sisa jam",
+    "Status"
+   ],
+   "rows": [
+    [
+     "SPK-101",
+     "Meja jati",
+     "6",
+     "Pemotongan",
+     "29/12/2026",
+     "4",
+     "4",
+     "Terlambat"
+    ],
+    [
+     "SPK-102",
+     "Kursi jati",
+     "24",
+     "Perakitan",
+     "30/12/2026",
+     "0",
+     "12,5",
+     "Hari ini"
+    ],
+    [
+     "SPK-103",
+     "Rak dinding",
+     "30",
+     "Finishing",
+     "30/12/2026",
+     "30",
+     "0",
+     "Selesai"
+    ],
+    [
+     "SPK-104",
+     "Meja jati",
+     "4",
+     "Perakitan",
+     "04/01/2027",
+     "0",
+     "8,75",
+     "Terjadwal"
+    ],
+    [
+     "SPK-105",
+     "Kursi jati",
+     "12",
+     "Finishing",
+     "05/01/2027",
+     "0",
+     "6,5",
+     "Terjadwal"
+    ]
+   ],
+   "statusCol": 7
+  }
+ },
+ "vendor-comparison-template": {
+  "en": {
+   "file": "/templates/vendor-comparison-template.xlsx",
+   "sheets": [
+    "Result",
+    "Scores",
+    "Costs",
+    "Help"
+   ],
+   "title": "Result",
+   "head": [
+    "Vendor",
+    "Score",
+    "Must-haves missed",
+    "Cost over 3 years",
+    "Rank",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Vendor A",
+     "74%",
+     "0",
+     "13,240.00",
+     "2",
+     "Possible"
+    ],
+    [
+     "Vendor B",
+     "58%",
+     "1",
+     "9,140.00",
+     "",
+     "Misses a must-have"
+    ],
+    [
+     "Vendor C",
+     "79%",
+     "0",
+     "14,040.00",
+     "1",
+     "Best score"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/comparatif-fournisseurs-excel.xlsx",
+   "sheets": [
+    "Résultat",
+    "Notes",
+    "Coûts",
+    "Aide"
+   ],
+   "title": "Résultat",
+   "head": [
+    "Fournisseur",
+    "Note",
+    "Indispensables manquants",
+    "Coût sur 3 ans",
+    "Rang",
+    "Verdict"
+   ],
+   "rows": [
+    [
+     "Fournisseur A",
+     "74 %",
+     "0",
+     "13 240,00",
+     "2",
+     "Possible"
+    ],
+    [
+     "Fournisseur B",
+     "58 %",
+     "1",
+     "9 140,00",
+     "",
+     "Indispensable manquant"
+    ],
+    [
+     "Fournisseur C",
+     "79 %",
+     "0",
+     "14 040,00",
+     "1",
+     "Meilleure note"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-perbandingan-vendor.xlsx",
+   "sheets": [
+    "Hasil",
+    "Nilai",
+    "Biaya",
+    "Bantuan"
+   ],
+   "title": "Hasil",
+   "head": [
+    "Vendor",
+    "Nilai",
+    "Syarat wajib tidak ada",
+    "Biaya 3 tahun",
+    "Urutan",
+    "Kesimpulan"
+   ],
+   "rows": [
+    [
+     "Vendor A",
+     "74%",
+     "0",
+     "132.400.000,00",
+     "2",
+     "Masih mungkin"
+    ],
+    [
+     "Vendor B",
+     "58%",
+     "1",
+     "91.400.000,00",
+     "",
+     "Syarat wajib tidak ada"
+    ],
+    [
+     "Vendor C",
+     "79%",
+     "0",
+     "140.400.000,00",
+     "1",
+     "Nilai terbaik"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "kpi-dashboard-template": {
+  "en": {
+   "file": "/templates/kpi-dashboard-template.xlsx",
+   "sheets": [
+    "Dashboard",
+    "Figures",
+    "Help"
+   ],
+   "title": "Dashboard",
+   "head": [
+    "Indicator",
+    "Target",
+    "This month",
+    "Month before",
+    "Change",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Sales",
+     "42,000",
+     "43,100",
+     "40,200",
+     "7%",
+     "On target"
+    ],
+    [
+     "New customers",
+     "12",
+     "11",
+     "14",
+     "-21%",
+     "Close"
+    ],
+    [
+     "Orders delivered on time (%)",
+     "95",
+     "84",
+     "93",
+     "-10%",
+     "Off target"
+    ],
+    [
+     "Customer complaints",
+     "4",
+     "4",
+     "3",
+     "33%",
+     "On target"
+    ],
+    [
+     "Unpaid invoices",
+     "6,000",
+     "8,200",
+     "6,900",
+     "19%",
+     "Off target"
+    ],
+    [
+     "Days of absence",
+     "5",
+     "5",
+     "7",
+     "-29%",
+     "On target"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/tableau-de-bord-kpi-excel.xlsx",
+   "sheets": [
+    "Tableau de bord",
+    "Chiffres",
+    "Aide"
+   ],
+   "title": "Tableau de bord",
+   "head": [
+    "Indicateur",
+    "Objectif",
+    "Ce mois-ci",
+    "Mois précédent",
+    "Évolution",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Chiffre d'affaires",
+     "42 000",
+     "43 100",
+     "40 200",
+     "7 %",
+     "Objectif atteint"
+    ],
+    [
+     "Nouveaux clients",
+     "12",
+     "11",
+     "14",
+     "-21 %",
+     "Proche"
+    ],
+    [
+     "Commandes livrées à l'heure (%)",
+     "95",
+     "84",
+     "93",
+     "-10 %",
+     "Hors objectif"
+    ],
+    [
+     "Réclamations clients",
+     "4",
+     "4",
+     "3",
+     "33 %",
+     "Objectif atteint"
+    ],
+    [
+     "Factures impayées",
+     "6 000",
+     "8 200",
+     "6 900",
+     "19 %",
+     "Hors objectif"
+    ],
+    [
+     "Jours d'absence",
+     "5",
+     "5",
+     "7",
+     "-29 %",
+     "Objectif atteint"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-dashboard-kpi.xlsx",
+   "sheets": [
+    "Dashboard",
+    "Angka",
+    "Bantuan"
+   ],
+   "title": "Dashboard",
+   "head": [
+    "Indikator",
+    "Target",
+    "Bulan ini",
+    "Bulan lalu",
+    "Perubahan",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Omzet (juta rupiah)",
+     "420",
+     "431",
+     "402",
+     "7%",
+     "Tercapai"
+    ],
+    [
+     "Pelanggan baru",
+     "12",
+     "11",
+     "14",
+     "-21%",
+     "Hampir"
+    ],
+    [
+     "Pesanan tepat waktu (%)",
+     "95",
+     "84",
+     "93",
+     "-10%",
+     "Belum tercapai"
+    ],
+    [
+     "Keluhan pelanggan",
+     "4",
+     "4",
+     "3",
+     "33%",
+     "Tercapai"
+    ],
+    [
+     "Tagihan belum dibayar (juta rupiah)",
+     "60",
+     "82",
+     "69",
+     "19%",
+     "Belum tercapai"
+    ],
+    [
+     "Hari absen",
+     "5",
+     "5",
+     "7",
+     "-29%",
+     "Tercapai"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "work-order-template": {
+  "en": {
+   "file": "/templates/work-order-template.xlsx",
+   "sheets": [
+    "Work order",
+    "Register",
+    "Technicians",
+    "Help"
+   ],
+   "title": "Register",
+   "head": [
+    "Number",
+    "Customer",
+    "Work to do",
+    "Technician",
+    "Due",
+    "Status"
+   ],
+   "rows": [
+    [
+     "WO-001",
+     "Hill Street Bakery",
+     "Oven door does not close",
+     "Alex",
+     "18/12/2026",
+     "Done"
+    ],
+    [
+     "WO-002",
+     "Marlow Hotel",
+     "Yearly check of the boiler",
+     "Nina",
+     "28/12/2026",
+     "Late"
+    ],
+    [
+     "WO-003",
+     "Green Clinic",
+     "Replace two ceiling lights",
+     "Alex",
+     "30/12/2026",
+     "Today"
+    ],
+    [
+     "WO-004",
+     "Hill Street Bakery",
+     "Install the second mixer",
+     "Nina",
+     "08/01/2027",
+     "Open"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/ordre-de-travail-excel.xlsx",
+   "sheets": [
+    "Bon de travail",
+    "Registre",
+    "Techniciens",
+    "Aide"
+   ],
+   "title": "Registre",
+   "head": [
+    "Numéro",
+    "Client",
+    "Travail à faire",
+    "Technicien",
+    "À faire avant",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "BT-001",
+     "Boulangerie du Pont",
+     "La porte du four ferme mal",
+     "Alex",
+     "18/12/2026",
+     "Terminé"
+    ],
+    [
+     "BT-002",
+     "Hôtel Marlot",
+     "Contrôle annuel de la chaudière",
+     "Nina",
+     "28/12/2026",
+     "En retard"
+    ],
+    [
+     "BT-003",
+     "Clinique du Parc",
+     "Remplacer deux plafonniers",
+     "Alex",
+     "30/12/2026",
+     "Aujourd'hui"
+    ],
+    [
+     "BT-004",
+     "Boulangerie du Pont",
+     "Installer le second pétrin",
+     "Nina",
+     "08/01/2027",
+     "À faire"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-surat-perintah-kerja.xlsx",
+   "sheets": [
+    "Surat kerja",
+    "Daftar",
+    "Teknisi",
+    "Bantuan"
+   ],
+   "title": "Daftar",
+   "head": [
+    "Nomor",
+    "Pelanggan",
+    "Pekerjaan",
+    "Teknisi",
+    "Batas waktu",
+    "Status"
+   ],
+   "rows": [
+    [
+     "SPK-001",
+     "Toko Roti Melati",
+     "Pintu oven tidak menutup",
+     "Alex",
+     "18/12/2026",
+     "Selesai"
+    ],
+    [
+     "SPK-002",
+     "Hotel Makmur",
+     "Cek tahunan water heater",
+     "Nina",
+     "28/12/2026",
+     "Terlambat"
+    ],
+    [
+     "SPK-003",
+     "Klinik Hijau",
+     "Ganti dua lampu plafon",
+     "Alex",
+     "30/12/2026",
+     "Hari ini"
+    ],
+    [
+     "SPK-004",
+     "Toko Roti Melati",
+     "Pasang mixer kedua",
+     "Nina",
+     "08/01/2027",
+     "Terbuka"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "action-plan-template": {
+  "en": {
+   "file": "/templates/action-plan-template.xlsx",
+   "sheets": [
+    "Goals",
+    "Actions",
+    "Help"
+   ],
+   "title": "Goals",
+   "head": [
+    "Goal",
+    "How we measure it",
+    "At start",
+    "Target",
+    "Now",
+    "Reached",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Answer quotes faster",
+     "Days to answer",
+     "5",
+     "2",
+     "4",
+     "33%",
+     "On track"
+    ],
+    [
+     "Fewer late deliveries",
+     "Late per month",
+     "12",
+     "3",
+     "12",
+     "0%",
+     "Late actions"
+    ],
+    [
+     "Know the margin of each job",
+     "Jobs costed, in %",
+     "0",
+     "100",
+     "25",
+     "25%",
+     "On track"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "fr": {
+   "file": "/templates/plan-d-action-excel.xlsx",
+   "sheets": [
+    "Objectifs",
+    "Actions",
+    "Aide"
+   ],
+   "title": "Objectifs",
+   "head": [
+    "Objectif",
+    "Comment on le mesure",
+    "Départ",
+    "Cible",
+    "Maintenant",
+    "Atteint",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Répondre plus vite aux devis",
+     "Jours pour répondre",
+     "5",
+     "2",
+     "4",
+     "33 %",
+     "Dans les temps"
+    ],
+    [
+     "Moins de livraisons en retard",
+     "Retards par mois",
+     "12",
+     "3",
+     "12",
+     "0 %",
+     "Actions en retard"
+    ],
+    [
+     "Connaître la marge de chaque chantier",
+     "Chantiers chiffrés, en %",
+     "0",
+     "100",
+     "25",
+     "25 %",
+     "Dans les temps"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "id": {
+   "file": "/templates/template-action-plan.xlsx",
+   "sheets": [
+    "Target",
+    "Tindakan",
+    "Bantuan"
+   ],
+   "title": "Target",
+   "head": [
+    "Target",
+    "Cara mengukurnya",
+    "Awal",
+    "Tujuan",
+    "Sekarang",
+    "Tercapai",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Membalas penawaran lebih cepat",
+     "Hari untuk membalas",
+     "5",
+     "2",
+     "4",
+     "33%",
+     "Sesuai rencana"
+    ],
+    [
+     "Mengurangi pengiriman terlambat",
+     "Terlambat per bulan",
+     "12",
+     "3",
+     "12",
+     "0%",
+     "Ada yang terlambat"
+    ],
+    [
+     "Tahu margin setiap proyek",
+     "Proyek dihitung, dalam %",
+     "0",
+     "100",
+     "25",
+     "25%",
+     "Sesuai rencana"
+    ]
+   ],
+   "statusCol": 6
+  }
+ },
+ "price-calculator-template": {
+  "en": {
+   "file": "/templates/price-calculator-template.xlsx",
+   "sheets": [
+    "Prices",
+    "Price list",
+    "Settings",
+    "Help"
+   ],
+   "title": "Prices",
+   "head": [
+    "Product or service",
+    "Full cost",
+    "Your price today, ex tax",
+    "Price to charge, ex tax",
+    "Real margin today",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Oak shelf, 80 cm",
+     "42.00",
+     "72.00",
+     "66.14",
+     "40%",
+     "OK"
+    ],
+    [
+     "Oak shelf, 120 cm",
+     "59.00",
+     "85.00",
+     "92.91",
+     "29%",
+     "Below your margin"
+    ],
+    [
+     "Picture frame",
+     "19.33",
+     "18.00",
+     "33.05",
+     "-9%",
+     "Sold at a loss"
+    ],
+    [
+     "Delivery and fitting",
+     "41.00",
+     "",
+     "55.78",
+     "",
+     "No price yet"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/calcul-prix-de-vente-excel.xlsx",
+   "sheets": [
+    "Prix",
+    "Liste de prix",
+    "Réglages",
+    "Aide"
+   ],
+   "title": "Prix",
+   "head": [
+    "Produit ou service",
+    "Coût complet",
+    "Votre prix actuel HT",
+    "Prix conseillé HT",
+    "Marge réelle actuelle",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Étagère chêne 80 cm",
+     "42,00",
+     "72,00",
+     "66,14",
+     "40 %",
+     "OK"
+    ],
+    [
+     "Étagère chêne 120 cm",
+     "59,00",
+     "85,00",
+     "92,91",
+     "29 %",
+     "Sous votre marge"
+    ],
+    [
+     "Cadre photo",
+     "19,33",
+     "18,00",
+     "33,05",
+     "-9 %",
+     "Vendu à perte"
+    ],
+    [
+     "Livraison et pose",
+     "41,00",
+     "",
+     "55,78",
+     "",
+     "Pas encore de prix"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-hitung-harga-jual.xlsx",
+   "sheets": [
+    "Harga",
+    "Daftar harga",
+    "Pengaturan",
+    "Bantuan"
+   ],
+   "title": "Harga",
+   "head": [
+    "Produk atau jasa",
+    "HPP lengkap",
+    "Harga sekarang, tanpa PPN",
+    "Harga jual, tanpa PPN",
+    "Margin nyata sekarang",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Rak jati 80 cm",
+     "210.000,00",
+     "360.000,00",
+     "330.708,66",
+     "40%",
+     "OK"
+    ],
+    [
+     "Rak jati 120 cm",
+     "295.000,00",
+     "425.000,00",
+     "464.566,93",
+     "29%",
+     "Di bawah margin"
+    ],
+    [
+     "Bingkai foto",
+     "96.666,67",
+     "90.000,00",
+     "165.242,17",
+     "-9%",
+     "Jual rugi"
+    ],
+    [
+     "Kirim dan pasang",
+     "205.000,00",
+     "",
+     "278.911,56",
+     "",
+     "Belum ada harga"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "business-budget-template": {
+  "en": {
+   "file": "/templates/business-budget-template.xlsx",
+   "sheets": [
+    "Comparison",
+    "Budget",
+    "Actual",
+    "Year",
+    "Help"
+   ],
+   "title": "Comparison",
+   "head": [
+    "Line",
+    "Budget so far",
+    "Actual so far",
+    "Gap so far",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Sales in the shop",
+     "48,000.00",
+     "47,900.00",
+     "-100.00",
+     "Close"
+    ],
+    [
+     "Online sales",
+     "12,000.00",
+     "14,200.00",
+     "2,200.00",
+     "On budget"
+    ],
+    [
+     "Purchases",
+     "22,000.00",
+     "24,000.00",
+     "2,000.00",
+     "Off budget"
+    ],
+    [
+     "Wages and payroll taxes",
+     "19,000.00",
+     "19,000.00",
+     "0.00",
+     "On budget"
+    ],
+    [
+     "Rent",
+     "4,400.00",
+     "4,400.00",
+     "0.00",
+     "On budget"
+    ],
+    [
+     "Energy",
+     "1,200.00",
+     "1,400.00",
+     "200.00",
+     "Off budget"
+    ],
+    [
+     "Marketing",
+     "1,000.00",
+     "990.00",
+     "-10.00",
+     "On budget"
+    ],
+    [
+     "Insurance and bank",
+     "600.00",
+     "600.00",
+     "0.00",
+     "On budget"
+    ]
+   ],
+   "statusCol": 4
+  },
+  "fr": {
+   "file": "/templates/budget-entreprise-excel.xlsx",
+   "sheets": [
+    "Comparaison",
+    "Budget",
+    "Réel",
+    "Année",
+    "Aide"
+   ],
+   "title": "Comparaison",
+   "head": [
+    "Poste",
+    "Budget cumulé",
+    "Réel cumulé",
+    "Écart cumulé",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Ventes en magasin",
+     "48 000,00",
+     "47 900,00",
+     "-100,00",
+     "Proche"
+    ],
+    [
+     "Ventes en ligne",
+     "12 000,00",
+     "14 200,00",
+     "2 200,00",
+     "Dans le budget"
+    ],
+    [
+     "Achats",
+     "22 000,00",
+     "24 000,00",
+     "2 000,00",
+     "Hors budget"
+    ],
+    [
+     "Salaires et cotisations",
+     "19 000,00",
+     "19 000,00",
+     "0,00",
+     "Dans le budget"
+    ],
+    [
+     "Loyer",
+     "4 400,00",
+     "4 400,00",
+     "0,00",
+     "Dans le budget"
+    ],
+    [
+     "Énergie",
+     "1 200,00",
+     "1 400,00",
+     "200,00",
+     "Hors budget"
+    ],
+    [
+     "Publicité",
+     "1 000,00",
+     "990,00",
+     "-10,00",
+     "Dans le budget"
+    ],
+    [
+     "Assurances et banque",
+     "600,00",
+     "600,00",
+     "0,00",
+     "Dans le budget"
+    ]
+   ],
+   "statusCol": 4
+  },
+  "id": {
+   "file": "/templates/template-anggaran-perusahaan.xlsx",
+   "sheets": [
+    "Perbandingan",
+    "Anggaran",
+    "Realisasi",
+    "Setahun",
+    "Bantuan"
+   ],
+   "title": "Perbandingan",
+   "head": [
+    "Pos",
+    "Anggaran s.d. bulan ini",
+    "Realisasi s.d. bulan ini",
+    "Selisih s.d. bulan ini",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Penjualan toko",
+     "480.000.000,00",
+     "479.000.000,00",
+     "-1.000.000,00",
+     "Hampir"
+    ],
+    [
+     "Penjualan online",
+     "120.000.000,00",
+     "142.000.000,00",
+     "22.000.000,00",
+     "Sesuai anggaran"
+    ],
+    [
+     "Pembelian",
+     "220.000.000,00",
+     "240.000.000,00",
+     "20.000.000,00",
+     "Di luar anggaran"
+    ],
+    [
+     "Gaji dan BPJS",
+     "190.000.000,00",
+     "190.000.000,00",
+     "0,00",
+     "Sesuai anggaran"
+    ],
+    [
+     "Sewa",
+     "44.000.000,00",
+     "44.000.000,00",
+     "0,00",
+     "Sesuai anggaran"
+    ],
+    [
+     "Listrik",
+     "12.000.000,00",
+     "14.000.000,00",
+     "2.000.000,00",
+     "Di luar anggaran"
+    ],
+    [
+     "Iklan",
+     "10.000.000,00",
+     "9.900.000,00",
+     "-100.000,00",
+     "Sesuai anggaran"
+    ],
+    [
+     "Asuransi dan bank",
+     "6.000.000,00",
+     "6.000.000,00",
+     "0,00",
+     "Sesuai anggaran"
+    ]
+   ],
+   "statusCol": 4
+  }
+ },
+ "attendance-sheet-template": {
+  "en": {
+   "file": "/templates/attendance-sheet-template.xlsx",
+   "sheets": [
+    "Log",
+    "Month",
+    "Sign-in sheet",
+    "Help"
+   ],
+   "title": "Log",
+   "head": [
+    "Date",
+    "Name",
+    "Status",
+    "Time in",
+    "Time out",
+    "Hours",
+    "Minutes late"
+   ],
+   "rows": [
+    [
+     "28/12/2026",
+     "Alex",
+     "Present",
+     "07:58",
+     "16:30",
+     "8.03",
+     "0"
+    ],
+    [
+     "28/12/2026",
+     "Nina",
+     "Present",
+     "08:12",
+     "16:30",
+     "7.8",
+     "12"
+    ],
+    [
+     "28/12/2026",
+     "Sam",
+     "Present",
+     "10:00",
+     "18:00",
+     "7.25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Alex",
+     "Present",
+     "08:00",
+     "16:45",
+     "8.25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Nina",
+     "Sick",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "statusCol": 2
+  },
+  "fr": {
+   "file": "/templates/feuille-de-presence-excel.xlsx",
+   "sheets": [
+    "Pointages",
+    "Mois",
+    "Feuille à signer",
+    "Aide"
+   ],
+   "title": "Pointages",
+   "head": [
+    "Date",
+    "Nom",
+    "Statut",
+    "Arrivée",
+    "Départ",
+    "Heures",
+    "Retard, minutes"
+   ],
+   "rows": [
+    [
+     "28/12/2026",
+     "Alex",
+     "Présent",
+     "07:58",
+     "16:30",
+     "8,03",
+     "0"
+    ],
+    [
+     "28/12/2026",
+     "Nina",
+     "Présent",
+     "08:12",
+     "16:30",
+     "7,8",
+     "12"
+    ],
+    [
+     "28/12/2026",
+     "Sam",
+     "Présent",
+     "10:00",
+     "18:00",
+     "7,25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Alex",
+     "Présent",
+     "08:00",
+     "16:45",
+     "8,25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Nina",
+     "Malade",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "statusCol": 2
+  },
+  "id": {
+   "file": "/templates/template-absensi-karyawan.xlsx",
+   "sheets": [
+    "Catatan",
+    "Rekap bulan",
+    "Lembar tanda tangan",
+    "Bantuan"
+   ],
+   "title": "Catatan",
+   "head": [
+    "Tanggal",
+    "Nama",
+    "Status",
+    "Jam masuk",
+    "Jam pulang",
+    "Jam kerja",
+    "Telat (menit)"
+   ],
+   "rows": [
+    [
+     "28/12/2026",
+     "Alex",
+     "Hadir",
+     "07:58",
+     "16:30",
+     "8,03",
+     "0"
+    ],
+    [
+     "28/12/2026",
+     "Nina",
+     "Hadir",
+     "08:12",
+     "16:30",
+     "7,8",
+     "12"
+    ],
+    [
+     "28/12/2026",
+     "Sam",
+     "Hadir",
+     "10:00",
+     "18:00",
+     "7,25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Alex",
+     "Hadir",
+     "08:00",
+     "16:45",
+     "8,25",
+     "0"
+    ],
+    [
+     "29/12/2026",
+     "Nina",
+     "Sakit",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ],
+   "statusCol": 2
+  }
+ },
+ "packing-list-template": {
+  "en": {
+   "file": "/templates/packing-list-template.xlsx",
+   "sheets": [
+    "Packing list",
+    "Shipment",
+    "Help"
+   ],
+   "title": "Packing list",
+   "head": [
+    "Item",
+    "Boxes",
+    "Pieces per box",
+    "Total pieces",
+    "Total net kg",
+    "Total gross kg",
+    "Volume m³"
+   ],
+   "rows": [
+    [
+     "Oak chairs",
+     "4",
+     "2",
+     "8",
+     "44",
+     "52.8",
+     "1.824"
+    ],
+    [
+     "Table legs",
+     "6",
+     "8",
+     "48",
+     "87",
+     "94.8",
+     "0.324"
+    ],
+    [
+     "Screws and fittings",
+     "1",
+     "200",
+     "200",
+     "9",
+     "9.6",
+     "0.03"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "fr": {
+   "file": "/templates/liste-de-colisage-excel.xlsx",
+   "sheets": [
+    "Liste de colisage",
+    "Expédition",
+    "Aide"
+   ],
+   "title": "Liste de colisage",
+   "head": [
+    "Article",
+    "Colis",
+    "Pièces par colis",
+    "Total pièces",
+    "Poids net total (kg)",
+    "Poids brut total (kg)",
+    "Volume m³"
+   ],
+   "rows": [
+    [
+     "Chaises en chêne",
+     "4",
+     "2",
+     "8",
+     "44",
+     "52,8",
+     "1,824"
+    ],
+    [
+     "Pieds de table",
+     "6",
+     "8",
+     "48",
+     "87",
+     "94,8",
+     "0,324"
+    ],
+    [
+     "Visserie",
+     "1",
+     "200",
+     "200",
+     "9",
+     "9,6",
+     "0,03"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "id": {
+   "file": "/templates/packing-list-excel.xlsx",
+   "sheets": [
+    "Packing list",
+    "Pengiriman",
+    "Bantuan"
+   ],
+   "title": "Packing list",
+   "head": [
+    "Barang",
+    "Koli",
+    "Isi per koli",
+    "Total isi",
+    "Total bersih (kg)",
+    "Total kotor (kg)",
+    "Volume m³"
+   ],
+   "rows": [
+    [
+     "Kursi jati",
+     "4",
+     "2",
+     "8",
+     "44",
+     "52,8",
+     "1,824"
+    ],
+    [
+     "Kaki meja",
+     "6",
+     "8",
+     "48",
+     "87",
+     "94,8",
+     "0,324"
+    ],
+    [
+     "Sekrup dan aksesori",
+     "1",
+     "200",
+     "200",
+     "9",
+     "9,6",
+     "0,03"
+    ]
+   ],
+   "statusCol": -1
+  }
+ },
+ "bill-of-materials-template": {
+  "en": {
+   "file": "/templates/bill-of-materials-template.xlsx",
+   "sheets": [
+    "Products",
+    "Materials per product",
+    "Parts",
+    "Help"
+   ],
+   "title": "Materials per product",
+   "head": [
+    "Product",
+    "Part",
+    "Quantity for one",
+    "Part name",
+    "With waste",
+    "Cost for one",
+    "Stock allows"
+   ],
+   "rows": [
+    [
+     "Oak table",
+     "P-01",
+     "1.2",
+     "Oak board, m²",
+     "1.32",
+     "55.44",
+     "15"
+    ],
+    [
+     "Oak table",
+     "P-02",
+     "4",
+     "Table leg",
+     "4",
+     "36.00",
+     "7"
+    ],
+    [
+     "Oak table",
+     "P-03",
+     "1",
+     "Screw pack",
+     "1",
+     "2.50",
+     "40"
+    ],
+    [
+     "Oak table",
+     "P-04",
+     "0.25",
+     "Varnish, litre",
+     "0.2625",
+     "4.72",
+     "19"
+    ],
+    [
+     "Wall shelf",
+     "P-01",
+     "0.3",
+     "Oak board, m²",
+     "0.33",
+     "13.86",
+     "60"
+    ],
+    [
+     "Wall shelf",
+     "P-03",
+     "1",
+     "Screw pack",
+     "1",
+     "2.50",
+     "40"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "fr": {
+   "file": "/templates/nomenclature-produit-excel.xlsx",
+   "sheets": [
+    "Produits",
+    "Composition",
+    "Composants",
+    "Aide"
+   ],
+   "title": "Composition",
+   "head": [
+    "Produit",
+    "Composant",
+    "Quantité pour un",
+    "Désignation",
+    "Avec la perte",
+    "Coût pour un",
+    "Stock suffisant pour"
+   ],
+   "rows": [
+    [
+     "Table en chêne",
+     "P-01",
+     "1,2",
+     "Panneau chêne, m²",
+     "1,32",
+     "55,44",
+     "15"
+    ],
+    [
+     "Table en chêne",
+     "P-02",
+     "4",
+     "Pied de table",
+     "4",
+     "36,00",
+     "7"
+    ],
+    [
+     "Table en chêne",
+     "P-03",
+     "1",
+     "Sachet de vis",
+     "1",
+     "2,50",
+     "40"
+    ],
+    [
+     "Table en chêne",
+     "P-04",
+     "0,25",
+     "Vernis, litre",
+     "0,2625",
+     "4,72",
+     "19"
+    ],
+    [
+     "Étagère murale",
+     "P-01",
+     "0,3",
+     "Panneau chêne, m²",
+     "0,33",
+     "13,86",
+     "60"
+    ],
+    [
+     "Étagère murale",
+     "P-03",
+     "1",
+     "Sachet de vis",
+     "1",
+     "2,50",
+     "40"
+    ]
+   ],
+   "statusCol": -1
+  },
+  "id": {
+   "file": "/templates/template-bill-of-materials.xlsx",
+   "sheets": [
+    "Produk",
+    "Bahan per produk",
+    "Komponen",
+    "Bantuan"
+   ],
+   "title": "Bahan per produk",
+   "head": [
+    "Produk",
+    "Komponen",
+    "Jumlah per unit",
+    "Nama komponen",
+    "Termasuk susut",
+    "Biaya per unit",
+    "Stok cukup untuk"
+   ],
+   "rows": [
+    [
+     "Meja jati",
+     "P-01",
+     "1,2",
+     "Papan jati, m²",
+     "1,32",
+     "554.400,00",
+     "15"
+    ],
+    [
+     "Meja jati",
+     "P-02",
+     "4",
+     "Kaki meja",
+     "4",
+     "360.000,00",
+     "7"
+    ],
+    [
+     "Meja jati",
+     "P-03",
+     "1",
+     "Paket sekrup",
+     "1",
+     "25.000,00",
+     "40"
+    ],
+    [
+     "Meja jati",
+     "P-04",
+     "0,25",
+     "Pernis, liter",
+     "0,2625",
+     "47.250,00",
+     "19"
+    ],
+    [
+     "Rak dinding",
+     "P-01",
+     "0,3",
+     "Papan jati, m²",
+     "0,33",
+     "138.600,00",
+     "60"
+    ],
+    [
+     "Rak dinding",
+     "P-03",
+     "1",
+     "Paket sekrup",
+     "1",
+     "25.000,00",
+     "40"
+    ]
+   ],
+   "statusCol": -1
+  }
+ },
+ "bank-reconciliation-template": {
+  "en": {
+   "file": "/templates/bank-reconciliation-template.xlsx",
+   "sheets": [
+    "Result",
+    "Bank",
+    "Books",
+    "Help"
+   ],
+   "title": "Books",
+   "head": [
+    "Date",
+    "Reference",
+    "Description",
+    "Amount (+ in, - out)",
+    "Status"
+   ],
+   "rows": [
+    [
+     "01/12/2026",
+     "101",
+     "Hill Street Bakery, invoice 101",
+     "1,250.00",
+     "Matched"
+    ],
+    [
+     "05/12/2026",
+     "R12",
+     "Rent",
+     "-900.00",
+     "Matched"
+    ],
+    [
+     "13/12/2026",
+     "CB-50",
+     "Card sales",
+     "2,310.40",
+     "Matched"
+    ],
+    [
+     "29/12/2026",
+     "P77",
+     "Timber yard",
+     "-460.00",
+     "Not at the bank yet"
+    ],
+    [
+     "30/12/2026",
+     "104",
+     "Marlow Hotel, invoice 104",
+     "780.00",
+     "Not at the bank yet"
+    ]
+   ],
+   "statusCol": 4
+  },
+  "fr": {
+   "file": "/templates/rapprochement-bancaire-excel.xlsx",
+   "sheets": [
+    "Résultat",
+    "Banque",
+    "Comptabilité",
+    "Aide"
+   ],
+   "title": "Comptabilité",
+   "head": [
+    "Date",
+    "Référence",
+    "Libellé",
+    "Montant (+ entrée, - sortie)",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "01/12/2026",
+     "101",
+     "Boulangerie du Pont, facture 101",
+     "1 250,00",
+     "Rapproché"
+    ],
+    [
+     "05/12/2026",
+     "R12",
+     "Loyer",
+     "-900,00",
+     "Rapproché"
+    ],
+    [
+     "13/12/2026",
+     "CB-50",
+     "Ventes par carte",
+     "2 310,40",
+     "Rapproché"
+    ],
+    [
+     "29/12/2026",
+     "P77",
+     "Scierie",
+     "-460,00",
+     "Pas encore en banque"
+    ],
+    [
+     "30/12/2026",
+     "104",
+     "Hôtel Marlot, facture 104",
+     "780,00",
+     "Pas encore en banque"
+    ]
+   ],
+   "statusCol": 4
+  },
+  "id": {
+   "file": "/templates/format-rekonsiliasi-bank-excel.xlsx",
+   "sheets": [
+    "Hasil",
+    "Bank",
+    "Pembukuan",
+    "Bantuan"
+   ],
+   "title": "Pembukuan",
+   "head": [
+    "Tanggal",
+    "Referensi",
+    "Keterangan",
+    "Jumlah (+ masuk, - keluar)",
+    "Status"
+   ],
+   "rows": [
+    [
+     "01/12/2026",
+     "101",
+     "Toko Roti Melati, invoice 101",
+     "12.500.000,00",
+     "Cocok"
+    ],
+    [
+     "05/12/2026",
+     "R12",
+     "Sewa",
+     "-9.000.000,00",
+     "Cocok"
+    ],
+    [
+     "13/12/2026",
+     "CB-50",
+     "Penjualan kartu",
+     "23.104.000,00",
+     "Cocok"
+    ],
+    [
+     "29/12/2026",
+     "P77",
+     "Toko kayu",
+     "-4.600.000,00",
+     "Belum masuk bank"
+    ],
+    [
+     "30/12/2026",
+     "104",
+     "Hotel Makmur, invoice 104",
+     "7.800.000,00",
+     "Belum masuk bank"
+    ]
+   ],
+   "statusCol": 4
+  }
+ },
+ "skills-matrix-template": {
+  "en": {
+   "file": "/templates/skills-matrix-template.xlsx",
+   "sheets": [
+    "Skills",
+    "Matrix",
+    "Training",
+    "Help"
+   ],
+   "title": "Skills",
+   "head": [
+    "Skill",
+    "People needed",
+    "Can do it alone",
+    "Learning",
+    "Short by",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Open the shop alone",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Covered"
+    ],
+    [
+     "Run the till",
+     "3",
+     "3",
+     "0",
+     "0",
+     "Covered"
+    ],
+    [
+     "Prepare orders",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Covered"
+    ],
+    [
+     "Drive the van",
+     "2",
+     "1",
+     "1",
+     "1",
+     "One person short"
+    ],
+    [
+     "First aid",
+     "1",
+     "1",
+     "0",
+     "0",
+     "Covered"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "fr": {
+   "file": "/templates/matrice-de-competences-excel.xlsx",
+   "sheets": [
+    "Compétences",
+    "Matrice",
+    "Formations",
+    "Aide"
+   ],
+   "title": "Compétences",
+   "head": [
+    "Compétence",
+    "Personnes nécessaires",
+    "Autonomes",
+    "En apprentissage",
+    "Manque",
+    "Statut"
+   ],
+   "rows": [
+    [
+     "Ouvrir seul le magasin",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Couvert"
+    ],
+    [
+     "Tenir la caisse",
+     "3",
+     "3",
+     "0",
+     "0",
+     "Couvert"
+    ],
+    [
+     "Préparer les commandes",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Couvert"
+    ],
+    [
+     "Conduire le fourgon",
+     "2",
+     "1",
+     "1",
+     "1",
+     "Il manque une personne"
+    ],
+    [
+     "Premiers secours",
+     "1",
+     "1",
+     "0",
+     "0",
+     "Couvert"
+    ]
+   ],
+   "statusCol": 5
+  },
+  "id": {
+   "file": "/templates/template-matriks-kompetensi.xlsx",
+   "sheets": [
+    "Keahlian",
+    "Matriks",
+    "Pelatihan",
+    "Bantuan"
+   ],
+   "title": "Keahlian",
+   "head": [
+    "Keahlian",
+    "Orang dibutuhkan",
+    "Bisa mandiri",
+    "Sedang belajar",
+    "Kurang",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Buka toko sendiri",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Aman"
+    ],
+    [
+     "Kasir",
+     "3",
+     "3",
+     "0",
+     "0",
+     "Aman"
+    ],
+    [
+     "Menyiapkan pesanan",
+     "2",
+     "2",
+     "1",
+     "0",
+     "Aman"
+    ],
+    [
+     "Menyetir mobil box",
+     "2",
+     "1",
+     "1",
+     "1",
+     "Kurang satu orang"
+    ],
+    [
+     "P3K",
+     "1",
+     "1",
+     "0",
+     "0",
+     "Aman"
+    ]
+   ],
+   "statusCol": 5
+  }
+ },
+ "booking-schedule-template": {
+  "en": {
+   "file": "/templates/booking-schedule-template.xlsx",
+   "sheets": [
+    "Bookings",
+    "Day",
+    "Resources",
+    "Help"
+   ],
+   "title": "Bookings",
+   "head": [
+    "Date",
+    "From",
+    "To",
+    "What is booked",
+    "For whom",
+    "Hours",
+    "Check"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "09:00",
+     "11:00",
+     "Meeting room",
+     "Hill Street Bakery",
+     "2",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "11:00",
+     "12:30",
+     "Meeting room",
+     "Green Clinic",
+     "1.5",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "08:00",
+     "12:00",
+     "Van",
+     "Marlow Hotel",
+     "4",
+     "Double booking"
+    ],
+    [
+     "04/01/2027",
+     "10:00",
+     "14:00",
+     "Van",
+     "Team",
+     "4",
+     "Double booking"
+    ],
+    [
+     "05/01/2027",
+     "14:00",
+     "17:00",
+     "Workshop bench",
+     "Hill Street Bakery",
+     "3",
+     "OK"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "fr": {
+   "file": "/templates/planning-reservation-excel.xlsx",
+   "sheets": [
+    "Réservations",
+    "Journée",
+    "Ressources",
+    "Aide"
+   ],
+   "title": "Réservations",
+   "head": [
+    "Date",
+    "De",
+    "À",
+    "Ressource",
+    "Pour qui",
+    "Heures",
+    "Contrôle"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "09:00",
+     "11:00",
+     "Salle de réunion",
+     "Boulangerie du Pont",
+     "2",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "11:00",
+     "12:30",
+     "Salle de réunion",
+     "Clinique du Parc",
+     "1,5",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "08:00",
+     "12:00",
+     "Fourgon",
+     "Hôtel Marlot",
+     "4",
+     "Double réservation"
+    ],
+    [
+     "04/01/2027",
+     "10:00",
+     "14:00",
+     "Fourgon",
+     "Équipe",
+     "4",
+     "Double réservation"
+    ],
+    [
+     "05/01/2027",
+     "14:00",
+     "17:00",
+     "Établi",
+     "Boulangerie du Pont",
+     "3",
+     "OK"
+    ]
+   ],
+   "statusCol": 6
+  },
+  "id": {
+   "file": "/templates/template-jadwal-booking.xlsx",
+   "sheets": [
+    "Booking",
+    "Harian",
+    "Ruang dan alat",
+    "Bantuan"
+   ],
+   "title": "Booking",
+   "head": [
+    "Tanggal",
+    "Dari",
+    "Sampai",
+    "Yang dipesan",
+    "Untuk siapa",
+    "Jam",
+    "Cek"
+   ],
+   "rows": [
+    [
+     "04/01/2027",
+     "09:00",
+     "11:00",
+     "Ruang rapat",
+     "Toko Roti Melati",
+     "2",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "11:00",
+     "12:30",
+     "Ruang rapat",
+     "Klinik Hijau",
+     "1,5",
+     "OK"
+    ],
+    [
+     "04/01/2027",
+     "08:00",
+     "12:00",
+     "Mobil box",
+     "Hotel Makmur",
+     "4",
+     "Bentrok"
+    ],
+    [
+     "04/01/2027",
+     "10:00",
+     "14:00",
+     "Mobil box",
+     "Tim sendiri",
+     "4",
+     "Bentrok"
+    ],
+    [
+     "05/01/2027",
+     "14:00",
+     "17:00",
+     "Meja kerja",
+     "Toko Roti Melati",
+     "3",
+     "OK"
+    ]
+   ],
+   "statusCol": 6
   }
  },
  "stock-inventory-template": {

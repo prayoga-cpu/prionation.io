@@ -1,7 +1,9 @@
 import type { LocalePages } from "./types";
 import { guides2027Id } from "./guides-2027-id";
 import { systemsId } from "./systems-id";
+import { toolsId } from "./tools-id";
 import { templatesId } from "./templates-id";
+import { templates2027Id } from "./templates-2027-id";
 
 export const pagesId: LocalePages = {
   common: {
@@ -17,6 +19,7 @@ export const pagesId: LocalePages = {
   },
 
   frameworks: {
+    ...toolsId,
     "ai-build-vs-buy-calculator": {
       navLabel: "Kalkulator build vs buy",
       seoTitle: "Bangun atau beli AI? Kalkulator gratis 6 pertanyaan · PRIONATION",
@@ -361,7 +364,7 @@ export const pagesId: LocalePages = {
   },
 
   systems: systemsId,
-  templates: templatesId,
+  templates: { ...templatesId, ...templates2027Id },
 
   guides: {
     ...guides2027Id,
@@ -665,6 +668,7 @@ export const pagesId: LocalePages = {
           body: [
             "Ada dua hal yang sulit diketahui dari dalam: seberapa banyak pekerjaan yang dibutuhkan data Anda, dan seberapa mudah tool Anda saat ini dihubungkan. Keduanya menentukan sebagian besar harga, dan hanya bisa dijawab dengan melihat langsung.",
             "Itulah yang dikerjakan di minggu pertama Blueprint Sprint. Kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua, kami membangun demo yang berfungsi dan bisa Anda coba, sehingga Anda bisa mencocokkan brief dengan sesuatu yang nyata sebelum berkomitmen membangun. Jika Anda datang dengan satu halaman yang sudah ditulis, dua minggu itu menghasilkan lebih banyak.",
+            "Sebelum meminta penawaran, hitung dulu biaya pekerjaan sekarang dengan kalkulator biaya kerja manual kami.",
           ],
         },
       ],
@@ -2872,6 +2876,9 @@ export const pagesId: LocalePages = {
             "Jika Anda belum yakin berada di sisi mana, Blueprint Sprint bisa menjawabnya. Di minggu pertama kami memetakan masalah, data, dan tool Anda, lalu menulis blueprint dan roadmap. Di minggu kedua kami membangun demo yang berfungsi dan bisa Anda coba.",
             "Biayanya €300, dan blueprint, roadmap, serta demo tetap menjadi milik Anda meskipun Anda berhenti. Kadang hasil jujur dari minggu pertama adalah aplikasi siap pakai sudah cukup, dan kami akan mengatakannya.",
             "Sebelum membandingkan penawaran, tulis halaman yang harus diterima setiap pemasok: pembuat brief software gratis kami mengubah enam jawaban singkat menjadi file Word.",
+            "Setelah punya tiga nama, nilai sesuai kebutuhan Anda dengan alat perbandingan software kami.",
+            "Untuk membandingkan jawabannya berdampingan, pakai template perbandingan vendor kami.",
+            "Untuk merencanakan oven dan produksi per jam, coba template jadwal produksi Excel kami.",
           ],
         },
       ],

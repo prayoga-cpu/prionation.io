@@ -2,8 +2,14 @@ import { getWidgetText, type WidgetSlug } from "@/lib/content/widgets";
 import { BuildVsBuyCalculator } from "./BuildVsBuyCalculator";
 import { PodVsHireCalculator } from "./PodVsHireCalculator";
 import { BuildReadinessChecklist } from "./BuildReadinessChecklist";
+import { SellingPriceTool } from "./SellingPriceTool";
+import { ManualWorkTool } from "./ManualWorkTool";
+import { SoftwareComparisonTool } from "./SoftwareComparisonTool";
 
 const WIDGET_SLUGS = new Set<string>([
+  "selling-price-calculator",
+  "manual-work-cost-calculator",
+  "software-comparison-tool",
   "ai-build-vs-buy-calculator",
   "pod-vs-hire-cost-model",
   "8-week-build-readiness-checklist",
@@ -30,6 +36,12 @@ export function FrameworkWidget({
       return <PodVsHireCalculator t={text.podVsHire} locale={locale} />;
     case "8-week-build-readiness-checklist":
       return <BuildReadinessChecklist t={text.readiness} />;
+    case "selling-price-calculator":
+      return <SellingPriceTool locale={locale} />;
+    case "manual-work-cost-calculator":
+      return <ManualWorkTool locale={locale} />;
+    case "software-comparison-tool":
+      return <SoftwareComparisonTool locale={locale} />;
     default:
       return null;
   }

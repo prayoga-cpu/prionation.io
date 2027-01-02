@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Builds the free workbooks of /templates (customers, invoices, orders, roster,
 cash book, purchase orders, quotes, timesheet, job costs, maintenance, cash flow,
-invoice, delivery note, expenses, leave, Gantt chart, assets, sales, loan, break-even), one file per language, and the page previews drawn from the same data.
+invoice, delivery note, expenses, leave, Gantt chart, assets, sales, loan, break-even, projects, production, vendor comparison, indicators,
+work orders, action plan, prices, budget, attendance, packing list, bill of
+materials, bank reconciliation, skills, bookings), one file per language, and the page previews drawn from the same data.
 
     python3 scripts/make-templates.py
 
@@ -164,6 +166,7 @@ HELP = tr("Help", "Aide", "Bantuan")
 HELP_TITLE = tr("How to use this file", "Comment utiliser ce fichier", "Cara memakai file ini")
 MADE = tr("Free template by PRIONATION. Latest version and explanations:", "Modèle gratuit de PRIONATION. Dernière version et explications :", "Template gratis dari PRIONATION. Versi terbaru dan penjelasan:")
 OUTGROWN = tr("Several people in the file, or the same data typed twice? See what a system of your own would do:", "Plusieurs personnes dans le fichier, ou les mêmes données saisies deux fois ? Voyez ce que ferait votre propre système :", "Beberapa orang memakai file ini, atau data yang sama diketik dua kali? Lihat apa yang bisa dilakukan sistem sendiri:")
+CALL = tr("Show us this file: book a free 30-minute call", "Montrez-nous ce fichier : réservez un appel gratuit de 30 minutes", "Tunjukkan file ini kepada kami: pesan panggilan gratis 30 menit")
 WHITE = tr("Fill in the white columns. Grey columns are calculated: do not type over them. The first rows are examples to delete.",
            "Remplissez les colonnes blanches. Les grises se calculent : n'écrivez pas dedans. Les premières lignes sont des exemples à effacer.",
            "Isi kolom putih. Kolom abu-abu dihitung otomatis: jangan diketik. Baris pertama adalah contoh untuk dihapus.")
@@ -180,6 +183,8 @@ def help_sheet(l, lines, page, system):
     s.put(f"A{r + 2}", f"https://www.prionation.io/{l}/templates/{page}", "plain")
     s.put(f"A{r + 4}", OUTGROWN[l], "help")
     s.put(f"A{r + 5}", f"https://www.prionation.io/{l}/systems/{system}", "plain")
+    call = CALL[l]
+    s.put(f"A{r + 7}", call, "big", f'HYPERLINK("https://www.prionation.io/{l}/book#tab=call&from=templates/{page}","{call}")')
     return s
 
 
@@ -1531,11 +1536,712 @@ def breakeven(l):
     preview("break-even-template", l, file, [n_r, n_p, n_f, HELP[l]], n_p, [head[i] for i in (0, 1, 2, 3, 4, 5, 7)], out, -1)
 
 
+# ── 21-27. Projects, production, suppliers, indicators, work orders, actions, prices ──
+def grid(s, n, rows, typed, calc):
+    """n rows: typed columns first, then calculated ones. rows = (typed values, calculated values); calc = (style, formula of row r)."""
+    for i in range(n):
+        r = FIRST + i
+        a, b = rows[i] if i < len(rows) else ((None,) * len(typed), ("",) * len(calc))
+        assert len(a) == len(typed) and len(b) == len(calc), (s.name, a, b)
+        for c, (v, sty) in enumerate(zip(a, typed)):
+            s.put(f"{L(c)}{r}", v, sty)
+        for c, (v, (sty, f)) in enumerate(zip(b, calc), len(typed)):
+            s.put(f"{L(c)}{r}", v, sty, f(r))
+
+
+def rng(sheet, col, n):
+    return f"'{sheet}'!${col}${FIRST}:${col}${FIRST + n - 1}"
+
+
+def states(s, col, n, pairs):
+    for text, c in pairs:
+        s.colour(f"{col}{FIRST}:{col}{FIRST + n - 1}", f'${col}{FIRST}="{text}"', c)
+
+
+def percent(v, l):
+    return f"{round(v * 100)}{' %' if l == 'fr' else '%'}"
+
+
+def projects(l):
+    slug = "project-tracker-template"
+    file = tr("project-tracker-template.xlsx", "suivi-de-projet-excel.xlsx", "template-project-tracker.xlsx")[l]
+    n_p, n_t, n_w = tr("Projects", "Projets", "Proyek")[l], tr("Tasks", "Tâches", "Tugas")[l], tr("People", "Équipe", "Tim")[l]
+    done, late, week, later, nodate = st = tr(["Done", "Late", "This week", "Later", "No date"], ["Terminé", "En retard", "Cette semaine", "Plus tard", "Sans date"], ["Selesai", "Terlambat", "Minggu ini", "Nanti", "Tanpa tanggal"])[l]
+    ps = tr(["Done", "Deadline passed", "At risk", "On track", "No tasks"], ["Terminé", "Échéance dépassée", "À surveiller", "Dans les temps", "Sans tâche"], ["Selesai", "Lewat tenggat", "Perlu perhatian", "Sesuai rencana", "Belum ada tugas"])[l]
+    pr = tr(["High", "Normal", "Low"], ["Haute", "Normale", "Basse"], ["Tinggi", "Normal", "Rendah"])[l]
+    P = list(zip(tr(["New website", "Shop refit", "Hire two people"], ["Nouveau site web", "Travaux du magasin", "Recruter deux personnes"], ["Website baru", "Renovasi toko", "Rekrut dua orang"])[l], ("Alex", "Sam", "Nina"), (D(2027, 1, 29), D(2027, 2, 26), D(2027, 1, 15))))
+    tn = tr(["Write the texts", "Choose the photos", "Test on phones", "Get three quotes", "Order the counter", "Publish the job ad", "First interviews"], ["Écrire les textes", "Choisir les photos", "Tester sur téléphone", "Demander trois devis", "Commander le comptoir", "Publier l'annonce", "Premiers entretiens"], ["Tulis teks", "Pilih foto", "Tes di HP", "Minta tiga penawaran", "Pesan meja kasir", "Pasang lowongan", "Wawancara pertama"])[l]
+    T = [(0, tn[0], "Alex", 0, D(2026, 12, 18), 1), (0, tn[1], "Nina", 1, D(2026, 12, 28), .5), (0, tn[2], "Sam", 1, D(2027, 1, 22), 0), (1, tn[3], "Sam", 0, D(2027, 1, 5), .6), (1, tn[4], "Sam", 1, D(2027, 1, 29), 0), (2, tn[5], "Nina", 0, D(2026, 12, 22), 1), (2, tn[6], "Nina", 0, D(2027, 1, 12), 0)]
+    NP, NT, NW = 40, 500, 30
+
+    def status(d):
+        return done if d[5] >= 1 else late if d[4] < BUILD_DAY else week if d[4] <= BUILD_DAY + dt.timedelta(7) else later
+    t = Sheet(n_t, tr("Every task, one line each", "Toutes les tâches, une par ligne", "Semua tugas, satu baris per tugas")[l], WHITE[l], [26, 36, 16, 12, 14, 12, 12, 16])
+    t.head(tr(["Project", "Task", "Who", "Priority", "Due", "Done", "Days left", "Status"], ["Projet", "Tâche", "Qui", "Priorité", "Échéance", "Avancement", "Jours restants", "Statut"], ["Proyek", "Tugas", "Siapa", "Prioritas", "Tenggat", "Progres", "Sisa hari", "Status"])[l])
+    grid(t, NT, [((P[d[0]][0], d[1], d[2], pr[d[3]], d[4], d[5]), ("" if d[5] >= 1 else (d[4] - BUILD_DAY).days, status(d))) for d in T],
+         ("text", "text", "text", "text", "date", "pct"),
+         (("cnum", lambda r: f'IF(OR(B{r}="",E{r}="",F{r}>=1),"",E{r}-TODAY())'),
+          ("ctext", lambda r: f'IF(B{r}="","",IF(F{r}>=1,"{done}",IF(E{r}="","{nodate}",IF(E{r}<TODAY(),"{late}",IF(E{r}<=TODAY()+7,"{week}","{later}")))))')))
+    t.options(f"A{FIRST}:A{FIRST + NT - 1}", rng(n_p, "A", NP)); t.options(f"C{FIRST}:C{FIRST + NT - 1}", rng(n_w, "A", NW)); t.options(f"D{FIRST}:D{FIRST + NT - 1}", pr)
+    states(t, "H", NT, ((done, GREEN), (late, RED), (week, AMBER)))
+    s = Sheet(n_p, tr("Your projects at a glance", "Vos projets en un coup d'œil", "Semua proyek dalam satu layar")[l], WHITE[l], [28, 16, 14, 10, 10, 10, 13, 20])
+    head = tr(["Project", "Lead", "Deadline", "Tasks", "Done", "Late", "Progress", "Status"], ["Projet", "Responsable", "Échéance", "Tâches", "Terminées", "En retard", "Avancement", "Statut"], ["Proyek", "Penanggung jawab", "Tenggat", "Tugas", "Selesai", "Terlambat", "Progres", "Status"])[l]
+    s.head(head)
+    R = []
+    for i, p in enumerate(P):
+        m = [d for d in T if d[0] == i]
+        a, b, c = len(m), sum(status(d) == done for d in m), sum(status(d) == late for d in m)
+        R.append((p, (a, b, c, sum(d[5] for d in m) / a, ps[0] if a == b else ps[1] if p[2] < BUILD_DAY else ps[2] if c else ps[3])))
+    A, H, F = rng(n_t, "A", NT), rng(n_t, "H", NT), rng(n_t, "F", NT)
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    grid(s, NP, R, ("text", "text", "date"), (
+        ("cnum", lambda r: w(r, f"COUNTIFS({A},$A{r})")), ("cnum", lambda r: w(r, f'COUNTIFS({A},$A{r},{H},"{done}")')), ("cnum", lambda r: w(r, f'COUNTIFS({A},$A{r},{H},"{late}")')),
+        ("cpct", lambda r: w(r, f"IF(D{r}=0,0,SUMIFS({F},{A},$A{r})/D{r})")),
+        ("ctext", lambda r: w(r, f'IF(D{r}=0,"{ps[4]}",IF(E{r}=D{r},"{ps[0]}",IF(AND(C{r}<>"",C{r}<TODAY()),"{ps[1]}",IF(F{r}>0,"{ps[2]}","{ps[3]}"))))'))))
+    states(s, "H", NP, ((ps[0], GREEN), (ps[1], RED), (ps[2], AMBER)))
+    g = Sheet(n_w, tr("Who has too much on their plate?", "Qui est surchargé ?", "Siapa yang terlalu banyak tugas?")[l], WHITE[l], [22, 16, 12, 16])
+    g.head(tr(["Name", "Open tasks", "Late", "Due in 7 days"], ["Nom", "Tâches ouvertes", "En retard", "À finir sous 7 jours"], ["Nama", "Tugas terbuka", "Terlambat", "Tenggat 7 hari"])[l])
+    C = rng(n_t, "C", NT)
+    cnt = lambda n, x: sum(d[2] == n and status(d) in x for d in T)
+    grid(g, NW, [((n,), (cnt(n, (late, week, later)), cnt(n, (late,)), cnt(n, (week,)))) for n in ("Alex", "Nina", "Sam")], ("text",), (
+        ("cnum", lambda r: w(r, f'COUNTIFS({C},$A{r})-COUNTIFS({C},$A{r},{H},"{done}")')), ("cnum", lambda r: w(r, f'COUNTIFS({C},$A{r},{H},"{late}")')), ("cnum", lambda r: w(r, f'COUNTIFS({C},$A{r},{H},"{week}")'))))
+    lines = tr(["On Projects, type each project, the person leading it and the deadline.", "On People, type the names of your team.", "On Tasks, add one line per task. Choose the project and the person from the lists.", "Type 100% when a task is finished. Half done is 50%: do not look for a more exact figure.", "Open Projects once a week and read the red and orange lines first."],
+               ["Dans Projets, tapez chaque projet, la personne responsable et l'échéance.", "Dans Équipe, tapez les prénoms de votre équipe.", "Dans Tâches, ajoutez une ligne par tâche. Choisissez le projet et la personne dans les listes.", "Tapez 100 % quand une tâche est finie. À moitié faite, c'est 50 % : inutile d'être plus précis.", "Ouvrez Projets une fois par semaine et lisez d'abord les lignes rouges et orange."],
+               ["Di Proyek, isi setiap proyek, penanggung jawab, dan tenggatnya.", "Di Tim, isi nama anggota tim Anda.", "Di Tugas, tambah satu baris per tugas. Pilih proyek dan orangnya dari daftar.", "Isi 100% saat tugas selesai. Setengah jadi berarti 50%: tidak perlu lebih rinci.", "Buka Proyek sekali seminggu dan baca baris merah dan oranye dulu."])[l]
+    save(file, [s, t, g, help_sheet(l, lines, slug, "custom-client-portal")])
+    preview(slug, l, file, [n_p, n_t, n_w, HELP[l]], n_p, head, [[p[0], p[1], show(p[2], l), *map(str, v[:3]), percent(v[3], l), v[4]] for p, v in R], 7)
+
+
+def production(l):
+    slug = "production-schedule-template"
+    file = tr("production-schedule-template.xlsx", "planning-de-production-excel.xlsx", "template-jadwal-produksi.xlsx")[l]
+    n_o, n_p, n_l = tr("Orders", "Ordres", "Pesanan")[l], tr("Products", "Produits", "Produk")[l], tr("Load", "Charge", "Beban")[l]
+    done, late, today, plan, noday = tr(["Done", "Late", "Today", "Planned", "No day yet"], ["Terminé", "En retard", "Aujourd'hui", "Prévu", "Sans date"], ["Selesai", "Terlambat", "Hari ini", "Terjadwal", "Belum dijadwalkan"])[l]
+    P = list(zip(tr(["Oak table", "Oak chair", "Wall shelf"], ["Table en chêne", "Chaise en chêne", "Étagère murale"], ["Meja jati", "Kursi jati", "Rak dinding"])[l], (.5, 2, 6), (45, 30, 15)))
+    W = list(zip(tr(["Cutting", "Assembly", "Finishing"], ["Découpe", "Montage", "Finition"], ["Pemotongan", "Perakitan", "Finishing"])[l], (8, 8, 7)))
+    O = [(0, 6, 0, D(2026, 12, 29), 4), (1, 24, 1, D(2026, 12, 30), 0), (2, 30, 2, D(2026, 12, 30), 30), (0, 4, 1, D(2027, 1, 4), 0), (1, 12, 2, D(2027, 1, 5), 0)]
+    NO, NP, NW, NDAY = 500, 100, 10, 14
+
+    def hours(d):
+        left = d[1] - d[4]
+        return 0 if left <= 0 else round(left / P[d[0]][1] + (P[d[0]][2] / 60 if d[4] == 0 else 0), 2)
+
+    def status(d):
+        return done if d[4] >= d[1] else late if d[3] < BUILD_DAY else today if d[3] == BUILD_DAY else plan
+    s = Sheet(n_o, tr("What to make, where and when", "Quoi produire, où et quand", "Apa yang dibuat, di mana, kapan")[l], WHITE[l], [12, 26, 12, 16, 15, 12, 13, 14, 18])
+    head = tr(["Order", "Product", "Quantity", "Station", "Planned day", "Made", "Hours left", "Ready", "Status"], ["Ordre", "Produit", "Quantité", "Poste", "Jour prévu", "Fabriqué", "Heures restantes", "Avancement", "Statut"], ["Nomor", "Produk", "Jumlah", "Stasiun", "Hari produksi", "Sudah jadi", "Sisa jam", "Progres", "Status"])[l]
+    s.head(head)
+    pre = tr("PO", "OF", "SPK")[l]
+    R = [((f"{pre}-{i + 101}", P[d[0]][0], d[1], W[d[2]][0], d[3], d[4]), (hours(d), min(1, d[4] / d[1]), status(d))) for i, d in enumerate(O)]
+    look = lambda c, r: f"INDEX({rng(n_p, c, NP)},MATCH(B{r},{rng(n_p, 'A', NP)},0))"
+    no = lambda r, f: f'IF(OR(A{r}="",C{r}=""),"",{f})'
+    grid(s, NO, R, ("text", "text", "num", "text", "date", "num"), (
+        ("cnum", lambda r: no(r, f'IF(F{r}>=C{r},0,IFERROR(ROUND((C{r}-F{r})/{look("B", r)}+IF(F{r}=0,{look("C", r)}/60,0),2),""))')),
+        ("cpct", lambda r: no(r, f"IF(C{r}=0,0,MIN(1,F{r}/C{r}))")),
+        ("ctext", lambda r: no(r, f'IF(F{r}>=C{r},"{done}",IF(E{r}="","{noday}",IF(E{r}<TODAY(),"{late}",IF(E{r}=TODAY(),"{today}","{plan}"))))'))))
+    s.options(f"B{FIRST}:B{FIRST + NO - 1}", rng(n_p, "A", NP)); s.options(f"D{FIRST}:D{FIRST + NO - 1}", rng(n_l, "A", NW))
+    states(s, "I", NO, ((done, GREEN), (late, RED), (today, AMBER)))
+    p = Sheet(n_p, tr("How long each product takes", "Combien de temps demande chaque produit", "Berapa lama setiap produk dibuat")[l], WHITE[l], [30, 18, 20])
+    p.head(tr(["Product", "Units per hour", "Setup, in minutes"], ["Produit", "Unités par heure", "Réglage, en minutes"], ["Produk", "Unit per jam", "Persiapan (menit)"])[l])
+    grid(p, NP, [(x, ()) for x in P], ("text", "num", "num"), ())
+    g = Sheet(n_l, tr("Hours planned per station, over 14 days", "Heures prévues par poste, sur 14 jours", "Jam terjadwal per stasiun, selama 14 hari")[l], tr("Type the first day in B3. Red: more hours than the station has. Orange: above 80%.", "Tapez le premier jour en B3. Rouge : plus d'heures que le poste n'en a. Orange : plus de 80 %.", "Ketik hari pertama di B3. Merah: melebihi jam stasiun. Oranye: di atas 80%.")[l], [20, 14] + [8] * NDAY)
+    g.put("A3", tr("From", "Du", "Dari")[l], "ctext"); g.put("B3", D(2026, 12, 28), "date")
+    g.head(tr(["Station", "Hours per day"], ["Poste", "Heures par jour"], ["Stasiun", "Jam per hari"])[l])
+    for k in range(NDAY):
+        g.put(f"{L(2 + k)}4", D(2026, 12, 28) + dt.timedelta(k), "cday", f"$B$3+{k}")
+    total = lambda w, day: sum(hours(d) for d in O if d[2] == w and d[3] == day) or ""
+    so = f"SUMIFS({rng(n_o, 'G', NO)},{rng(n_o, 'D', NO)},$A%d,{rng(n_o, 'E', NO)},%s$4)"
+    grid(g, NW, [(x, tuple(total(i, D(2026, 12, 28) + dt.timedelta(k)) for k in range(NDAY))) for i, x in enumerate(W)], ("text", "num"),
+         [("cnum", lambda r, c=L(2 + k): f'IF($A{r}="","",IF({so % (r, c)}=0,"",{so % (r, c)}))') for k in range(NDAY)])
+    a = f"C{FIRST}:{L(1 + NDAY)}{FIRST + NW - 1}"
+    g.colour(a, f"AND(ISNUMBER(C{FIRST}),C{FIRST}>$B{FIRST})", RED); g.colour(a, f"AND(ISNUMBER(C{FIRST}),C{FIRST}>0.8*$B{FIRST})", AMBER); g.colour(a, f"ISNUMBER(C{FIRST})", GREEN)
+    lines = tr(["On Products, type how many units you make in an hour and the setup time. Time one real batch: guesses make the plan wrong.", "On Load, type your stations (a machine, an oven, a bench) and the hours each one really works in a day.", "On Orders, add one line per order and per station, with the day you plan to make it.", "Type what was made at the end of each day. The hours left and the load follow.", "On Load, move orders out of the red days before you promise a date to a customer."],
+               ["Dans Produits, tapez le nombre d'unités par heure et le temps de réglage. Chronométrez une vraie série : une estimation fausse tout.", "Dans Charge, tapez vos postes (une machine, un four, un établi) et leurs heures réelles par jour.", "Dans Ordres, ajoutez une ligne par ordre et par poste, avec le jour prévu.", "Tapez ce qui est fabriqué en fin de journée. Les heures restantes et la charge suivent.", "Dans Charge, déplacez les ordres des jours rouges avant de promettre une date à un client."],
+               ["Di Produk, isi jumlah unit per jam dan waktu persiapan. Ukur satu batch nyata: tebakan membuat jadwal salah.", "Di Beban, isi stasiun kerja (mesin, oven, meja) dan jam kerja nyatanya per hari.", "Di Pesanan, tambah satu baris per pesanan dan per stasiun, dengan hari produksinya.", "Isi jumlah yang sudah jadi setiap sore. Sisa jam dan beban ikut berubah.", "Di Beban, pindahkan pesanan dari hari merah sebelum menjanjikan tanggal ke pelanggan."])[l]
+    save(file, [s, g, p, help_sheet(l, lines, slug, "custom-scheduling-system")])
+    preview(slug, l, file, [n_o, n_l, n_p, HELP[l]], n_o, [head[i] for i in (0, 1, 2, 3, 4, 5, 6, 8)], [[a[0], a[1], str(a[2]), a[3], show(a[4], l), str(a[5]), (f"{b[0]:g}" if l == "en" else f"{b[0]:g}".replace(".", ",")), b[2]] for a, b in R], 7)
+
+
+def vendors(l):
+    slug = "vendor-comparison-template"
+    file = tr("vendor-comparison-template.xlsx", "comparatif-fournisseurs-excel.xlsx", "template-perbandingan-vendor.xlsx")[l]
+    n_r, n_s, n_c = tr("Result", "Résultat", "Hasil")[l], tr("Scores", "Notes", "Nilai")[l], tr("Costs", "Coûts", "Biaya")[l]
+    yes, no_ = tr(["Yes", "No"], ["Oui", "Non"], ["Ya", "Tidak"])[l]
+    every = tr(["Once", "Per month", "Per year"], ["Une fois", "Par mois", "Par an"], ["Sekali", "Per bulan", "Per tahun"])[l]
+    vd = tr(["Misses a must-have", "Best score", "Possible"], ["Indispensable manquant", "Meilleure note", "Possible"], ["Syarat wajib tidak ada", "Nilai terbaik", "Masih mungkin"])[l]
+    names = tr(["Vendor A", "Vendor B", "Vendor C"], ["Fournisseur A", "Fournisseur B", "Fournisseur C"], ["Vendor A", "Vendor B", "Vendor C"])[l]
+    k = tr(1, 1, 10000)[l]
+    S = list(zip(tr(["Handles our orders without a workaround", "Works on a phone", "Connects to our accounting", "Each person sees only their own data", "We can export all our data", "Support answers in our language", "Training for the team", "A customer our size says it works", "Clear price for changes later", "Easy to leave"],
+                    ["Gère nos commandes sans bricolage", "Fonctionne sur téléphone", "Se connecte à notre comptabilité", "Chacun ne voit que ses données", "Export de toutes nos données", "Support dans notre langue", "Formation de l'équipe", "Un client de notre taille confirme", "Prix clair des évolutions", "Facile à quitter"],
+                    ["Menangani pesanan kami tanpa akal-akalan", "Bisa dipakai di HP", "Terhubung ke akuntansi kami", "Setiap orang hanya melihat datanya", "Semua data bisa diekspor", "Dukungan dalam bahasa kami", "Pelatihan untuk tim", "Pelanggan seukuran kami merekomendasikan", "Harga perubahan jelas", "Mudah berhenti berlangganan"])[l],
+                 (1, 1, 0, 0, 1, 0, 0, 0, 0, 0), (5, 4, 4, 3, 5, 3, 2, 4, 3, 3), ((4, 3, 5), (4, 5, 4), (5, 2, 3), (4, 3, 4), (4, 1, 4), (3, 5, 4), (3, 4, 3), (4, 3, 4), (2, 3, 4), (3, 1, 4))))
+    C = list(zip(tr(["Setup", "Moving our data", "Subscription", "Support"], ["Mise en place", "Reprise des données", "Abonnement", "Support"], ["Pemasangan", "Pemindahan data", "Langganan", "Dukungan"])[l], (0, 0, 1, 2), ((2000, 500, 3000), (800, 0, 1200), (290, 190, 240), (0, 600, 400))))
+    NS, NC, NV = 40, 30, 4
+    tot = sum(x[2] for x in S)
+    sc = [round(sum(x[2] * x[3][v] for x in S) / (5 * tot), 4) for v in range(3)]
+    miss = [sum(1 for x in S if x[1] and x[3][v] < 2) for v in range(3)]
+    cost = [sum(x[2][v] * (1, 36, 3)[x[1]] for x in C) * k for v in range(3)]
+    rank = ["" if miss[v] else 1 + sum(1 for u in range(3) if not miss[u] and sc[u] > sc[v]) for v in range(3)]
+    s = Sheet(n_r, tr("Which vendor fits best?", "Quel fournisseur convient le mieux ?", "Vendor mana yang paling cocok?")[l], tr("Type up to four names in the white column. Everything else comes from the two other sheets.", "Tapez jusqu'à quatre noms dans la colonne blanche. Le reste vient des deux autres feuilles.", "Ketik sampai empat nama di kolom putih. Sisanya dari dua sheet lain.")[l], [26, 12, 18, 20, 18, 10, 26])
+    head = tr(["Vendor", "Score", "Must-haves missed", "Cost over 3 years", "Criteria not scored", "Rank", "Verdict"], ["Fournisseur", "Note", "Indispensables manquants", "Coût sur 3 ans", "Critères sans note", "Rang", "Verdict"], ["Vendor", "Nilai", "Syarat wajib tidak ada", "Biaya 3 tahun", "Kriteria belum dinilai", "Urutan", "Kesimpulan"])[l]
+    s.head(head)
+    col = lambda r: L(3 + r - FIRST)
+    cc = lambda r: L(2 + r - FIRST)
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    B, Wt, Cr, Ev = rng(n_s, "B", NS), rng(n_s, "C", NS), rng(n_s, "A", NS), rng(n_c, "B", NC)
+    R = [((names[v],), (sc[v], miss[v], cost[v], 0, rank[v], vd[0] if miss[v] else vd[1] if rank[v] == 1 else vd[2])) for v in range(3)]
+    grid(s, NV, R, ("text",), (
+        ("cpct", lambda r: w(r, f"IF(SUM({Wt})=0,0,ROUND(SUMPRODUCT({Wt},{rng(n_s, col(r), NS)})/(5*SUM({Wt})),4))")),
+        ("cnum", lambda r: w(r, f'COUNTIFS({B},"{yes}",{rng(n_s, col(r), NS)},"<2")')),
+        ("cmoney", lambda r: w(r, f'SUMIFS({rng(n_c, cc(r), NC)},{Ev},"{every[0]}")+36*SUMIFS({rng(n_c, cc(r), NC)},{Ev},"{every[1]}")+3*SUMIFS({rng(n_c, cc(r), NC)},{Ev},"{every[2]}")')),
+        ("cnum", lambda r: w(r, f"COUNTA({Cr})-COUNT({rng(n_s, col(r), NS)})")),
+        ("cnum", lambda r: w(r, f'IF(C{r}>0,"",1+COUNTIFS($C${FIRST}:$C${FIRST + NV - 1},0,$B${FIRST}:$B${FIRST + NV - 1},">"&B{r}))')),
+        ("ctext", lambda r: w(r, f'IF(C{r}>0,"{vd[0]}",IF(F{r}=1,"{vd[1]}","{vd[2]}"))'))))
+    states(s, "G", NV, ((vd[0], RED), (vd[1], GREEN)))
+    e = Sheet(n_s, tr("Score each vendor from 0 to 5", "Notez chaque fournisseur de 0 à 5", "Beri nilai setiap vendor dari 0 sampai 5")[l], tr("Weight: 1 = nice to have, 5 = vital. A must-have scored 0 or 1 rules the vendor out.", "Poids : 1 = un plus, 5 = vital. Un indispensable noté 0 ou 1 élimine le fournisseur.", "Bobot: 1 = pelengkap, 5 = sangat penting. Syarat wajib bernilai 0 atau 1 menggugurkan vendor.")[l], [46, 14, 10, 16, 16, 16, 16])
+    e.head(tr(["What we need", "Must-have", "Weight"], ["Ce qu'il nous faut", "Indispensable", "Poids"], ["Yang kami butuhkan", "Wajib", "Bobot"])[l])
+    grid(e, NS, [((x[0], yes if x[1] else no_, x[2], *x[3], None), ()) for x in S], ("text", "text", "num") + ("num",) * 4, ())
+    e.options(f"B{FIRST}:B{FIRST + NS - 1}", [yes, no_]); e.options(f"C{FIRST}:C{FIRST + NS - 1}", list("12345")); e.options(f"D{FIRST}:G{FIRST + NS - 1}", list("012345"))
+    e.colour(f"D{FIRST}:G{FIRST + NS - 1}", f'AND($B{FIRST}="{yes}",ISNUMBER(D{FIRST}),D{FIRST}<2)', RED)
+    c = Sheet(n_c, tr("What each vendor costs, before tax", "Ce que coûte chaque fournisseur, hors taxes", "Biaya setiap vendor, sebelum pajak")[l], WHITE[l], [34, 16, 16, 16, 16, 16])
+    c.head(tr(["Cost", "How often"], ["Coût", "Fréquence"], ["Biaya", "Seberapa sering"])[l])
+    grid(c, NC, [((x[0], every[x[1]], *(y * k for y in x[2]), None), ()) for x in C], ("text", "text") + ("money",) * 4, ())
+    c.options(f"B{FIRST}:B{FIRST + NC - 1}", every)
+    for v in range(NV):
+        for sh, o in ((e, 3), (c, 2)):
+            sh.put(f"{L(o + v)}4", names[v] if v < 3 else "", "head", f"IF('{n_r}'!$A${FIRST + v}=\"\",\"\",'{n_r}'!$A${FIRST + v})")
+    lines = tr(["On Result, type the names of the vendors, four at most. More than four means you have not sorted them yet.", "On Scores, change the criteria to yours before you see any demo. Mark as must-have only what would really stop you.", "Score each vendor from 0 to 5 during the demo, on your own example, not theirs.", "On Costs, ask each vendor for the same lines. An empty line is a question to ask, not a zero.", "A close result means your criteria do not separate the vendors. Call one customer of each."],
+               ["Dans Résultat, tapez les noms des fournisseurs, quatre au plus. Au-delà, le tri n'est pas encore fait.", "Dans Notes, adaptez les critères avant toute démonstration. Ne marquez indispensable que ce qui vous arrêterait vraiment.", "Notez chaque fournisseur de 0 à 5 pendant la démonstration, sur votre exemple, pas sur le leur.", "Dans Coûts, demandez les mêmes lignes à chacun. Une ligne vide est une question à poser, pas un zéro.", "Un résultat serré veut dire que vos critères ne les séparent pas. Appelez un client de chacun."],
+               ["Di Hasil, ketik nama vendor, paling banyak empat. Lebih dari itu berarti belum disaring.", "Di Nilai, sesuaikan kriterianya sebelum melihat demo. Tandai wajib hanya yang benar-benar membuat Anda batal.", "Beri nilai 0 sampai 5 saat demo, dengan contoh Anda sendiri, bukan contoh mereka.", "Di Biaya, minta baris yang sama dari setiap vendor. Baris kosong adalah pertanyaan, bukan nol.", "Hasil yang tipis berarti kriterianya belum membedakan. Telepon satu pelanggan dari masing-masing."])[l]
+    save(file, [s, e, c, help_sheet(l, lines, slug, "custom-crm")])
+    preview(slug, l, file, [n_r, n_s, n_c, HELP[l]], n_r, [head[i] for i in (0, 1, 2, 3, 5, 6)], [[a[0], percent(b[0], l), str(b[1]), show(b[2], l, "money"), str(b[4]), b[5]] for a, b in R], 5)
+
+
+def kpis(l):
+    slug = "kpi-dashboard-template"
+    file = tr("kpi-dashboard-template.xlsx", "tableau-de-bord-kpi-excel.xlsx", "template-dashboard-kpi.xlsx")[l]
+    n_d, n_v = tr("Dashboard", "Tableau de bord", "Dashboard")[l], tr("Figures", "Chiffres", "Angka")[l]
+    up, down = tr(["Higher", "Lower"], ["Plus haut", "Plus bas"], ["Lebih tinggi", "Lebih rendah"])[l]
+    on, close, off, none = tr(["On target", "Close", "Off target", "No figure"], ["Objectif atteint", "Proche", "Hors objectif", "Pas de chiffre"], ["Tercapai", "Hampir", "Belum tercapai", "Belum ada angka"])[l]
+    k = tr(100, 100, 1)[l]  # rupiah examples are in millions
+    V = list(zip(tr(["Sales", "New customers", "Orders delivered on time (%)", "Customer complaints", "Unpaid invoices", "Days of absence"], ["Chiffre d'affaires", "Nouveaux clients", "Commandes livrées à l'heure (%)", "Réclamations clients", "Factures impayées", "Jours d'absence"], ["Omzet (juta rupiah)", "Pelanggan baru", "Pesanan tepat waktu (%)", "Keluhan pelanggan", "Tagihan belum dibayar (juta rupiah)", "Hari absen"])[l],
+                 (0, 0, 0, 1, 1, 1), (420 * k, 12, 95, 4, 60 * k, 5), ((385 * k, 402 * k, 431 * k), (9, 14, 11), (91, 93, 84), (6, 3, 4), (74 * k, 69 * k, 82 * k), (4, 7, 5))))
+    months = tr(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."], ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"])[l]
+    N, M = 30, 3
+    v = Sheet(n_v, tr("One line per indicator, one column per month", "Une ligne par indicateur, une colonne par mois", "Satu baris per indikator, satu kolom per bulan")[l], tr("Type your targets once, then one figure per month. The first lines are examples to delete.", "Tapez vos objectifs une fois, puis un chiffre par mois. Les premières lignes sont des exemples à effacer.", "Isi target sekali, lalu satu angka per bulan. Baris pertama adalah contoh untuk dihapus.")[l], [34, 16, 14] + [12] * 12)
+    v.head(tr(["Indicator", "Better when", "Target"], ["Indicateur", "Mieux quand", "Objectif"], ["Indikator", "Lebih baik bila", "Target"])[l] + months)
+    grid(v, N, [((x[0], (up, down)[x[1]], x[2], *x[3]) + (None,) * 9, ()) for x in V], ("text", "text") + ("num",) * 13, ())
+    v.options(f"B{FIRST}:B{FIRST + N - 1}", [up, down])
+    s = Sheet(n_d, tr("Is the business on track this month?", "L'entreprise tient-elle le cap ce mois-ci ?", "Apakah bisnis sesuai target bulan ini?")[l], tr("Type the month in B3, from 1 to 12. The rest comes from the other sheet.", "Tapez le mois en B3, de 1 à 12. Le reste vient de l'autre feuille.", "Ketik bulan di B3, dari 1 sampai 12. Sisanya dari sheet lain.")[l], [34, 15, 15, 17, 12, 18, 18])
+    s.put("A3", tr("Month", "Mois", "Bulan")[l], "ctext"); s.put("B3", M, "num"); s.options("B3", [str(i) for i in range(1, 13)])
+    head = tr(["Indicator", "Target", "This month", "Month before", "Change", "Average so far", "Status"], ["Indicateur", "Objectif", "Ce mois-ci", "Mois précédent", "Évolution", "Moyenne de l'année", "Statut"], ["Indikator", "Target", "Bulan ini", "Bulan lalu", "Perubahan", "Rata-rata tahun ini", "Status"])[l]
+    s.head(head)
+    R = []
+    for x in V:
+        now, prev, good = x[3][2], x[3][1], x[2]
+        stt = (on if now >= good else close if now >= .9 * good else off) if not x[1] else (on if now <= good else close if now <= 1.1 * good else off)
+        R.append(((), (x[0], good, now, prev, now / prev - 1, round(sum(x[3]) / 3, 2), stt)))
+    row = lambda r: f"'{n_v}'!$D{r}:$O{r}"
+    pick = lambda r, m: f'IF(INDEX({row(r)},1,{m})="","",INDEX({row(r)},1,{m}))'
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    grid(s, N, R, (), (
+        ("ctext", lambda r: f"IF('{n_v}'!A{r}=\"\",\"\",'{n_v}'!A{r})"), ("cnum", lambda r: w(r, f"IF('{n_v}'!C{r}=\"\",\"\",'{n_v}'!C{r})")),
+        ("cnum", lambda r: w(r, pick(r, "$B$3"))), ("cnum", lambda r: w(r, f'IF($B$3<2,"",{pick(r, "MAX(1,$B$3-1)")})')),
+        ("cpct", lambda r: w(r, f'IF(OR(C{r}="",D{r}="",D{r}=0),"",C{r}/D{r}-1)')), ("cnum", lambda r: w(r, f'IF(COUNT({row(r)})=0,"",ROUND(AVERAGE({row(r)}),2))')),
+        ("ctext", lambda r: w(r, f'IF(OR(B{r}="",C{r}=""),"{none}",IF(\'{n_v}\'!B{r}="{down}",IF(C{r}<=B{r},"{on}",IF(C{r}<=1.1*B{r},"{close}","{off}")),IF(C{r}>=B{r},"{on}",IF(C{r}>=0.9*B{r},"{close}","{off}"))))'))))
+    states(s, "G", N, ((on, GREEN), (close, AMBER), (off, RED)))
+    lines = tr(["On Figures, keep five to eight indicators. If a bad figure would not change what you do on Monday, remove the line.", "For each one, say whether higher or lower is better, and type the target.", "At the end of each month, type one figure per line.", "On Dashboard, type the month in B3. Green: target reached. Orange: within 10%. Red: further away.", "Write beside each red line who does what before next month, in the action plan or on paper."],
+               ["Dans Chiffres, gardez cinq à huit indicateurs. Si un mauvais chiffre ne change rien à votre lundi, supprimez la ligne.", "Pour chacun, dites si plus haut ou plus bas est mieux, et tapez l'objectif.", "À la fin de chaque mois, tapez un chiffre par ligne.", "Dans Tableau de bord, tapez le mois en B3. Vert : objectif atteint. Orange : à moins de 10 %. Rouge : plus loin.", "Pour chaque ligne rouge, notez qui fait quoi avant le mois suivant, dans un plan d'action ou sur papier."],
+               ["Di Angka, simpan lima sampai delapan indikator. Kalau angka buruk tidak mengubah apa yang Anda lakukan hari Senin, hapus barisnya.", "Untuk setiap indikator, pilih apakah lebih tinggi atau lebih rendah yang baik, lalu isi target.", "Setiap akhir bulan, isi satu angka per baris.", "Di Dashboard, ketik bulan di B3. Hijau: tercapai. Oranye: selisih sampai 10%. Merah: lebih jauh.", "Untuk setiap baris merah, catat siapa melakukan apa sebelum bulan depan, di rencana kerja atau kertas."])[l]
+    save(file, [s, v, help_sheet(l, lines, slug, "custom-client-portal")])
+    num = lambda x: (f"{x:,.0f}" if l == "en" else f"{x:,.0f}".replace(",", " " if l == "fr" else "."))
+    preview(slug, l, file, [n_d, n_v, HELP[l]], n_d, [head[i] for i in (0, 1, 2, 3, 4, 6)], [[b[0], num(b[1]), num(b[2]), num(b[3]), percent(b[4], l), b[6]] for _, b in R], 5)
+
+
+def workorders(l):
+    slug = "work-order-template"
+    file = tr("work-order-template.xlsx", "ordre-de-travail-excel.xlsx", "template-surat-perintah-kerja.xlsx")[l]
+    n_f, n_r, n_t = tr("Work order", "Bon de travail", "Surat kerja")[l], tr("Register", "Registre", "Daftar")[l], tr("Technicians", "Techniciens", "Teknisi")[l]
+    done, late, today, open_ = tr(["Done", "Late", "Today", "Open"], ["Terminé", "En retard", "Aujourd'hui", "À faire"], ["Selesai", "Terlambat", "Hari ini", "Terbuka"])[l]
+    k = tr(1, 1, 10000)[l]
+    pre = tr("WO", "BT", "SPK")[l]
+    O = [(D(2026, 12, 15), *tr(("Hill Street Bakery", "12 Hill Street", "Oven door does not close"), ("Boulangerie du Pont", "12 rue du Pont", "La porte du four ferme mal"), ("Toko Roti Melati", "Jl. Melati 12", "Pintu oven tidak menutup"))[l], "Alex", D(2026, 12, 18), D(2026, 12, 17), 2.5, 85),
+         (D(2026, 12, 21), *tr(("Marlow Hotel", "3 Quay Road", "Yearly check of the boiler"), ("Hôtel Marlot", "3 quai du Port", "Contrôle annuel de la chaudière"), ("Hotel Makmur", "Jl. Pelabuhan 3", "Cek tahunan water heater"))[l], "Nina", D(2026, 12, 28), None, None, None),
+         (D(2026, 12, 28), *tr(("Green Clinic", "40 Park Lane", "Replace two ceiling lights"), ("Clinique du Parc", "40 allée du Parc", "Remplacer deux plafonniers"), ("Klinik Hijau", "Jl. Taman 40", "Ganti dua lampu plafon"))[l], "Alex", D(2026, 12, 30), None, None, None),
+         (D(2026, 12, 29), *tr(("Hill Street Bakery", "12 Hill Street", "Install the second mixer"), ("Boulangerie du Pont", "12 rue du Pont", "Installer le second pétrin"), ("Toko Roti Melati", "Jl. Melati 12", "Pasang mixer kedua"))[l], "Nina", D(2027, 1, 8), None, None, None)]
+    N, NT = 500, 30
+    status = lambda d: done if d[6] else late if d[5] < BUILD_DAY else today if d[5] == BUILD_DAY else open_
+    s = Sheet(n_r, tr("All work orders", "Tous les bons de travail", "Semua surat kerja")[l], WHITE[l], [11, 13, 26, 24, 34, 15, 13, 13, 9, 13, 14])
+    head = tr(["Number", "Date", "Customer", "Address", "Work to do", "Technician", "Due", "Done on", "Hours", "Parts cost", "Status"], ["Numéro", "Date", "Client", "Adresse", "Travail à faire", "Technicien", "À faire avant", "Fait le", "Heures", "Coût des pièces", "Statut"], ["Nomor", "Tanggal", "Pelanggan", "Alamat", "Pekerjaan", "Teknisi", "Batas waktu", "Selesai tgl", "Jam", "Biaya suku cadang", "Status"])[l]
+    s.head(head)
+    R = [((f"{pre}-{i + 1:03}", *d[:8], d[8] * k if d[8] else None), (status(d),)) for i, d in enumerate(O)]
+    grid(s, N, R, ("text", "date", "text", "text", "text", "text", "date", "date", "num", "money"), (("ctext", lambda r: f'IF(A{r}="","",IF(H{r}<>"","{done}",IF(G{r}="","{open_}",IF(G{r}<TODAY(),"{late}",IF(G{r}=TODAY(),"{today}","{open_}")))))'),))
+    s.options(f"F{FIRST}:F{FIRST + N - 1}", rng(n_t, "A", NT))
+    states(s, "K", N, ((done, GREEN), (late, RED), (today, AMBER)))
+    f = Sheet(n_f, tr("Work order", "Bon de travail", "Surat perintah kerja")[l], tr("Choose a number in B4, then print or save as PDF.", "Choisissez un numéro en B4, puis imprimez ou enregistrez en PDF.", "Pilih nomor di B4, lalu cetak atau simpan sebagai PDF.")[l], [26, 40, 30], freeze=False)
+    lab = tr(["Number", "Date", "Customer", "Address", "Work to do", "Technician", "Due"], ["Numéro", "Date", "Client", "Adresse", "Travail à faire", "Technicien", "À faire avant"], ["Nomor", "Tanggal", "Pelanggan", "Alamat", "Pekerjaan", "Teknisi", "Batas waktu"])[l]
+    for i, x in enumerate(lab):
+        f.put(f"A{4 + i}", x, "ctext")
+    f.put("B4", f"{pre}-002", "text"); f.options("B4", rng(n_r, "A", N))
+    for i, (c, v) in enumerate(zip("BCDEFG", R[1][0][1:7])):
+        x = f"INDEX({rng(n_r, c, N)},MATCH($B$4,{rng(n_r, 'A', N)},0))"
+        f.put(f"B{5 + i}", v, "cdate" if c in "BG" else "ctext", f'IFERROR(IF({x}="","",{x}),"")')
+    for c, x in zip("ABC", tr(["Part or material", "Quantity", "Note"], ["Pièce ou matériel", "Quantité", "Remarque"], ["Suku cadang atau bahan", "Jumlah", "Catatan"])[l]):
+        f.put(f"{c}12", x, "head")
+    for r in range(13, 20):
+        for c in "ABC":
+            f.put(f"{c}{r}", None, "text")
+    for r, x in zip(range(21, 26), tr(["Arrived at", "Left at", "Work finished? Yes / No", "Technician's signature", "Customer's signature"], ["Heure d'arrivée", "Heure de départ", "Travail terminé ? Oui / Non", "Signature du technicien", "Signature du client"], ["Jam datang", "Jam selesai", "Pekerjaan selesai? Ya / Tidak", "Tanda tangan teknisi", "Tanda tangan pelanggan"])[l]):
+        f.put(f"A{r}", x, "ctext"); f.put(f"B{r}", None, "text")
+    f.heights[24] = f.heights[25] = 48
+    g = Sheet(n_t, tr("Work per technician", "Travail par technicien", "Pekerjaan per teknisi")[l], WHITE[l], [22, 12, 12, 12, 12, 16])
+    g.head(tr(["Technician", "To do", "Late", "Done", "Hours", "Parts cost"], ["Technicien", "À faire", "En retard", "Terminés", "Heures", "Coût des pièces"], ["Teknisi", "Belum selesai", "Terlambat", "Selesai", "Jam", "Biaya suku cadang"])[l])
+    w = lambda r, x: f'IF($A{r}="","",{x})'
+    F, K = rng(n_r, "F", N), rng(n_r, "K", N)
+    m = lambda n: [d for d in O if d[4] == n]
+    grid(g, NT, [((n,), (sum(status(d) != done for d in m(n)), sum(status(d) == late for d in m(n)), sum(status(d) == done for d in m(n)), sum(d[7] or 0 for d in m(n)), sum(d[8] or 0 for d in m(n)) * k)) for n in ("Alex", "Nina")], ("text",), (
+        ("cnum", lambda r: w(r, f'COUNTIFS({F},$A{r})-COUNTIFS({F},$A{r},{K},"{done}")')), ("cnum", lambda r: w(r, f'COUNTIFS({F},$A{r},{K},"{late}")')), ("cnum", lambda r: w(r, f'COUNTIFS({F},$A{r},{K},"{done}")')),
+        ("cnum", lambda r: w(r, f"SUMIFS({rng(n_r, 'I', N)},{F},$A{r})")), ("cmoney", lambda r: w(r, f"SUMIFS({rng(n_r, 'J', N)},{F},$A{r})"))))
+    lines = tr(["On Technicians, type the names of the people who do the work.", "On Register, add one line per job: customer, address, what to do, who and by when.", "On Work order, choose the number, then print the page or save it as a PDF for the technician.", "When the signed page comes back, type the date, the hours and the cost of parts on Register.", "Look at Technicians every Monday: late jobs and overloaded people show up first."],
+               ["Dans Techniciens, tapez les noms des personnes qui interviennent.", "Dans Registre, ajoutez une ligne par intervention : client, adresse, travail, personne et date limite.", "Dans Bon de travail, choisissez le numéro, puis imprimez la page ou enregistrez-la en PDF.", "Quand la page signée revient, tapez la date, les heures et le coût des pièces dans Registre.", "Regardez Techniciens chaque lundi : les retards et les personnes surchargées se voient tout de suite."],
+               ["Di Teknisi, isi nama orang yang mengerjakan.", "Di Daftar, tambah satu baris per pekerjaan: pelanggan, alamat, pekerjaan, teknisi, dan batas waktu.", "Di Surat kerja, pilih nomornya, lalu cetak atau simpan sebagai PDF untuk teknisi.", "Saat lembar bertanda tangan kembali, isi tanggal, jam, dan biaya suku cadang di Daftar.", "Lihat Teknisi setiap Senin: pekerjaan terlambat dan orang yang kelebihan beban langsung terlihat."])[l]
+    save(file, [f, s, g, help_sheet(l, lines, slug, "custom-scheduling-system")])
+    preview(slug, l, file, [n_f, n_r, n_t, HELP[l]], n_r, [head[i] for i in (0, 2, 4, 5, 6, 10)], [[a[0], a[2], a[4], a[5], show(a[6], l), b[0]] for a, b in R], 5)
+
+
+def actions(l):
+    slug = "action-plan-template"
+    file = tr("action-plan-template.xlsx", "plan-d-action-excel.xlsx", "template-action-plan.xlsx")[l]
+    n_g, n_a = tr("Goals", "Objectifs", "Target")[l], tr("Actions", "Actions", "Tindakan")[l]
+    done, late, doing, todo = tr(["Done", "Late", "In progress", "To start"], ["Terminé", "En retard", "En cours", "À lancer"], ["Selesai", "Terlambat", "Berjalan", "Belum mulai"])[l]
+    gs = tr(["Reached", "Deadline passed", "Late actions", "No action yet", "On track"], ["Atteint", "Échéance dépassée", "Actions en retard", "Aucune action", "Dans les temps"], ["Tercapai", "Lewat tenggat", "Ada yang terlambat", "Belum ada tindakan", "Sesuai rencana"])[l]
+    G = list(zip(tr(["Answer quotes faster", "Fewer late deliveries", "Know the margin of each job"], ["Répondre plus vite aux devis", "Moins de livraisons en retard", "Connaître la marge de chaque chantier"], ["Membalas penawaran lebih cepat", "Mengurangi pengiriman terlambat", "Tahu margin setiap proyek"])[l],
+                 tr(["Days to answer", "Late per month", "Jobs costed, in %"], ["Jours pour répondre", "Retards par mois", "Chantiers chiffrés, en %"], ["Hari untuk membalas", "Terlambat per bulan", "Proyek dihitung, dalam %"])[l], (5, 12, 0), (2, 3, 100), (4, 12, 25), (D(2027, 3, 31), D(2027, 3, 31), D(2027, 6, 30))))
+    an = tr(["List the questions we ask every time", "Write a standard price list", "Call the carrier about missed slots", "Show the day's deliveries on one screen", "Record hours per job"], ["Lister les questions posées à chaque fois", "Écrire une grille de prix", "Appeler le transporteur sur les créneaux ratés", "Afficher les livraisons du jour", "Noter les heures par chantier"], ["Catat pertanyaan yang selalu diajukan", "Buat daftar harga standar", "Hubungi kurir soal jadwal yang terlewat", "Tampilkan pengiriman hari ini di satu layar", "Catat jam kerja per proyek"])[l]
+    A = [(0, an[0], "Nina", D(2026, 12, 7), D(2026, 12, 18), D(2026, 12, 17)), (0, an[1], "Alex", D(2026, 12, 21), D(2027, 1, 15), None), (1, an[2], "Sam", D(2026, 12, 14), D(2026, 12, 23), None), (1, an[3], "Alex", D(2027, 1, 18), D(2027, 2, 12), None), (2, an[4], "Sam", D(2026, 12, 14), D(2027, 1, 29), None)]
+    NG, NA = 20, 300
+    status = lambda d: done if d[5] else late if d[4] < BUILD_DAY else todo if d[3] > BUILD_DAY else doing
+    a = Sheet(n_a, tr("Who does what, by when", "Qui fait quoi, pour quand", "Siapa melakukan apa, sampai kapan")[l], WHITE[l], [34, 42, 16, 13, 13, 13, 13, 16])
+    a.head(tr(["Goal", "Action", "Who", "Start", "Due", "Done on", "Days left", "Status"], ["Objectif", "Action", "Qui", "Début", "Échéance", "Fait le", "Jours restants", "Statut"], ["Target", "Tindakan", "Siapa", "Mulai", "Tenggat", "Selesai tgl", "Sisa hari", "Status"])[l])
+    grid(a, NA, [((G[d[0]][0], *d[1:]), ("" if d[5] else (d[4] - BUILD_DAY).days, status(d))) for d in A], ("text", "text", "text", "date", "date", "date"), (
+        ("cnum", lambda r: f'IF(OR(B{r}="",E{r}="",F{r}<>""),"",E{r}-TODAY())'),
+        ("ctext", lambda r: f'IF(B{r}="","",IF(F{r}<>"","{done}",IF(AND(E{r}<>"",E{r}<TODAY()),"{late}",IF(OR(D{r}="",D{r}>TODAY()),"{todo}","{doing}"))))')))
+    a.options(f"A{FIRST}:A{FIRST + NA - 1}", rng(n_g, "A", NG))
+    states(a, "H", NA, ((done, GREEN), (late, RED), (doing, AMBER)))
+    s = Sheet(n_g, tr("What we want to change, and how far we are", "Ce que nous voulons changer, et où nous en sommes", "Yang ingin diubah, dan sejauh mana")[l], WHITE[l], [34, 26, 10, 10, 10, 14, 11, 10, 10, 10, 20])
+    head = tr(["Goal", "How we measure it", "At start", "Target", "Now", "Deadline", "Reached", "Actions", "Done", "Late", "Status"], ["Objectif", "Comment on le mesure", "Départ", "Cible", "Maintenant", "Échéance", "Atteint", "Actions", "Terminées", "En retard", "Statut"], ["Target", "Cara mengukurnya", "Awal", "Tujuan", "Sekarang", "Tenggat", "Tercapai", "Tindakan", "Selesai", "Terlambat", "Status"])[l]
+    s.head(head)
+    R = []
+    for i, g in enumerate(G):
+        m = [status(d) for d in A if d[0] == i]
+        pc = max(0, min(1, (g[4] - g[2]) / (g[3] - g[2])))
+        R.append((g, (pc, len(m), m.count(done), m.count(late), gs[0] if pc >= 1 else gs[1] if g[5] < BUILD_DAY else gs[2] if late in m else gs[3] if not m else gs[4])))
+    w = lambda r, x: f'IF($A{r}="","",{x})'
+    X, H = rng(n_a, "A", NA), rng(n_a, "H", NA)
+    grid(s, NG, R, ("text", "text", "num", "num", "num", "date"), (
+        ("cpct", lambda r: w(r, f'IF(OR(COUNT(C{r}:E{r})<3,C{r}=D{r}),"",MAX(0,MIN(1,(E{r}-C{r})/(D{r}-C{r}))))')),
+        ("cnum", lambda r: w(r, f"COUNTIFS({X},$A{r})")), ("cnum", lambda r: w(r, f'COUNTIFS({X},$A{r},{H},"{done}")')), ("cnum", lambda r: w(r, f'COUNTIFS({X},$A{r},{H},"{late}")')),
+        ("ctext", lambda r: w(r, f'IF(AND(ISNUMBER(G{r}),G{r}>=1),"{gs[0]}",IF(AND(F{r}<>"",F{r}<TODAY()),"{gs[1]}",IF(J{r}>0,"{gs[2]}",IF(H{r}=0,"{gs[3]}","{gs[4]}"))))'))))
+    states(s, "K", NG, ((gs[0], GREEN), (gs[1], RED), (gs[2], RED), (gs[3], AMBER)))
+    lines = tr(["On Goals, write three to five goals, not twenty. Each needs a number you can measure today.", "Type the figure at the start, the target and the deadline. Update the Now column once a month.", "On Actions, write what will be done, by one person, with one date.", "An action two people own belongs to nobody: choose one name.", "Meet for fifteen minutes each week and read only the red and orange lines."],
+               ["Dans Objectifs, écrivez trois à cinq objectifs, pas vingt. Chacun a besoin d'un chiffre mesurable aujourd'hui.", "Tapez le chiffre de départ, la cible et l'échéance. Mettez à jour la colonne Maintenant une fois par mois.", "Dans Actions, écrivez ce qui sera fait, par une personne, à une date.", "Une action confiée à deux personnes n'est à personne : choisissez un nom.", "Réunissez-vous quinze minutes par semaine et ne lisez que les lignes rouges et orange."],
+               ["Di Target, tulis tiga sampai lima target, bukan dua puluh. Setiap target butuh angka yang bisa diukur hari ini.", "Isi angka awal, tujuan, dan tenggat. Perbarui kolom Sekarang sebulan sekali.", "Di Tindakan, tulis apa yang dikerjakan, oleh satu orang, dengan satu tanggal.", "Tindakan milik dua orang berarti milik tidak seorang pun: pilih satu nama.", "Rapat lima belas menit setiap minggu dan baca hanya baris merah dan oranye."])[l]
+    save(file, [s, a, help_sheet(l, lines, slug, "custom-client-portal")])
+    preview(slug, l, file, [n_g, n_a, HELP[l]], n_g, [head[i] for i in (0, 1, 2, 3, 4, 6, 10)], [[g[0], g[1], str(g[2]), str(g[3]), str(g[4]), percent(b[0], l), b[4]] for g, b in R], 6)
+
+
+def prices(l):
+    slug = "price-calculator-template"
+    file = tr("price-calculator-template.xlsx", "calcul-prix-de-vente-excel.xlsx", "template-hitung-harga-jual.xlsx")[l]
+    n_p, n_s, n_l = tr("Prices", "Prix", "Harga")[l], tr("Settings", "Réglages", "Pengaturan")[l], tr("Price list", "Liste de prix", "Daftar harga")[l]
+    st = tr(["No price yet", "Sold at a loss", "Below your margin", "OK"], ["Pas encore de prix", "Vendu à perte", "Sous votre marge", "OK"], ["Belum ada harga", "Jual rugi", "Di bawah margin", "OK"])[l]
+    k = tr(1, 1, 5000)[l]
+    rate, over, hrs, tax, fee = 22 * k, 3200 * k, 320, tr(.2, .2, .11)[l], .015
+    X = list(zip(tr(["Oak shelf, 80 cm", "Oak shelf, 120 cm", "Picture frame", "Delivery and fitting"], ["Étagère chêne 80 cm", "Étagère chêne 120 cm", "Cadre photo", "Livraison et pose"], ["Rak jati 80 cm", "Rak jati 120 cm", "Bingkai foto", "Kirim dan pasang"])[l], (18, 27, 6, 9), (45, 60, 25, 60), (.35, .35, .4, .25), (72, 85, 18, None)))
+    s = Sheet(n_s, tr("Your costs, typed once", "Vos coûts, saisis une fois", "Biaya Anda, diisi sekali")[l], tr("Fill in the white cells. Every price follows.", "Remplissez les cases blanches. Tous les prix suivent.", "Isi sel putih. Semua harga mengikuti.")[l], [62, 18], freeze=False)
+    lab = tr(["Cost of one hour of work, payroll taxes included", "Overheads per month (rent, energy, software, insurance…)", "Hours you can bill or produce per month, whole team", "Sales tax (VAT or GST)", "Card or marketplace fee, in % of the price", "Overheads per hour of work"], ["Coût d'une heure de travail, cotisations comprises", "Frais généraux par mois (loyer, énergie, logiciels, assurances…)", "Heures vendues ou produites par mois, toute l'équipe", "TVA", "Commission de carte ou de place de marché, en % du prix", "Frais généraux par heure de travail"], ["Biaya satu jam kerja, termasuk BPJS", "Biaya umum per bulan (sewa, listrik, aplikasi, asuransi…)", "Jam kerja produktif per bulan, seluruh tim", "PPN", "Biaya kartu atau marketplace, dalam % harga", "Biaya umum per jam kerja"])[l]
+    for i, (x, v, sty) in enumerate(zip(lab, (rate, over, hrs, tax, fee), ("money", "money", "num", "pct", "pct2"))):
+        s.put(f"A{4 + i}", x, "ctext"); s.put(f"B{4 + i}", v, sty)
+    oh = over / hrs
+    s.put("A9", lab[5], "ctext"); s.put("B9", oh, "cmoney", "IF(SUM(B6)=0,0,B5/B6)")
+    S = lambda n: f"'{n_s}'!$B${n}"
+    N = 100
+    p = Sheet(n_p, tr("What to charge, and what you really earn today", "Quel prix demander, et ce que vous gagnez vraiment", "Harga yang tepat, dan untung Anda sekarang")[l], WHITE[l], [30, 14, 12, 12, 15, 12, 13, 13, 14, 15, 13, 20])
+    head = tr(["Product or service", "Materials", "Minutes of work", "Margin you want", "Your price today, ex tax", "Work", "Overheads", "Full cost", "Price to charge, ex tax", "Price to charge, tax included", "Real margin today", "Status"], ["Produit ou service", "Matières", "Minutes de travail", "Marge voulue", "Votre prix actuel HT", "Main-d'œuvre", "Frais généraux", "Coût complet", "Prix conseillé HT", "Prix conseillé TTC", "Marge réelle actuelle", "Statut"], ["Produk atau jasa", "Bahan", "Menit kerja", "Margin yang diinginkan", "Harga sekarang, tanpa PPN", "Tenaga kerja", "Biaya umum", "HPP lengkap", "Harga jual, tanpa PPN", "Harga jual, dengan PPN", "Margin nyata sekarang", "Status"])[l]
+    p.head(head); p.heights[FIRST - 1] = 48
+    R = []
+    for x in X:
+        m, mi, mg, pr = x[1] * k, x[2], x[3], x[4] * k if x[4] else None
+        wk, ov = mi / 60 * rate, mi / 60 * oh
+        full = m + wk + ov
+        net = full / (1 - mg - fee)
+        real = 1 - fee - full / pr if pr else ""
+        R.append(((x[0], m, mi, mg, pr), (wk, ov, full, net, net * (1 + tax), real, st[0] if not pr else st[1] if real < 0 else st[2] if real < mg - .005 else st[3])))
+    w = lambda r, f: f'IF(OR($A{r}="",COUNT(B{r}:C{r})=0),"",{f})'
+    grid(p, N, R, ("text", "money", "num", "pct", "money"), (
+        ("cmoney", lambda r: w(r, f"C{r}/60*{S(4)}")), ("cmoney", lambda r: w(r, f"C{r}/60*{S(9)}")), ("cmoney", lambda r: w(r, f"B{r}+F{r}+G{r}")),
+        ("cmoney", lambda r: w(r, f'IF(D{r}+{S(8)}>=1,"",H{r}/(1-D{r}-{S(8)}))')), ("cmoney", lambda r: w(r, f'IF(I{r}="","",I{r}*(1+{S(7)}))')),
+        ("cpct", lambda r: w(r, f'IF(SUM(E{r})=0,"",1-{S(8)}-H{r}/E{r})')),
+        ("ctext", lambda r: w(r, f'IF(K{r}="","{st[0]}",IF(K{r}<0,"{st[1]}",IF(K{r}<D{r}-0.005,"{st[2]}","{st[3]}")))'))))
+    states(p, "L", N, ((st[1], RED), (st[2], AMBER), (st[3], GREEN)))
+    g = Sheet(n_l, tr("Price list", "Liste de prix", "Daftar harga")[l], tr("Prices include tax. Your price today is used; if it is empty, the price to charge.", "Prix TTC. Votre prix actuel est repris ; s'il est vide, le prix conseillé.", "Harga termasuk PPN. Memakai harga sekarang; bila kosong, harga jual yang dihitung.")[l], [44, 20])
+    g.head(tr(["Product or service", "Price, tax included"], ["Produit ou service", "Prix TTC"], ["Produk atau jasa", "Harga, termasuk PPN"])[l])
+    grid(g, N, [((), (a[0], (a[4] if a[4] else b[3]) * (1 + tax))) for a, b in R], (), (
+        ("ctext", lambda r: f"IF('{n_p}'!A{r}=\"\",\"\",'{n_p}'!A{r})"),
+        ("cmoney", lambda r: f"IF('{n_p}'!A{r}=\"\",\"\",IF(SUM('{n_p}'!E{r})>0,'{n_p}'!E{r}*(1+{S(7)}),'{n_p}'!J{r}))")))
+    lines = tr(["On Settings, type what an hour of work costs you, your monthly overheads and the hours your team can really bill or produce.", "On Prices, type the materials and the minutes for each product. Time the job once: most people guess too low.", "Type the margin you want and your price today. The file shows the price to charge and what you really earn.", "Start with the red lines: you lose money on each sale.", "Price list is ready to print. Check it against what competitors charge before you send it."],
+               ["Dans Réglages, tapez le coût d'une heure de travail, vos frais généraux et les heures réellement vendues ou produites.", "Dans Prix, tapez les matières et les minutes de chaque produit. Chronométrez une fois : on estime presque toujours trop bas.", "Tapez la marge voulue et votre prix actuel. Le fichier montre le prix conseillé et ce que vous gagnez vraiment.", "Commencez par les lignes rouges : vous perdez de l'argent à chaque vente.", "Liste de prix est prête à imprimer. Comparez-la aux prix du marché avant de l'envoyer."],
+               ["Di Pengaturan, isi biaya satu jam kerja, biaya umum per bulan, dan jam kerja yang benar-benar produktif.", "Di Harga, isi bahan dan menit kerja setiap produk. Ukur sekali: tebakan hampir selalu terlalu rendah.", "Isi margin yang diinginkan dan harga sekarang. File ini menunjukkan harga jual dan untung nyata Anda.", "Mulai dari baris merah: Anda rugi di setiap penjualan.", "Daftar harga siap dicetak. Bandingkan dengan harga pesaing sebelum dikirim."])[l]
+    save(file, [p, g, s, help_sheet(l, lines, slug, "custom-inventory-system")])
+    preview(slug, l, file, [n_p, n_l, n_s, HELP[l]], n_p, [head[i] for i in (0, 7, 4, 8, 10, 11)], [[a[0], show(round(b[2], 2), l, "money"), show(a[4], l, "money"), show(round(b[3], 2), l, "money"), percent(b[5], l) if b[5] != "" else "", b[6]] for a, b in R], 5)
+
+
+# ── 28-34. Budget, attendance, packing list, bill of materials, bank, skills, bookings ──
+MONTHS = tr(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."], ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"])
+
+
+def budget(l):
+    slug = "business-budget-template"
+    file = tr("business-budget-template.xlsx", "budget-entreprise-excel.xlsx", "template-anggaran-perusahaan.xlsx")[l]
+    n_c, n_b, n_a, n_y = tr("Comparison", "Comparaison", "Perbandingan")[l], tr("Budget", "Budget", "Anggaran")[l], tr("Actual", "Réel", "Realisasi")[l], tr("Year", "Année", "Setahun")[l]
+    inc, cost = tr(["Income", "Cost"], ["Recette", "Dépense"], ["Pemasukan", "Biaya"])[l]
+    ok, close, off, none = tr(["On budget", "Close", "Off budget", "Nothing typed"], ["Dans le budget", "Proche", "Hors budget", "Rien de saisi"], ["Sesuai anggaran", "Hampir", "Di luar anggaran", "Belum diisi"])[l]
+    k = tr(1, 1, 10000)[l]
+    X = list(zip(tr(["Sales in the shop", "Online sales", "Purchases", "Wages and payroll taxes", "Rent", "Energy", "Marketing", "Insurance and bank"], ["Ventes en magasin", "Ventes en ligne", "Achats", "Salaires et cotisations", "Loyer", "Énergie", "Publicité", "Assurances et banque"], ["Penjualan toko", "Penjualan online", "Pembelian", "Gaji dan BPJS", "Sewa", "Listrik", "Iklan", "Asuransi dan bank"])[l],
+                 (0, 0, 1, 1, 1, 1, 1, 1), (24000, 6000, 11000, 9500, 2200, 600, 500, 300), ((23100, 24800), (6900, 7300), (11600, 12400), (9500, 9500), (2200, 2200), (710, 690), (480, 510), (300, 300))))
+    N, M = 50, 2
+    def table(name, title, helpt, actual):
+        s = Sheet(name, title, helpt, [34, 13] + [tr(11, 11, 15)[l]] * 12 + [tr(14, 14, 17)[l]])
+        s.put("A3", tr("Month number", "Numéro du mois", "Nomor bulan")[l], "help")
+        for i in range(12): s.put(f"{L(2 + i)}3", i + 1, "help")
+        s.head(tr(["Line", "Type"], ["Poste", "Type"], ["Pos", "Jenis"])[l] + MONTHS[l] + [tr("Year", "Année", "Setahun")[l]])
+        for i in range(N):
+            r, x = FIRST + i, X[i] if i < len(X) else None
+            if actual:
+                s.put(f"A{r}", x[0] if x else "", "ctext", f"IF('{n_b}'!A{r}=\"\",\"\",'{n_b}'!A{r})"); s.put(f"B{r}", (inc, cost)[x[1]] if x else "", "ctext", f"IF('{n_b}'!B{r}=\"\",\"\",'{n_b}'!B{r})")
+            else:
+                s.put(f"A{r}", x[0] if x else None, "text"); s.put(f"B{r}", (inc, cost)[x[1]] if x else None, "text")
+            v = ([y * k for y in x[3]] + [None] * 10 if actual else [x[2] * k] * 12) if x else [None] * 12
+            for m in range(12): s.put(f"{L(2 + m)}{r}", v[m], "money")
+            s.put(f"O{r}", sum(y or 0 for y in v) if x else "", "cmoney", f'IF(A{r}="","",SUM(C{r}:N{r}))')
+        return s
+    b = table(n_b, tr("What you expect, month by month", "Ce que vous prévoyez, mois par mois", "Yang direncanakan, bulan demi bulan")[l], WHITE[l], False)
+    b.options(f"B{FIRST}:B{FIRST + N - 1}", [inc, cost])
+    a = table(n_a, tr("What really happened", "Ce qui s'est vraiment passé", "Yang benar-benar terjadi")[l], tr("Lines and types come from the budget. Type one figure per month.", "Les postes viennent du budget. Tapez un chiffre par mois.", "Pos berasal dari anggaran. Isi satu angka per bulan.")[l], True)
+    s = Sheet(n_c, tr("Are we keeping to the budget?", "Tenons-nous le budget ?", "Apakah sesuai anggaran?")[l], tr("Type the month in B3, from 1 to 12. The rest is calculated.", "Tapez le mois en B3, de 1 à 12. Le reste se calcule.", "Ketik bulan di B3, dari 1 sampai 12. Sisanya dihitung.")[l], [34, 15, 15, 15, 16, 16, 15, 17])
+    s.put("A3", tr("Month", "Mois", "Bulan")[l], "ctext"); s.put("B3", M, "num"); s.options("B3", [str(i) for i in range(1, 13)])
+    head = tr(["Line", "Budget, month", "Actual, month", "Gap, month", "Budget so far", "Actual so far", "Gap so far", "Status"], ["Poste", "Budget du mois", "Réel du mois", "Écart du mois", "Budget cumulé", "Réel cumulé", "Écart cumulé", "Statut"], ["Pos", "Anggaran bulan ini", "Realisasi bulan ini", "Selisih bulan ini", "Anggaran s.d. bulan ini", "Realisasi s.d. bulan ini", "Selisih s.d. bulan ini", "Status"])[l]
+    s.head(head)
+    R = []
+    for x in X:
+        bm, am, by, ay = x[2] * k, x[3][1] * k, 2 * x[2] * k, sum(x[3]) * k
+        stt = (ok if ay <= by else close if ay <= 1.05 * by else off) if x[1] else (ok if ay >= by else close if ay >= .95 * by else off)
+        R.append(((), (x[0], bm, am, am - bm, by, ay, ay - by, stt)))
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    pick = lambda sh, r, op: f"SUMIFS('{sh}'!$C{r}:$N{r},'{sh}'!$C$3:$N$3,{op})"
+    grid(s, N, R, (), (
+        ("ctext", lambda r: f"IF('{n_b}'!A{r}=\"\",\"\",'{n_b}'!A{r})"), ("cmoney", lambda r: w(r, pick(n_b, r, "$B$3"))), ("cmoney", lambda r: w(r, pick(n_a, r, "$B$3"))), ("cmoney", lambda r: w(r, f"C{r}-B{r}")),
+        ("cmoney", lambda r: w(r, pick(n_b, r, '"<="&$B$3'))), ("cmoney", lambda r: w(r, pick(n_a, r, '"<="&$B$3'))), ("cmoney", lambda r: w(r, f"F{r}-E{r}")),
+        ("ctext", lambda r: w(r, f'IF(COUNT(\'{n_a}\'!$C{r}:$N{r})=0,"{none}",IF(\'{n_b}\'!$B{r}="{cost}",IF(F{r}<=E{r},"{ok}",IF(F{r}<=1.05*E{r},"{close}","{off}")),IF(F{r}>=E{r},"{ok}",IF(F{r}>=0.95*E{r},"{close}","{off}"))))'))))
+    states(s, "H", N, ((ok, GREEN), (close, AMBER), (off, RED)))
+    y = Sheet(n_y, tr("Result per month", "Résultat par mois", "Hasil per bulan")[l], tr("Nothing to type here.", "Rien à saisir ici.", "Tidak ada yang perlu diisi di sini.")[l], [16] + [18] * 6)
+    y.head(tr(["Month", "Income, budget", "Costs, budget", "Result, budget", "Income, actual", "Costs, actual", "Result, actual"], ["Mois", "Recettes prévues", "Dépenses prévues", "Résultat prévu", "Recettes réelles", "Dépenses réelles", "Résultat réel"], ["Bulan", "Pemasukan, rencana", "Biaya, rencana", "Hasil, rencana", "Pemasukan, nyata", "Biaya, nyata", "Hasil, nyata"])[l])
+    for m in range(12):
+        r, c = FIRST + m, L(2 + m)
+        y.put(f"A{r}", MONTHS[l][m], "ctext")
+        tot = lambda t, f: sum(f(x) for x in X if x[1] == t) * k
+        v = (tot(0, lambda x: x[2]), tot(1, lambda x: x[2]), tot(0, lambda x: x[3][m]) if m < 2 else 0, tot(1, lambda x: x[3][m]) if m < 2 else 0)
+        for (c1, c2, c3), sh, (i_, o_) in ((("B", "C", "D"), n_b, v[:2]), (("E", "F", "G"), n_a, v[2:])):
+            for cc, t, z in ((c1, inc, i_), (c2, cost, o_)):
+                y.put(f"{cc}{r}", z, "cmoney", f"SUMIFS('{sh}'!${c}${FIRST}:${c}${FIRST + N - 1},'{sh}'!$B${FIRST}:$B${FIRST + N - 1},\"{t}\")")
+            y.put(f"{c3}{r}", i_ - o_, "cmoney", f"{c1}{r}-{c2}{r}")
+    y.colour(f"D{FIRST}:D{FIRST + 11}", f"D{FIRST}<0", RED); y.colour(f"G{FIRST}:G{FIRST + 11}", f"G{FIRST}<0", RED)
+    lines = tr(["On Budget, type each line of income and cost, and what you expect each month. Start from last year, then correct what will change.", "Put yearly bills in the month you really pay them.", "On Actual, type one figure per line when the month closes.", "On Comparison, type the month in B3. Red means more than 5% away from the budget since January.", "Once a quarter, decide on the red lines: change the spending, or change the budget."],
+               ["Dans Budget, tapez chaque poste et ce que vous prévoyez par mois. Partez de l'an dernier, puis corrigez ce qui change.", "Placez les factures annuelles dans le mois où vous les payez.", "Dans Réel, tapez un chiffre par poste à la clôture du mois.", "Dans Comparaison, tapez le mois en B3. Rouge : plus de 5 % d'écart avec le budget depuis janvier.", "Chaque trimestre, décidez sur les lignes rouges : changer la dépense, ou changer le budget."],
+               ["Di Anggaran, isi setiap pos dan perkiraan per bulan. Mulai dari tahun lalu, lalu perbaiki yang berubah.", "Letakkan tagihan tahunan di bulan saat Anda benar-benar membayar.", "Di Realisasi, isi satu angka per pos saat bulan ditutup.", "Di Perbandingan, ketik bulan di B3. Merah berarti selisih lebih dari 5% dari anggaran sejak Januari.", "Setiap tiga bulan, putuskan baris merah: ubah pengeluaran, atau ubah anggaran."])[l]
+    save(file, [s, b, a, y, help_sheet(l, lines, slug, "custom-client-portal")])
+    preview(slug, l, file, [n_c, n_b, n_a, n_y, HELP[l]], n_c, [head[i] for i in (0, 4, 5, 6, 7)], [[v[0], show(v[4], l, "money"), show(v[5], l, "money"), show(v[6], l, "money"), v[7]] for _, v in R], 4)
+
+
+def attendance(l):
+    slug = "attendance-sheet-template"
+    file = tr("attendance-sheet-template.xlsx", "feuille-de-presence-excel.xlsx", "template-absensi-karyawan.xlsx")[l]
+    n_g, n_m, n_p = tr("Log", "Pointages", "Catatan")[l], tr("Month", "Mois", "Rekap bulan")[l], tr("Sign-in sheet", "Feuille à signer", "Lembar tanda tangan")[l]
+    pr, ab, si, le = st = tr(["Present", "Absent", "Sick", "Leave"], ["Présent", "Absent", "Malade", "Congé"], ["Hadir", "Alpa", "Sakit", "Cuti"])[l]
+    T = dt.time
+    W = [("Alex", T(8, 0)), ("Nina", T(8, 0)), ("Sam", T(10, 0))]
+    X = [(D(2026, 12, 28), 0, 0, T(7, 58), T(16, 30), 30), (D(2026, 12, 28), 1, 0, T(8, 12), T(16, 30), 30), (D(2026, 12, 28), 2, 0, T(10, 0), T(18, 0), 45), (D(2026, 12, 29), 0, 0, T(8, 0), T(16, 45), 30), (D(2026, 12, 29), 1, 2, None, None, None), (D(2026, 12, 29), 2, 1, None, None, None), (D(2026, 12, 30), 0, 3, None, None, None)]
+    N, NW = 1500, 50
+    mi = lambda t: t.hour * 60 + t.minute
+    hrs = lambda x: round((mi(x[4]) - mi(x[3]) - x[5]) / 60, 2) if x[3] else ""
+    late = lambda x: max(0, mi(x[3]) - mi(W[x[1]][1])) if x[3] else ""
+    s = Sheet(n_g, tr("One line per person and per day", "Une ligne par personne et par jour", "Satu baris per orang per hari")[l], WHITE[l], [13, 22, 13, 11, 11, 14, 12, 14])
+    head = tr(["Date", "Name", "Status", "Time in", "Time out", "Break, minutes", "Hours", "Minutes late"], ["Date", "Nom", "Statut", "Arrivée", "Départ", "Pause, minutes", "Heures", "Retard, minutes"], ["Tanggal", "Nama", "Status", "Jam masuk", "Jam pulang", "Istirahat (menit)", "Jam kerja", "Telat (menit)"])[l]
+    s.head(head)
+    grid(s, N, [((x[0], W[x[1]][0], st[x[2]], *x[3:]), (hrs(x), late(x))) for x in X], ("date", "text", "text", "time", "time", "num"), (
+        ("cnum", lambda r: f'IF(OR(D{r}="",E{r}=""),"",ROUND(MOD(E{r}-D{r},1)*24-F{r}/60,2))'),
+        ("cnum", lambda r: f'IF(OR(B{r}="",D{r}=""),"",IFERROR(MAX(0,ROUND((D{r}-INDEX({rng(n_m, "B", NW)},MATCH(B{r},{rng(n_m, "A", NW)},0)))*1440,0)),""))')))
+    s.options(f"B{FIRST}:B{FIRST + N - 1}", rng(n_m, "A", NW)); s.options(f"C{FIRST}:C{FIRST + N - 1}", st)
+    states(s, "C", N, ((ab, RED), (si, AMBER), (le, AMBER)))
+    s.colour(f"H{FIRST}:H{FIRST + N - 1}", f"AND(ISNUMBER(H{FIRST}),H{FIRST}>0)", RED)
+    m = Sheet(n_m, tr("Attendance of the month", "Présence du mois", "Rekap absensi bulanan")[l], tr("Type the first day of the month in B3, then your team in the two white columns.", "Tapez le premier jour du mois en B3, puis votre équipe dans les deux colonnes blanches.", "Ketik tanggal 1 bulan itu di B3, lalu isi tim di dua kolom putih.")[l], [22, 14, 12, 12, 14, 12, 12, 12, 12])
+    m.put("A3", tr("Month starting", "Mois du", "Bulan mulai")[l], "ctext"); m.put("B3", D(2026, 12, 1), "date")
+    m.head(tr(["Name", "Usual start", "Days present", "Times late", "Minutes late", "Absent", "Sick", "Leave", "Hours"], ["Nom", "Arrivée prévue", "Jours présents", "Retards", "Minutes de retard", "Absent", "Malade", "Congé", "Heures"], ["Nama", "Jam masuk normal", "Hari hadir", "Kali telat", "Menit telat", "Alpa", "Sakit", "Cuti", "Jam kerja"])[l])
+    G = lambda c: rng(n_g, c, N)
+    base = lambda r: f'{G("B")},$A{r},{G("A")},">="&$B$3,{G("A")},"<"&EDATE($B$3,1)'
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    Rm = []
+    for i, p in enumerate(W):
+        x = [d for d in X if d[1] == i]
+        Rm.append((p, (sum(d[2] == 0 for d in x), sum((late(d) or 0) > 0 for d in x), sum(late(d) or 0 for d in x), sum(d[2] == 1 for d in x), sum(d[2] == 2 for d in x), sum(d[2] == 3 for d in x), round(sum(hrs(d) or 0 for d in x), 2))))
+    cs = lambda t: ("cnum", lambda r: w(r, f'COUNTIFS({base(r)},{G("C")},"{t}")'))
+    grid(m, NW, Rm, ("text", "time"), (cs(pr), ("cnum", lambda r: w(r, f'COUNTIFS({base(r)},{G("H")},">0")')), ("cnum", lambda r: w(r, f'SUMIFS({G("H")},{base(r)})')), cs(ab), cs(si), cs(le), ("cnum", lambda r: w(r, f'ROUND(SUMIFS({G("G")},{base(r)}),2)'))))
+    p = Sheet(n_p, tr("Sign-in sheet", "Feuille de présence", "Daftar hadir")[l], tr("Type the date in B3, then print. Names come from the month sheet.", "Tapez la date en B3, puis imprimez. Les noms viennent de la feuille du mois.", "Ketik tanggal di B3, lalu cetak. Nama berasal dari rekap bulan.")[l], [26, 14, 28, 14, 28])
+    p.put("A3", "Date" if l != "id" else "Tanggal", "ctext"); p.put("B3", D(2026, 12, 30), "date")
+    p.head(tr(["Name", "Time in", "Signature", "Time out", "Signature"], ["Nom", "Arrivée", "Signature", "Départ", "Signature"], ["Nama", "Jam masuk", "Tanda tangan", "Jam pulang", "Tanda tangan"])[l])
+    for i in range(30):
+        r = FIRST + i
+        p.put(f"A{r}", W[i][0] if i < 3 else "", "ctext", f"IF('{n_m}'!A{r}=\"\",\"\",'{n_m}'!A{r})"); p.heights[r] = 26
+        for c in "BCDE": p.put(f"{c}{r}", None, "text")
+    lines = tr(["On Month, type the first day of the month, the names of your team and each person's usual start time.", "Print the Sign-in sheet if people sign on paper.", "On Log, add one line per person and per day. Type times as 8:30.", "For an absence, choose the status and leave the times empty.", "Night shifts work: 22:00 to 6:00 counts as eight hours, less the break.", "Check the rules on working-time records in your country: some ask you to keep them for years."],
+               ["Dans Mois, tapez le premier jour du mois, les noms de l'équipe et l'heure d'arrivée prévue.", "Imprimez la Feuille à signer si l'équipe signe sur papier.", "Dans Pointages, ajoutez une ligne par personne et par jour. Tapez les heures sous la forme 8:30.", "Pour une absence, choisissez le statut et laissez les heures vides.", "Le travail de nuit fonctionne : de 22:00 à 6:00, le fichier compte huit heures, moins la pause.", "Vérifiez les règles de votre pays sur le décompte du temps de travail : il faut parfois le conserver plusieurs années."],
+               ["Di Rekap bulan, isi tanggal 1, nama tim, dan jam masuk normal setiap orang.", "Cetak Lembar tanda tangan bila tim tanda tangan di kertas.", "Di Catatan, tambah satu baris per orang per hari. Ketik jam seperti 8:30.", "Untuk yang tidak masuk, pilih status dan kosongkan jamnya.", "Shift malam juga bisa: 22:00 sampai 6:00 dihitung delapan jam, dikurangi istirahat.", "Periksa aturan pencatatan jam kerja di negara Anda: kadang harus disimpan bertahun-tahun."])[l]
+    save(file, [s, m, p, help_sheet(l, lines, slug, "custom-scheduling-system")])
+    num = lambda v: f"{v:g}" if l == "en" else f"{v:g}".replace(".", ",")
+    preview(slug, l, file, [n_g, n_m, n_p, HELP[l]], n_g, [head[i] for i in (0, 1, 2, 3, 4, 6, 7)], [[show(x[0], l), W[x[1]][0], st[x[2]], show(x[3], l), show(x[4], l), num(hrs(x)) if x[3] else "", str(late(x))] for x in X[:5]], 2)
+
+
+def packing(l):
+    slug = "packing-list-template"
+    file = tr("packing-list-template.xlsx", "liste-de-colisage-excel.xlsx", "packing-list-excel.xlsx")[l]
+    n_l, n_s = tr("Packing list", "Liste de colisage", "Packing list")[l], tr("Shipment", "Expédition", "Pengiriman")[l]
+    X = list(zip(tr(["Oak chairs", "Table legs", "Screws and fittings"], ["Chaises en chêne", "Pieds de table", "Visserie"], ["Kursi jati", "Kaki meja", "Sekrup dan aksesori"])[l], ("CH-01", "TL-04", "SC-10"), (4, 6, 1), (2, 8, 200), (11, 14.5, 9), (13.2, 15.8, 9.6), (80, 90, 40), (60, 30, 30), (95, 20, 25)))
+    N = 100
+    s = Sheet(n_l, tr("What is in each box", "Ce que contient chaque colis", "Isi setiap koli")[l], WHITE[l], [28, 13, 10, 12, 14, 14, 10, 10, 10, 12, 14, 14, 13])
+    head = tr(["Item", "Reference", "Boxes", "Pieces per box", "Net kg per box", "Gross kg per box", "Length cm", "Width cm", "Height cm", "Total pieces", "Total net kg", "Total gross kg", "Volume m³"], ["Article", "Référence", "Colis", "Pièces par colis", "Poids net par colis (kg)", "Poids brut par colis (kg)", "Longueur cm", "Largeur cm", "Hauteur cm", "Total pièces", "Poids net total (kg)", "Poids brut total (kg)", "Volume m³"], ["Barang", "Kode", "Koli", "Isi per koli", "Berat bersih per koli (kg)", "Berat kotor per koli (kg)", "Panjang cm", "Lebar cm", "Tinggi cm", "Total isi", "Total bersih (kg)", "Total kotor (kg)", "Volume m³"])[l]
+    s.head(head); s.heights[FIRST - 1] = 48
+    calc = lambda x: (x[2] * x[3], round(x[2] * x[4], 2), round(x[2] * x[5], 2), round(x[2] * x[6] * x[7] * x[8] / 1e6, 3))
+    w = lambda r, f: f'IF(OR($A{r}="",$C{r}=""),"",{f})'
+    grid(s, N, [(x, calc(x)) for x in X], ("text", "text") + ("num",) * 7, (("cnum", lambda r: w(r, f"C{r}*D{r}")), ("cnum", lambda r: w(r, f"ROUND(C{r}*E{r},2)")), ("cnum", lambda r: w(r, f"ROUND(C{r}*F{r},2)")), ("cnum", lambda r: w(r, f"ROUND(C{r}*G{r}*H{r}*I{r}/1000000,3)"))))
+    s.colour(f"F{FIRST}:F{FIRST + N - 1}", f'AND(ISNUMBER(E{FIRST}),ISNUMBER(F{FIRST}),F{FIRST}<E{FIRST})', RED)
+    e = Sheet(n_s, tr("Packing list", "Liste de colisage", "Packing list")[l], tr("Fill in the white cells, then print this page with the list.", "Remplissez les cases blanches, puis imprimez cette page avec la liste.", "Isi sel putih, lalu cetak halaman ini bersama daftarnya.")[l], [40, 46], freeze=False)
+    lab = tr(["Packing list number", "Date", "Sender: name and address", "Recipient: name and address", "Order or invoice number", "Carrier and tracking number", "Marks on the boxes"], ["Numéro de la liste", "Date", "Expéditeur : nom et adresse", "Destinataire : nom et adresse", "Numéro de commande ou de facture", "Transporteur et numéro de suivi", "Marques sur les colis"], ["Nomor packing list", "Tanggal", "Pengirim: nama dan alamat", "Penerima: nama dan alamat", "Nomor pesanan atau invoice", "Ekspedisi dan nomor resi", "Tanda pada koli"])[l]
+    for i, x in enumerate(lab):
+        e.put(f"A{4 + i}", x, "ctext"); e.put(f"B{4 + i}", ("PL-001", D(2026, 12, 30))[i] if i < 2 else None, "date" if i == 1 else "text")
+    for r in (6, 7): e.heights[r] = 48
+    C = [calc(x) for x in X]; vol = round(sum(c[3] for c in C), 3)
+    tots = (sum(x[2] for x in X), sum(c[0] for c in C), round(sum(c[1] for c in C), 2), round(sum(c[2] for c in C), 2), vol, 5000, round(vol * 1e6 / 5000, 1))
+    tl = tr(["Number of boxes", "Number of pieces", "Net weight, kg", "Gross weight, kg", "Volume, m³", "Carrier's divisor (ask your carrier)", "Volumetric weight, kg", "Weight the carrier will probably charge, kg"], ["Nombre de colis", "Nombre de pièces", "Poids net, kg", "Poids brut, kg", "Volume, m³", "Diviseur du transporteur (à demander)", "Poids volumétrique, kg", "Poids probablement facturé, kg"], ["Jumlah koli", "Jumlah isi", "Berat bersih, kg", "Berat kotor, kg", "Volume, m³", "Pembagi ekspedisi (tanya ekspedisi)", "Berat volumetrik, kg", "Berat yang kemungkinan ditagih, kg"])[l]
+    fm = [f"SUM({rng(n_l, c, N)})" for c in "CJKLM"]
+    for i, x in enumerate(tl):
+        r = 12 + i; e.put(f"A{r}", x, "ctext")
+        if i < 5: e.put(f"B{r}", tots[i], "cnum", f"ROUND({fm[i]},3)")
+        elif i == 5: e.put(f"B{r}", 5000, "num")
+        elif i == 6: e.put(f"B{r}", tots[6], "cnum", "IF(SUM(B17)=0,0,ROUND(B16*1000000/B17,1))")
+        else: e.put(f"B{r}", max(tots[3], tots[6]), "cnum", "MAX(B15,B18)")
+    for i, x in enumerate(tr(["Packed by, signature", "Received by, date and signature"], ["Emballé par, signature", "Reçu par, date et signature"], ["Dikemas oleh, tanda tangan", "Diterima oleh, tanggal dan tanda tangan"])[l]):
+        e.put(f"A{21 + i}", x, "ctext"); e.put(f"B{21 + i}", None, "text"); e.heights[21 + i] = 40
+    lines = tr(["On Packing list, add one line per kind of box: what is inside, how many boxes, weight and size.", "Net weight is the goods alone. Gross weight includes the box, the filling and the pallet. A gross weight below the net one turns red.", "On Shipment, type the addresses and the order number.", "Ask your carrier for their divisor: 5000 and 6000 are common. Light, bulky boxes are charged by volume.", "Put one copy inside a box marked 'packing list' and give one to the driver. For exports, the figures must match the commercial invoice."],
+               ["Dans Liste de colisage, ajoutez une ligne par type de colis : contenu, nombre, poids et dimensions.", "Le poids net est celui des marchandises seules. Le poids brut comprend le carton, le calage et la palette. Un brut inférieur au net passe en rouge.", "Dans Expédition, tapez les adresses et le numéro de commande.", "Demandez son diviseur au transporteur : 5000 et 6000 sont courants. Les colis légers et volumineux sont facturés au volume.", "Mettez un exemplaire dans un colis marqué « liste de colisage » et donnez-en un au chauffeur. À l'export, les chiffres doivent correspondre à la facture commerciale."],
+               ["Di Packing list, tambah satu baris per jenis koli: isi, jumlah koli, berat, dan ukuran.", "Berat bersih hanya barangnya. Berat kotor termasuk kardus, bantalan, dan palet. Berat kotor di bawah berat bersih menjadi merah.", "Di Pengiriman, isi alamat dan nomor pesanan.", "Tanya pembagi ke ekspedisi: 5000 dan 6000 umum dipakai. Koli ringan tapi besar ditagih menurut volume.", "Taruh satu salinan di dalam koli bertanda 'packing list' dan berikan satu ke sopir. Untuk ekspor, angkanya harus sama dengan commercial invoice."])[l]
+    save(file, [s, e, help_sheet(l, lines, slug, "custom-inventory-system")])
+    num = lambda v: f"{v:g}" if l == "en" else f"{v:g}".replace(".", ",")
+    preview(slug, l, file, [n_l, n_s, HELP[l]], n_l, [head[i] for i in (0, 2, 3, 9, 10, 11, 12)], [[x[0], str(x[2]), str(x[3]), *map(num, calc(x))] for x in X], -1)
+
+
+def materials(l):
+    slug = "bill-of-materials-template"
+    file = tr("bill-of-materials-template.xlsx", "nomenclature-produit-excel.xlsx", "template-bill-of-materials.xlsx")[l]
+    n_p, n_b, n_c = tr("Products", "Produits", "Produk")[l], tr("Materials per product", "Composition", "Bahan per produk")[l], tr("Parts", "Composants", "Komponen")[l]
+    k = tr(1, 1, 10000)[l]
+    C = list(zip(("P-01", "P-02", "P-03", "P-04"), tr(["Oak board, m²", "Table leg", "Screw pack", "Varnish, litre"], ["Panneau chêne, m²", "Pied de table", "Sachet de vis", "Vernis, litre"], ["Papan jati, m²", "Kaki meja", "Paket sekrup", "Pernis, liter"])[l], tr(["Timber yard", "Metal shop", "Hardware store", "Paint shop"], ["Scierie", "Métallerie", "Quincaillerie", "Droguerie"], ["Toko kayu", "Bengkel besi", "Toko besi", "Toko cat"])[l], (42, 9, 2.5, 18), (20, 30, 40, 5)))
+    P = list(zip(tr(["Oak table", "Wall shelf"], ["Table en chêne", "Étagère murale"], ["Meja jati", "Rak dinding"])[l], (10, 15)))
+    X = [(0, 0, 1.2, .1), (0, 1, 4, 0), (0, 2, 1, 0), (0, 3, .25, .05), (1, 0, .3, .1), (1, 2, 1, 0)]
+    NP, NX, NC = 100, 1000, 300
+    need = lambda x: round(x[2] * (1 + x[3]), 4)
+    can = lambda x: int(round(C[x[1]][4] / need(x), 6))
+    b = Sheet(n_b, tr("What goes into each product", "Ce qui entre dans chaque produit", "Apa saja yang dibutuhkan setiap produk")[l], WHITE[l], [26, 12, 13, 11, 26, 14, 14, 16, 15])
+    head = tr(["Product", "Part", "Quantity for one", "Waste", "Part name", "With waste", "Cost for one", "For the plan", "Stock allows"], ["Produit", "Composant", "Quantité pour un", "Perte", "Désignation", "Avec la perte", "Coût pour un", "Pour le programme", "Stock suffisant pour"], ["Produk", "Komponen", "Jumlah per unit", "Susut", "Nama komponen", "Termasuk susut", "Biaya per unit", "Untuk rencana", "Stok cukup untuk"])[l]
+    b.head(head)
+    look = lambda c, r: f"INDEX({rng(n_c, c, NC)},MATCH($B{r},{rng(n_c, 'A', NC)},0))"
+    w = lambda r, f: f'IF(OR($A{r}="",$B{r}="",$C{r}=""),"",IFERROR({f},"?"))'
+    R = [((P[x[0]][0], C[x[1]][0], x[2], x[3] or None), (C[x[1]][1], need(x), round(need(x) * C[x[1]][3] * k, 4), round(need(x) * P[x[0]][1], 4), can(x))) for x in X]
+    grid(b, NX, R, ("text", "text", "num", "pct"), (
+        ("ctext", lambda r: w(r, look("B", r))), ("cnum", lambda r: w(r, f"ROUND(C{r}*(1+D{r}),4)")), ("cmoney", lambda r: w(r, f"ROUND(F{r}*{look('D', r)},4)")),
+        ("cnum", lambda r: w(r, f"ROUND(F{r}*SUMIFS({rng(n_p, 'B', NP)},{rng(n_p, 'A', NP)},$A{r}),4)")), ("cnum", lambda r: w(r, f"ROUNDDOWN(ROUND({look('E', r)}/F{r},6),0)"))))
+    b.options(f"A{FIRST}:A{FIRST + NX - 1}", rng(n_p, "A", NP)); b.options(f"B{FIRST}:B{FIRST + NX - 1}", rng(n_c, "A", NC))
+    b.colour(f"E{FIRST}:E{FIRST + NX - 1}", f'E{FIRST}="?"', RED)
+    st = tr(["Enough parts", "Parts missing", "No materials listed"], ["Composants suffisants", "Composants manquants", "Composition vide"], ["Komponen cukup", "Komponen kurang", "Bahan belum diisi"])[l]
+    p = Sheet(n_p, tr("What you make, and what it costs in parts", "Ce que vous fabriquez, et son coût en composants", "Yang dibuat, dan biaya komponennya")[l], WHITE[l], [28, 14, 16, 18, 18, 22])
+    ph = tr(["Product", "To make", "Parts for one", "Parts cost for one", "Stock allows", "Status"], ["Produit", "À fabriquer", "Composants pour un", "Coût composants", "Stock suffisant pour", "Statut"], ["Produk", "Akan dibuat", "Jenis komponen", "Biaya komponen", "Stok cukup untuk", "Status"])[l]
+    p.head(ph)
+    A, Gc, I = rng(n_b, "A", NX), rng(n_b, "G", NX), rng(n_b, "I", NX)
+    wp = lambda r, f: f'IF($A{r}="","",{f})'
+    Rp = []
+    for i, y in enumerate(P):
+        m = [x for x in X if x[0] == i]; lo = min(can(x) for x in m)
+        Rp.append((y, (len(m), round(sum(need(x) * C[x[1]][3] * k for x in m), 4), lo, st[0] if lo >= y[1] else st[1])))
+    grid(p, NP, Rp, ("text", "num"), (("cnum", lambda r: wp(r, f"COUNTIFS({A},$A{r})")), ("cmoney", lambda r: wp(r, f"SUMIFS({Gc},{A},$A{r})")), ("cnum", lambda r: wp(r, f'IF(C{r}=0,"",_xlfn.MINIFS({I},{A},$A{r}))')),
+        ("ctext", lambda r: wp(r, f'IF(C{r}=0,"{st[2]}",IF(E{r}>=B{r},"{st[0]}","{st[1]}"))'))))
+    states(p, "F", NP, ((st[0], GREEN), (st[1], RED), (st[2], AMBER)))
+    c = Sheet(n_c, tr("Parts: price, stock and what to buy", "Composants : prix, stock et achats à faire", "Komponen: harga, stok, dan yang harus dibeli")[l], WHITE[l], [12, 28, 20, 13, 12, 16, 14, 18])
+    c.head(tr(["Code", "Part", "Supplier", "Price ex tax", "In stock", "Needed for the plan", "To buy", "Cost to buy"], ["Code", "Composant", "Fournisseur", "Prix HT", "En stock", "Besoin du programme", "À acheter", "Coût des achats"], ["Kode", "Komponen", "Pemasok", "Harga", "Stok", "Kebutuhan rencana", "Harus dibeli", "Biaya beli"])[l])
+    Rc = []
+    for i, y in enumerate(C):
+        q_ = round(sum(round(need(x) * P[x[0]][1], 4) for x in X if x[1] == i), 4); buy = max(0, round(q_ - y[4], 4))
+        Rc.append(((y[0], y[1], y[2], y[3] * k, y[4]), (q_, buy, buy * y[3] * k)))
+    grid(c, NC, Rc, ("text", "text", "text", "money", "num"), (("cnum", lambda r: wp(r, f"ROUND(SUMIFS({rng(n_b, 'H', NX)},{rng(n_b, 'B', NX)},$A{r}),4)")), ("cnum", lambda r: wp(r, f"MAX(0,ROUND(F{r}-E{r},4))")), ("cmoney", lambda r: wp(r, f"G{r}*D{r}"))))
+    c.colour(f"G{FIRST}:G{FIRST + NC - 1}", f"AND(ISNUMBER(G{FIRST}),G{FIRST}>0)", AMBER)
+    lines = tr(["On Parts, give each part a code, its price before tax and what you have in stock.", "On Products, list what you make and how many you plan to make.", "On Materials per product, add one line per part: the quantity for ONE product, and the waste (offcuts, breakage).", "Products then shows the cost of parts and how many you can make with the stock you have.", "Parts shows what to buy for the plan. Each product is checked against the whole stock: if two products share a part, trust the To buy column."],
+               ["Dans Composants, donnez un code à chaque composant, son prix HT et le stock.", "Dans Produits, listez ce que vous fabriquez et la quantité prévue.", "Dans Composition, ajoutez une ligne par composant : la quantité pour UN produit, et la perte (chutes, casse).", "Produits montre alors le coût en composants et combien vous pouvez en fabriquer avec le stock.", "Composants montre ce qu'il faut acheter. Chaque produit est comparé au stock entier : si deux produits partagent un composant, fiez-vous à la colonne À acheter."],
+               ["Di Komponen, beri kode setiap komponen, harganya, dan stoknya.", "Di Produk, tulis yang Anda buat dan jumlah rencananya.", "Di Bahan per produk, tambah satu baris per komponen: jumlah untuk SATU produk, dan susutnya (potongan, rusak).", "Produk lalu menunjukkan biaya komponen dan berapa unit yang bisa dibuat dengan stok sekarang.", "Komponen menunjukkan yang harus dibeli. Setiap produk dibandingkan dengan seluruh stok: bila dua produk memakai komponen yang sama, percayai kolom Harus dibeli."])[l]
+    save(file, [p, b, c, help_sheet(l, lines, slug, "custom-inventory-system")])
+    num = lambda v: f"{v:g}" if l == "en" else f"{v:g}".replace(".", ",")
+    preview(slug, l, file, [n_p, n_b, n_c, HELP[l]], n_b, [head[i] for i in (0, 1, 2, 4, 5, 6, 8)], [[a[0], a[1], num(a[2]), v[0], num(v[1]), show(round(v[2], 2), l, "money"), str(v[4])] for a, v in R], -1)
+
+
+def bank(l):
+    slug = "bank-reconciliation-template"
+    file = tr("bank-reconciliation-template.xlsx", "rapprochement-bancaire-excel.xlsx", "format-rekonsiliasi-bank-excel.xlsx")[l]
+    n_r, n_b, n_k = tr("Result", "Résultat", "Hasil")[l], tr("Bank", "Banque", "Bank")[l], tr("Books", "Comptabilité", "Pembukuan")[l]
+    ok, mb, mk, ref = tr(["Matched", "Missing in the books", "Not at the bank yet", "Type a reference"], ["Rapproché", "Absent de la comptabilité", "Pas encore en banque", "Référence à saisir"], ["Cocok", "Belum dibukukan", "Belum masuk bank", "Isi nomor referensi"])[l]
+    k = tr(1, 1, 10000)[l]
+    d = tr(["Hill Street Bakery, invoice 101", "Rent", "Card sales", "Bank fee", "Timber yard", "Marlow Hotel, invoice 104"], ["Boulangerie du Pont, facture 101", "Loyer", "Ventes par carte", "Frais bancaires", "Scierie", "Hôtel Marlot, facture 104"], ["Toko Roti Melati, invoice 101", "Sewa", "Penjualan kartu", "Biaya bank", "Toko kayu", "Hotel Makmur, invoice 104"])[l]
+    B = [(D(2026, 12, 3), "101", d[0], 1250), (D(2026, 12, 5), "R12", d[1], -900), (D(2026, 12, 14), "CB-50", d[2], 2310.4), (D(2026, 12, 31), "FEE12", d[3], -18.5)]
+    K = [(D(2026, 12, 1), "101", d[0], 1250), (D(2026, 12, 5), "R12", d[1], -900), (D(2026, 12, 13), "CB-50", d[2], 2310.4), (D(2026, 12, 29), "P77", d[4], -460), (D(2026, 12, 30), "104", d[5], 780)]
+    N = 500
+    key = lambda X: [(x[1], x[3]) for x in X]
+    bs = [ok if x in key(K) else mb for x in key(B)]; ks = [ok if x in key(B) else mk for x in key(K)]
+    start = 3000
+    balb, balk = (start + sum(x[3] for x in B)) * k, (start + sum(x[3] for x in K)) * k
+    head = tr(["Date", "Reference", "Description", "Amount (+ in, - out)", "Status"], ["Date", "Référence", "Libellé", "Montant (+ entrée, - sortie)", "Statut"], ["Tanggal", "Referensi", "Keterangan", "Jumlah (+ masuk, - keluar)", "Status"])[l]
+    def side(name, title, X, other, miss, stt):
+        s = Sheet(name, title, WHITE[l], [13, 16, 40, 20, 26]); s.head(head)
+        grid(s, N, [((x[0], x[1], x[2], x[3] * k), (stt[i],)) for i, x in enumerate(X)], ("date", "phone", "text", "money"), (
+            ("ctext", lambda r: f'IF(D{r}="","",IF(B{r}="","{ref}",IF(COUNTIFS(B${FIRST}:B{r},B{r},D${FIRST}:D{r},D{r})<=COUNTIFS({rng(other, "B", N)},B{r},{rng(other, "D", N)},D{r}),"{ok}","{miss}")))'),))
+        states(s, "E", N, ((ok, GREEN), (miss, AMBER), (ref, RED)))
+        return s
+    b = side(n_b, tr("Lines of the bank statement", "Lignes du relevé bancaire", "Baris rekening koran")[l], B, n_k, mb, bs)
+    c = side(n_k, tr("Lines of your books", "Lignes de votre comptabilité", "Baris pembukuan Anda")[l], K, n_b, mk, ks)
+    s = Sheet(n_r, tr("Do the bank and the books agree?", "La banque et la comptabilité sont-elles d'accord ?", "Apakah bank dan pembukuan cocok?")[l], tr("Type the two closing balances in the white cells.", "Tapez les deux soldes de fin dans les cases blanches.", "Ketik dua saldo akhir di sel putih.")[l], [64, 20], freeze=False)
+    lab = tr(["Closing balance on the bank statement", "Books lines the bank has not processed yet", "Corrected bank balance", "Closing balance in your books", "Bank lines missing in the books", "Corrected books balance", "Difference", "Lines matched", "Lines to check"],
+             ["Solde de fin du relevé bancaire", "Écritures pas encore passées en banque", "Solde bancaire corrigé", "Solde de fin en comptabilité", "Lignes de banque absentes de la comptabilité", "Solde comptable corrigé", "Écart", "Lignes rapprochées", "Lignes à vérifier"],
+             ["Saldo akhir rekening koran", "Catatan pembukuan yang belum diproses bank", "Saldo bank setelah koreksi", "Saldo akhir pembukuan", "Baris bank yang belum dibukukan", "Saldo buku setelah koreksi", "Selisih", "Baris yang cocok", "Baris yang perlu dicek"])[l]
+    miss_k = sum(x[3] for x, y in zip(K, ks) if y == mk) * k; miss_b = sum(x[3] for x, y in zip(B, bs) if y == mb) * k
+    nb = bs.count(ok) + ks.count(ok); nt = len(bs) + len(ks) - nb
+    V = [(balb, "money", None), (miss_k, "cmoney", f'SUMIFS({rng(n_k, "D", N)},{rng(n_k, "E", N)},"{mk}")'), (balb + miss_k, "cmoney", "B4+B5"), (balk, "money", None), (miss_b, "cmoney", f'SUMIFS({rng(n_b, "D", N)},{rng(n_b, "E", N)},"{mb}")'), (balk + miss_b, "cmoney", "B7+B8"),
+         (0, "cmoney", "ROUND(B6-B9,2)"), (nb, "cnum", f'COUNTIF({rng(n_b, "E", N)},"{ok}")+COUNTIF({rng(n_k, "E", N)},"{ok}")'), (nt, "cnum", f'COUNT({rng(n_b, "D", N)})+COUNT({rng(n_k, "D", N)})-B11')]
+    assert abs((balb + miss_k) - (balk + miss_b)) < 1e-6
+    for i, (x, (v, sty, f)) in enumerate(zip(lab, V)):
+        s.put(f"A{4 + i}", x, "ctext"); s.put(f"B{4 + i}", v, sty, f)
+    vd = tr(["The two sides agree.", "There is still a difference: look for a wrong amount, a missing line or a wrong balance."], ["Les deux côtés sont d'accord.", "Il reste un écart : cherchez un montant faux, une ligne oubliée ou un solde mal recopié."], ["Kedua sisi cocok.", "Masih ada selisih: cari jumlah yang salah, baris yang hilang, atau saldo yang keliru."])[l]
+    s.put("A14", vd[0], "big", f'IF(B10=0,"{vd[0]}","{vd[1]}")')
+    s.colour("B10", "B10<>0", RED); s.colour("B10", "B10=0", GREEN)
+    lines = tr(["On Bank, paste the lines of the month's statement: date, reference, description, amount. Money out is negative.", "On Books, do the same with your own records.", "A line matches when the reference and the amount are the same on both sides. Use the invoice or cheque number as the reference.", "On Result, type the two closing balances. A difference of zero means the month is explained.", "Record the bank lines missing in your books, such as fees, then start the next month in a copy of this file."],
+               ["Dans Banque, collez les lignes du relevé du mois : date, référence, libellé, montant. Les sorties sont négatives.", "Dans Comptabilité, faites de même avec vos écritures.", "Une ligne est rapprochée quand la référence et le montant sont identiques des deux côtés. Prenez le numéro de facture ou de chèque comme référence.", "Dans Résultat, tapez les deux soldes de fin. Un écart de zéro veut dire que le mois est expliqué.", "Enregistrez les lignes de banque absentes de la comptabilité, comme les frais, puis commencez le mois suivant dans une copie."],
+               ["Di Bank, tempel baris rekening koran bulan itu: tanggal, referensi, keterangan, jumlah. Uang keluar bernilai minus.", "Di Pembukuan, lakukan hal yang sama dengan catatan Anda.", "Baris cocok bila referensi dan jumlahnya sama di kedua sisi. Pakai nomor invoice atau cek sebagai referensi.", "Di Hasil, ketik dua saldo akhir. Selisih nol berarti bulan itu sudah jelas.", "Catat baris bank yang belum dibukukan, misalnya biaya admin, lalu mulai bulan berikutnya di salinan file ini."])[l]
+    save(file, [s, b, c, help_sheet(l, lines, slug, "custom-client-portal")])
+    preview(slug, l, file, [n_r, n_b, n_k, HELP[l]], n_k, head, [[show(x[0], l), x[1], x[2], show(x[3] * k, l, "money"), y] for x, y in zip(K, ks)], 4)
+
+
+def skills(l):
+    slug = "skills-matrix-template"
+    file = tr("skills-matrix-template.xlsx", "matrice-de-competences-excel.xlsx", "template-matriks-kompetensi.xlsx")[l]
+    n_m, n_s, n_t = tr("Matrix", "Matrice", "Matriks")[l], tr("Skills", "Compétences", "Keahlian")[l], tr("Training", "Formations", "Pelatihan")[l]
+    S = list(zip(tr(["Open the shop alone", "Run the till", "Prepare orders", "Drive the van", "First aid"], ["Ouvrir seul le magasin", "Tenir la caisse", "Préparer les commandes", "Conduire le fourgon", "Premiers secours"], ["Buka toko sendiri", "Kasir", "Menyiapkan pesanan", "Menyetir mobil box", "P3K"])[l], (2, 3, 2, 2, 1)))
+    P = [("Alex", tr("Manager", "Responsable", "Manajer")[l], (4, 4, 3, 3, 0)), ("Nina", tr("Sales", "Vente", "Penjualan")[l], (3, 4, 2, 0, 3)), ("Sam", tr("Stock", "Stock", "Gudang")[l], (1, 3, 4, 2, 0))]
+    N, NS, NT = 40, 12, 300
+    st = tr(["Covered", "One person short", "At risk"], ["Couvert", "Il manque une personne", "À risque"], ["Aman", "Kurang satu orang", "Berisiko"])[l]
+    m = Sheet(n_m, tr("Who can do what", "Qui sait faire quoi", "Siapa bisa apa")[l], tr("0 = no, 1 = learning, 2 = with help, 3 = alone, 4 = can teach others. Skill names come from the other sheet.", "0 = non, 1 = en apprentissage, 2 = avec aide, 3 = seul, 4 = peut former. Les compétences viennent de l'autre feuille.", "0 = belum, 1 = belajar, 2 = dengan bantuan, 3 = mandiri, 4 = bisa mengajar. Nama keahlian dari sheet lain.")[l], [20, 18] + [13] * NS + [14])
+    m.head(tr(["Name", "Job"], ["Nom", "Poste"], ["Nama", "Jabatan"])[l]); m.heights[FIRST - 1] = 48
+    for i in range(NS): m.put(f"{L(2 + i)}4", S[i][0] if i < len(S) else "", "head", f"IF('{n_s}'!$A${FIRST + i}=\"\",\"\",'{n_s}'!$A${FIRST + i})")
+    m.put("O4", tr("Skills done alone", "Compétences en autonomie", "Keahlian mandiri")[l], "head")
+    grid(m, N, [((p[0], p[1], *p[2]) + (None,) * (NS - 5), (sum(v >= 3 for v in p[2]),)) for p in P], ("text", "text") + ("num",) * NS, (("cnum", lambda r: f'IF(A{r}="","",COUNTIF(C{r}:N{r},">=3"))'),))
+    a = f"C{FIRST}:N{FIRST + N - 1}"
+    m.options(a, list("01234")); m.colour(a, f"AND(ISNUMBER(C{FIRST}),C{FIRST}>=3)", GREEN); m.colour(a, f"AND(ISNUMBER(C{FIRST}),C{FIRST}>=1)", AMBER); m.colour(a, f"AND(ISNUMBER(C{FIRST}),C{FIRST}=0)", RED)
+    s = Sheet(n_s, tr("Is each skill covered if someone is away?", "Chaque compétence est-elle couverte en cas d'absence ?", "Apakah setiap keahlian aman bila ada yang absen?")[l], WHITE[l], [34, 18, 18, 18, 12, 24])
+    head = tr(["Skill", "People needed", "Can do it alone", "Learning", "Short by", "Status"], ["Compétence", "Personnes nécessaires", "Autonomes", "En apprentissage", "Manque", "Statut"], ["Keahlian", "Orang dibutuhkan", "Bisa mandiri", "Sedang belajar", "Kurang", "Status"])[l]
+    s.head(head)
+    R = []
+    for i, x in enumerate(S):
+        n = sum(p[2][i] >= 3 for p in P); q_ = sum(1 <= p[2][i] < 3 for p in P); g = max(0, x[1] - n)
+        R.append((x, (n, q_, g, st[0] if g == 0 else st[2] if n == 0 or g > 1 else st[1])))
+    col = lambda r: rng(n_m, L(2 + r - FIRST), N)
+    w = lambda r, f: f'IF($A{r}="","",{f})'
+    grid(s, NS, R, ("text", "num"), (("cnum", lambda r: w(r, f'COUNTIF({col(r)},">=3")')), ("cnum", lambda r: w(r, f'COUNTIFS({col(r)},">=1",{col(r)},"<3")')), ("cnum", lambda r: w(r, f"MAX(0,B{r}-C{r})")),
+        ("ctext", lambda r: w(r, f'IF(E{r}=0,"{st[0]}",IF(OR(C{r}=0,E{r}>1),"{st[2]}","{st[1]}"))'))))
+    states(s, "F", NS, ((st[0], GREEN), (st[1], AMBER), (st[2], RED)))
+    ts = tr(["Expired", "Renew within 60 days", "Valid", "Planned", "Late"], ["Expirée", "À renouveler sous 60 jours", "Valable", "Prévue", "En retard"], ["Kedaluwarsa", "Perbarui dalam 60 hari", "Berlaku", "Terjadwal", "Terlambat"])[l]
+    X = [("Nina", S[4][0], D(2025, 2, 10), D(2025, 2, 10), D(2027, 2, 10)), ("Sam", S[3][0], D(2027, 1, 20), None, None), ("Alex", S[4][0], D(2026, 11, 30), None, None)]
+    stat = lambda x: (ts[2] if not x[4] else ts[0] if x[4] < BUILD_DAY else ts[1] if x[4] <= BUILD_DAY + dt.timedelta(60) else ts[2]) if x[3] else ts[4] if x[2] and x[2] < BUILD_DAY else ts[3]
+    t = Sheet(n_t, tr("Training, and certificates to renew", "Formations, et habilitations à renouveler", "Pelatihan, dan sertifikat yang harus diperbarui")[l], WHITE[l], [20, 30, 14, 14, 16, 28])
+    t.head(tr(["Name", "Skill or certificate", "Planned on", "Done on", "Valid until", "Status"], ["Nom", "Compétence ou habilitation", "Prévue le", "Faite le", "Valable jusqu'au", "Statut"], ["Nama", "Keahlian atau sertifikat", "Rencana tgl", "Selesai tgl", "Berlaku sampai", "Status"])[l])
+    grid(t, NT, [(x, (stat(x),)) for x in X], ("text", "text", "date", "date", "date"), (("ctext", lambda r: f'IF(A{r}="","",IF(D{r}<>"",IF(E{r}="","{ts[2]}",IF(E{r}<TODAY(),"{ts[0]}",IF(E{r}<=TODAY()+60,"{ts[1]}","{ts[2]}"))),IF(AND(C{r}<>"",C{r}<TODAY()),"{ts[4]}","{ts[3]}")))'),))
+    t.options(f"A{FIRST}:A{FIRST + NT - 1}", rng(n_m, "A", N))
+    states(t, "F", NT, ((ts[0], RED), (ts[4], RED), (ts[1], AMBER), (ts[2], GREEN)))
+    lines = tr(["On Skills, list up to twelve things the business cannot stop doing, and how many people must be able to do each one.", "On Matrix, type your team and a level from 0 to 4. Agree the level with the person: it is not a grade.", "Skills then shows where one absence would stop you.", "On Training, plan the courses and type the end date of certificates: first aid, driving, food hygiene, electrical work.", "Look at the red lines before you accept holiday dates."],
+               ["Dans Compétences, listez jusqu'à douze tâches que l'entreprise ne peut pas arrêter, et le nombre de personnes nécessaires.", "Dans Matrice, tapez votre équipe et un niveau de 0 à 4. Fixez-le avec la personne : ce n'est pas une note.", "Compétences montre alors où une seule absence vous bloquerait.", "Dans Formations, planifiez les cours et tapez la fin de validité : secourisme, conduite, hygiène, électricité.", "Regardez les lignes rouges avant d'accepter des dates de congé."],
+               ["Di Keahlian, tulis sampai dua belas hal yang tidak boleh berhenti, dan berapa orang yang harus bisa.", "Di Matriks, isi tim Anda dan tingkat 0 sampai 4. Sepakati dengan orangnya: ini bukan nilai rapor.", "Keahlian lalu menunjukkan di mana satu orang absen bisa menghentikan usaha.", "Di Pelatihan, jadwalkan kursus dan isi masa berlaku sertifikat: P3K, SIM, higiene makanan, listrik.", "Lihat baris merah sebelum menyetujui tanggal cuti."])[l]
+    save(file, [s, m, t, help_sheet(l, lines, slug, "custom-scheduling-system")])
+    preview(slug, l, file, [n_s, n_m, n_t, HELP[l]], n_s, head, [[x[0], str(x[1]), *map(str, v[:3]), v[3]] for x, v in R], 5)
+
+
+def bookings(l):
+    slug = "booking-schedule-template"
+    file = tr("booking-schedule-template.xlsx", "planning-reservation-excel.xlsx", "template-jadwal-booking.xlsx")[l]
+    n_b, n_d, n_r = tr("Bookings", "Réservations", "Booking")[l], tr("Day", "Journée", "Harian")[l], tr("Resources", "Ressources", "Ruang dan alat")[l]
+    T = dt.time
+    Q = list(zip(tr(["Meeting room", "Van", "Workshop bench"], ["Salle de réunion", "Fourgon", "Établi"], ["Ruang rapat", "Mobil box", "Meja kerja"])[l], (25, 15, 10)))
+    k = tr(1, 1, 10000)[l]
+    nm = tr(["Hill Street Bakery", "Green Clinic", "Marlow Hotel", "Team"], ["Boulangerie du Pont", "Clinique du Parc", "Hôtel Marlot", "Équipe"], ["Toko Roti Melati", "Klinik Hijau", "Hotel Makmur", "Tim sendiri"])[l]
+    X = [(D(2027, 1, 4), T(9, 0), T(11, 0), 0, nm[0]), (D(2027, 1, 4), T(11, 0), T(12, 30), 0, nm[1]), (D(2027, 1, 4), T(8, 0), T(12, 0), 1, nm[2]), (D(2027, 1, 4), T(10, 0), T(14, 0), 1, nm[3]), (D(2027, 1, 5), T(14, 0), T(17, 0), 2, nm[0])]
+    N, NR = 1000, 15
+    free, clash, wrong = tr(["OK", "Double booking", "Check the times"], ["OK", "Double réservation", "Heures à vérifier"], ["OK", "Bentrok", "Periksa jamnya"])[l]
+    mi = lambda t: t.hour * 60 + t.minute
+    hit = lambda x: sum(y[0] == x[0] and y[3] == x[3] and y[1] < x[2] and y[2] > x[1] for y in X) > 1
+    h = lambda x: round((mi(x[2]) - mi(x[1])) / 60, 2)
+    s = Sheet(n_b, tr("Every booking, one line each", "Toutes les réservations, une par ligne", "Semua booking, satu baris per booking")[l], WHITE[l], [13, 10, 10, 24, 28, 20, 24, 10, 14, 20])
+    head = tr(["Date", "From", "To", "What is booked", "For whom", "Phone", "Note", "Hours", "Amount", "Check"], ["Date", "De", "À", "Ressource", "Pour qui", "Téléphone", "Remarque", "Heures", "Montant", "Contrôle"], ["Tanggal", "Dari", "Sampai", "Yang dipesan", "Untuk siapa", "Telepon", "Catatan", "Jam", "Jumlah", "Cek"])[l]
+    s.head(head)
+    G = lambda c: f"${c}${FIRST}:${c}${FIRST + N - 1}"
+    no = lambda r, f: f'IF(OR(A{r}="",B{r}="",C{r}="",D{r}=""),"",{f})'
+    R = [((x[0], x[1], x[2], Q[x[3]][0], x[4], None, None), (h(x), h(x) * Q[x[3]][1] * k, clash if hit(x) else free)) for x in X]
+    grid(s, N, R, ("date", "time", "time", "text", "text", "phone", "text"), (
+        ("cnum", lambda r: no(r, f"ROUND((C{r}-B{r})*24,2)")), ("cmoney", lambda r: no(r, f"H{r}*SUMIFS({rng(n_r, 'B', NR)},{rng(n_r, 'A', NR)},D{r})")),
+        ("ctext", lambda r: no(r, f'IF(C{r}<=B{r},"{wrong}",IF(COUNTIFS({G("A")},A{r},{G("D")},D{r},{G("B")},"<"&(C{r}-0.0003),{G("C")},">"&(B{r}+0.0003))>1,"{clash}","{free}"))'))))
+    s.options(f"D{FIRST}:D{FIRST + N - 1}", rng(n_r, "A", NR))
+    states(s, "J", N, ((clash, RED), (wrong, RED), (free, GREEN)))
+    d = Sheet(n_d, tr("What is free on a given day?", "Qu'est-ce qui est libre ce jour-là ?", "Apa yang kosong di hari itu?")[l], tr("Type the day in B3. ■ = booked during that hour.", "Tapez le jour en B3. ■ = occupé pendant cette heure.", "Ketik harinya di B3. ■ = terpakai di jam itu.")[l], [24, 13] + [8] * 13)
+    day = D(2027, 1, 4)
+    d.put("A3", tr("Day", "Jour", "Hari")[l], "ctext"); d.put("B3", day, "date")
+    d.head(tr(["Resource", "Hours booked"], ["Ressource", "Heures prises"], ["Ruang atau alat", "Jam terpakai"])[l])
+    H = list(range(8, 21))
+    for i, x in enumerate(H): d.put(f"{L(2 + i)}4", T(x, 0), "time")
+    B = lambda c: rng(n_b, c, N)
+    Rd = [((), (q_[0], sum(h(x) for x in X if x[3] == i and x[0] == day)) + tuple("■" if any(x[3] == i and x[0] == day and mi(x[1]) < (t + 1) * 60 and mi(x[2]) > t * 60 for x in X) else "" for t in H)) for i, q_ in enumerate(Q)]
+    grid(d, NR, Rd, (), [("ctext", lambda r: f"IF('{n_r}'!A{r}=\"\",\"\",'{n_r}'!A{r})"), ("cnum", lambda r: f'IF($A{r}="","",SUMIFS({B("H")},{B("A")},$B$3,{B("D")},$A{r}))')] +
+         [("ctext", lambda r, c=L(2 + i): f'IF($A{r}="","",IF(COUNTIFS({B("A")},$B$3,{B("D")},$A{r},{B("B")},"<"&({c}$4+1/24-0.0003),{B("C")},">"&({c}$4+0.0003))>0,"■",""))') for i in range(len(H))])
+    d.colour(f"C{FIRST}:O{FIRST + NR - 1}", f'C{FIRST}="■"', AMBER)
+    g = Sheet(n_r, tr("What people can book", "Ce qui se réserve", "Yang bisa dipesan")[l], tr("Type the month's first day in F3 for the totals. Price per hour can stay empty.", "Tapez le premier jour du mois en F3 pour les totaux. Le prix à l'heure peut rester vide.", "Ketik tanggal 1 di F3 untuk totalnya. Harga per jam boleh kosong.")[l], [28, 16, 18, 18, 16, 14])
+    g.put("E3", tr("Month starting", "Mois du", "Bulan mulai")[l], "ctext"); g.put("F3", D(2027, 1, 1), "date")
+    g.head(tr(["Resource", "Price per hour", "Hours this month", "Amount this month"], ["Ressource", "Prix à l'heure", "Heures du mois", "Montant du mois"], ["Ruang atau alat", "Harga per jam", "Jam bulan ini", "Jumlah bulan ini"])[l])
+    f = lambda c: lambda r: f'IF($A{r}="","",SUMIFS({B(c)},{B("D")},$A{r},{B("A")},">="&$F$3,{B("A")},"<"&EDATE($F$3,1)))'
+    grid(g, NR, [((q_[0], q_[1] * k), (sum(h(x) for x in X if x[3] == i), sum(h(x) for x in X if x[3] == i) * q_[1] * k)) for i, q_ in enumerate(Q)], ("text", "money"), (("cnum", f("H")), ("cmoney", f("I"))))
+    lines = tr(["On Resources, list what people book: rooms, vehicles, machines, tables. A price per hour is optional.", "On Bookings, add one line per booking. Type times as 9:00.", "If the line turns red, the same thing is already booked at that time. Two bookings that follow each other are fine.", "A booking that runs past midnight needs two lines.", "On Day, type a date to see what is free, hour by hour."],
+               ["Dans Ressources, listez ce qui se réserve : salles, véhicules, machines, tables. Le prix à l'heure est facultatif.", "Dans Réservations, ajoutez une ligne par réservation. Tapez les heures sous la forme 9:00.", "Si la ligne passe en rouge, la ressource est déjà prise à cette heure. Deux réservations qui se suivent ne posent pas de problème.", "Une réservation qui dépasse minuit demande deux lignes.", "Dans Journée, tapez une date pour voir ce qui est libre, heure par heure."],
+               ["Di Ruang dan alat, tulis yang bisa dipesan: ruangan, kendaraan, mesin, meja. Harga per jam tidak wajib.", "Di Booking, tambah satu baris per pesanan. Ketik jam seperti 9:00.", "Bila baris menjadi merah, barang itu sudah dipesan di jam yang sama. Dua booking yang berurutan tidak masalah.", "Booking yang melewati tengah malam butuh dua baris.", "Di Harian, ketik tanggal untuk melihat yang kosong, jam demi jam."])[l]
+    save(file, [s, d, g, help_sheet(l, lines, slug, "custom-scheduling-system")])
+    num = lambda v: f"{v:g}" if l == "en" else f"{v:g}".replace(".", ",")
+    preview(slug, l, file, [n_b, n_d, n_r, HELP[l]], n_b, [head[i] for i in (0, 1, 2, 3, 4, 7, 9)], [[show(a[0], l), show(a[1], l), show(a[2], l), a[3], a[4], num(v[0]), v[2]] for a, v in R], 6)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for lang in LANGS:
         for build in (customers, invoices, orders, roster, cashbook, lambda x: documents(x, True), lambda x: documents(x, False), timesheet, jobs, maintenance, cashflow,
-                      lambda x: paper(x, True), lambda x: paper(x, False), expenses, leave, gantt, assets, sales, loan, breakeven):
+                      lambda x: paper(x, True), lambda x: paper(x, False), expenses, leave, gantt, assets, sales, loan, breakeven,
+                      projects, production, vendors, kpis, workorders, actions, prices,
+                      budget, attendance, packing, materials, bank, skills, bookings):
             build(lang)
     # The stock workbook is built by make-stock-template.py; its preview lives here.
     S = {

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getPublishedPages, type PageSection } from "@/lib/content/pages";
-import { GUIDE_CLUSTERS, HUBS, UI, formatDay, type HubLocale } from "@/lib/content/hubs";
+import { GUIDE_CLUSTERS, HUBS, TEMPLATE_CLUSTERS, UI, formatDay, type HubLocale } from "@/lib/content/hubs";
 import { pagesContent } from "@/lib/content/text";
 
 const LOCALES: HubLocale[] = ["en", "fr", "id"];
@@ -18,6 +18,13 @@ describe("content hubs", () => {
   it("only groups guides that exist", () => {
     const known = new Set(getPublishedPages("guides").map((p) => p.slug));
     for (const slug of GUIDE_CLUSTERS.flatMap((c) => c.slugs)) expect(known.has(slug), slug).toBe(true);
+  });
+
+  it("puts every published template in exactly one job group", () => {
+    const grouped = TEMPLATE_CLUSTERS.flatMap((c) => c.slugs);
+    expect(new Set(grouped).size).toBe(grouped.length);
+    expect([...grouped].sort()).toEqual(getPublishedPages("templates").map((p) => p.slug).sort());
+    for (const l of LOCALES) expect(HUBS[l].templates.metaDescription).toContain(String(grouped.length));
   });
 
   it("gives each locale its own hub title and description, within snippet length", () => {

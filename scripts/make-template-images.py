@@ -25,7 +25,8 @@ WIDTH, HEIGHT = 1200, 675
 VIEWS = {
     "expense-report-template": (0, 2), "leave-tracker-template": (0, 2), "staff-roster-template": (0, 1),
     "maintenance-log-template": (0, 1), "loan-amortization-template": (1, 0), "gantt-chart-template": (1, 0),
-    "sales-tracker-template": (1, 0), "customer-list-template": (0, 2), "job-cost-tracker-template": (0, 3),
+    "sales-tracker-template": (1, 0), "customer-list-template": (0, 2), "job-cost-tracker-template": (0, 3), "attendance-sheet-template": (0, 1),
+    "price-calculator-template": (0, 2), "bill-of-materials-template": (1, 2), "bank-reconciliation-template": (2, 0),
 }
 
 
@@ -92,12 +93,34 @@ class Book:
         for ref, f, d in rules:
             a = re.match(r"([A-Z])(\d+):([A-Z])(\d+)$", ref)
             m = re.match(r'\$?([A-Z])\$?(\d+)="([^"]+)"$', f)
+            if a and not m and ord(a[1]) - 64 <= col <= ord(a[3]) - 64 and int(a[2]) <= r <= int(a[4]) and d < len(self.dxf) and self.dxf[d] and self.number_rule(f, cells, col, r):
+                return self.dxf[d]
             if not a or not m or not (ord(a[1]) - 64 <= col <= ord(a[3]) - 64 and int(a[2]) <= r <= int(a[4])):
                 continue
             c = ord(m[1]) - 64 if f.startswith("$") else col
             if cells.get((c, r), ("",))[0] == m[3] and d < len(self.dxf) and self.dxf[d]:
                 return self.dxf[d]
         return None
+
+
+def number_rule(f, cells, col, r):
+    """True for AND(ISNUMBER(C5),C5>0.8*$B5), AND($B5="Yes",ISNUMBER(D5),D5<2) or ISNUMBER(C5) at this cell."""
+    m = re.match(r'(?:AND\((?:\$([A-Z])\d+="([^"]+)",)?)?ISNUMBER\([A-Z]\d+\)(?:,[A-Z]\d+(>=|<=|>|<|=)([\d.]+)?\*?(?:\$([A-Z])\d+)?\))?$', f)
+    v = cells.get((col, r), ("",))[0]
+    if not m or not isinstance(v, float):
+        return False
+    if m[1] and cells.get((ord(m[1]) - 64, r), ("",))[0] != m[2]:
+        return False
+    if not m[3]:
+        return True
+    limit = float(m[4]) if m[4] else 1.0
+    if m[5]:
+        b = cells.get((ord(m[5]) - 64, r), ("",))[0]
+        limit *= b if isinstance(b, float) else 0
+    return {">": v > limit, "<": v < limit, ">=": v >= limit, "<=": v <= limit, "=": v == limit}[m[3]]
+
+
+Book.number_rule = staticmethod(number_rule)
 
 
 def page(book, i):

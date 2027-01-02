@@ -14,7 +14,7 @@
 // whenever a meaningful change ships. CURRENT_VERSION must match the top
 // entry's `version` and package.json's `version` field.
 
-export const CURRENT_VERSION = "3.38.0";
+export const CURRENT_VERSION = "3.39.0";
 
 export type SemverBump = "minor" | "patch";
 
@@ -28,6 +28,20 @@ export type ChangelogEntry = {
 
 // Newest first.
 export const V3_ENTRIES: ChangelogEntry[] = [
+  {
+    version: "3.39.0",
+    bump: "minor",
+    date: "2027-01-02",
+    title: "Thirty-five free templates, three online tools and an About page",
+    items: [
+      "Fourteen new Excel templates, each in English, French and Indonesian: project tracker, production schedule, vendor comparison, KPI dashboard, work order, action plan, price calculator, business budget, attendance sheet, packing list, bill of materials, bank reconciliation, skills matrix and booking schedule.",
+      "Three free online tools: a selling price calculator, a manual work cost calculator and a software comparison tool. They need no email and save nothing. Each one has a fixed size and says what it cannot do.",
+      "The templates page groups its 35 files by job instead of one long grid. The templates and guides pages start with links that jump to each group.",
+      "New About page: who we are, what we build, when we are not the right choice, and how we check our guides.",
+      "The help sheet inside every free file now links to the booking page in the file's language.",
+      "On phones, the new pages use the compact layout.",
+    ],
+  },
   {
     version: "3.38.0",
     bump: "minor",

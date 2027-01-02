@@ -9,6 +9,8 @@ import { HUBS, hubLocale } from "@/lib/content/hubs";
 // Below 640px a link is a 32px-tall tap target and the list drops its 8px gap.
 const OVERVIEW = { en: "Overview", fr: "Vue d'ensemble", id: "Ringkasan" } as const;
 
+const ABOUT_LABEL = { en: "About us", fr: "À propos", id: "Tentang kami" } as const;
+
 const LINK_CLS = "text-[13px] text-muted hover:text-white transition-colors max-sm:inline-block max-sm:py-1.5 max-sm:min-h-8";
 const LIST_CLS = "list-none p-0 m-0 flex flex-col gap-2 max-sm:gap-0";
 
@@ -173,6 +175,11 @@ export function FooterColumns() {
           {t("labels.connect")}
         </h4>
         <ul className={LIST_CLS}>
+          <li>
+            <Link href="/about" className={LINK_CLS}>
+              {ABOUT_LABEL[locale]}
+            </Link>
+          </li>
           <li>
             <EngageLink isHome={isHome} tab="meet">
               {t("nav.meet_us")}

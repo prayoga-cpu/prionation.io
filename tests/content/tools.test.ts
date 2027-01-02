@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { BRIEF_TEXT, briefBlocks, briefFileName, briefPlainText, filledParts } from "@/lib/content/brief";
 import { CRM_EXAMPLE, crmCost } from "@/lib/content/crm-cost";
 import { buildDocx } from "@/lib/content/docx";
+import { bestVendor, compareVendors, hourWithOverheads, manualWork, priceOf, type Criterion } from "@/lib/content/free-tools";
 import { eInvoicingFindings } from "@/lib/content/e-invoicing";
 
 describe("CRM: buy or build", () => {
@@ -72,5 +73,62 @@ describe("brief builder", () => {
     expect(doc).toContain("<w:br/>");
     expect(doc).not.toContain("\u0007");
     expect(doc).toContain("Boulangerie Été &amp; Fils");
+  });
+});
+
+describe("selling price calculator", () => {
+  const settings = { hour: "22", overheads: "3200", hours: "320", margin: "35" };
+
+  it("gives the same cost as the Excel file for the picture frame", () => {
+    expect(hourWithOverheads(settings)).toBe(32);
+    const r = priceOf({ name: "", materials: "6", minutes: "25", price: "18" }, settings)!;
+    expect(r.cost).toBeCloseTo(19.33, 2);
+    expect(r.charge).toBeCloseTo(29.74, 2);
+    expect(r.status).toBe("loss");
+  });
+
+  it("matches the rupiah example quoted on the Indonesian page", () => {
+    const r = priceOf({ name: "", materials: "30.000", minutes: "25", price: "90.000" }, { hour: "110.000", overheads: "16.000.000", hours: "320", margin: "35" })!;
+    expect(Math.round(r.cost)).toBe(96667);
+  });
+
+  it("stays quiet on empty lines, no price and impossible margins", () => {
+    expect(priceOf({ name: "x", materials: "", minutes: "", price: "9" }, settings)).toBeNull();
+    expect(priceOf({ name: "x", materials: "5", minutes: "", price: "" }, settings)).toMatchObject({ cost: 5, margin: null, status: "none" });
+    expect(priceOf({ name: "x", materials: "5", minutes: "", price: "9" }, { ...settings, margin: "100" })!.charge).toBeNull();
+    expect(hourWithOverheads({ ...settings, hours: "" })).toBe(22);
+  });
+});
+
+describe("manual work calculator", () => {
+  const tasks = [{ name: "", people: "2", hours: "4" }, { name: "", people: "1", hours: "3" }, { name: "", people: "1", hours: "2" }];
+
+  it("adds up the example quoted on the page", () => {
+    const r = manualWork(tasks, { hour: "25", weeks: "46", share: "50", quote: "" });
+    expect([r.hours, r.cost, r.saved, r.paybackMonths]).toEqual([598, 14950, 7475, null]);
+    expect(manualWork(tasks, { hour: "40.000", weeks: "48", share: "50", quote: "" }).cost).toBe(24960000);
+  });
+
+  it("gives a payback only when there is a saving, and never saves over 100%", () => {
+    expect(manualWork(tasks, { hour: "25", weeks: "46", share: "50", quote: "7475" }).paybackMonths).toBe(12);
+    expect(manualWork(tasks, { hour: "25", weeks: "46", share: "0", quote: "7475" }).paybackMonths).toBeNull();
+    expect(manualWork(tasks, { hour: "25", weeks: "46", share: "300", quote: "" }).saved).toBe(14950);
+  });
+});
+
+describe("software comparison", () => {
+  const c = (importance: 1 | 2 | 3, scores: (number | null)[], label = "x"): Criterion => ({ label, importance, scores });
+
+  it("rules out a product under 3 on a must-have, whatever its total", () => {
+    const r = compareVendors([c(3, [4, 1, 3], "export"), c(2, [3, 5, 3])]);
+    expect(r[1].missed).toEqual(["export"]);
+    expect(r[0].score).toBeCloseTo((12 + 6) / 25);
+    expect(bestVendor(r)).toBe(0);
+  });
+
+  it("names no winner on a tie, when all are out, or with nothing scored", () => {
+    expect(bestVendor(compareVendors([c(2, [4, 4, 1])]))).toBeNull();
+    expect(bestVendor(compareVendors([c(3, [1, 2, 0])]))).toBeNull();
+    expect(bestVendor(compareVendors([c(2, [null, null, null])]))).toBeNull();
   });
 });

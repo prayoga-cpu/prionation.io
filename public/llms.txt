@@ -6,6 +6,7 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Core pages
 
+- [About PRIONATION](https://www.prionation.io/en/about): Who we are, what we build, who it is for, when not to choose us, and how we check our guides; also in French (/fr/about) and Indonesian (/id/about)
 - [Book a 30-minute call or ask for a quote](https://www.prionation.io/en/book): also in French (/fr/book) and Indonesian (/id/book)
 - [Blueprint Sprint](https://www.prionation.io/en/blueprint-sprint): A plan and a working demo in 2 weeks, for €300
 - [Home](https://www.prionation.io/en): The offer, proof, prices, and a live preview of a Blueprint Sprint
@@ -24,7 +25,7 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 
 ## Templates (free Excel files)
 
-- [All templates](https://www.prionation.io/en/templates): Twenty-one free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
+- [All templates](https://www.prionation.io/en/templates): Thirty-five free Excel workbooks with working formulas, in English, French and Indonesian, no email needed
 - [Free Excel inventory template with stock in, stock out and reorder alerts](https://www.prionation.io/en/templates/stock-inventory-template): Download a free Excel inventory template with formulas. Record stock in and out, see the quantity left for each item, and what to reorder. No email needed.
 - [Free Excel CRM template: customer list, status and follow-up reminders](https://www.prionation.io/en/templates/customer-list-template): A free Excel CRM template for a small team: customer list, status, next step with its date, and a log of every call and email. Download it without giving an email.
 - [Free Excel invoice tracker: what is paid, what is due and what is late](https://www.prionation.io/en/templates/invoice-tracker-template): Free Excel invoice tracker with formulas: due dates, part payments, balance still due and days late, plus a summary of who owes you what. No email needed.
@@ -46,6 +47,20 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [Free Excel sales tracker with a pipeline dashboard](https://www.prionation.io/en/templates/sales-tracker-template): Free Excel sales tracker template: every open deal, its stage and next action, a dashboard of sales won against target, and results for each salesperson.
 - [Free Excel loan amortization schedule with extra payments](https://www.prionation.io/en/templates/loan-amortization-template): Free Excel loan amortization schedule: monthly payment, interest and principal for up to 360 payments, and what an extra amount each month would save.
 - [Free Excel break-even template: how much do you need to sell?](https://www.prionation.io/en/templates/break-even-template): Free Excel break-even analysis template: sales you need per month and per open day, margin on each product, and a test of price cuts or higher rent.
+- [Free Excel project tracker for several projects at once](https://www.prionation.io/en/templates/project-tracker-template): Free Excel project tracker template: every task with its owner and due date, progress per project, late work in red, and who has too much to do. No email.
+- [Free Excel production schedule that shows overloaded days](https://www.prionation.io/en/templates/production-schedule-template): Free Excel production schedule template for workshops and bakeries: orders by station and day, hours left, and overloaded days in red before you promise a date.
+- [Free Excel vendor comparison with weighted scores and real cost](https://www.prionation.io/en/templates/vendor-comparison-template): Free Excel vendor comparison template: score up to four vendors on your own criteria, rule out those missing a must-have, and compare their cost over three years.
+- [Free Excel KPI dashboard you can fill in ten minutes a month](https://www.prionation.io/en/templates/kpi-dashboard-template): Free Excel KPI dashboard template: type one figure a month for each indicator and see what is on target, close or off target, with the change and the average.
+- [Free Excel work order template, with a register of every job](https://www.prionation.io/en/templates/work-order-template): Free Excel work order template: print a sheet for the technician, get it signed, and follow every job in a register with late work, hours and parts cost.
+- [Free Excel action plan template: goals, actions, names and dates](https://www.prionation.io/en/templates/action-plan-template): Free Excel action plan template: three to five measurable goals, the actions behind each one, who does them and by when, with late actions shown in red.
+- [Free Excel price calculator: what to charge, and what you really earn](https://www.prionation.io/en/templates/price-calculator-template): Free Excel selling price calculator: materials, work time and overheads give the full cost and the price to charge. Shows products sold at a loss. No email.
+- [Free Excel business budget template: planned, actual and the gap](https://www.prionation.io/en/templates/business-budget-template): Free Excel business budget template for 12 months: income and costs planned, actual figures beside them, the gap since January and a result for each month.
+- [Free Excel attendance sheet with time in, time out and lateness](https://www.prionation.io/en/templates/attendance-sheet-template): Free Excel attendance sheet with time in and time out: hours worked, minutes late, absences, sick days and leave per person each month, plus a page to sign.
+- [Free Excel packing list template that adds up weight and volume](https://www.prionation.io/en/templates/packing-list-template): Free Excel packing list template: boxes, pieces, net and gross weight, volume in m³ and the volumetric weight your carrier may charge. Ready to print.
+- [Free Excel bill of materials: cost per product and parts to buy](https://www.prionation.io/en/templates/bill-of-materials-template): Free Excel bill of materials (BOM) template: parts per product with waste, cost of one unit, how many you can make from stock, and what to buy for the plan.
+- [Free Excel bank reconciliation that finds the missing lines](https://www.prionation.io/en/templates/bank-reconciliation-template): Free Excel bank reconciliation template: paste the bank statement and your books, and see which lines match, which are missing and why the balances differ.
+- [Free Excel skills matrix: see where one absence would stop you](https://www.prionation.io/en/templates/skills-matrix-template): Free Excel skills matrix template for a team: who can do each job alone, which skills depend on one person, and which certificates need renewing soon.
+- [Free Excel booking schedule that spots double bookings](https://www.prionation.io/en/templates/booking-schedule-template): Free Excel booking template for rooms, vehicles and equipment: double bookings turn red, a day view shows what is free, and hours and amounts add up by month.
 
 ## Showcases (case studies)
 
@@ -57,9 +72,12 @@ The pains we solve are human errors, boring manual work, too many tools, and spr
 - [GLVitr'Clean](https://www.prionation.io/en/showcases/glvitr-clean): Local-search site for a cleaning company in Essonne, with a tax-credit compliance check (France)
 - [Clipbored](https://www.prionation.io/en/showcases/clipbored): PRIONATION's own free app, not client work. A clipboard with history and a to-do list in one installable web app that works offline; live at https://clip.prionation.io
 
-## Frameworks (interactive tools)
+## Free online tools
 
-- [Frameworks overview](https://www.prionation.io/en/frameworks): Calculators and checklists
+- [Frameworks overview](https://www.prionation.io/en/frameworks): Calculators and checklists, free, no email needed
+- [Selling price calculator: what each product costs you, and what to charge](https://www.prionation.io/en/frameworks/selling-price-calculator): Free online selling price calculator. Type materials, minutes of work and overheads: see what each product really costs, what to charge and which ones lose money.
+- [Manual work cost calculator: what retyping and chasing cost you in a year](https://www.prionation.io/en/frameworks/manual-work-cost-calculator): Free calculator: add up the weekly tasks your team does by hand, see the hours and cost per year, and how long a system would take to pay for itself.
+- [Software comparison tool: score three products on what you really need](https://www.prionation.io/en/frameworks/software-comparison-tool): Free software comparison tool: score three products on what your business needs, mark the must-haves, and see which one wins and which ones are ruled out.
 - [AI Build vs Buy Calculator](https://www.prionation.io/en/frameworks/ai-build-vs-buy-calculator): Compare building versus buying AI capability
 - [Pod vs Hire Cost Model](https://www.prionation.io/en/frameworks/pod-vs-hire-cost-model): Compare an engineering pod against in-house hiring
 - [8-Week Build Readiness Checklist](https://www.prionation.io/en/frameworks/8-week-build-readiness-checklist): Assess readiness for a fixed-clock build

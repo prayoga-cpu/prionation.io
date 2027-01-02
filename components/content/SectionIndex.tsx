@@ -2,7 +2,7 @@ import { bookHref } from "@/lib/content/next-step";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { getPublishedPages, type PageMeta, type PageSection } from "@/lib/content/pages";
-import { GUIDE_CLUSTERS, HUBS, UI, hubLocale } from "@/lib/content/hubs";
+import { GUIDE_CLUSTERS, HUBS, TEMPLATE_CLUSTERS, UI, hubLocale, type HubCluster } from "@/lib/content/hubs";
 import { SITE_URL } from "@/lib/seo/site";
 
 const ALL_SECTIONS: PageSection[] = ["systems", "templates", "guides", "showcases", "frameworks", "intelligence"];
@@ -64,14 +64,14 @@ function PostCard({ page, section, headingLevel = "h3" }: { page: PageMeta; sect
 const GRID = "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5";
 const EYEBROW = "font-pixel text-[9px] tracking-[0.18em] text-muted uppercase mb-5";
 
-// /guides: one <h2> per buyer question (see GUIDE_CLUSTERS), each with its
-// guides as cards. Topic groups give the hub keyword-bearing headings and give
+// /guides and /templates: one <h2> per topic (see GUIDE_CLUSTERS and
+// TEMPLATE_CLUSTERS), each with its pages as cards. Topic groups give the hub keyword-bearing headings and give
 // every guide a link from a page about its own topic.
-function GuideClusters({ pages }: { pages: PageMeta[] }) {
+function Clusters({ pages, section, clusters }: { pages: PageMeta[]; section: PageSection; clusters: HubCluster[] }) {
   const loc = hubLocale(useLocale());
   const bySlug = new Map(pages.map((p) => [p.slug, p]));
   const placed = new Set<string>();
-  const groups = GUIDE_CLUSTERS.map((c) => {
+  const groups = clusters.map((c) => {
     const items = c.slugs.map((s) => bySlug.get(s)).filter((p): p is PageMeta => Boolean(p));
     items.forEach((p) => placed.add(p.slug));
     return { id: c.id, title: c.title[loc], blurb: c.blurb[loc], items };
@@ -81,15 +81,23 @@ function GuideClusters({ pages }: { pages: PageMeta[] }) {
 
   return (
     <div className="flex flex-col gap-10 sm:gap-16 mb-12 sm:mb-16">
+      {/* Long hub: one tap to the right group. */}
+      <nav aria-label={UI[loc].onThisPage} className="flex flex-wrap gap-2 -mb-2 sm:-mb-4">
+        {groups.map((g) => (
+          <a key={g.id} href={`#hub-${g.id}`} className="inline-flex items-center gap-1.5 h-9 px-3 sm:px-4 rounded-full border border-line-soft text-soft text-[13px] hover:text-white hover:border-soft transition-colors">
+            {g.title} <span className="text-muted text-[12px]">{g.items.length}</span>
+          </a>
+        ))}
+      </nav>
       {groups.map((g) => (
         <section key={g.id} aria-labelledby={`hub-${g.id}`}>
-          <h2 id={`hub-${g.id}`} className="font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.2vw,28px)] tracking-[-0.02em] mb-1 sm:mb-2">
+          <h2 id={`hub-${g.id}`} className="scroll-mt-[90px] sm:scroll-mt-[110px] font-sans font-extrabold text-white text-[16px] sm:text-[clamp(20px,2.2vw,28px)] tracking-[-0.02em] mb-1 sm:mb-2">
             {g.title}
           </h2>
           {g.blurb && <p className="text-soft text-[13px] sm:text-[15px] leading-[1.6] mb-4 sm:mb-6 max-w-[65ch]">{g.blurb}</p>}
           <div className={GRID}>
             {g.items.map((p) => (
-              <PostCard key={p.slug} page={p} section="guides" />
+              <PostCard key={p.slug} page={p} section={section} />
             ))}
           </div>
         </section>
@@ -145,7 +153,9 @@ export function SectionIndex({
             {ui.noArticles}
           </div>
         ) : section === "guides" ? (
-          <GuideClusters pages={pages} />
+          <Clusters pages={pages} section={section} clusters={GUIDE_CLUSTERS} />
+        ) : section === "templates" ? (
+          <Clusters pages={pages} section={section} clusters={TEMPLATE_CLUSTERS} />
         ) : (
           <>
             {featured && (

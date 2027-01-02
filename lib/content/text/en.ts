@@ -1,7 +1,9 @@
 import type { LocalePages } from "./types";
 import { guides2027En } from "./guides-2027-en";
 import { systemsEn } from "./systems-en";
+import { toolsEn } from "./tools-en";
 import { templatesEn } from "./templates-en";
+import { templates2027En } from "./templates-2027-en";
 
 export const pagesEn: LocalePages = {
   common: {
@@ -17,6 +19,7 @@ export const pagesEn: LocalePages = {
   },
 
   frameworks: {
+    ...toolsEn,
     "ai-build-vs-buy-calculator": {
       navLabel: "Build vs buy calculator",
       seoTitle: "Build or buy AI software? Free 6-question calculator · PRIONATION",
@@ -361,7 +364,7 @@ export const pagesEn: LocalePages = {
   },
 
   systems: systemsEn,
-  templates: templatesEn,
+  templates: { ...templatesEn, ...templates2027En },
 
   guides: {
     ...guides2027En,
@@ -661,6 +664,7 @@ export const pagesEn: LocalePages = {
           body: [
             "Two things are hard to know from the inside: how much work your data needs, and how easy your current tools are to connect to. They decide a large part of the price, and they can only be answered by looking.",
             "That is what week one of a Blueprint Sprint does. We map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click, so you can check the brief against something real before you commit to a build. If you arrive with your one page already written, the two weeks go further.",
+            "Before you ask for a quote, put a figure on today's work with our manual work cost calculator.",
           ],
         },
       ],
@@ -2855,6 +2859,9 @@ export const pagesEn: LocalePages = {
             "If you are not sure which side of the line you are on, a Blueprint Sprint answers it. In week one we map your problems, data and tools and write the blueprint and roadmap. In week two we build a working demo you can click.",
             "It costs €300, and you keep the blueprint, the roadmap and the demo even if you stop. Sometimes the honest result of week one is that a ready-made app would do the job, and we will tell you so.",
             "Before you compare quotes, write the page every supplier should receive: our free software brief builder turns six short answers into a Word file.",
+            "Once you have three names, score them on your own needs with our software comparison tool.",
+            "To keep the answers side by side, use our free vendor comparison template.",
+            "To plan ovens and batches by the hour, try our free production schedule.",
           ],
         },
       ],

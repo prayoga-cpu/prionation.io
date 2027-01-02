@@ -17,6 +17,7 @@ import { sourcesFor } from "@/lib/content/sources";
 import { SYSTEM_PAGES } from "@/lib/content/systems";
 import { OwnerBridge } from "./OwnerBridge";
 import { NextStepButtons } from "./NextStepButtons";
+import { OWNER_TOOLS } from "@/lib/content/owner-bridge";
 import { TemplateNextStep } from "./TemplateNextStep";
 import { bookHref } from "@/lib/content/next-step";
 
@@ -137,6 +138,10 @@ export function ContentArticle({
   const linkUsed = new Set<string>();
 
   const h1 = t("h1");
+
+  // Free files and free tools: people came to use them, so they come first.
+  const ownerTool = section === "frameworks" && OWNER_TOOLS.has(slug);
+  const toolFirst = section === "templates" || ownerTool;
 
   const canonical = `${SITE_URL}/${locale}/${section}/${slug}`;
   const showcaseImages = section === "showcases" ? SHOWCASE_IMAGES[slug] : undefined;
@@ -292,11 +297,11 @@ export function ContentArticle({
               <p className="text-soft text-[15px] md:text-[16px] leading-[1.7]">{t("tldr")}</p>
             </div>
 
-            {/* Template pages: people came for the file, so it comes first. */}
-            {section === "templates" && widget && (
+            {/* The free file or tool, then what it cannot do. */}
+            {toolFirst && widget && (
               <div className="mb-8 sm:mb-12">
                 {widget}
-                <TemplateNextStep slug={slug} locale={locale} />
+                <TemplateNextStep section={section} slug={slug} locale={locale} />
               </div>
             )}
 
@@ -335,7 +340,7 @@ export function ContentArticle({
             )}
 
             {/* Pages written for technical teams point owners to their guide. */}
-            {(section === "frameworks" || section === "intelligence") && (
+            {((section === "frameworks" && !ownerTool) || section === "intelligence") && (
               <OwnerBridge from={`${section}/${slug}`} className="-mt-3 mb-8 sm:-mt-6 sm:mb-12" />
             )}
 
@@ -377,7 +382,7 @@ export function ContentArticle({
             )}
 
             {/* Optional interactive widget (framework pages) */}
-            {section !== "templates" && widget && <div className="mb-10 sm:mb-14">{widget}</div>}
+            {!toolFirst && widget && <div className="mb-10 sm:mb-14">{widget}</div>}
 
             {/* Sections with anchor IDs */}
             <div className="flex flex-col gap-8 sm:gap-12">
@@ -419,7 +424,7 @@ export function ContentArticle({
                       </table>
                     </div>
                   )}
-                  {(((section === "guides" || section === "systems") && si === 1) || (section === "templates" && si === sections.length - 1)) && (
+                  {(((section === "guides" || section === "systems") && si === 1) || (toolFirst && si === sections.length - 1)) && (
                     <p className="mt-5 border-l-2 border-accent pl-3 sm:pl-4 text-soft text-[14px] leading-[1.6]">
                       {common("midCtaText")}{" "}
                       <TrackedLink

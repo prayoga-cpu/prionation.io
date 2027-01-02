@@ -47,10 +47,10 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       label: "Free tools",
       h1: "Free calculators and checklists before you build",
       intro:
-        "Interactive tools that settle one decision each: build or buy, hire or use an outside team, and whether you are ready for a fixed-price build.",
-      metaTitle: "Free calculators: build or buy, hire or outsource · PRIONATION",
+        "Work out a selling price, the yearly cost of manual work, or which software fits. Then settle the bigger questions: build or buy, hire or outsource.",
+      metaTitle: "Free business calculators: prices, time, software · PRIONATION",
       metaDescription:
-        "Three free interactive tools: build or buy AI software, hire an engineer or use an outside team, and check whether you are ready for a fixed-price build.",
+        "Six free online tools: selling price, yearly cost of manual work, software comparison, build or buy, hire or outsource, and a readiness check. No email needed.",
     },
     intelligence: {
       label: "Field notes",
@@ -73,7 +73,7 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       h1: "Free Excel templates for running a small business",
       intro: "Invoices, quotes, purchasing, deliveries, customers, sales, projects, team, equipment and finance. Each file has working formulas, needs no email, and tells you when it is no longer enough.",
       metaTitle: "Free Excel templates: stock, CRM, invoices, roster, cash · PRIONATION",
-      metaDescription: "21 free Excel templates with working formulas: invoices, quotes, stock, Gantt chart, leave, expenses, sales, loans, cash flow and more. No email needed.",
+      metaDescription: "35 free Excel templates with working formulas: invoices, stock, production, budget, KPI dashboard, attendance, projects, pricing and more. No email needed.",
     },
   },
   fr: {
@@ -99,10 +99,10 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       label: "Outils gratuits",
       h1: "Calculateurs et check-lists gratuits avant de lancer un projet",
       intro:
-        "Des outils interactifs, une décision chacun : construire ou acheter, embaucher ou passer par une équipe externe, et savoir si vous êtes prêt pour un projet à prix fixe.",
-      metaTitle: "Calculateurs gratuits pour décider avant de construire · PRIONATION",
+        "Calculez un prix de vente, le coût annuel du travail manuel, ou le logiciel qui vous convient. Puis tranchez les grandes questions : construire ou acheter, embaucher ou déléguer.",
+      metaTitle: "Calculateurs gratuits pour l'entreprise : prix, temps, logiciel · PRIONATION",
       metaDescription:
-        "Trois outils interactifs gratuits : construire ou acheter une IA, embaucher un ingénieur ou une équipe externe, et savoir si vous êtes prêt pour un prix fixe.",
+        "Six outils en ligne gratuits : prix de vente, coût du travail manuel, comparateur de logiciels, construire ou acheter, embaucher ou déléguer. Sans e-mail.",
     },
     intelligence: {
       label: "Retours de terrain",
@@ -125,7 +125,7 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       h1: "Modèles Excel gratuits pour gérer une petite entreprise",
       intro: "Factures, devis, achats, livraisons, clients, ventes, projets, équipe, matériel et finances. Chaque fichier a ses formules, se télécharge sans e-mail et vous dit quand il ne suffit plus.",
       metaTitle: "Modèles Excel gratuits : stock, clients, factures, planning · PRIONATION",
-      metaDescription: "21 modèles Excel gratuits avec formules : facture, devis, stock, Gantt, congés, note de frais, ventes, prêt, trésorerie et plus. Sans e-mail.",
+      metaDescription: "35 modèles Excel gratuits avec formules : facture, stock, production, budget, tableau de bord, présence, projet, prix de vente et plus. Sans e-mail.",
     },
   },
   id: {
@@ -151,10 +151,10 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       label: "Alat gratis",
       h1: "Kalkulator dan checklist gratis sebelum membangun",
       intro:
-        "Alat interaktif, satu keputusan per alat: bangun atau beli, rekrut atau pakai tim luar, dan apakah Anda siap untuk proyek berharga tetap.",
-      metaTitle: "Kalkulator gratis: bangun atau beli, rekrut atau outsourcing · PRIONATION",
+        "Hitung harga jual, biaya kerja manual setahun, atau software yang cocok. Lalu jawab pertanyaan besarnya: bangun atau beli, rekrut atau pakai tim luar.",
+      metaTitle: "Kalkulator bisnis gratis: harga, waktu, dan software · PRIONATION",
       metaDescription:
-        "Tiga alat interaktif gratis: bangun atau beli software AI, rekrut insinyur atau pakai tim luar, dan cek apakah Anda siap untuk proyek berharga tetap.",
+        "Enam alat online gratis: harga jual, biaya kerja manual, perbandingan software, bangun atau beli, rekrut atau tim luar, dan cek kesiapan. Tanpa email.",
     },
     intelligence: {
       label: "Catatan lapangan",
@@ -177,7 +177,7 @@ export const HUBS: Record<HubLocale, Record<PageSection, HubText>> = {
       h1: "Template Excel gratis untuk mengelola usaha kecil",
       intro: "Invoice, penawaran, pembelian, pengiriman, pelanggan, penjualan, proyek, karyawan, aset, dan keuangan. Setiap file punya rumus yang jalan, tanpa email, dan memberi tahu kapan file itu tidak cukup lagi.",
       metaTitle: "Template Excel gratis: stok, pelanggan, piutang, kas · PRIONATION",
-      metaDescription: "21 template Excel gratis dengan rumus: invoice, penawaran, stok barang, Gantt chart, cuti, pengeluaran, penjualan, cicilan, cash flow, dan lainnya.",
+      metaDescription: "35 template Excel gratis dengan rumus: invoice, stok barang, produksi, anggaran, dashboard KPI, absensi, proyek, harga jual, dan lainnya.",
     },
   },
 };
@@ -296,16 +296,18 @@ export const UI: Record<
   },
 };
 
-// Guides grouped by the question a buyer is asking, in the order they usually
-// ask it. Each group renders as its own <h2> on the /guides hub. A published
-// guide missing from every group still shows, under "More guides"
-// (tests/content/hubs.test.ts keeps the list complete).
-export const GUIDE_CLUSTERS: {
+export type HubCluster = {
   id: string;
   title: Record<HubLocale, string>;
   blurb: Record<HubLocale, string>;
   slugs: string[];
-}[] = [
+};
+
+// Guides grouped by the question a buyer is asking, in the order they usually
+// ask it. Each group renders as its own <h2> on the /guides hub. A published
+// guide missing from every group still shows, under "More guides"
+// (tests/content/hubs.test.ts keeps the list complete).
+export const GUIDE_CLUSTERS: HubCluster[] = [
   {
     id: "spreadsheets",
     title: {
@@ -409,6 +411,88 @@ export const GUIDE_CLUSTERS: {
       id: "Tanggal yang sudah pasti, perkiraan kami, dan apa yang dikerjakan lebih dulu.",
     },
     slugs: ["business-software-trends-2027", "e-invoicing-2027"],
+  },
+];
+
+// The free templates grouped by job, in the same way (tests/content/hubs.test.ts
+// keeps the list complete). Thirty-five cards in one grid were hard to scan.
+export const TEMPLATE_CLUSTERS: HubCluster[] = [
+  {
+    id: "sales",
+    title: { en: "Selling and getting paid", fr: "Vendre et être payé", id: "Menjual dan menagih" },
+    blurb: { en: "From the price to the quote, the order and the payment.", fr: "Du prix au devis, à la commande et au paiement.", id: "Dari harga, penawaran, pesanan, sampai pembayaran." },
+    slugs: [
+      "quote-template",
+      "invoice-template",
+      "invoice-tracker-template",
+      "price-calculator-template",
+      "customer-list-template",
+      "sales-tracker-template",
+      "order-tracker-template",
+    ],
+  },
+  {
+    id: "stock",
+    title: { en: "Stock, purchasing and production", fr: "Stock, achats et production", id: "Stok, pembelian, dan produksi" },
+    blurb: { en: "What you have, what to buy and what to make this week.", fr: "Ce que vous avez, ce qu'il faut acheter et ce qu'il faut fabriquer.", id: "Apa yang ada, apa yang dibeli, dan apa yang dibuat minggu ini." },
+    slugs: [
+      "stock-inventory-template",
+      "purchase-order-template",
+      "bill-of-materials-template",
+      "production-schedule-template",
+      "vendor-comparison-template",
+    ],
+  },
+  {
+    id: "jobs",
+    title: { en: "Deliveries, jobs and equipment", fr: "Livraisons, interventions et matériel", id: "Pengiriman, pekerjaan, dan peralatan" },
+    blurb: { en: "Papers to sign on site, and lists that remember them.", fr: "Les documents à signer sur place, et les listes qui en gardent la trace.", id: "Dokumen untuk ditandatangani di lokasi, dan daftar yang mencatatnya." },
+    slugs: [
+      "work-order-template",
+      "delivery-note-template",
+      "packing-list-template",
+      "booking-schedule-template",
+      "maintenance-log-template",
+      "asset-register-template",
+    ],
+  },
+  {
+    id: "projects",
+    title: { en: "Projects and plans", fr: "Projets et plans d'action", id: "Proyek dan rencana" },
+    blurb: { en: "Who does what, by when, and what it costs.", fr: "Qui fait quoi, pour quand, et combien cela coûte.", id: "Siapa mengerjakan apa, kapan selesai, dan berapa biayanya." },
+    slugs: [
+      "project-tracker-template",
+      "gantt-chart-template",
+      "action-plan-template",
+      "job-cost-tracker-template",
+    ],
+  },
+  {
+    id: "team",
+    title: { en: "Team and hours", fr: "Équipe et heures", id: "Tim dan jam kerja" },
+    blurb: { en: "Rosters, attendance, leave and who can do what.", fr: "Plannings, présences, congés et compétences.", id: "Jadwal, absensi, cuti, dan siapa bisa apa." },
+    slugs: [
+      "staff-roster-template",
+      "attendance-sheet-template",
+      "timesheet-template",
+      "leave-tracker-template",
+      "skills-matrix-template",
+    ],
+  },
+  {
+    id: "money",
+    title: { en: "Money and steering", fr: "Finances et pilotage", id: "Keuangan dan kendali usaha" },
+    blurb: { en: "Cash, budget and the few numbers worth watching.", fr: "Trésorerie, budget et les quelques chiffres à suivre.", id: "Kas, anggaran, dan beberapa angka yang perlu dipantau." },
+    slugs: [
+      "kpi-dashboard-template",
+      "business-budget-template",
+      "cash-flow-forecast-template",
+      "cash-book-template",
+      "bank-reconciliation-template",
+      "expense-report-template",
+      "break-even-template",
+      "loan-amortization-template",
+    ],
   },
 ];
 

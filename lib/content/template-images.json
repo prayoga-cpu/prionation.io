@@ -759,6 +759,538 @@
       }
     ]
   },
+  "project-tracker-template": {
+    "en": [
+      {
+        "src": "/template-images/project-tracker-template-1.webp",
+        "sheet": "Projects",
+        "height": 390
+      },
+      {
+        "src": "/template-images/project-tracker-template-2.webp",
+        "sheet": "Tasks",
+        "height": 444
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/suivi-de-projet-excel-1.webp",
+        "sheet": "Projets",
+        "height": 390
+      },
+      {
+        "src": "/template-images/suivi-de-projet-excel-2.webp",
+        "sheet": "Tâches",
+        "height": 461
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-project-tracker-1.webp",
+        "sheet": "Proyek",
+        "height": 409
+      },
+      {
+        "src": "/template-images/template-project-tracker-2.webp",
+        "sheet": "Tugas",
+        "height": 444
+      }
+    ]
+  },
+  "production-schedule-template": {
+    "en": [
+      {
+        "src": "/template-images/production-schedule-template-1.webp",
+        "sheet": "Orders",
+        "height": 403
+      },
+      {
+        "src": "/template-images/production-schedule-template-2.webp",
+        "sheet": "Load",
+        "height": 340
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/planning-de-production-excel-1.webp",
+        "sheet": "Ordres",
+        "height": 421
+      },
+      {
+        "src": "/template-images/planning-de-production-excel-2.webp",
+        "sheet": "Charge",
+        "height": 340
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-jadwal-produksi-1.webp",
+        "sheet": "Pesanan",
+        "height": 403
+      },
+      {
+        "src": "/template-images/template-jadwal-produksi-2.webp",
+        "sheet": "Beban",
+        "height": 324
+      }
+    ]
+  },
+  "vendor-comparison-template": {
+    "en": [
+      {
+        "src": "/template-images/vendor-comparison-template-1.webp",
+        "sheet": "Result",
+        "height": 329
+      },
+      {
+        "src": "/template-images/vendor-comparison-template-2.webp",
+        "sheet": "Scores",
+        "height": 560
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/comparatif-fournisseurs-excel-1.webp",
+        "sheet": "Résultat",
+        "height": 329
+      },
+      {
+        "src": "/template-images/comparatif-fournisseurs-excel-2.webp",
+        "sheet": "Notes",
+        "height": 560
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-perbandingan-vendor-1.webp",
+        "sheet": "Hasil",
+        "height": 329
+      },
+      {
+        "src": "/template-images/template-perbandingan-vendor-2.webp",
+        "sheet": "Nilai",
+        "height": 560
+      }
+    ]
+  },
+  "kpi-dashboard-template": {
+    "en": [
+      {
+        "src": "/template-images/kpi-dashboard-template-1.webp",
+        "sheet": "Dashboard",
+        "height": 460
+      },
+      {
+        "src": "/template-images/kpi-dashboard-template-2.webp",
+        "sheet": "Figures",
+        "height": 363
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/tableau-de-bord-kpi-excel-1.webp",
+        "sheet": "Tableau de bord",
+        "height": 479
+      },
+      {
+        "src": "/template-images/tableau-de-bord-kpi-excel-2.webp",
+        "sheet": "Chiffres",
+        "height": 363
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-dashboard-kpi-1.webp",
+        "sheet": "Dashboard",
+        "height": 479
+      },
+      {
+        "src": "/template-images/template-dashboard-kpi-2.webp",
+        "sheet": "Angka",
+        "height": 363
+      }
+    ]
+  },
+  "work-order-template": {
+    "en": [
+      {
+        "src": "/template-images/work-order-template-1.webp",
+        "sheet": "Work order",
+        "height": 675
+      },
+      {
+        "src": "/template-images/work-order-template-2.webp",
+        "sheet": "Register",
+        "height": 318
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/ordre-de-travail-excel-1.webp",
+        "sheet": "Bon de travail",
+        "height": 675
+      },
+      {
+        "src": "/template-images/ordre-de-travail-excel-2.webp",
+        "sheet": "Registre",
+        "height": 332
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-surat-perintah-kerja-1.webp",
+        "sheet": "Surat kerja",
+        "height": 675
+      },
+      {
+        "src": "/template-images/template-surat-perintah-kerja-2.webp",
+        "sheet": "Daftar",
+        "height": 332
+      }
+    ]
+  },
+  "action-plan-template": {
+    "en": [
+      {
+        "src": "/template-images/action-plan-template-1.webp",
+        "sheet": "Goals",
+        "height": 299
+      },
+      {
+        "src": "/template-images/action-plan-template-2.webp",
+        "sheet": "Actions",
+        "height": 358
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/plan-d-action-excel-1.webp",
+        "sheet": "Objectifs",
+        "height": 314
+      },
+      {
+        "src": "/template-images/plan-d-action-excel-2.webp",
+        "sheet": "Actions",
+        "height": 404
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-action-plan-1.webp",
+        "sheet": "Target",
+        "height": 299
+      },
+      {
+        "src": "/template-images/template-action-plan-2.webp",
+        "sheet": "Tindakan",
+        "height": 358
+      }
+    ]
+  },
+  "price-calculator-template": {
+    "en": [
+      {
+        "src": "/template-images/price-calculator-template-1.webp",
+        "sheet": "Prices",
+        "height": 349
+      },
+      {
+        "src": "/template-images/price-calculator-template-2.webp",
+        "sheet": "Settings",
+        "height": 370
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/calcul-prix-de-vente-excel-1.webp",
+        "sheet": "Prix",
+        "height": 349
+      },
+      {
+        "src": "/template-images/calcul-prix-de-vente-excel-2.webp",
+        "sheet": "Réglages",
+        "height": 370
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-hitung-harga-jual-1.webp",
+        "sheet": "Harga",
+        "height": 349
+      },
+      {
+        "src": "/template-images/template-hitung-harga-jual-2.webp",
+        "sheet": "Pengaturan",
+        "height": 370
+      }
+    ]
+  },
+  "business-budget-template": {
+    "en": [
+      {
+        "src": "/template-images/business-budget-template-1.webp",
+        "sheet": "Comparison",
+        "height": 490
+      },
+      {
+        "src": "/template-images/business-budget-template-2.webp",
+        "sheet": "Budget",
+        "height": 409
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/budget-entreprise-excel-1.webp",
+        "sheet": "Comparaison",
+        "height": 490
+      },
+      {
+        "src": "/template-images/budget-entreprise-excel-2.webp",
+        "sheet": "Budget",
+        "height": 409
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-anggaran-perusahaan-1.webp",
+        "sheet": "Perbandingan",
+        "height": 490
+      },
+      {
+        "src": "/template-images/template-anggaran-perusahaan-2.webp",
+        "sheet": "Anggaran",
+        "height": 409
+      }
+    ]
+  },
+  "attendance-sheet-template": {
+    "en": [
+      {
+        "src": "/template-images/attendance-sheet-template-1.webp",
+        "sheet": "Log",
+        "height": 552
+      },
+      {
+        "src": "/template-images/attendance-sheet-template-2.webp",
+        "sheet": "Month",
+        "height": 405
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/feuille-de-presence-excel-1.webp",
+        "sheet": "Pointages",
+        "height": 552
+      },
+      {
+        "src": "/template-images/feuille-de-presence-excel-2.webp",
+        "sheet": "Mois",
+        "height": 405
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-absensi-karyawan-1.webp",
+        "sheet": "Catatan",
+        "height": 552
+      },
+      {
+        "src": "/template-images/template-absensi-karyawan-2.webp",
+        "sheet": "Rekap bulan",
+        "height": 405
+      }
+    ]
+  },
+  "packing-list-template": {
+    "en": [
+      {
+        "src": "/template-images/packing-list-template-1.webp",
+        "sheet": "Packing list",
+        "height": 310
+      },
+      {
+        "src": "/template-images/packing-list-template-2.webp",
+        "sheet": "Shipment",
+        "height": 675
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/liste-de-colisage-excel-1.webp",
+        "sheet": "Liste de colisage",
+        "height": 310
+      },
+      {
+        "src": "/template-images/liste-de-colisage-excel-2.webp",
+        "sheet": "Expédition",
+        "height": 675
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/packing-list-excel-1.webp",
+        "sheet": "Packing list",
+        "height": 310
+      },
+      {
+        "src": "/template-images/packing-list-excel-2.webp",
+        "sheet": "Pengiriman",
+        "height": 675
+      }
+    ]
+  },
+  "bill-of-materials-template": {
+    "en": [
+      {
+        "src": "/template-images/bill-of-materials-template-1.webp",
+        "sheet": "Materials per product",
+        "height": 425
+      },
+      {
+        "src": "/template-images/bill-of-materials-template-2.webp",
+        "sheet": "Parts",
+        "height": 407
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/nomenclature-produit-excel-1.webp",
+        "sheet": "Composition",
+        "height": 425
+      },
+      {
+        "src": "/template-images/nomenclature-produit-excel-2.webp",
+        "sheet": "Composants",
+        "height": 407
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-bill-of-materials-1.webp",
+        "sheet": "Bahan per produk",
+        "height": 425
+      },
+      {
+        "src": "/template-images/template-bill-of-materials-2.webp",
+        "sheet": "Komponen",
+        "height": 407
+      }
+    ]
+  },
+  "bank-reconciliation-template": {
+    "en": [
+      {
+        "src": "/template-images/bank-reconciliation-template-1.webp",
+        "sheet": "Books",
+        "height": 467
+      },
+      {
+        "src": "/template-images/bank-reconciliation-template-2.webp",
+        "sheet": "Result",
+        "height": 532
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/rapprochement-bancaire-excel-1.webp",
+        "sheet": "Comptabilité",
+        "height": 487
+      },
+      {
+        "src": "/template-images/rapprochement-bancaire-excel-2.webp",
+        "sheet": "Résultat",
+        "height": 532
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/format-rekonsiliasi-bank-excel-1.webp",
+        "sheet": "Pembukuan",
+        "height": 487
+      },
+      {
+        "src": "/template-images/format-rekonsiliasi-bank-excel-2.webp",
+        "sheet": "Hasil",
+        "height": 532
+      }
+    ]
+  },
+  "skills-matrix-template": {
+    "en": [
+      {
+        "src": "/template-images/skills-matrix-template-1.webp",
+        "sheet": "Skills",
+        "height": 447
+      },
+      {
+        "src": "/template-images/skills-matrix-template-2.webp",
+        "sheet": "Matrix",
+        "height": 310
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/matrice-de-competences-excel-1.webp",
+        "sheet": "Compétences",
+        "height": 467
+      },
+      {
+        "src": "/template-images/matrice-de-competences-excel-2.webp",
+        "sheet": "Matrice",
+        "height": 326
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-matriks-kompetensi-1.webp",
+        "sheet": "Keahlian",
+        "height": 467
+      },
+      {
+        "src": "/template-images/template-matriks-kompetensi-2.webp",
+        "sheet": "Matriks",
+        "height": 310
+      }
+    ]
+  },
+  "booking-schedule-template": {
+    "en": [
+      {
+        "src": "/template-images/booking-schedule-template-1.webp",
+        "sheet": "Bookings",
+        "height": 341
+      },
+      {
+        "src": "/template-images/booking-schedule-template-2.webp",
+        "sheet": "Day",
+        "height": 351
+      }
+    ],
+    "fr": [
+      {
+        "src": "/template-images/planning-reservation-excel-1.webp",
+        "sheet": "Réservations",
+        "height": 341
+      },
+      {
+        "src": "/template-images/planning-reservation-excel-2.webp",
+        "sheet": "Journée",
+        "height": 351
+      }
+    ],
+    "id": [
+      {
+        "src": "/template-images/template-jadwal-booking-1.webp",
+        "sheet": "Booking",
+        "height": 341
+      },
+      {
+        "src": "/template-images/template-jadwal-booking-2.webp",
+        "sheet": "Harian",
+        "height": 351
+      }
+    ]
+  },
   "stock-inventory-template": {
     "en": [
       {

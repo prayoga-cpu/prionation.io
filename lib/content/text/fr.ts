@@ -1,7 +1,9 @@
 import type { LocalePages } from "./types";
 import { guides2027Fr } from "./guides-2027-fr";
 import { systemsFr } from "./systems-fr";
+import { toolsFr } from "./tools-fr";
 import { templatesFr } from "./templates-fr";
+import { templates2027Fr } from "./templates-2027-fr";
 
 export const pagesFr: LocalePages = {
   common: {
@@ -17,6 +19,7 @@ export const pagesFr: LocalePages = {
   },
 
   frameworks: {
+    ...toolsFr,
     "ai-build-vs-buy-calculator": {
       navLabel: "Calculateur build vs buy",
       seoTitle: "Construire ou acheter une IA ? Calculateur gratuit en 6 questions · PRIONATION",
@@ -361,7 +364,7 @@ export const pagesFr: LocalePages = {
   },
 
   systems: systemsFr,
-  templates: templatesFr,
+  templates: { ...templatesFr, ...templates2027Fr },
 
   guides: {
     ...guides2027Fr,
@@ -669,6 +672,7 @@ export const pagesFr: LocalePages = {
           body: [
             "Deux choses sont difficiles à savoir de l'intérieur : le travail que demandent vos données, et la facilité avec laquelle vos outils actuels se connectent. Elles pèsent lourd dans le prix, et on ne peut y répondre qu'en regardant.",
             "C'est le rôle de la première semaine d'un Blueprint Sprint. Nous cartographions vos problèmes, vos données et vos outils, puis nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester. Vous pouvez ainsi comparer votre page à quelque chose de réel avant de vous engager. Si vous arrivez avec votre page déjà écrite, les deux semaines vont plus loin.",
+            "Avant de demander un devis, chiffrez le travail actuel avec notre calculateur du coût du travail manuel.",
           ],
         },
       ],
@@ -2890,6 +2894,9 @@ export const pagesFr: LocalePages = {
             "Si vous ne savez pas de quel côté vous êtes, un Blueprint Sprint y répond. La première semaine, nous cartographions vos problèmes, vos données et vos outils et nous rédigeons le plan et la feuille de route. La deuxième semaine, nous construisons une démo fonctionnelle que vous pouvez tester.",
             "Il coûte 300 €, et vous gardez le plan, la feuille de route et la démo même si vous arrêtez. Parfois, le résultat honnête de la première semaine est qu'un logiciel standard ferait l'affaire, et nous vous le dirons.",
             "Avant de comparer des devis, écrivez la page que chaque prestataire doit recevoir : notre générateur gratuit de cahier des charges transforme six réponses courtes en fichier Word.",
+            "Quand vous avez trois noms, notez-les sur vos propres besoins avec notre comparateur de logiciels.",
+            "Pour garder les réponses côte à côte, prenez notre tableau comparatif de fournisseurs.",
+            "Pour planifier les fours et les fournées à l'heure, essayez notre planning de production Excel.",
           ],
         },
       ],

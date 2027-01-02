@@ -18,6 +18,13 @@ ITEM_ROWS = 300
 MOVE_ROWS = 2000
 FIRST = 5  # first data row on every sheet
 
+LANG = {"stock-template.xlsx": "en", "modele-gestion-stock.xlsx": "fr", "template-stok-barang.xlsx": "id"}
+CALL = {
+    "en": "Show us this file: book a free 30-minute call",
+    "fr": "Montrez-nous ce fichier : réservez un appel gratuit de 30 minutes",
+    "id": "Tunjukkan file ini kepada kami: pesan panggilan gratis 30 menit",
+}
+
 T = {
     "stock-template.xlsx": {
         "sheets": ["Items", "Movements", "Ten questions"],
@@ -257,8 +264,11 @@ def build(name, t):
     v = [q(x) for x in t["verdict"]]
     rows.append(row(r, [cell(f"B{r}", t["count"], BIG), cell(f"C{r}", 0, BIG, formula=f'COUNTIF({rng},"{q(yes)}")')]))
     rows.append(row(r + 1, [cell(f"B{r + 1}", t["verdict"][0], BIG, formula=f'IF(COUNTA({rng})<10,"{v[0]}",IF(C{r}<=2,"{v[1]}",IF(C{r}<=4,"{v[2]}","{v[3]}")))')]))
+    lang = LANG[name]
+    call = CALL[lang]
+    rows.append(row(r + 3, [cell(f"B{r + 3}", call, BIG, formula=f'HYPERLINK("https://www.prionation.io/{lang}/book#tab=call&from=templates/stock-inventory-template","{call}")')]))
     dv = f'<dataValidations count="1"><dataValidation type="list" allowBlank="1" showErrorMessage="1" sqref="{rng}"><formula1>"{yes},{no}"</formula1></dataValidation></dataValidations>'
-    sheet3 = sheet(rows, [6, 84, 12], "C", r + 1, dv)
+    sheet3 = sheet(rows, [6, 84, 12], "C", r + 3, dv)
 
     ns = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
     rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"

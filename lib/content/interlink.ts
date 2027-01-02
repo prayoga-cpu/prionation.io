@@ -353,4 +353,140 @@ export const INTERLINKS: Interlink[] = [
       id: ["template BEP Excel"],
     },
   },
+  {
+    href: "/templates/project-tracker-template",
+    phrases: {
+      en: ["free project tracker"],
+      fr: ["suivi de projet sur Excel"],
+      id: ["template tracking project Excel"],
+    },
+  },
+  {
+    href: "/templates/production-schedule-template",
+    phrases: {
+      en: ["free production schedule"],
+      fr: ["planning de production Excel"],
+      id: ["template jadwal produksi Excel"],
+    },
+  },
+  {
+    href: "/templates/vendor-comparison-template",
+    phrases: {
+      en: ["free vendor comparison template"],
+      fr: ["tableau comparatif de fournisseurs"],
+      id: ["template perbandingan vendor"],
+    },
+  },
+  {
+    href: "/templates/kpi-dashboard-template",
+    phrases: {
+      en: ["free KPI dashboard"],
+      fr: ["tableau de bord KPI Excel"],
+      id: ["template dashboard KPI Excel"],
+    },
+  },
+  {
+    href: "/templates/work-order-template",
+    phrases: {
+      en: ["free work order template"],
+      fr: ["bon de travail Excel"],
+      id: ["template work order Excel"],
+    },
+  },
+  {
+    href: "/templates/action-plan-template",
+    phrases: {
+      en: ["free action plan template"],
+      fr: ["modèle de plan d'action Excel"],
+      id: ["template action plan Excel"],
+    },
+  },
+  {
+    href: "/templates/price-calculator-template",
+    phrases: {
+      en: ["free price calculator"],
+      fr: ["calcul du prix de vente sur Excel"],
+      id: ["template hitung harga jual Excel"],
+    },
+  },
+  {
+    href: "/templates/business-budget-template",
+    phrases: {
+      en: ["free business budget template"],
+      fr: ["modèle de budget d'entreprise Excel"],
+      id: ["template anggaran perusahaan"],
+    },
+  },
+  {
+    href: "/templates/attendance-sheet-template",
+    phrases: {
+      en: ["free attendance sheet"],
+      fr: ["feuille de présence Excel"],
+      id: ["template absensi karyawan Excel"],
+    },
+  },
+  {
+    href: "/templates/packing-list-template",
+    phrases: {
+      en: ["free packing list template"],
+      fr: ["liste de colisage Excel"],
+      id: ["template packing list Excel"],
+    },
+  },
+  {
+    href: "/templates/bill-of-materials-template",
+    phrases: {
+      en: ["free bill of materials template"],
+      fr: ["nomenclature produit sur Excel"],
+      id: ["template bill of materials Excel"],
+    },
+  },
+  {
+    href: "/templates/bank-reconciliation-template",
+    phrases: {
+      en: ["free bank reconciliation template"],
+      fr: ["modèle de rapprochement bancaire Excel"],
+      id: ["template rekonsiliasi bank Excel"],
+    },
+  },
+  {
+    href: "/templates/skills-matrix-template",
+    phrases: {
+      en: ["free skills matrix"],
+      fr: ["matrice de compétences sur Excel"],
+      id: ["template matriks kompetensi Excel"],
+    },
+  },
+  {
+    href: "/templates/booking-schedule-template",
+    phrases: {
+      en: ["free booking schedule"],
+      fr: ["planning de réservation Excel"],
+      id: ["template jadwal booking Excel"],
+    },
+  },
+  {
+    href: "/frameworks/selling-price-calculator",
+    phrases: {
+      en: ["online selling price calculator"],
+      fr: ["calculateur de prix de vente"],
+      id: ["kalkulator harga jual"],
+    },
+  },
+  {
+    href: "/frameworks/manual-work-cost-calculator",
+    phrases: {
+      en: ["manual work cost calculator"],
+      fr: ["calculateur du coût du travail manuel"],
+      id: ["kalkulator biaya kerja manual"],
+    },
+  },
+  {
+    href: "/frameworks/software-comparison-tool",
+    phrases: {
+      en: ["software comparison tool"],
+      fr: ["comparateur de logiciels"],
+      id: ["alat perbandingan software"],
+    },
+  },
 ];
